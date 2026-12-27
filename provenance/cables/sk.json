@@ -1,0 +1,40 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "cable",
+ "code": "sk",
+ "networks": [
+  {"key": "SK-upc", "name": "UPC", "changed": {"dtv-scan-tables": {"date": "2026-07-01"}}, "lines": [
+   {"line": "370 MHz 6900 kS/s QAM256", "frequency": 370000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "378 MHz 6900 kS/s QAM256", "frequency": 378000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "386 MHz 6900 kS/s QAM256", "frequency": 386000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "394 MHz 6900 kS/s QAM256", "frequency": 394000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "402 MHz 6900 kS/s QAM256", "frequency": 402000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "410 MHz 6900 kS/s QAM256", "frequency": 410000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "418 MHz 6900 kS/s QAM256", "frequency": 418000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "426 MHz 6900 kS/s QAM256", "frequency": 426000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "434 MHz 6900 kS/s QAM256", "frequency": 434000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "442 MHz 6900 kS/s QAM256", "frequency": 442000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "474 MHz 6900 kS/s QAM256", "frequency": 474000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "482 MHz 6900 kS/s QAM256", "frequency": 482000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "490 MHz 6900 kS/s QAM256", "frequency": 490000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "498 MHz 6900 kS/s QAM256", "frequency": 498000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "506 MHz 6900 kS/s QAM256", "frequency": 506000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "514 MHz 6900 kS/s QAM256", "frequency": 514000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "530 MHz 6900 kS/s QAM256", "frequency": 530000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "538 MHz 6900 kS/s QAM256", "frequency": 538000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "546 MHz 6900 kS/s QAM256", "frequency": 546000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "554 MHz 6900 kS/s QAM256", "frequency": 554000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "562 MHz 6900 kS/s QAM256", "frequency": 562000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "570 MHz 6900 kS/s QAM256", "frequency": 570000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "578 MHz 6900 kS/s QAM256", "frequency": 578000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "586 MHz 6900 kS/s QAM256", "frequency": 586000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "594 MHz 6900 kS/s QAM256", "frequency": 594000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "626 MHz 6900 kS/s QAM256", "frequency": 626000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "634 MHz 6900 kS/s QAM256", "frequency": 634000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "642 MHz 6900 kS/s QAM256", "frequency": 642000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "650 MHz 6900 kS/s QAM256", "frequency": 650000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]}
+  ]}
+ ]
+}
