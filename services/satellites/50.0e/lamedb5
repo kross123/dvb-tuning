@@ -1,0 +1,7 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 50.0E, generated 2026-12-27; 2 transponders, 2 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:01f4abbe:0001:ff01,s:11198000:2082000:1:1:500:2:0
+t:01f42d5e:0001:ff01,s:11614000:2220000:0:1:500:2:0
+s:0001:01f4abbe:0001:ff01:1:0:0,"Türksat promo"
+s:0001:01f42d5e:0001:ff01:1:0:0,"Türksat promo"
