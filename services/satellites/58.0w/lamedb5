@@ -1,0 +1,87 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 58.0W, generated 2026-12-27; 13 transponders, 71 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:0bcb0000:0065:138a,s:3840000:27690000:0:5:-581:2:0
+t:0bcb0000:0002:0001,s:3840000:30000000:1:6:-581:2:0:1:2:0:2
+t:0bcb0000:0003:0001,s:3920000:30000000:0:9:-581:2:0:1:2:0:2
+t:0bcb0000:00c9:0004,s:3960000:30000000:1:6:-581:2:0:1:2:0:2
+t:0bcb0000:0002:0002,s:3973000:3750000:0:3:-581:2:0:1:2:0:2
+t:0bcb0f88:0002:0001,s:3976000:2500000:0:2:-581:2:0:1:2:0:2
+t:0bcb0000:0065:0001,s:4040000:30000000:0:4:-581:2:0:1:2:0:2
+t:0bcb0000:012d:0004,s:4120000:30000000:0:6:-581:2:0:1:2:0:2
+t:0bcb0000:002c:000b,s:4144000:3720000:1:5:-581:2:0
+t:0bcb0000:0001:0023,s:4148000:1875000:1:3:-581:2:0:1:2:0:2
+t:0bcb9037:0001:0001,s:4151000:3000000:1:3:-581:2:0:1:2:0:2
+t:0bcb9049:0001:0001,s:4169000:2500000:1:2:-581:2:0:1:2:0:2
+t:0bcb904e:0001:0001,s:4174000:3333000:1:3:-581:2:0:1:2:0:2
+s:0003:0bcb0000:0065:138a:1:0:0,"CGTN Français",p:SES
+s:0005:0bcb0000:0065:138a:1:0:0,"CCTV 4 America",p:SES
+s:0006:0bcb0000:0065:138a:1:0:0,"CGTN",p:SES
+s:0007:0bcb0000:0065:138a:1:0:0,"CGTN Español",p:SES
+s:0008:0bcb0000:0065:138a:1:0:0,"CGTN Documentary",p:SES
+s:0009:0bcb0000:0065:138a:2:0:0,"EWTN Radio Católica Mundial",p:SES
+s:000c:0bcb0000:0065:138a:1:0:0,"TV5Monde Amérique Latine",p:SES
+s:00b4:0bcb0000:0065:138a:1:0:0,"Hispan TV",p:SES
+s:00c9:0bcb0000:0002:0001:25:0:0,"Discovery Channel Latinoamérica",p:Skydance
+s:00d3:0bcb0000:0002:0001:25:0:0,"Discovery Home & Health Latinoamérica",p:Skydance
+s:00dd:0bcb0000:0002:0001:25:0:0,"Animal Planet Latinoamérica",p:Skydance
+s:00e7:0bcb0000:0002:0001:25:0:0,"Discovery Kids América Latina",p:Skydance
+s:00f1:0bcb0000:0002:0001:25:0:0,"Investigation Discovery Latinoamérica",p:Skydance
+s:00fb:0bcb0000:0002:0001:25:0:0,"Discovery Theater",p:Skydance
+s:0105:0bcb0000:0002:0001:25:0:0,"Discovery HD World Latinoamérica",p:Skydance
+s:010f:0bcb0000:0002:0001:25:0:0,"Discovery Home & Health Sur",p:Skydance
+s:0119:0bcb0000:0002:0001:25:0:0,"Investigation Discovery Sur",p:Skydance
+s:0123:0bcb0000:0002:0001:25:0:0,"Animal Planet Argentina",p:Skydance
+s:0027:0bcb0000:0003:0001:25:0:0,"TNT Series Brasil",p:Turner
+s:0033:0bcb0000:0003:0001:25:0:0,"TNT Colombia",p:Turner
+s:003d:0bcb0000:0003:0001:25:0:0,"Cartoonito Brasil",p:Turner
+s:0065:0bcb0000:0003:0001:25:0:0,"Space México",p:Turner
+s:0067:0bcb0000:0003:0001:25:0:0,"TNT México",p:Turner
+s:006a:0bcb0000:0003:0001:25:0:0,"Cartoonito México",p:Turner
+s:0079:0bcb0000:0003:0001:25:0:0,"Cartoon Network Latinoamérica",p:Turner
+s:009e:0bcb0000:0003:0001:25:0:0,"TNT Series México",p:Turner
+s:009f:0bcb0000:0003:0001:22:0:0,"TCM Brasil",p:Turner
+s:00a3:0bcb0000:0003:0001:25:0:0,"TNT Series Colombia",p:Turner
+s:00a4:0bcb0000:0003:0001:25:0:0,"TNT Series Argentina",p:Turner
+s:00a5:0bcb0000:0003:0001:25:0:0,"TNT Chile",p:Turner
+s:00cc:0bcb0000:0003:0001:31:0:0,"TNT Sports 3 Chile",p:Turner
+s:00ce:0bcb0000:0003:0001:31:0:0,"TNT Sports Chile",p:Turner
+s:00d3:0bcb0000:00c9:0004:25:0:0,"Discovery Channel Brasil",p:Skydance
+s:00dd:0bcb0000:00c9:0004:25:0:0,"Discovery Turbo Brasil",p:Skydance
+s:00e7:0bcb0000:00c9:0004:25:0:0,"Discovery Kids Brasil",p:Skydance
+s:00f1:0bcb0000:00c9:0004:25:0:0,"Discovery Home & Health Brasil",p:Skydance
+s:00fb:0bcb0000:00c9:0004:25:0:0,"TLC Brasil",p:Skydance
+s:0105:0bcb0000:00c9:0004:25:0:0,"Investigação Discovery Brasil",p:Skydance
+s:010f:0bcb0000:00c9:0004:25:0:0,"Animal Planet Brasil",p:Skydance
+s:0119:0bcb0000:00c9:0004:25:0:0,"Food Network Brasil",p:Skydance
+s:0123:0bcb0000:00c9:0004:25:0:0,"HGTV Brasil",p:Skydance
+s:0001:0bcb0000:0002:0002:25:0:0,"Venezolana de TV"
+s:0001:0bcb0f88:0002:0001:25:0:0,"TV Chile"
+s:00b4:0bcb0000:0065:0001:25:0:0,"CNBC US"
+s:00ba:0bcb0000:0065:0001:25:0:0,"Studio Universal América Latina"
+s:00bc:0bcb0000:0065:0001:25:0:0,"Universal TV América Latina"
+s:00be:0bcb0000:0065:0001:25:0:0,"USA Network Latin"
+s:00bf:0bcb0000:0065:0001:25:0:0,"Universal TV México"
+s:00c0:0bcb0000:0065:0001:25:0:0,"Studio Universal México"
+s:00c3:0bcb0000:0065:0001:25:0:0,"DreamWorks TV Latin America"
+s:00c6:0bcb0000:0065:0001:25:0:0,"Universal TV América Latina"
+s:0100:0bcb0000:0065:0001:25:0:0,"USA Network Latin"
+s:0102:0bcb0000:0065:0001:25:0:0,"Universal TV América Latina Este"
+s:0104:0bcb0000:0065:0001:25:0:0,"Universal TV América Latina Oeste"
+s:000f:0bcb0000:012d:0004:25:0:0,"Discovery Turbo América Latina",p:Skydance
+s:0019:0bcb0000:012d:0004:25:0:0,"Golf Channel Latin America",p:Skydance
+s:0023:0bcb0000:012d:0004:25:0:0,"TLC Argentina",p:Skydance
+s:002d:0bcb0000:012d:0004:25:0:0,"Discovery Science Latinoamérica",p:Skydance
+s:0041:0bcb0000:012d:0004:25:0:0,"Discovery Home & Health Sur",p:Skydance
+s:004b:0bcb0000:012d:0004:25:0:0,"Discovery Channel Chile",p:Skydance
+s:0055:0bcb0000:012d:0004:25:0:0,"Discovery Channel Atlántico Sur",p:Skydance
+s:005f:0bcb0000:012d:0004:25:0:0,"TLC Latinoamérica",p:Skydance
+s:0069:0bcb0000:012d:0004:25:0:0,"HGTV Latinoamérica",p:Skydance
+s:0001:0bcb0000:002c:000b:25:0:0,"TRT World"
+s:0001:0bcb0000:0001:0023:25:0:0,"Enlace"
+s:0004:0bcb9037:0001:0001:25:0:0,"ESNE TV"
+s:0001:0bcb9049:0001:0001:25:0:0,"CDM TV"
+s:000b:0bcb904e:0001:0001:25:0:0,"María+Visión",p:María+Visión
+s:000c:0bcb904e:0001:0001:25:0:0,"María+Visión USA",p:María+Visión
+s:0015:0bcb904e:0001:0001:2:0:0,"María+Visión Radio",p:María+Visión
+s:0016:0bcb904e:0001:0001:2:0:0,"María+Visión Radio USA",p:María+Visión
