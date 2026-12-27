@@ -1,0 +1,19 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "113.0e",
+ "satellites": [
+  {"position": 1130, "name": "113.0E Koreasat 5A", "changed": {"lyngsat": {"date": "2026-12-21"}}, "lines": [
+   {"line": "11493 V 43200 DVB-S2 8PSK 5/6", "frequency": 11493000, "symbol_rate": 43200000, "sources": ["lyngsat"]},
+   {"line": "11553 V 43200 DVB-S2 8PSK 5/6", "frequency": 11553000, "symbol_rate": 43200000, "sources": ["lyngsat"]},
+   {"line": "11613 V 43200 DVB-S2 8PSK 5/6", "frequency": 11613000, "symbol_rate": 43200000, "sources": ["lyngsat"]},
+   {"line": "11654 V 14000 DVB-S2 8PSK 3/5", "frequency": 11654000, "symbol_rate": 14000000, "sources": ["lyngsat"]},
+   {"line": "12310 V 30000 DVB-S2 8PSK 3/4", "frequency": 12310000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12347 V 10740 DVB-S QPSK 2/3", "frequency": 12347000, "symbol_rate": 10740000, "sources": ["lyngsat"]},
+   {"line": "12577 H 8800 DVB-S2 8PSK 5/6", "frequency": 12577000, "symbol_rate": 8800000, "sources": ["lyngsat"]},
+   {"line": "12710 V 11200 DVB-S2 QPSK 2/3", "frequency": 12710000, "symbol_rate": 11200000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
