@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:14 [UTC] from the source fr-arcom only (terrestrial.xml; licence: © Arcom; no licence stated; only facts are taken; Source: Arcom (Autorité de régulation de la communication audiovisuelle et numérique))
+-->
+<locations>
+	<terrestrial name="Abbeville" flags="5" countrycode="FRA">
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Agen" flags="5" countrycode="FRA">
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Alençon" flags="5" countrycode="FRA">
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Alès, Privas" flags="5" countrycode="FRA">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Amiens, Saint-Quentin, Creil" flags="5" countrycode="FRA">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Angers" flags="5" countrycode="FRA">
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Angoulême, Niort, Saintes, Châtellerault" flags="5" countrycode="FRA">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="650166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Annecy" flags="5" countrycode="FRA">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Auxerre, Sens" flags="5" countrycode="FRA">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Avignon" flags="5" countrycode="FRA">
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Besançon, Montbéliard, Belfort" flags="5" countrycode="FRA">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Bordeaux" flags="5" countrycode="FRA">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bourges, Vierzon" flags="5" countrycode="FRA">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Brest, Quimper, Lannion" flags="5" countrycode="FRA">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="650166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Carcassonne" flags="5" countrycode="FRA">
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Clermont-Ferrand, Bellerive-sur-Allier" flags="5" countrycode="FRA">
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Cours-la-Ville" flags="5" countrycode="FRA">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Forbach" flags="5" countrycode="FRA">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Gap" flags="5" countrycode="FRA">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Gournay-en-Bray" flags="5" countrycode="FRA">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Grasse" flags="5" countrycode="FRA">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Hirson" flags="5" countrycode="FRA">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Laval" flags="5" countrycode="FRA">
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Lavelanet, Bélesta" flags="5" countrycode="FRA">
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Le Mans, Saumur" flags="5" countrycode="FRA">
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Le Puy, Lachapelle-Graillouse" flags="5" countrycode="FRA">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Lesparre" flags="5" countrycode="FRA">
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Lille - Loos Wattignies" flags="5" countrycode="FRA">
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Limoges" flags="5" countrycode="FRA">
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Lyon, Saint-Étienne, Roanne, Romans-sur-Isère" flags="5" countrycode="FRA">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="650166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Manosque" flags="5" countrycode="FRA">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Mantes" flags="5" countrycode="FRA">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Marseille" flags="5" countrycode="FRA">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Meaux, Souppes-sur-Loing" flags="5" countrycode="FRA">
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mende" flags="5" countrycode="FRA">
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Millau" flags="5" countrycode="FRA">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Monsols" flags="5" countrycode="FRA">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Montpellier, Durban-Corbières" flags="5" countrycode="FRA">
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Mézières Sury" flags="5" countrycode="FRA">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Nancy" flags="5" countrycode="FRA">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nantes, Saint-Nazaire, La Roche-sur-Yon" flags="5" countrycode="FRA">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Nevers" flags="5" countrycode="FRA">
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Orléans" flags="5" countrycode="FRA">
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Paris" flags="5" countrycode="FRA">
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Pau, Aire-sur-l'Adour" flags="5" countrycode="FRA">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Perpignan, Prades" flags="5" countrycode="FRA">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Poncin" flags="5" countrycode="FRA">
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Reims, Soissons" flags="5" countrycode="FRA">
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Rennes, Saint-Malo, Saint-Brieuc" flags="5" countrycode="FRA">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Rouen, Évreux" flags="5" countrycode="FRA">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Saint-Chamond" flags="5" countrycode="FRA">
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Saint-Galmier" flags="5" countrycode="FRA">
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Saint-Paul-sur-Isère, Aigueblanche" flags="5" countrycode="FRA">
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Strasbourg" flags="5" countrycode="FRA">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Toulouse" flags="5" countrycode="FRA">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tours, Blois" flags="5" countrycode="FRA">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Troyes" flags="5" countrycode="FRA">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Valenciennes, Maubeuge" flags="5" countrycode="FRA">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Vannes, Lorient" flags="5" countrycode="FRA">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+</locations>
