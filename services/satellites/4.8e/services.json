@@ -1,0 +1,98 @@
+{"format": "dvb-tuning-services", "version": 1, "delivery": "satellite", "group": "4.8E", "generated": "2026-12-27", "summary": {"transponders": 15, "services": 80, "new": 0, "gone": 0, "kept_missing": 10, "receivers": 0},
+ "transponders": [
+  {"namespace": "00300000", "tsid": 201, "onid": 1, "position": 48, "frequency": 11727000, "polarization": "H", "symbol_rate": 27500000, "fec": "3/4", "system": "DVB-S", "modulation": "QPSK", "services": [
+   {"sid": 5, "name": "William Hill TV", "provider": "NEP Connect", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27", "missing_days": ["2026-12-27"]},
+   {"sid": 6, "name": "William Hill Two", "provider": "NEP Connect", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27", "missing_days": ["2026-12-27"]},
+   {"sid": 7, "name": "SIS One", "provider": "NEP Connect", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27", "missing_days": ["2026-12-27"]},
+   {"sid": 8, "name": "SIS Two", "provider": "NEP Connect", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27", "missing_days": ["2026-12-27"]},
+   {"sid": 9, "name": "SIS Euro Racing", "provider": "NEP Connect", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27", "missing_days": ["2026-12-27"]},
+   {"sid": 18, "name": "Boyle Sports", "provider": "NEP Connect", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27", "missing_days": ["2026-12-27"]},
+   {"sid": 95, "name": "SIS Racing Spanish Channel", "provider": "NEP Connect", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27", "missing_days": ["2026-12-27"]},
+   {"sid": 160, "name": "Betfred TV 1", "provider": "NEP Connect", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27", "missing_days": ["2026-12-27"]},
+   {"sid": 162, "name": "Betfred TV 2", "provider": "NEP Connect", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27", "missing_days": ["2026-12-27"]},
+   {"sid": 163, "name": "Betfred TV 3", "provider": "NEP Connect", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27", "missing_days": ["2026-12-27"]}]},
+  {"namespace": "00300000", "tsid": 12, "onid": 85, "position": 48, "frequency": 11766000, "polarization": "H", "symbol_rate": 30000000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 6100, "name": "1+1 Marafon", "provider": "Viasat Ukraina", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6101, "name": "1+1 Ukraïna", "provider": "Viasat Ukraina", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6110, "name": "TET", "provider": "Viasat Ukraina", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6120, "name": "2+2", "provider": "Viasat Ukraina", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6127, "name": "2+2 Marafon", "provider": "Viasat Ukraina", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6148, "name": "Tuso", "provider": "Viasat Ukraina", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6150, "name": "Armiya TV", "provider": "Viasat Ukraina", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00300000", "tsid": 203, "onid": 85, "position": 48, "frequency": 11938000, "polarization": "V", "symbol_rate": 27500000, "fec": "5/6", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 10510, "name": "LRT Lituanica", "provider": "Home 3", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 10650, "name": "Rada", "provider": "Home 3", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00300000", "tsid": 6, "onid": 86, "position": 48, "frequency": 11996000, "polarization": "H", "symbol_rate": 27500000, "fec": "3/4", "system": "DVB-S", "modulation": "QPSK", "services": [
+   {"sid": 4060, "name": "God TV Scandinavia", "provider": "", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00300000", "tsid": 4219, "onid": 85, "position": 48, "frequency": 12073000, "polarization": "H", "symbol_rate": 30000000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 6510, "name": "Telekanal STB", "provider": "SES Ukraine", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6520, "name": "ICTV", "provider": "SES Ukraine", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6530, "name": "Novy Kanal", "provider": "SES Ukraine", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6540, "name": "My-Ukraina+", "provider": "SES Ukraine", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6560, "name": "Oce", "provider": "SES Ukraine", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6570, "name": "ICTV 2", "provider": "SES Ukraine", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6580, "name": "Rozpakuy Hit Line", "provider": "SES Ukraine", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7540, "name": "Galychyna TV", "provider": "SES Ukraine", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7560, "name": "Pryamyy", "provider": "SES Ukraine", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7575, "name": "My-Ukraina", "provider": "SES Ukraine", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7580, "name": "Espreso TV", "provider": "SES Ukraine", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7590, "name": "Kyïv TV", "provider": "SES Ukraine", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00300000", "tsid": 16, "onid": 85, "position": 48, "frequency": 12130000, "polarization": "V", "symbol_rate": 27500000, "fec": "3/4", "system": "DVB-S", "modulation": "QPSK", "services": [
+   {"sid": 6600, "name": "Ukrayinske Radio", "provider": "SES Ukraine", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6602, "name": "Radio Promin", "provider": "SES Ukraine", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6604, "name": "Radio Kultura", "provider": "SES Ukraine", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6606, "name": "Radio Tochka", "provider": "SES Ukraine", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6608, "name": "Holos Donbasu", "provider": "SES Ukraine", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6615, "name": "Radio NV", "provider": "SES Ukraine", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6625, "name": "Armiya FM", "provider": "SES Ukraine", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6655, "name": "Svitle Radio Emmanuel", "provider": "SES Ukraine", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6665, "name": "Rozpakuy TV", "provider": "SES Ukraine", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6690, "name": "Pryamyy", "provider": "SES Ukraine", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00300000", "tsid": 101, "onid": 1, "position": 48, "frequency": 12418000, "polarization": "H", "symbol_rate": 27500000, "fec": "3/4", "system": "DVB-S", "modulation": "QPSK", "services": [
+   {"sid": 13, "name": "Ladbrokes 1", "provider": "NEP Connect", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 14, "name": "Ladbrokes 2", "provider": "NEP Connect", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 15, "name": "Ladbrokes 3", "provider": "NEP Connect", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 16, "name": "Coral TV 1", "provider": "NEP Connect", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 17, "name": "Coral TV 2", "provider": "NEP Connect", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 18, "name": "Boyle Sports", "provider": "NEP Connect", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 19, "name": "SIS Racing Spanish Channel", "provider": "NEP Connect", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 20, "name": "Betfred TV 1", "provider": "NEP Connect", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 21, "name": "Betfred TV 2", "provider": "NEP Connect", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 22, "name": "Betfred TV 3", "provider": "NEP Connect", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 23, "name": "SIS One", "provider": "NEP Connect", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 24, "name": "SIS Two", "provider": "NEP Connect", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00300000", "tsid": 46, "onid": 85, "position": 48, "frequency": 12437000, "polarization": "V", "symbol_rate": 30000000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 7911, "name": "Inter", "provider": "Inter Media Grup", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7913, "name": "NTN", "provider": "Inter Media Grup", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7915, "name": "Mega", "provider": "Inter Media Grup", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7917, "name": "K1", "provider": "Inter Media Grup", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7923, "name": "Piksel TV", "provider": "Inter Media Grup", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7925, "name": "Enter Film", "provider": "Inter Media Grup", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7931, "name": "Pershiy", "provider": "Inter Media Grup", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7933, "name": "Suspilne Kultura", "provider": "Inter Media Grup", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7937, "name": "Suspilne Sport", "provider": "Inter Media Grup", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7939, "name": "Suspilne Krym", "provider": "Inter Media Grup", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7950, "name": "European Racing Channel", "provider": "Inter Media Grup", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7990, "name": "English Club TV", "provider": "Inter Media Grup", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00310f52", "tsid": 1, "onid": 1, "position": 49, "frequency": 3922000, "polarization": "L", "symbol_rate": 1415000, "fec": "2/3", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 2, "name": "The Wedding Channel", "provider": "", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00310f58", "tsid": 0, "onid": 0, "position": 49, "frequency": 3928000, "polarization": "L", "symbol_rate": 2083000, "fec": "3/5", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "FUFA TV", "provider": "", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00310f5a", "tsid": 0, "onid": 0, "position": 49, "frequency": 3930000, "polarization": "L", "symbol_rate": 1240000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "Global TV", "provider": "", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00318f73", "tsid": 1, "onid": 0, "position": 49, "frequency": 3955000, "polarization": "R", "symbol_rate": 1945000, "fec": "3/5", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "Resurrection TV", "provider": "", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00310000", "tsid": 322, "onid": 3004, "position": 49, "frequency": 4087000, "polarization": "L", "symbol_rate": 1000000, "fec": "5/6", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 13901, "name": "BBC World Service English East Africa", "provider": "BBC World Service", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 13902, "name": "BBC World Service English West Africa", "provider": "BBC World Service", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 13910, "name": "BBC World Service English News", "provider": "BBC World Service", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 13916, "name": "BBC World Service Arabic", "provider": "BBC World Service", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 13930, "name": "BBC Afrique Radio", "provider": "BBC World Service", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 13931, "name": "BBC Gahuza", "provider": "BBC World Service", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 13932, "name": "BBC Hausa Rediyo", "provider": "BBC World Service", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 13955, "name": "BBC World Service Somali", "provider": "BBC World Service", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00310ffe", "tsid": 1, "onid": 1, "position": 49, "frequency": 4094000, "polarization": "L", "symbol_rate": 1551000, "fec": "3/5", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "Wap TV", "provider": "", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00311001", "tsid": 1, "onid": 1, "position": 49, "frequency": 4097000, "polarization": "L", "symbol_rate": 3365000, "fec": "3/5", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "NTA International", "provider": "", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]}
+ ]}
