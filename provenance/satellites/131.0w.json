@@ -1,0 +1,13 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "131.0w",
+ "satellites": [
+  {"position": -1311, "name": "131.0W C-band SES 21", "changed": {"lyngsat": {"date": "2026-08-15"}}, "lines": [
+   {"line": "4100 H 30000 DVB-S2 8PSK 5/6", "frequency": 4100000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4180 H 30000 DVB-S2 8PSK 5/6", "frequency": 4180000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
