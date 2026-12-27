@@ -1,0 +1,17 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 49.0E, generated 2026-12-27; 4 transponders, 10 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:01eb0000:0002:0001,s:3586000:8000000:2:3:491:2:0
+t:01eb8ea8:0001:ffff,s:3752000:3230000:3:3:491:2:0
+t:01eb8ef6:0001:ffff,s:3830000:1500000:3:3:491:2:0
+t:01eb0fc4:0002:0001,s:4036000:16000000:2:3:491:2:0
+s:0009:01eb0000:0002:0001:1:0:0,"RT News"
+s:000a:01eb0000:0002:0001:2:0:0,"Radio Orfey"
+s:000b:01eb0000:0002:0001:22:0:0,"Rossiya RTR"
+s:0001:01eb8ea8:0001:ffff:1:0:0,"TRK Rus"
+s:0001:01eb8ef6:0001:ffff:2:0:0,"Avtoradio Yamal"
+s:0003:01eb0fc4:0002:0001:2:0:0,"Sputnik International",p:Gazprom Space Systems
+s:0004:01eb0fc4:0002:0001:2:0:0,"Sputnik Türkiye",p:Gazprom Space Systems
+s:0005:01eb0fc4:0002:0001:2:0:0,"Radio Sputnik Moldova",p:Gazprom Space Systems
+s:0006:01eb0fc4:0002:0001:2:0:0,"Radio Chanson Tyumen",p:Gazprom Space Systems
+s:0007:01eb0fc4:0002:0001:2:0:0,"Avtoradio Tyumen",p:Gazprom Space Systems
