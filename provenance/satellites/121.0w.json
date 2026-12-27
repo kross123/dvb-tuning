@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "121.0w",
+ "satellites": [
+  {"position": -1211, "name": "121.0W C-band Galaxy 31", "changed": {"lyngsat": {"date": "2026-09-05"}}, "lines": [
+   {"line": "4060 V 30000 DVB-S2 8PSK 3/4", "frequency": 4060000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
