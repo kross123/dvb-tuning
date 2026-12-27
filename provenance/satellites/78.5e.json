@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "78.5e",
+ "satellites": [
+  {"position": 785, "name": "78.5E Ku-band Thaicom 6/8", "changed": {"lyngsat": {"date": "2026-12-23"}}, "lines": [
+   {"line": "11090 H 30000 DVB-S2 8PSK 3/5", "frequency": 11090000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11130 H 30000 DVB-S2 8PSK 2/3", "frequency": 11130000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11152 H 2500 DVB-S2 8PSK 3/4", "frequency": 11152000, "symbol_rate": 2500000, "sources": ["lyngsat"]},
+   {"line": "11170 H 30000 DVB-S2 8PSK 3/5", "frequency": 11170000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11480 H 34000 DVB-S2 16APSK 2/3", "frequency": 11480000, "symbol_rate": 34000000, "sources": ["lyngsat"]},
+   {"line": "11520 H 30000 DVB-S2 8PSK 2/3", "frequency": 11520000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11560 H 30000 DVB-S QPSK 5/6", "frequency": 11560000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11640 H 30000 DVB-S2 8PSK 2/3", "frequency": 11640000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11640 H 32000 DVB-S2 8PSK 3/4", "frequency": 11640000, "symbol_rate": 32000000, "sources": ["lyngsat"]},
+   {"line": "11680 H 30000 DVB-S2 8PSK 2/3", "frequency": 11680000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11680 H 30000 DVB-S2 8PSK 3/4", "frequency": 11680000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12521 V 30000 DVB-S2 8PSK 3/5", "frequency": 12521000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12604 V 30000 DVB-S2 8PSK 3/5", "frequency": 12604000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12645 V 30000 DVB-S2 8PSK 2/3", "frequency": 12645000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12687 V 30000 DVB-S QPSK 5/6", "frequency": 12687000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12728 V 30000 DVB-S2 8PSK 3/4", "frequency": 12728000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]},
+  {"position": 786, "name": "78.5E C-band Thaicom 6/8", "changed": {"lyngsat": {"date": "2026-12-23"}}, "lines": [
+   {"line": "3705 H 5000 DVB-S2 8PSK 3/4", "frequency": 3705000, "symbol_rate": 5000000, "sources": ["lyngsat"]},
+   {"line": "3730 H 15000 DVB-S2 8PSK 3/4", "frequency": 3730000, "symbol_rate": 15000000, "sources": ["lyngsat"]},
+   {"line": "3760 H 30000 DVB-S QPSK 5/6", "frequency": 3760000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "3823 H 2500 DVB-S2 8PSK 5/6", "frequency": 3823000, "symbol_rate": 2500000, "sources": ["lyngsat"]},
+   {"line": "3880 H 30000 DVB-S QPSK 3/4", "frequency": 3880000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "3920 H 30000 DVB-S QPSK 3/4", "frequency": 3920000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "3970 H PLP 0 11664 DVB-S2 8PSK 2/3", "frequency": 3970000, "symbol_rate": 11664000, "sources": ["lyngsat"]},
+   {"line": "4008 H 15000 DVB-S2 QPSK 4/5", "frequency": 4008000, "symbol_rate": 15000000, "sources": ["lyngsat"]},
+   {"line": "4034 H 19200 DVB-S2 8PSK 2/3", "frequency": 4034000, "symbol_rate": 19200000, "sources": ["lyngsat"]},
+   {"line": "4080 H 30000 DVB-S2 QPSK 4/5", "frequency": 4080000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4105 H 1250 DVB-S QPSK 3/4", "frequency": 4105000, "symbol_rate": 1250000, "sources": ["lyngsat"]},
+   {"line": "4120 H 30000 DVB-S2 8PSK 2/3", "frequency": 4120000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4150 H 12000 DVB-S2 QPSK 3/4", "frequency": 4150000, "symbol_rate": 12000000, "sources": ["lyngsat"]},
+   {"line": "4163 H 9600 DVB-S2 QPSK 3/4", "frequency": 4163000, "symbol_rate": 9600000, "sources": ["lyngsat"]},
+   {"line": "4176 H 2592 DVB-S QPSK 1/2", "frequency": 4176000, "symbol_rate": 2592000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
