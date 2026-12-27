@@ -1,0 +1,10 @@
+{"format": "dvb-tuning-services", "version": 1, "delivery": "satellite", "group": "62.0E", "generated": "2026-12-27", "summary": {"transponders": 3, "services": 4, "new": 0, "gone": 0, "kept_missing": 0, "receivers": 0},
+ "transponders": [
+  {"namespace": "026d0f1f", "tsid": 1, "onid": 65535, "position": 621, "frequency": 3871000, "polarization": "L", "symbol_rate": 2150000, "fec": "5/6", "system": "DVB-S", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "Hot 96", "provider": "RMS Radio", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "026d8f4d", "tsid": 1, "onid": 0, "position": 621, "frequency": 3917000, "polarization": "R", "symbol_rate": 5000000, "fec": "3/4", "system": "DVB-S", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "ZNBC TV 2", "provider": "ZNBC", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 2, "name": "ZNBC TV 1", "provider": "ZNBC", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "026d0000", "tsid": 4096, "onid": 8192, "position": 621, "frequency": 3940000, "polarization": "L", "symbol_rate": 2083000, "fec": "3/4", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "NTV", "provider": "", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]}
+ ]}
