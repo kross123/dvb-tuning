@@ -1,0 +1,111 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "terrestrial",
+ "code": "bg",
+ "site_names": {
+  "BG-blagoevgrad": "Blagoevgrad",
+  "BG-burgas": "Burgas",
+  "BG-kardzhali": "Kardzhali",
+  "BG-pleven": "Pleven",
+  "BG-plovdiv": "Plovdiv",
+  "BG-ruse": "Ruse",
+  "BG-shumen": "Shumen",
+  "BG-smolyan": "Smolyan",
+  "BG-sofia": "Sofia",
+  "BG-starazagora": "Stara Zagora",
+  "BG-varna": "Varna",
+  "BG-vidin": "Vidin"
+ },
+ "networks": [
+  {"key": "BG-allchannelsinuse", "name": "Bulgaria: channels in use (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2013-07-15"}}, "lines": [
+   {"line": "514 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["bg-vivacom"], "keys": ["BG-ruse"]}]},
+   {"line": "522 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["bg-vivacom"], "keys": ["BG-sofia"]}]},
+   {"line": "538 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["bg-vivacom"], "keys": ["BG-blagoevgrad", "BG-varna"]}]},
+   {"line": "562 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["bg-vivacom"], "keys": ["BG-vidin"]}]},
+   {"line": "578 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["bg-vivacom"], "keys": ["BG-smolyan"]}]},
+   {"line": "586 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["bg-vivacom"], "keys": ["BG-plovdiv"]}]},
+   {"line": "602 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["bg-vivacom"], "keys": ["BG-starazagora"]}]},
+   {"line": "626 MHz 8 MHz DVB-T", "sources": ["bg-vivacom", "dtv-scan-tables"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["bg-vivacom"], "keys": ["BG-shumen"]}, {"sources": ["bg-vivacom", "dtv-scan-tables"], "keys": ["BG-sofia"]}]},
+   {"line": "634 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["bg-vivacom"], "keys": ["BG-pleven"]}]},
+   {"line": "642 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["bg-vivacom"], "keys": ["BG-burgas"]}]},
+   {"line": "666 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["bg-vivacom"], "keys": ["BG-kardzhali"]}]}
+  ]},
+  {"key": "BG-allchannelsscanlist", "name": "Bulgaria: all possible channels (Europe DVB-T)", "lines": [
+   {"line": "177.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "184.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "191.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "198.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "205.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "212.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "219.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "226.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "474 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "482 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "490 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "498 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "506 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "514 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "522 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "530 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "538 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "546 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "554 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "562 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "570 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "578 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "586 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "594 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "602 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "610 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "618 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "626 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "634 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "642 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "650 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "658 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "666 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "674 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "682 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "690 MHz 8 MHz", "sources": ["scan-lists"]}
+  ]},
+  {"key": "BG-blagoevgrad", "name": "Blagoevgrad (Europe DVB-T)", "lines": [
+   {"line": "538 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "BG-burgas", "name": "Burgas (Europe DVB-T)", "lines": [
+   {"line": "642 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "BG-kardzhali", "name": "Kardzhali (Europe DVB-T)", "lines": [
+   {"line": "666 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "BG-pleven", "name": "Pleven (Europe DVB-T)", "lines": [
+   {"line": "634 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "BG-plovdiv", "name": "Plovdiv (Europe DVB-T)", "lines": [
+   {"line": "586 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "BG-ruse", "name": "Ruse (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "BG-shumen", "name": "Shumen (Europe DVB-T)", "lines": [
+   {"line": "626 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "BG-smolyan", "name": "Smolyan (Europe DVB-T)", "lines": [
+   {"line": "578 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "BG-sofia", "name": "Sofia (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2013-07-15"}}, "lines": [
+   {"line": "522 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz DVB-T QAM64 code rate HP 2/3 guard interval 1/4 transmission mode 8k hierarchy none", "sources": ["bg-vivacom", "dtv-scan-tables"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "plp_id": []}}
+  ]},
+  {"key": "BG-starazagora", "name": "Stara Zagora (Europe DVB-T)", "lines": [
+   {"line": "602 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "BG-varna", "name": "Varna (Europe DVB-T)", "lines": [
+   {"line": "538 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "BG-vidin", "name": "Vidin (Europe DVB-T)", "lines": [
+   {"line": "562 MHz 8 MHz DVB-T", "sources": ["bg-vivacom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]}
+ ]
+}
