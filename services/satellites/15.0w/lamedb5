@@ -1,0 +1,84 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 15.0W, generated 2026-12-27; 3 transponders, 78 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:0d7a0000:1000:0001,s:11043000:44100000:1:9:-150:2:0:1:1:0:2
+t:0d7a0000:0009:0002,s:12640000:11000000:0:1:-150:2:0:1:1:0:2
+t:0d7a0000:000a:0001,s:12667000:30000000:0:3:-150:2:0:1:2:0:2
+s:1044:0d7a0000:1000:0001:1:0:0,"BBC One North East & Cumbria",p:Freeview
+s:107c:0d7a0000:1000:0001:1:0:0,"BBC One Scotland",p:Freeview
+s:107d:0d7a0000:1000:0001:1:0:0,"BBC One Northern Ireland",p:Freeview
+s:107e:0d7a0000:1000:0001:1:0:0,"BBC One Wales",p:Freeview
+s:10bf:0d7a0000:1000:0001:1:0:0,"BBC Two",p:Freeview
+s:10c0:0d7a0000:1000:0001:1:0:0,"BBC Three",p:Freeview
+s:1100:0d7a0000:1000:0001:1:0:0,"BBC News UK",p:Freeview
+s:11c0:0d7a0000:1000:0001:1:0:0,"BBC Four",p:Freeview
+s:1200:0d7a0000:1000:0001:1:0:0,"CBBC",p:Freeview
+s:1240:0d7a0000:1000:0001:1:0:0,"CBeebies UK",p:Freeview
+s:1280:0d7a0000:1000:0001:1:0:0,"BBC Parliament",p:Freeview
+s:1600:0d7a0000:1000:0001:2:0:0,"BBC Radio 5 Live",p:Freeview
+s:1640:0d7a0000:1000:0001:2:0:0,"BBC Radio 5 Sports Extra",p:Freeview
+s:1680:0d7a0000:1000:0001:2:0:0,"BBC Radio 6 Music",p:Freeview
+s:16c0:0d7a0000:1000:0001:2:0:0,"BBC Radio 4 Extra",p:Freeview
+s:1700:0d7a0000:1000:0001:2:0:0,"BBC Radio 1Xtra",p:Freeview
+s:1740:0d7a0000:1000:0001:2:0:0,"BBC Radio Asian Network",p:Freeview
+s:1780:0d7a0000:1000:0001:2:0:0,"BBC World Service UK",p:Freeview
+s:1a40:0d7a0000:1000:0001:2:0:0,"BBC Radio 1",p:Freeview
+s:1a80:0d7a0000:1000:0001:2:0:0,"BBC Radio 2",p:Freeview
+s:1ac0:0d7a0000:1000:0001:2:0:0,"BBC Radio 3",p:Freeview
+s:1b00:0d7a0000:1000:0001:2:0:0,"BBC Radio 4 FM",p:Freeview
+s:4440:0d7a0000:1000:0001:25:0:0,"BBC Two",p:Freeview
+s:4484:0d7a0000:1000:0001:25:0:0,"BBC One North East & Cumbria",p:Freeview
+s:44c8:0d7a0000:1000:0001:25:0:0,"ITV 1 Granada",p:Freeview
+s:4500:0d7a0000:1000:0001:25:0:0,"Channel 4 London",p:Freeview
+s:4540:0d7a0000:1000:0001:25:0:0,"5",p:Freeview
+s:4600:0d7a0000:1000:0001:25:0:0,"BBC Three",p:Freeview
+s:4680:0d7a0000:1000:0001:25:0:0,"BBC Four",p:Freeview
+s:46c0:0d7a0000:1000:0001:25:0:0,"CBBC",p:Freeview
+s:4700:0d7a0000:1000:0001:25:0:0,"CBeebies UK",p:Freeview
+s:4e00:0d7a0000:1000:0001:22:0:0,"U&Eden",p:Freeview
+s:4e40:0d7a0000:1000:0001:22:0:0,"Legend Xtra",p:Freeview
+s:4ec0:0d7a0000:1000:0001:22:0:0,"TBN UK",p:Freeview
+s:4f20:0d7a0000:1000:0001:22:0:0,"5 Drama",p:Freeview
+s:0067:0d7a0000:0009:0002:22:0:0,"Fox News Channel",p:Anuvu
+s:0068:0d7a0000:0009:0002:22:0:0,"Bloomberg TV Europe",p:Anuvu
+s:006a:0d7a0000:0009:0002:22:0:0,"BBC News",p:Anuvu
+s:006e:0d7a0000:0009:0002:22:0:0,"Prime One",p:Anuvu
+s:0075:0d7a0000:0009:0002:25:0:0,"BBC HD",p:Anuvu
+s:007b:0d7a0000:0009:0002:22:0:0,"CNN International Europe",p:Anuvu
+s:0065:0d7a0000:000a:0001:25:0:0,"MTN Special Events",p:Anuvu
+s:0066:0d7a0000:000a:0001:22:0:0,"MS Now International",p:Anuvu
+s:0067:0d7a0000:000a:0001:22:0:0,"Fox News Channel",p:Anuvu
+s:0068:0d7a0000:000a:0001:22:0:0,"Bloomberg TV US",p:Anuvu
+s:006a:0d7a0000:000a:0001:22:0:0,"BBC News",p:Anuvu
+s:006b:0d7a0000:000a:0001:22:0:0,"Prime Journey",p:Anuvu
+s:006d:0d7a0000:000a:0001:25:0:0,"Sport 24",p:Anuvu
+s:006e:0d7a0000:000a:0001:22:0:0,"Prime One",p:Anuvu
+s:006f:0d7a0000:000a:0001:22:0:0,"Sport 24 Extra",p:Anuvu
+s:0070:0d7a0000:000a:0001:22:0:0,"RTL Deutschland",p:Anuvu
+s:0071:0d7a0000:000a:0001:22:0:0,"Australia Channel",p:Anuvu
+s:0072:0d7a0000:000a:0001:22:0:0,"Colors",p:Anuvu
+s:0073:0d7a0000:000a:0001:22:0:0,"TFC Asia-Pacific",p:Anuvu
+s:0074:0d7a0000:000a:0001:22:0:0,"Prime Favorites",p:Anuvu
+s:0075:0d7a0000:000a:0001:25:0:0,"BBC HD",p:Anuvu
+s:0076:0d7a0000:000a:0001:22:0:0,"TVE Internacional Asia",p:Anuvu
+s:0077:0d7a0000:000a:0001:22:0:0,"Canal 24 Horas",p:Anuvu
+s:0078:0d7a0000:000a:0001:22:0:0,"Australian Comedy & Drama Channel",p:Anuvu
+s:0079:0d7a0000:000a:0001:22:0:0,"ABC News",p:Anuvu
+s:007b:0d7a0000:000a:0001:22:0:0,"CNN International Europe",p:Anuvu
+s:007c:0d7a0000:000a:0001:22:0:0,"Food Network East",p:Anuvu
+s:007d:0d7a0000:000a:0001:22:0:0,"HGTV East",p:Anuvu
+s:007e:0d7a0000:000a:0001:22:0:0,"Travel Channel East",p:Anuvu
+s:007f:0d7a0000:000a:0001:22:0:0,"BBC Earth Africa",p:Anuvu
+s:0080:0d7a0000:000a:0001:22:0:0,"BritBox",p:Anuvu
+s:0081:0d7a0000:000a:0001:22:0:0,"BBC Lifestyle Africa",p:Anuvu
+s:0083:0d7a0000:000a:0001:22:0:0,"France 24 Français",p:Anuvu
+s:0084:0d7a0000:000a:0001:22:0:0,"Mediaset Italia",p:Anuvu
+s:0085:0d7a0000:000a:0001:22:0:0,"Rai Italia Africa",p:Anuvu
+s:0089:0d7a0000:000a:0001:22:0:0,"RTP Mundo",p:Anuvu
+s:008c:0d7a0000:000a:0001:22:0:0,"Hunan TV International",p:Anuvu
+s:008f:0d7a0000:000a:0001:22:0:0,"China Movie",p:Anuvu
+s:0090:0d7a0000:000a:0001:22:0:0,"CCTV Entertainment",p:Anuvu
+s:0091:0d7a0000:000a:0001:22:0:0,"CCTV 4 America",p:Anuvu
+s:0092:0d7a0000:000a:0001:22:0:0,"Metro TV",p:Anuvu
+s:00a1:0d7a0000:000a:0001:22:0:0,"National Geographic UK",p:Anuvu
+s:00c8:0d7a0000:000a:0001:25:0:0,"MTN Special Events 2",p:Anuvu
