@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:02 [UTC] from the source de-dachau only (cables.xml; licence: imprint: the content of the site may not be copied or passed on for commercial purposes (© Dachau CityCom GmbH); only facts are taken; Source: Dachau CityCom GmbH)
+-->
+<cables>
+	<cable name="Dachau CityCom" flags="9" countrycode="DEU">
+		<transponder frequency="266000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="274000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="306000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="370000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="466000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="474000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="482000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="490000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="498000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="506000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="514000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="522000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+</cables>
