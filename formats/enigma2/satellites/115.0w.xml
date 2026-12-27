@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<satellites>
+	<sat name="114.9W C-band Eutelsat 115 West B" flags="1" position="-1150">
+		<transponder frequency="4109000" symbol_rate="9600000" polarization="0" fec_inner="3" system="1" modulation="2" />
+		<transponder frequency="4118000" symbol_rate="1550000" polarization="0" fec_inner="3" system="1" modulation="2" />
+		<transponder frequency="4123000" symbol_rate="3608000" polarization="0" fec_inner="3" system="1" modulation="2" />
+		<transponder frequency="4132000" symbol_rate="6400000" polarization="1" fec_inner="3" system="1" modulation="2" />
+		<transponder frequency="4141000" symbol_rate="6666000" polarization="1" fec_inner="3" system="1" modulation="2" />
+		<transponder frequency="4155000" symbol_rate="14400000" polarization="1" fec_inner="3" system="1" modulation="2" />
+		<transponder frequency="4172000" symbol_rate="13330000" polarization="1" fec_inner="3" system="1" modulation="2" />
+	</sat>
+</satellites>
