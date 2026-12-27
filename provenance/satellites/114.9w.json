@@ -1,0 +1,21 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "114.9w",
+ "satellites": [
+  {"position": -1150, "name": "114.9W C-band Eutelsat 115 West B", "changed": {"lyngsat": {"date": "2026-08-24"}}, "lines": [
+   {"line": "4109 H 9600 DVB-S2 8PSK 3/4", "frequency": 4109000, "symbol_rate": 9600000, "sources": ["lyngsat"]},
+   {"line": "4118 H 1550 DVB-S2 8PSK 3/4", "frequency": 4118000, "symbol_rate": 1550000, "sources": ["lyngsat"]},
+   {"line": "4123 H 3608 DVB-S2 8PSK 3/4", "frequency": 4123000, "symbol_rate": 3608000, "sources": ["lyngsat"]},
+   {"line": "4132 V 6400 DVB-S2 8PSK 3/4", "frequency": 4132000, "symbol_rate": 6400000, "sources": ["lyngsat"]},
+   {"line": "4141 V 6666 DVB-S2 8PSK 3/4", "frequency": 4141000, "symbol_rate": 6666000, "sources": ["lyngsat"]},
+   {"line": "4155 V 14400 DVB-S2 8PSK 3/4", "frequency": 4155000, "symbol_rate": 14400000, "sources": ["lyngsat"]},
+   {"line": "4172 V 13330 DVB-S2 8PSK 3/4", "frequency": 4172000, "symbol_rate": 13330000, "sources": ["lyngsat"]}
+  ]},
+  {"position": -1149, "name": "114.9W Ku-band Eutelsat 115 West B", "changed": {"lyngsat": {"date": "2026-09-25"}}, "lines": [
+   {"line": "11978 H 3000 DVB-S2 QPSK 5/6", "frequency": 11978000, "symbol_rate": 3000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
