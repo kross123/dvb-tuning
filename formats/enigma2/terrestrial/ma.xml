@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<locations>
+	<terrestrial name="Morocco: channels in use (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:in-use" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Morocco: all possible channels (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:possible" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="738000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="746000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="794000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="802000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="810000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="818000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="826000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="834000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="842000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="850000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="858000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Agadir (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:agadir" channelplan="europe-uhf-only">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Al Houceima (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:alhouceima" channelplan="europe-uhf-only">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Assa (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:assa" channelplan="europe-uhf-only">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Azilal (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:azilal" channelplan="europe-uhf-only">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Bouarfa (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:bouarfa" channelplan="europe-uhf-only">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Casablanca (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:casablanca" channelplan="europe-uhf-only">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Chefchaouen (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:chefchaouen" channelplan="europe-uhf-only">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="El Jadida (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:eljadida" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Essaouira (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:essaouira" channelplan="europe-uhf-only">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Fes (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:fes" channelplan="europe-uhf-only">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Guelmim (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:guelmim" channelplan="europe-uhf-only">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Jerada (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:jerada" channelplan="europe-uhf-only">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Khenifra (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:khenifra" channelplan="europe-uhf-only">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Khouribga (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:khouribga" channelplan="europe-uhf-only">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Mdieq (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:mdieq" channelplan="europe-uhf-only">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Missour (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:missour" channelplan="europe-uhf-only">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ouarzazate (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:ouarzazate" channelplan="europe-uhf-only">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ouazzane (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:ouazzane" channelplan="europe-uhf-only">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Oujda Megrez (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:oujdamegrez" channelplan="europe-uhf-only">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Rabat (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:rabat" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Safi (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:safi" channelplan="europe-uhf-only">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Sefrou (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:sefrou" channelplan="europe-uhf-only">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Settat (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:settat" channelplan="europe-uhf-only">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Sidi Ifni (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:sidiifni" channelplan="europe-uhf-only">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tanger Ville (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:tangerville" channelplan="europe-uhf-only">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tantan (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:tantan" channelplan="europe-uhf-only">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Taounate (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:taounate" channelplan="europe-uhf-only">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tarfaya (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:tarfaya" channelplan="europe-uhf-only">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tata (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:tata" channelplan="europe-uhf-only">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Taza Lkoucha (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:tazalkoucha" channelplan="europe-uhf-only">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tetouane Bouanane (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:tetouanebouanane" channelplan="europe-uhf-only">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tinghire (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:tinghire" channelplan="europe-uhf-only">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tiznit (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:tiznit" channelplan="europe-uhf-only">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Youssoufia (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:youssoufia" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Zagora (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:zagora" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+</locations>
