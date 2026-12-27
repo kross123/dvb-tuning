@@ -1,0 +1,623 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<locations>
+	<terrestrial name="Colombia: channels in use" flags="5" countrycode="COL" id="co:in-use" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="503000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="509000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="527000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="533000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="539000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="551000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="563000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="569000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="575000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="593000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="599000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="605000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="617000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="623000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="629000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="635000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="641000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="647000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="653000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="659000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="665000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="671000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="677000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="683000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="689000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Amazonas, all sites" flags="5" countrycode="COL" id="co:area:CO-AMA" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="533000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Antioquia, all sites" flags="5" countrycode="COL" id="co:area:CO-ANT" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="503000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="527000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="533000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="539000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="551000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="563000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="569000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="575000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="593000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="599000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="617000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="623000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="635000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="641000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="647000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="653000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="659000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="683000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Arauca, all sites" flags="5" countrycode="COL" id="co:area:CO-ARA" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="533000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="569000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="593000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Archipiélago de San Andrés, Providencia y Santa Catalina, all sites" flags="5" countrycode="COL" id="co:area:CO-SAP" channelplan="colombia">
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="527000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="539000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="563000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Atlántico, all sites" flags="5" countrycode="COL" id="co:area:CO-ATL" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="539000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="563000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="593000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="677000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Bogotá, D.C., all sites" flags="5" countrycode="COL" id="co:area:CO-DC" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="551000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="563000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="575000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Bolívar, all sites" flags="5" countrycode="COL" id="co:area:CO-BOL" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="539000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="551000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="563000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="575000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="593000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="635000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="647000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="653000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="659000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="677000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="683000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Boyacá, all sites" flags="5" countrycode="COL" id="co:area:CO-BOY" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="503000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="527000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="533000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="569000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="575000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="599000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="605000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="617000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="623000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="629000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="641000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="647000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="653000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="659000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="665000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="683000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Caldas, all sites" flags="5" countrycode="COL" id="co:area:CO-CAL" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="503000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="509000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="539000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="551000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="569000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="575000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="599000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="605000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="617000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="635000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="641000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="653000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="665000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Caquetá, all sites" flags="5" countrycode="COL" id="co:area:CO-CAQ" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="509000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Casanare, all sites" flags="5" countrycode="COL" id="co:area:CO-CAS" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="617000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="623000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Cauca, all sites" flags="5" countrycode="COL" id="co:area:CO-CAU" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="509000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="527000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="539000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="563000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="593000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="599000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="605000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Cesar, all sites" flags="5" countrycode="COL" id="co:area:CO-CES" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="551000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="563000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="575000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="593000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="605000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="617000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="635000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="641000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="653000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="659000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="683000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="689000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Chocó, all sites" flags="5" countrycode="COL" id="co:area:CO-CHO" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="533000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="539000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="551000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="569000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="575000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="593000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="605000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="617000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Cundinamarca, all sites" flags="5" countrycode="COL" id="co:area:CO-CUN" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="503000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="527000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="533000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="551000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="563000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="593000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="599000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="605000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="617000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="623000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="629000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="635000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="641000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="647000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="653000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="665000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="683000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Córdoba, all sites" flags="5" countrycode="COL" id="co:area:CO-COR" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="563000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="569000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="575000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="593000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="605000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="641000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="647000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="653000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="659000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="683000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Guainía, all sites" flags="5" countrycode="COL" id="co:area:CO-GUA" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="533000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="593000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="605000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Guaviare, all sites" flags="5" countrycode="COL" id="co:area:CO-GUV" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="533000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Huila, all sites" flags="5" countrycode="COL" id="co:area:CO-HUI" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="527000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: La Guajira, all sites" flags="5" countrycode="COL" id="co:area:CO-LAG" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="563000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="569000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="575000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="593000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="677000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Magdalena, all sites" flags="5" countrycode="COL" id="co:area:CO-MAG" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="551000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="563000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="569000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="575000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="593000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="659000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="683000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Meta, all sites" flags="5" countrycode="COL" id="co:area:CO-MET" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="533000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="539000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Nariño, all sites" flags="5" countrycode="COL" id="co:area:CO-NAR" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="509000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="569000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="599000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="605000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Norte de Santander, all sites" flags="5" countrycode="COL" id="co:area:CO-NSA" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="533000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="551000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="569000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="593000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="605000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="617000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="623000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="629000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="635000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="641000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="659000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="671000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="683000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Putumayo, all sites" flags="5" countrycode="COL" id="co:area:CO-PUT" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="509000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="605000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Quindío, all sites" flags="5" countrycode="COL" id="co:area:CO-QUI" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="533000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="563000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="599000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="617000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="653000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Risaralda, all sites" flags="5" countrycode="COL" id="co:area:CO-RIS" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="503000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="509000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="527000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="575000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="599000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="617000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="635000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="641000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="653000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="665000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Santander, all sites" flags="5" countrycode="COL" id="co:area:CO-SAN" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="503000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="539000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="551000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="575000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="599000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="623000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="629000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="635000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="641000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="647000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="653000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="659000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="665000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="683000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Sucre, all sites" flags="5" countrycode="COL" id="co:area:CO-SUC" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="551000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="563000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="569000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="575000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="647000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="653000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="659000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="683000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Tolima, all sites" flags="5" countrycode="COL" id="co:area:CO-TOL" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="503000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="527000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="533000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="539000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="599000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="617000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="641000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="653000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="665000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="683000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Valle del Cauca, all sites" flags="5" countrycode="COL" id="co:area:CO-VAC" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="551000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="563000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="569000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="599000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="605000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="617000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="623000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="635000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="641000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="653000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Vaupés, all sites" flags="5" countrycode="COL" id="co:area:CO-VAU" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="533000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: Vichada, all sites" flags="5" countrycode="COL" id="co:area:CO-VID" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="533000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="593000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="605000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Colombia: all possible channels" flags="5" countrycode="COL" id="co:possible" channelplan="colombia">
+		<transponder centre_frequency="473000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="479000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="485000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="491000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="497000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="503000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="509000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="515000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="521000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="527000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="533000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="539000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="551000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="563000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="569000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="575000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="587000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="593000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="599000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="605000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="617000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="623000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="629000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="635000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="641000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="647000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="653000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="659000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="665000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="671000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="677000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="683000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="689000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="695000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+</locations>
