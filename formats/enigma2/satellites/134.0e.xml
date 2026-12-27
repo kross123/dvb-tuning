@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<satellites>
+	<sat name="134.0E Ku-band Apstar 6C" flags="1" position="1340">
+		<transponder frequency="12269000" symbol_rate="18000000" polarization="1" fec_inner="1" system="0" modulation="1" />
+		<transponder frequency="12395000" symbol_rate="27500000" polarization="1" fec_inner="3" system="0" modulation="1" />
+		<transponder frequency="12435000" symbol_rate="27500000" polarization="1" fec_inner="3" system="0" modulation="1" />
+		<transponder frequency="12515000" symbol_rate="27500000" polarization="1" fec_inner="3" system="0" modulation="1" />
+		<transponder frequency="12595000" symbol_rate="27500000" polarization="1" fec_inner="3" system="0" modulation="1" />
+		<transponder frequency="12675000" symbol_rate="30000000" polarization="1" fec_inner="4" system="1" modulation="2" />
+	</sat>
+</satellites>
