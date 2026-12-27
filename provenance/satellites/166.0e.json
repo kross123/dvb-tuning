@@ -1,0 +1,34 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "166.0e",
+ "satellites": [
+  {"position": 1660, "name": "166.0E Ku-band Intelsat 19", "changed": {"lyngsat": {"date": "2026-11-20"}}, "lines": [
+   {"line": "12446 H 26660 DVB-S QPSK 3/4", "frequency": 12446000, "symbol_rate": 26660000, "sources": ["lyngsat"]},
+   {"line": "12569 V MIS 161 26809 DVB-S2 16APSK 8/9", "frequency": 12569000, "symbol_rate": 26809000, "sources": ["lyngsat"]},
+   {"line": "12569 V MIS 162 26809 DVB-S2 16APSK 8/9", "frequency": 12569000, "symbol_rate": 26809000, "sources": ["lyngsat"]},
+   {"line": "12569 V MIS 163 26809 DVB-S2 16APSK 8/9", "frequency": 12569000, "symbol_rate": 26809000, "sources": ["lyngsat"]},
+   {"line": "12569 V MIS 164 26809 DVB-S2 16APSK 8/9", "frequency": 12569000, "symbol_rate": 26809000, "sources": ["lyngsat"]},
+   {"line": "12569 V MIS 165 26809 DVB-S2 16APSK 8/9", "frequency": 12569000, "symbol_rate": 26809000, "sources": ["lyngsat"]},
+   {"line": "12569 V MIS 166 26809 DVB-S2 16APSK 8/9", "frequency": 12569000, "symbol_rate": 26809000, "sources": ["lyngsat"]},
+   {"line": "12606 H 30000 DVB-S QPSK 5/6", "frequency": 12606000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]},
+  {"position": 1661, "name": "166.0E C-band Intelsat 19", "changed": {"lyngsat": {"date": "2026-08-26"}}, "lines": [
+   {"line": "3874 V 8400 DVB-S2 8PSK 3/5", "frequency": 3874000, "symbol_rate": 8400000, "sources": ["lyngsat"]},
+   {"line": "3882 V 3960 DVB-S2 QPSK 3/4", "frequency": 3882000, "symbol_rate": 3960000, "sources": ["lyngsat"]},
+   {"line": "3920 V 28800 DVB-S2 QPSK 3/5", "frequency": 3920000, "symbol_rate": 28800000, "sources": ["lyngsat"]},
+   {"line": "3972 H 15000 DVB-S2 8PSK 2/3", "frequency": 3972000, "symbol_rate": 15000000, "sources": ["lyngsat"]},
+   {"line": "3976 V 3600 DVB-S2 8PSK 2/3", "frequency": 3976000, "symbol_rate": 3600000, "sources": ["lyngsat"]},
+   {"line": "4040 V 30000 DVB-S2 8PSK 3/4", "frequency": 4040000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4060 H 30000 DVB-S2 8PSK 3/4", "frequency": 4060000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4080 V 30000 DVB-S2 8PSK 3/4", "frequency": 4080000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4100 H 30000 DVB-S2 8PSK 3/4", "frequency": 4100000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4126 H 10000 DVB-S2 8PSK 3/5", "frequency": 4126000, "symbol_rate": 10000000, "sources": ["lyngsat"]},
+   {"line": "4145 V 5185 DVB-S QPSK 3/4", "frequency": 4145000, "symbol_rate": 5185000, "sources": ["lyngsat"]},
+   {"line": "4146 H 19910 DVB-S2 QPSK 1/2", "frequency": 4146000, "symbol_rate": 19910000, "sources": ["lyngsat"]},
+   {"line": "4180 H 30000 DVB-S2 8PSK 3/4", "frequency": 4180000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
