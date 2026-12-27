@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:17 [UTC] from the source ca-ised only (atsc.xml; licence: Open Government Licence - Canada (open.canada.ca/en/open-government-licence-canada); Source: Innovation, Science and Economic Development Canada (ISED). Contains information licensed under the Open Government Licence - Canada)
+-->
+<locations>
+	<atsc name="Canada: Alberta, stations" flags="1">
+		<transponder frequency="177000000" modulation="6" />
+		<transponder frequency="183000000" modulation="6" />
+		<transponder frequency="207000000" modulation="6" />
+		<transponder frequency="213000000" modulation="6" />
+		<transponder frequency="479000000" modulation="6" />
+		<transponder frequency="485000000" modulation="6" />
+		<transponder frequency="491000000" modulation="6" />
+		<transponder frequency="509000000" modulation="6" />
+		<transponder frequency="515000000" modulation="6" />
+		<transponder frequency="539000000" modulation="6" />
+		<transponder frequency="545000000" modulation="6" />
+		<transponder frequency="551000000" modulation="6" />
+		<transponder frequency="557000000" modulation="6" />
+		<transponder frequency="563000000" modulation="6" />
+		<transponder frequency="569000000" modulation="6" />
+		<transponder frequency="581000000" modulation="6" />
+		<transponder frequency="593000000" modulation="6" />
+	</atsc>
+	<atsc name="Canada: British Columbia, stations" flags="1">
+		<transponder frequency="57000000" modulation="6" />
+		<transponder frequency="63000000" modulation="6" />
+		<transponder frequency="69000000" modulation="6" />
+		<transponder frequency="79000000" modulation="6" />
+		<transponder frequency="177000000" modulation="6" />
+		<transponder frequency="183000000" modulation="6" />
+		<transponder frequency="189000000" modulation="6" />
+		<transponder frequency="195000000" modulation="6" />
+		<transponder frequency="201000000" modulation="6" />
+		<transponder frequency="207000000" modulation="6" />
+		<transponder frequency="213000000" modulation="6" />
+		<transponder frequency="473000000" modulation="6" />
+		<transponder frequency="479000000" modulation="6" />
+		<transponder frequency="485000000" modulation="6" />
+		<transponder frequency="491000000" modulation="6" />
+		<transponder frequency="497000000" modulation="6" />
+		<transponder frequency="503000000" modulation="6" />
+		<transponder frequency="509000000" modulation="6" />
+		<transponder frequency="515000000" modulation="6" />
+		<transponder frequency="521000000" modulation="6" />
+		<transponder frequency="527000000" modulation="6" />
+		<transponder frequency="533000000" modulation="6" />
+		<transponder frequency="539000000" modulation="6" />
+		<transponder frequency="545000000" modulation="6" />
+		<transponder frequency="551000000" modulation="6" />
+		<transponder frequency="557000000" modulation="6" />
+		<transponder frequency="563000000" modulation="6" />
+		<transponder frequency="569000000" modulation="6" />
+		<transponder frequency="575000000" modulation="6" />
+		<transponder frequency="581000000" modulation="6" />
+		<transponder frequency="587000000" modulation="6" />
+		<transponder frequency="593000000" modulation="6" />
+		<transponder frequency="599000000" modulation="6" />
+	</atsc>
+	<atsc name="Canada: Manitoba, stations" flags="1">
+		<transponder frequency="177000000" modulation="6" />
+		<transponder frequency="189000000" modulation="6" />
+		<transponder frequency="213000000" modulation="6" />
+		<transponder frequency="473000000" modulation="6" />
+		<transponder frequency="503000000" modulation="6" />
+		<transponder frequency="551000000" modulation="6" />
+		<transponder frequency="581000000" modulation="6" />
+		<transponder frequency="599000000" modulation="6" />
+	</atsc>
+	<atsc name="Canada: New Brunswick, stations" flags="1">
+		<transponder frequency="69000000" modulation="6" />
+		<transponder frequency="189000000" modulation="6" />
+		<transponder frequency="201000000" modulation="6" />
+		<transponder frequency="207000000" modulation="6" />
+		<transponder frequency="485000000" modulation="6" />
+		<transponder frequency="497000000" modulation="6" />
+		<transponder frequency="545000000" modulation="6" />
+		<transponder frequency="551000000" modulation="6" />
+		<transponder frequency="563000000" modulation="6" />
+		<transponder frequency="575000000" modulation="6" />
+	</atsc>
+	<atsc name="Canada: Newfoundland and Labrador, stations" flags="1">
+		<transponder frequency="183000000" modulation="6" />
+		<transponder frequency="515000000" modulation="6" />
+	</atsc>
+	<atsc name="Canada: Northwest Territories, stations" flags="1">
+		<transponder frequency="183000000" modulation="6" />
+	</atsc>
+	<atsc name="Canada: Nova Scotia, stations" flags="1">
+		<transponder frequency="183000000" modulation="6" />
+		<transponder frequency="479000000" modulation="6" />
+		<transponder frequency="509000000" modulation="6" />
+		<transponder frequency="539000000" modulation="6" />
+		<transponder frequency="545000000" modulation="6" />
+		<transponder frequency="551000000" modulation="6" />
+		<transponder frequency="581000000" modulation="6" />
+	</atsc>
+	<atsc name="Canada: Ontario, stations" flags="1">
+		<transponder frequency="57000000" modulation="6" />
+		<transponder frequency="69000000" modulation="6" />
+		<transponder frequency="183000000" modulation="6" />
+		<transponder frequency="189000000" modulation="6" />
+		<transponder frequency="195000000" modulation="6" />
+		<transponder frequency="201000000" modulation="6" />
+		<transponder frequency="207000000" modulation="6" />
+		<transponder frequency="213000000" modulation="6" />
+		<transponder frequency="473000000" modulation="6" />
+		<transponder frequency="479000000" modulation="6" />
+		<transponder frequency="485000000" modulation="6" />
+		<transponder frequency="491000000" modulation="6" />
+		<transponder frequency="497000000" modulation="6" />
+		<transponder frequency="503000000" modulation="6" />
+		<transponder frequency="509000000" modulation="6" />
+		<transponder frequency="515000000" modulation="6" />
+		<transponder frequency="521000000" modulation="6" />
+		<transponder frequency="527000000" modulation="6" />
+		<transponder frequency="533000000" modulation="6" />
+		<transponder frequency="539000000" modulation="6" />
+		<transponder frequency="545000000" modulation="6" />
+		<transponder frequency="551000000" modulation="6" />
+		<transponder frequency="557000000" modulation="6" />
+		<transponder frequency="563000000" modulation="6" />
+		<transponder frequency="569000000" modulation="6" />
+		<transponder frequency="575000000" modulation="6" />
+		<transponder frequency="587000000" modulation="6" />
+		<transponder frequency="593000000" modulation="6" />
+		<transponder frequency="599000000" modulation="6" />
+	</atsc>
+	<atsc name="Canada: Prince Edward Island, stations" flags="1">
+		<transponder frequency="183000000" modulation="6" />
+		<transponder frequency="213000000" modulation="6" />
+		<transponder frequency="539000000" modulation="6" />
+	</atsc>
+	<atsc name="Canada: Quebec, stations" flags="1">
+		<transponder frequency="79000000" modulation="6" />
+		<transponder frequency="177000000" modulation="6" />
+		<transponder frequency="183000000" modulation="6" />
+		<transponder frequency="189000000" modulation="6" />
+		<transponder frequency="195000000" modulation="6" />
+		<transponder frequency="201000000" modulation="6" />
+		<transponder frequency="207000000" modulation="6" />
+		<transponder frequency="213000000" modulation="6" />
+		<transponder frequency="479000000" modulation="6" />
+		<transponder frequency="491000000" modulation="6" />
+		<transponder frequency="497000000" modulation="6" />
+		<transponder frequency="503000000" modulation="6" />
+		<transponder frequency="509000000" modulation="6" />
+		<transponder frequency="515000000" modulation="6" />
+		<transponder frequency="521000000" modulation="6" />
+		<transponder frequency="533000000" modulation="6" />
+		<transponder frequency="539000000" modulation="6" />
+		<transponder frequency="545000000" modulation="6" />
+		<transponder frequency="551000000" modulation="6" />
+		<transponder frequency="557000000" modulation="6" />
+		<transponder frequency="563000000" modulation="6" />
+		<transponder frequency="569000000" modulation="6" />
+		<transponder frequency="575000000" modulation="6" />
+		<transponder frequency="581000000" modulation="6" />
+		<transponder frequency="587000000" modulation="6" />
+		<transponder frequency="593000000" modulation="6" />
+		<transponder frequency="599000000" modulation="6" />
+	</atsc>
+	<atsc name="Canada: Saskatchewan, stations" flags="1">
+		<transponder frequency="183000000" modulation="6" />
+		<transponder frequency="189000000" modulation="6" />
+		<transponder frequency="195000000" modulation="6" />
+		<transponder frequency="201000000" modulation="6" />
+		<transponder frequency="213000000" modulation="6" />
+		<transponder frequency="509000000" modulation="6" />
+	</atsc>
+</locations>
