@@ -1,0 +1,940 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<locations>
+	<terrestrial name="United Kingdom: channels in use (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:in-use" channelplan="europe" oldnames="All regions, United Kingdom, (Europe DVB-T/T2)">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="481833333" bandwidth="0" constellation="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482166667" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490166667" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="497833333" bandwidth="0" constellation="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498166667" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="505833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506166667" bandwidth="0" constellation="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514166667" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="521833333" bandwidth="0" constellation="3" hierarchy_information="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522166667" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="529833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530166667" bandwidth="0" constellation="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538166667" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="545833333" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="553833333" bandwidth="0" constellation="1" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618166667" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626166667" bandwidth="0" constellation="3" hierarchy_information="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634166667" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="641833333" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="649833333" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="657833333" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658166667" bandwidth="0" constellation="3" code_rate_hp="1" />
+		<transponder centre_frequency="665833333" bandwidth="0" constellation="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="673833333" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682166667" bandwidth="0" constellation="3" code_rate_hp="1" />
+		<transponder centre_frequency="689833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="United Kingdom: Guernsey, all sites (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:area:guernsey" channelplan="europe">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="634166667" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+	</terrestrial>
+	<terrestrial name="United Kingdom: Isle of Man, all sites (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:area:isleofman" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="618166667" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="657833333" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="665833333" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+	</terrestrial>
+	<terrestrial name="United Kingdom: Jersey, all sites (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:area:jersey" channelplan="europe">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="634166667" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+	</terrestrial>
+	<terrestrial name="United Kingdom: all possible channels (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:possible" channelplan="europe">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Aberdare (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:aberdare" channelplan="europe">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="482166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="497833333" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="521833333" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="530166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Angus (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:angus" channelplan="europe">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Ashford (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:ashford" channelplan="europe">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+	</terrestrial>
+	<terrestrial name="Beacon Hill (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:beaconhill" channelplan="europe" oldnames="Beacon Hill A, Torbay (Europe DVB-T/T2)">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Belmont (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:belmont" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="545833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Bilsdale (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:bilsdale" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="0" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Black Hill (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:blackhill" channelplan="europe" oldnames="Black Hill (Europe DVB-T/T2)">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="634166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Blaenplwyf (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:blaenplwyf" channelplan="europe">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="482166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Bluebell Hill (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:bluebellhill" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Bressay (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:bressay" channelplan="europe">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="482166667" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Brierley Hill (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:brierleyhill" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Bristol Ilchester Crescent (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:bristolilchestercrescent" channelplan="europe">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="642166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Bristol Kings Weston (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:bristolkingsweston" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Bromsgrove (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:bromsgrove" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="545833333" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Brougher Mountain (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:broughermountain" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="0" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Caldbeck Scotland (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:caldbeck" channelplan="europe" oldnames="Caldbeck, Cumbria (Europe DVB-T/T2)">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="0" code_rate_hp="2" transmission_mode="1" system="0" />
+	</terrestrial>
+	<terrestrial name="Caradon Hill (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:caradonhill" channelplan="europe">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="482166667" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="497833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="521833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Carmel (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:carmel" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Chatton (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:chatton" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Chesterfield (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:chesterfield" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Clacton (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:clacton" channelplan="europe">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+	</terrestrial>
+	<terrestrial name="Craigkelly (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:craigkelly" channelplan="europe" oldnames="Craigkelly, Fife (Europe DVB-T/T2)">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Crystal Palace (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:crystalpalace" channelplan="europe" oldnames="Crystal Palace, London (Europe DVB-T/T2)">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="529833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="545833333" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Darvel (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:darvel" channelplan="europe" oldnames="Darvel (Europe DVB-T/T2)">
+		<transponder centre_frequency="481833333" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="0" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Divis (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:divis" channelplan="europe">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="0" code_rate_hp="1" transmission_mode="6" system="1" />
+	</terrestrial>
+	<terrestrial name="Dover (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:dover" channelplan="europe">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Durris (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:durris" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Eastbourne (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:eastbourne" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="545833333" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+	</terrestrial>
+	<terrestrial name="Eitshal (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:eitshal" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Emley Moor (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:emleymoor" channelplan="europe" oldnames="Emley Moor (Europe DVB-T/T2)">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Fenham (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:fenham" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Fenton (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:fenton" channelplan="europe">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="482166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Guildford (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:guildford" channelplan="europe">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Hannington (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:hannington" channelplan="europe" oldnames="Hannington (Europe DVB-T/T2)">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Haslemere (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:haslemere" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+	</terrestrial>
+	<terrestrial name="Hastings (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:hastings" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="545833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Heathfield (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:heathfield" channelplan="europe">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Hemel Hempstead (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:hemelhempstead" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Huntshaw Cross (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:huntshawcross" channelplan="europe">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Idle (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:idle" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Ivybridge (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:ivybridge" channelplan="europe">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+	</terrestrial>
+	<terrestrial name="Keelylang Hill (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:keelylanghill" channelplan="europe">
+		<transponder centre_frequency="618166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="626166667" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Keighley (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:keighley" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Kilvey Hill (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:kilveyhill" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Knockmore (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:knockmore" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Lancaster (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:lancaster" channelplan="europe">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="482166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="497833333" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="521833333" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Lark Stoke (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:larkstoke" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="545833333" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Limavady (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:limavady" channelplan="europe">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Llanddona (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:llanddona" channelplan="europe">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Malvern (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:malvern" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Margate (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:margate" channelplan="europe">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+	</terrestrial>
+	<terrestrial name="Mendip (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:mendip" channelplan="europe" oldnames="Mendip (Europe DVB-T/T2)">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Midhurst (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:midhurst" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Moel y Parc (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:moelyparc" channelplan="europe">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="689833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Nottingham (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:nottingham" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Olivers Mount (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:oliversmount" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Oxford (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:oxford" channelplan="europe" oldnames="Oxford (Europe DVB-T/T2)">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="0" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Pendle Forest (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:pendleforest" channelplan="europe">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="482166667" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="497833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="521833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Plympton (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:plympton" channelplan="europe">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Pontop Pike (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:pontoppike" channelplan="europe" oldnames="Pontop Pike (Europe DVB-T/T2)">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Pontypool (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:pontypool" channelplan="europe">
+		<transponder centre_frequency="481833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="490166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="505833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="529833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="538166667" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Preseli (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:preseli" channelplan="europe">
+		<transponder centre_frequency="618166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="626166667" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="641833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="650166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="665833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="674166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Redruth (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:redruth" channelplan="europe" oldnames="Redruth (Europe DVB-T/T2)">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Reigate (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:reigate" channelplan="europe" oldnames="Reigate (Europe DVB-T/T2)">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="545833333" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Ridge Hill (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:ridgehill" channelplan="europe" oldnames="Ridge Hill (Europe DVB-T/T2)">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="482166667" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Rosemarkie (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:rosemarkie" channelplan="europe">
+		<transponder centre_frequency="618166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="626166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Rosneath HP (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:rosneathhp" channelplan="europe">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+	</terrestrial>
+	<terrestrial name="Rosneath VP (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:rosneathvp" channelplan="europe">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+	</terrestrial>
+	<terrestrial name="Rouncefall (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:rouncefall" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+	</terrestrial>
+	<terrestrial name="Rowridge (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:rowridge" channelplan="europe" oldnames="Rowridge (Europe DVB-T/T2)">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="482166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Rowridge VP (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:rowridgevp" channelplan="europe">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="482166667" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+	</terrestrial>
+	<terrestrial name="Rumster Forest (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:rumsterforest" channelplan="europe">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Saddleworth (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:saddleworth" channelplan="europe">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Salisbury (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:salisbury" channelplan="europe" oldnames="Salisbury (Europe DVB-T/T2)">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Sandy Heath (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:sandyheath" channelplan="europe" oldnames="Sandy Heath (Europe DVB-T/T2)">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Seagry Court (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:seagrycourt" channelplan="europe">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+	</terrestrial>
+	<terrestrial name="Selkirk (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:selkirk" channelplan="europe">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Sheffield (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:sheffield" channelplan="europe">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Sittingbourne Stockers Hill (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:sittingbournestockershill" channelplan="europe">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+	</terrestrial>
+	<terrestrial name="Stockland Hill (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:stocklandhill" channelplan="europe">
+		<transponder centre_frequency="481833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="490166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="505833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="529833333" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="538166667" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Storeton (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:storeton" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618166667" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+	</terrestrial>
+	<terrestrial name="Sudbury (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:sudbury" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Sutton Coldfield (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:suttoncoldfield" channelplan="europe" oldnames="Sutton Coldfield, Birmingham (Europe DVB-T/T2)">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="626166667" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="0" code_rate_hp="2" transmission_mode="1" system="0" />
+	</terrestrial>
+	<terrestrial name="Tacolneston (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:tacolneston" channelplan="europe">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="The Wrekin (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:thewrekin" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="545833333" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="634166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Torosay (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:torosay" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Tunbridge Wells (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:tunbridgewells" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Waltham (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:waltham" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Wenvoe (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:wenvoe" channelplan="europe">
+		<transponder centre_frequency="553833333" bandwidth="0" constellation="1" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="634166667" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="642166667" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+	</terrestrial>
+	<terrestrial name="Whitehawk Hill (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:whitehawkhill" channelplan="europe">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="0" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Winter Hill (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:winterhill" channelplan="europe" oldnames="Winter Hill (Europe DVB-T/T2)">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="1" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="4" code_rate_hp="1" guard_interval="5" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Wivenhoe Park (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:wivenhoepark" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+	</terrestrial>
+	<terrestrial name="Worcester (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:worcester" channelplan="europe">
+		<transponder centre_frequency="474166667" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="482166667" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+	</terrestrial>
+	<terrestrial name="Wroughton (Europe DVB-T)" flags="5" countrycode="GBR" id="gb:ofcom:wroughton" channelplan="europe">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="2" code_rate_hp="1" transmission_mode="1" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="4" code_rate_hp="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="2" code_rate_hp="2" transmission_mode="1" system="0" />
+	</terrestrial>
+</locations>
