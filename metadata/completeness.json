@@ -1,0 +1,2910 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "run": "52180319783",
+ "lists": {
+  "satellites": {
+   "lines": 3354,
+   "measured": 234,
+   "two_or_more": 1278,
+   "one_source": 2070,
+   "measured_signal_lists": 232,
+   "measured_receivers": 233,
+   "only_open_lists": 3114,
+   "no_source_now": 6,
+   "positions": [
+    {
+     "code": "0.8w",
+     "lines": 67,
+     "measured": 0,
+     "two_or_more": 63,
+     "one_source": 4
+    },
+    {
+     "code": "1.9e",
+     "lines": 13,
+     "measured": 0,
+     "two_or_more": 13,
+     "one_source": 0
+    },
+    {
+     "code": "10.0e",
+     "lines": 12,
+     "measured": 0,
+     "two_or_more": 10,
+     "one_source": 2
+    },
+    {
+     "code": "100.5e",
+     "lines": 11,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 11
+    },
+    {
+     "code": "100.9w",
+     "lines": 15,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 15
+    },
+    {
+     "code": "102.9w",
+     "lines": 24,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 24
+    },
+    {
+     "code": "103.0e",
+     "lines": 13,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 13
+    },
+    {
+     "code": "105.0w",
+     "lines": 16,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 16
+    },
+    {
+     "code": "105.5e",
+     "lines": 11,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 11
+    },
+    {
+     "code": "107.3w",
+     "lines": 1,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 1
+    },
+    {
+     "code": "108.1e",
+     "lines": 65,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 65
+    },
+    {
+     "code": "110.0w",
+     "lines": 14,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 14
+    },
+    {
+     "code": "113.0e",
+     "lines": 8,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 8
+    },
+    {
+     "code": "114.9w",
+     "lines": 8,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 8
+    },
+    {
+     "code": "115.5e",
+     "lines": 46,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 46
+    },
+    {
+     "code": "116.0e",
+     "lines": 28,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 28
+    },
+    {
+     "code": "116.9w",
+     "lines": 75,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 75
+    },
+    {
+     "code": "118.0e",
+     "lines": 2,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 2
+    },
+    {
+     "code": "119.0w",
+     "lines": 60,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 60
+    },
+    {
+     "code": "119.1e",
+     "lines": 21,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 21
+    },
+    {
+     "code": "120.0e",
+     "lines": 9,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 9
+    },
+    {
+     "code": "121.0w",
+     "lines": 1,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 1
+    },
+    {
+     "code": "122.0e",
+     "lines": 12,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 12
+    },
+    {
+     "code": "123.0w",
+     "lines": 8,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 8
+    },
+    {
+     "code": "124.0e",
+     "lines": 13,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 13
+    },
+    {
+     "code": "125.0e",
+     "lines": 45,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 44
+    },
+    {
+     "code": "125.0w",
+     "lines": 10,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 10
+    },
+    {
+     "code": "127.0w",
+     "lines": 6,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 6
+    },
+    {
+     "code": "128.0e",
+     "lines": 8,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 8
+    },
+    {
+     "code": "128.5e",
+     "lines": 19,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 19
+    },
+    {
+     "code": "13.0e",
+     "lines": 77,
+     "measured": 74,
+     "two_or_more": 77,
+     "one_source": 0
+    },
+    {
+     "code": "131.0w",
+     "lines": 2,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 2
+    },
+    {
+     "code": "131.9e",
+     "lines": 4,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 4
+    },
+    {
+     "code": "133.0w",
+     "lines": 7,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 7
+    },
+    {
+     "code": "134.0e",
+     "lines": 11,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 11
+    },
+    {
+     "code": "135.0w",
+     "lines": 3,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 3
+    },
+    {
+     "code": "138.0e",
+     "lines": 22,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 22
+    },
+    {
+     "code": "139.0w",
+     "lines": 2,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 2
+    },
+    {
+     "code": "14.0w",
+     "lines": 13,
+     "measured": 0,
+     "two_or_more": 8,
+     "one_source": 5
+    },
+    {
+     "code": "140.0e",
+     "lines": 8,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 8
+    },
+    {
+     "code": "144.0e",
+     "lines": 5,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 5
+    },
+    {
+     "code": "145.0e",
+     "lines": 12,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 12
+    },
+    {
+     "code": "146.0e",
+     "lines": 1,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 1
+    },
+    {
+     "code": "15.0w",
+     "lines": 11,
+     "measured": 0,
+     "two_or_more": 5,
+     "one_source": 6
+    },
+    {
+     "code": "150.5e",
+     "lines": 2,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 2
+    },
+    {
+     "code": "154.0e",
+     "lines": 3,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 3
+    },
+    {
+     "code": "156.0e",
+     "lines": 22,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 22
+    },
+    {
+     "code": "159.0e",
+     "lines": 1,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 1
+    },
+    {
+     "code": "16.0e",
+     "lines": 68,
+     "measured": 0,
+     "two_or_more": 50,
+     "one_source": 18
+    },
+    {
+     "code": "160.0e",
+     "lines": 19,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 19
+    },
+    {
+     "code": "162.0e",
+     "lines": 1,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 1
+    },
+    {
+     "code": "166.0e",
+     "lines": 21,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 21
+    },
+    {
+     "code": "169.0e",
+     "lines": 1,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 1
+    },
+    {
+     "code": "17.0e",
+     "lines": 20,
+     "measured": 0,
+     "two_or_more": 6,
+     "one_source": 14
+    },
+    {
+     "code": "172.0e",
+     "lines": 11,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 11
+    },
+    {
+     "code": "177.0w",
+     "lines": 2,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 2
+    },
+    {
+     "code": "18.0w",
+     "lines": 13,
+     "measured": 0,
+     "two_or_more": 3,
+     "one_source": 10
+    },
+    {
+     "code": "180.0e",
+     "lines": 9,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 9
+    },
+    {
+     "code": "19.2e",
+     "lines": 94,
+     "measured": 87,
+     "two_or_more": 93,
+     "one_source": 1
+    },
+    {
+     "code": "20.0e",
+     "lines": 7,
+     "measured": 0,
+     "two_or_more": 7,
+     "one_source": 0
+    },
+    {
+     "code": "21.5e",
+     "lines": 32,
+     "measured": 0,
+     "two_or_more": 25,
+     "one_source": 7
+    },
+    {
+     "code": "22.0w",
+     "lines": 45,
+     "measured": 0,
+     "two_or_more": 9,
+     "one_source": 36
+    },
+    {
+     "code": "23.5e",
+     "lines": 27,
+     "measured": 25,
+     "two_or_more": 25,
+     "one_source": 2
+    },
+    {
+     "code": "24.5w",
+     "lines": 5,
+     "measured": 0,
+     "two_or_more": 4,
+     "one_source": 1
+    },
+    {
+     "code": "25.5e",
+     "lines": 16,
+     "measured": 0,
+     "two_or_more": 14,
+     "one_source": 2
+    },
+    {
+     "code": "26.0e",
+     "lines": 65,
+     "measured": 0,
+     "two_or_more": 61,
+     "one_source": 4
+    },
+    {
+     "code": "28.2e",
+     "lines": 56,
+     "measured": 47,
+     "two_or_more": 48,
+     "one_source": 8
+    },
+    {
+     "code": "3.0e",
+     "lines": 49,
+     "measured": 0,
+     "two_or_more": 32,
+     "one_source": 17
+    },
+    {
+     "code": "3.0w",
+     "lines": 15,
+     "measured": 0,
+     "two_or_more": 5,
+     "one_source": 10
+    },
+    {
+     "code": "30.0w",
+     "lines": 24,
+     "measured": 0,
+     "two_or_more": 18,
+     "one_source": 6
+    },
+    {
+     "code": "30.5e",
+     "lines": 18,
+     "measured": 0,
+     "two_or_more": 11,
+     "one_source": 7
+    },
+    {
+     "code": "31.0e",
+     "lines": 1,
+     "measured": 0,
+     "two_or_more": 1,
+     "one_source": 0
+    },
+    {
+     "code": "34.5w",
+     "lines": 16,
+     "measured": 0,
+     "two_or_more": 6,
+     "one_source": 10
+    },
+    {
+     "code": "36.0e",
+     "lines": 68,
+     "measured": 0,
+     "two_or_more": 34,
+     "one_source": 34
+    },
+    {
+     "code": "37.5w",
+     "lines": 5,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 5
+    },
+    {
+     "code": "38.2e",
+     "lines": 47,
+     "measured": 0,
+     "two_or_more": 38,
+     "one_source": 9
+    },
+    {
+     "code": "39.0e",
+     "lines": 30,
+     "measured": 0,
+     "two_or_more": 27,
+     "one_source": 3
+    },
+    {
+     "code": "4.0w",
+     "lines": 4,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 4
+    },
+    {
+     "code": "4.8e",
+     "lines": 52,
+     "measured": 0,
+     "two_or_more": 29,
+     "one_source": 22
+    },
+    {
+     "code": "40.0e",
+     "lines": 50,
+     "measured": 0,
+     "two_or_more": 3,
+     "one_source": 47
+    },
+    {
+     "code": "40.5w",
+     "lines": 61,
+     "measured": 0,
+     "two_or_more": 29,
+     "one_source": 32
+    },
+    {
+     "code": "42.0e",
+     "lines": 61,
+     "measured": 0,
+     "two_or_more": 52,
+     "one_source": 9
+    },
+    {
+     "code": "42.5e",
+     "lines": 13,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 12
+    },
+    {
+     "code": "43.1w",
+     "lines": 46,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 46
+    },
+    {
+     "code": "45.0w",
+     "lines": 2,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 2
+    },
+    {
+     "code": "45.1e",
+     "lines": 11,
+     "measured": 0,
+     "two_or_more": 3,
+     "one_source": 8
+    },
+    {
+     "code": "46.0e",
+     "lines": 33,
+     "measured": 0,
+     "two_or_more": 27,
+     "one_source": 6
+    },
+    {
+     "code": "47.5w",
+     "lines": 4,
+     "measured": 0,
+     "two_or_more": 2,
+     "one_source": 2
+    },
+    {
+     "code": "49.0e",
+     "lines": 28,
+     "measured": 0,
+     "two_or_more": 4,
+     "one_source": 24
+    },
+    {
+     "code": "5.0w",
+     "lines": 37,
+     "measured": 0,
+     "two_or_more": 34,
+     "one_source": 3
+    },
+    {
+     "code": "50.0e",
+     "lines": 2,
+     "measured": 0,
+     "two_or_more": 2,
+     "one_source": 0
+    },
+    {
+     "code": "51.5e",
+     "lines": 12,
+     "measured": 0,
+     "two_or_more": 8,
+     "one_source": 4
+    },
+    {
+     "code": "52.0e",
+     "lines": 22,
+     "measured": 0,
+     "two_or_more": 22,
+     "one_source": 0
+    },
+    {
+     "code": "52.5e",
+     "lines": 14,
+     "measured": 0,
+     "two_or_more": 14,
+     "one_source": 0
+    },
+    {
+     "code": "53.0e",
+     "lines": 27,
+     "measured": 0,
+     "two_or_more": 8,
+     "one_source": 19
+    },
+    {
+     "code": "53.0w",
+     "lines": 2,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 2
+    },
+    {
+     "code": "54.9e",
+     "lines": 10,
+     "measured": 0,
+     "two_or_more": 9,
+     "one_source": 1
+    },
+    {
+     "code": "55.5w",
+     "lines": 42,
+     "measured": 0,
+     "two_or_more": 40,
+     "one_source": 2
+    },
+    {
+     "code": "56.0e",
+     "lines": 15,
+     "measured": 0,
+     "two_or_more": 4,
+     "one_source": 11
+    },
+    {
+     "code": "57.0e",
+     "lines": 10,
+     "measured": 0,
+     "two_or_more": 5,
+     "one_source": 4
+    },
+    {
+     "code": "58.0w",
+     "lines": 47,
+     "measured": 0,
+     "two_or_more": 28,
+     "one_source": 19
+    },
+    {
+     "code": "58.5e",
+     "lines": 10,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 10
+    },
+    {
+     "code": "61.0w",
+     "lines": 34,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 34
+    },
+    {
+     "code": "61.5w",
+     "lines": 36,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 36
+    },
+    {
+     "code": "62.0e",
+     "lines": 16,
+     "measured": 0,
+     "two_or_more": 7,
+     "one_source": 9
+    },
+    {
+     "code": "63.0w",
+     "lines": 1,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 1
+    },
+    {
+     "code": "65.0e",
+     "lines": 5,
+     "measured": 0,
+     "two_or_more": 5,
+     "one_source": 0
+    },
+    {
+     "code": "65.1w",
+     "lines": 36,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 36
+    },
+    {
+     "code": "66.0e",
+     "lines": 18,
+     "measured": 0,
+     "two_or_more": 15,
+     "one_source": 3
+    },
+    {
+     "code": "67.0w",
+     "lines": 3,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 3
+    },
+    {
+     "code": "68.5e",
+     "lines": 72,
+     "measured": 0,
+     "two_or_more": 50,
+     "one_source": 22
+    },
+    {
+     "code": "7.0e",
+     "lines": 28,
+     "measured": 0,
+     "two_or_more": 15,
+     "one_source": 13
+    },
+    {
+     "code": "7.0w",
+     "lines": 66,
+     "measured": 0,
+     "two_or_more": 62,
+     "one_source": 4
+    },
+    {
+     "code": "70.0w",
+     "lines": 97,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 97
+    },
+    {
+     "code": "70.5e",
+     "lines": 20,
+     "measured": 0,
+     "two_or_more": 15,
+     "one_source": 5
+    },
+    {
+     "code": "71.8w",
+     "lines": 20,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 20
+    },
+    {
+     "code": "72.1e",
+     "lines": 16,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 16
+    },
+    {
+     "code": "72.7w",
+     "lines": 25,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 25
+    },
+    {
+     "code": "73.9w",
+     "lines": 3,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 3
+    },
+    {
+     "code": "75.0e",
+     "lines": 25,
+     "measured": 0,
+     "two_or_more": 12,
+     "one_source": 13
+    },
+    {
+     "code": "75.0w",
+     "lines": 49,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 49
+    },
+    {
+     "code": "76.5e",
+     "lines": 22,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 22
+    },
+    {
+     "code": "77.0w",
+     "lines": 13,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 13
+    },
+    {
+     "code": "78.5e",
+     "lines": 31,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 31
+    },
+    {
+     "code": "78.8w",
+     "lines": 17,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 17
+    },
+    {
+     "code": "8.0w",
+     "lines": 45,
+     "measured": 0,
+     "two_or_more": 37,
+     "one_source": 8
+    },
+    {
+     "code": "80.0e",
+     "lines": 15,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 15
+    },
+    {
+     "code": "81.0w",
+     "lines": 5,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 5
+    },
+    {
+     "code": "83.0e",
+     "lines": 81,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 81
+    },
+    {
+     "code": "84.0w",
+     "lines": 11,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 11
+    },
+    {
+     "code": "86.5e",
+     "lines": 2,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 0
+    },
+    {
+     "code": "87.1w",
+     "lines": 4,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 4
+    },
+    {
+     "code": "87.5e",
+     "lines": 1,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 1
+    },
+    {
+     "code": "88.0e",
+     "lines": 25,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 25
+    },
+    {
+     "code": "89.0w",
+     "lines": 2,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 2
+    },
+    {
+     "code": "9.0e",
+     "lines": 49,
+     "measured": 1,
+     "two_or_more": 44,
+     "one_source": 5
+    },
+    {
+     "code": "90.0e",
+     "lines": 34,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 34
+    },
+    {
+     "code": "91.0w",
+     "lines": 8,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 8
+    },
+    {
+     "code": "91.5e",
+     "lines": 56,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 56
+    },
+    {
+     "code": "93.1w",
+     "lines": 4,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 4
+    },
+    {
+     "code": "93.5e",
+     "lines": 69,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 69
+    },
+    {
+     "code": "95.0e",
+     "lines": 10,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 10
+    },
+    {
+     "code": "96.5e",
+     "lines": 3,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 3
+    },
+    {
+     "code": "97.0w",
+     "lines": 14,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 14
+    },
+    {
+     "code": "97.3e",
+     "lines": 4,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 4
+    },
+    {
+     "code": "98.0e",
+     "lines": 2,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 2
+    },
+    {
+     "code": "99.1w",
+     "lines": 10,
+     "measured": 0,
+     "two_or_more": 0,
+     "one_source": 10
+    }
+   ]
+  },
+  "terrestrial": {
+   "lines": 9565,
+   "official": 9452,
+   "measured": 0,
+   "both": 0,
+   "only_open_lists": 112,
+   "no_source_now": 1,
+   "start_values": 0,
+   "units": 1303,
+   "units_official": 1287,
+   "units_start_values": 0,
+   "countries": 83,
+   "countries_official": 62,
+   "places": [
+    {
+     "code": "AL",
+     "name": "Albania",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "AD",
+     "name": "Andorra",
+     "units": 1,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 4,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "AM",
+     "name": "Armenia",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "AU",
+     "name": "Australia",
+     "units": 9,
+     "units_official": 9,
+     "units_start_values": 0,
+     "lines": 285,
+     "official": 282,
+     "start_values": 0,
+     "country_list_official": 53,
+     "sources": [
+      "au-acma"
+     ],
+     "status": "partly"
+    },
+    {
+     "code": "AT",
+     "name": "Austria",
+     "units": 9,
+     "units_official": 9,
+     "units_start_values": 0,
+     "lines": 62,
+     "official": 62,
+     "start_values": 0,
+     "country_list_official": 24,
+     "sources": [
+      "at-rtr"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "AZ",
+     "name": "Azerbaijan",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "BY",
+     "name": "Belarus",
+     "units": 12,
+     "units_official": 12,
+     "units_start_values": 0,
+     "lines": 121,
+     "official": 121,
+     "start_values": 0,
+     "country_list_official": 28,
+     "sources": [
+      "by-beltelecom"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "BE",
+     "name": "Belgium",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 1,
+     "sources": [
+      "be-rtbf"
+     ],
+     "status": "only a country list"
+    },
+    {
+     "code": "BA",
+     "name": "Bosnia and Herzegovina",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "BG",
+     "name": "Bulgaria",
+     "units": 12,
+     "units_official": 12,
+     "units_start_values": 0,
+     "lines": 13,
+     "official": 13,
+     "start_values": 0,
+     "country_list_official": 11,
+     "sources": [
+      "bg-vivacom"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "CO",
+     "name": "Colombia",
+     "units": 33,
+     "units_official": 33,
+     "units_start_values": 0,
+     "lines": 474,
+     "official": 474,
+     "start_values": 0,
+     "country_list_official": 36,
+     "sources": [
+      "co-ane"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "HR",
+     "name": "Croatia",
+     "units": 11,
+     "units_official": 11,
+     "units_start_values": 0,
+     "lines": 20,
+     "official": 20,
+     "start_values": 0,
+     "country_list_official": 14,
+     "sources": [
+      "hr-hakom"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "CY",
+     "name": "Cyprus",
+     "units": 3,
+     "units_official": 3,
+     "units_start_values": 0,
+     "lines": 8,
+     "official": 8,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [
+      "cy-cybc",
+      "cy-dvbt2"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "CZ",
+     "name": "Czechia",
+     "units": 28,
+     "units_official": 28,
+     "units_start_values": 0,
+     "lines": 255,
+     "official": 255,
+     "start_values": 0,
+     "country_list_official": 27,
+     "sources": [
+      "cz-ctu"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "DK",
+     "name": "Denmark",
+     "units": 46,
+     "units_official": 46,
+     "units_start_values": 0,
+     "lines": 230,
+     "official": 230,
+     "start_values": 0,
+     "country_list_official": 28,
+     "sources": [
+      "dk-digst"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "EE",
+     "name": "Estonia",
+     "units": 34,
+     "units_official": 34,
+     "units_start_values": 0,
+     "lines": 105,
+     "official": 105,
+     "start_values": 0,
+     "country_list_official": 22,
+     "sources": [
+      "ee-levira"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "FO",
+     "name": "Faroe Islands",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "FI",
+     "name": "Finland",
+     "units": 18,
+     "units_official": 18,
+     "units_start_values": 0,
+     "lines": 254,
+     "official": 250,
+     "start_values": 0,
+     "country_list_official": 28,
+     "sources": [
+      "fi-traficom"
+     ],
+     "status": "partly"
+    },
+    {
+     "code": "FR",
+     "name": "France",
+     "units": 58,
+     "units_official": 58,
+     "units_start_values": 0,
+     "lines": 395,
+     "official": 395,
+     "start_values": 0,
+     "country_list_official": 28,
+     "sources": [
+      "fr-arcom"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "GF",
+     "name": "French Guiana",
+     "units": 2,
+     "units_official": 2,
+     "units_start_values": 0,
+     "lines": 4,
+     "official": 4,
+     "start_values": 0,
+     "country_list_official": 11,
+     "sources": [
+      "fr-jorf"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "PF",
+     "name": "French Polynesia",
+     "units": 7,
+     "units_official": 7,
+     "units_start_values": 0,
+     "lines": 35,
+     "official": 35,
+     "start_values": 0,
+     "country_list_official": 19,
+     "sources": [
+      "fr-jorf"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "GE",
+     "name": "Georgia",
+     "units": 14,
+     "units_official": 14,
+     "units_start_values": 0,
+     "lines": 73,
+     "official": 73,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [
+      "ge-comcom"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "DE",
+     "name": "Germany",
+     "units": 77,
+     "units_official": 77,
+     "units_start_values": 0,
+     "lines": 569,
+     "official": 569,
+     "start_values": 0,
+     "country_list_official": 28,
+     "sources": [
+      "de-dvbt2hd"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "GI",
+     "name": "Gibraltar",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 1,
+     "sources": [
+      "gi-freeview"
+     ],
+     "status": "only a country list"
+    },
+    {
+     "code": "GR",
+     "name": "Greece",
+     "units": 31,
+     "units_official": 31,
+     "units_start_values": 0,
+     "lines": 220,
+     "official": 220,
+     "start_values": 0,
+     "country_list_official": 28,
+     "sources": [
+      "gr-fek"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "GP",
+     "name": "Guadeloupe",
+     "units": 2,
+     "units_official": 2,
+     "units_start_values": 0,
+     "lines": 4,
+     "official": 4,
+     "start_values": 0,
+     "country_list_official": 10,
+     "sources": [
+      "fr-jorf"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "HU",
+     "name": "Hungary",
+     "units": 33,
+     "units_official": 33,
+     "units_start_values": 0,
+     "lines": 255,
+     "official": 255,
+     "start_values": 0,
+     "country_list_official": 28,
+     "sources": [
+      "hu-nmhh"
+     ],
+     "status": "complete"
+    },
+    {
+     "code": "IS",
+     "name": "Iceland",
+     "units": 6,
+     "units_official": 6,
+     "units_start_values": 0,
+     "lines": 59,
+     "official": 59,
+     "start_values": 0,
+     "country_list_official": 19,
+     "sources": [
+      "is-fjarskiptastofa"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "ID",
+     "name": "Indonesia",
+     "units": 34,
+     "units_official": 34,
+     "units_start_values": 0,
+     "lines": 624,
+     "official": 624,
+     "start_values": 0,
+     "country_list_official": 22,
+     "sources": [
+      "id-komdigi"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "IR",
+     "name": "Iran",
+     "units": 2,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 9,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "IE",
+     "name": "Ireland",
+     "units": 66,
+     "units_official": 66,
+     "units_start_values": 0,
+     "lines": 132,
+     "official": 132,
+     "start_values": 0,
+     "country_list_official": 27,
+     "sources": [
+      "ie-2rn"
+     ],
+     "status": "complete"
+    },
+    {
+     "code": "IL",
+     "name": "Israel",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "IT",
+     "name": "Italy",
+     "units": 42,
+     "units_official": 42,
+     "units_start_values": 0,
+     "lines": 534,
+     "official": 534,
+     "start_values": 0,
+     "country_list_official": 28,
+     "sources": [
+      "it-agcom"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "KE",
+     "name": "Kenya",
+     "units": 1,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 12,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "XK",
+     "name": "Kosovo",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 7,
+     "sources": [
+      "xk-ratel"
+     ],
+     "status": "only a country list"
+    },
+    {
+     "code": "LV",
+     "name": "Latvia",
+     "units": 21,
+     "units_official": 21,
+     "units_start_values": 0,
+     "lines": 72,
+     "official": 71,
+     "start_values": 0,
+     "country_list_official": 31,
+     "sources": [
+      "lv-lvrtc"
+     ],
+     "status": "partly"
+    },
+    {
+     "code": "LS",
+     "name": "Lesotho",
+     "units": 10,
+     "units_official": 10,
+     "units_start_values": 0,
+     "lines": 10,
+     "official": 10,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [
+      "ls-lca"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "LI",
+     "name": "Liechtenstein",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "LT",
+     "name": "Lithuania",
+     "units": 10,
+     "units_official": 10,
+     "units_start_values": 0,
+     "lines": 53,
+     "official": 53,
+     "start_values": 0,
+     "country_list_official": 24,
+     "sources": [
+      "lt-rrt"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "LU",
+     "name": "Luxembourg",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 1,
+     "sources": [
+      "lu-ilr"
+     ],
+     "status": "only a country list"
+    },
+    {
+     "code": "MT",
+     "name": "Malta",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "MQ",
+     "name": "Martinique",
+     "units": 4,
+     "units_official": 4,
+     "units_start_values": 0,
+     "lines": 9,
+     "official": 9,
+     "start_values": 0,
+     "country_list_official": 11,
+     "sources": [
+      "fr-jorf"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "YT",
+     "name": "Mayotte",
+     "units": 1,
+     "units_official": 1,
+     "units_start_values": 0,
+     "lines": 2,
+     "official": 2,
+     "start_values": 0,
+     "country_list_official": 5,
+     "sources": [
+      "fr-jorf"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "MD",
+     "name": "Moldova",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "MC",
+     "name": "Monaco",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "ME",
+     "name": "Montenegro",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "MA",
+     "name": "Morocco",
+     "units": 35,
+     "units_official": 35,
+     "units_start_values": 0,
+     "lines": 72,
+     "official": 72,
+     "start_values": 0,
+     "country_list_official": 28,
+     "sources": [
+      "ma-haca"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "NA",
+     "name": "Namibia",
+     "units": 59,
+     "units_official": 59,
+     "units_start_values": 0,
+     "lines": 172,
+     "official": 172,
+     "start_values": 0,
+     "country_list_official": 21,
+     "sources": [
+      "na-cran"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "NL",
+     "name": "Netherlands",
+     "units": 12,
+     "units_official": 12,
+     "units_start_values": 0,
+     "lines": 85,
+     "official": 85,
+     "start_values": 0,
+     "country_list_official": 25,
+     "sources": [
+      "nl-rdi"
+     ],
+     "status": "complete"
+    },
+    {
+     "code": "NC",
+     "name": "New Caledonia",
+     "units": 2,
+     "units_official": 2,
+     "units_start_values": 0,
+     "lines": 4,
+     "official": 4,
+     "start_values": 0,
+     "country_list_official": 26,
+     "sources": [
+      "fr-jorf"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "NZ",
+     "name": "New Zealand",
+     "units": 25,
+     "units_official": 25,
+     "units_start_values": 0,
+     "lines": 132,
+     "official": 132,
+     "start_values": 0,
+     "country_list_official": 12,
+     "sources": [
+      "nz-rsm"
+     ],
+     "status": "complete"
+    },
+    {
+     "code": "MK",
+     "name": "North Macedonia",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "NO",
+     "name": "Norway",
+     "units": 59,
+     "units_official": 59,
+     "units_start_values": 0,
+     "lines": 458,
+     "official": 458,
+     "start_values": 0,
+     "country_list_official": 28,
+     "sources": [
+      "no-ntv"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "PL",
+     "name": "Poland",
+     "units": 16,
+     "units_official": 16,
+     "units_start_values": 0,
+     "lines": 206,
+     "official": 206,
+     "start_values": 0,
+     "country_list_official": 33,
+     "sources": [
+      "pl-uke"
+     ],
+     "status": "complete"
+    },
+    {
+     "code": "PT",
+     "name": "Portugal",
+     "units": 1,
+     "units_official": 1,
+     "units_start_values": 0,
+     "lines": 16,
+     "official": 16,
+     "start_values": 0,
+     "country_list_official": 16,
+     "sources": [
+      "pt-meo"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "RO",
+     "name": "Romania",
+     "units": 40,
+     "units_official": 40,
+     "units_start_values": 0,
+     "lines": 76,
+     "official": 76,
+     "start_values": 0,
+     "country_list_official": 18,
+     "sources": [
+      "ro-radiocom"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "RU",
+     "name": "Russia",
+     "units": 81,
+     "units_official": 81,
+     "units_start_values": 0,
+     "lines": 993,
+     "official": 992,
+     "start_values": 0,
+     "country_list_official": 38,
+     "sources": [
+      "ru-rtrs"
+     ],
+     "status": "partly"
+    },
+    {
+     "code": "RE",
+     "name": "Réunion",
+     "units": 2,
+     "units_official": 2,
+     "units_start_values": 0,
+     "lines": 4,
+     "official": 4,
+     "start_values": 0,
+     "country_list_official": 15,
+     "sources": [
+      "fr-jorf"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "BL",
+     "name": "Saint Barthélemy",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 1,
+     "sources": [
+      "fr-jorf"
+     ],
+     "status": "only a country list"
+    },
+    {
+     "code": "MF",
+     "name": "Saint Martin",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 2,
+     "sources": [
+      "fr-jorf"
+     ],
+     "status": "only a country list"
+    },
+    {
+     "code": "PM",
+     "name": "Saint Pierre and Miquelon",
+     "units": 1,
+     "units_official": 1,
+     "units_start_values": 0,
+     "lines": 2,
+     "official": 2,
+     "start_values": 0,
+     "country_list_official": 4,
+     "sources": [
+      "fr-jorf"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "SM",
+     "name": "San Marino",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "RS",
+     "name": "Serbia",
+     "units": 14,
+     "units_official": 14,
+     "units_start_values": 0,
+     "lines": 84,
+     "official": 84,
+     "start_values": 0,
+     "country_list_official": 27,
+     "sources": [
+      "rs-ratel"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "SK",
+     "name": "Slovakia",
+     "units": 32,
+     "units_official": 32,
+     "units_start_values": 0,
+     "lines": 210,
+     "official": 200,
+     "start_values": 0,
+     "country_list_official": 28,
+     "sources": [
+      "sk-teleoff"
+     ],
+     "status": "partly"
+    },
+    {
+     "code": "SI",
+     "name": "Slovenia",
+     "units": 3,
+     "units_official": 3,
+     "units_start_values": 0,
+     "lines": 10,
+     "official": 10,
+     "start_values": 0,
+     "country_list_official": 5,
+     "sources": [
+      "si-rtvslo"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "ZA",
+     "name": "South Africa",
+     "units": 10,
+     "units_official": 9,
+     "units_start_values": 0,
+     "lines": 48,
+     "official": 46,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [
+      "za-icasa"
+     ],
+     "status": "partly"
+    },
+    {
+     "code": "ES",
+     "name": "Spain",
+     "units": 52,
+     "units_official": 52,
+     "units_start_values": 0,
+     "lines": 834,
+     "official": 817,
+     "start_values": 0,
+     "country_list_official": 28,
+     "sources": [
+      "es-mtdfp",
+      "es-mtdfpregional"
+     ],
+     "status": "partly"
+    },
+    {
+     "code": "SE",
+     "name": "Sweden",
+     "units": 21,
+     "units_official": 21,
+     "units_start_values": 0,
+     "lines": 225,
+     "official": 225,
+     "start_values": 0,
+     "country_list_official": 28,
+     "sources": [
+      "se-teracom"
+     ],
+     "status": "complete"
+    },
+    {
+     "code": "CH",
+     "name": "Switzerland",
+     "units": 3,
+     "units_official": 3,
+     "units_start_values": 0,
+     "lines": 4,
+     "official": 4,
+     "start_values": 0,
+     "country_list_official": 2,
+     "sources": [
+      "ch-bakom"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "TW",
+     "name": "Taiwan",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 6,
+     "sources": [
+      "tw-moda"
+     ],
+     "status": "only a country list"
+    },
+    {
+     "code": "TH",
+     "name": "Thailand",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "waiting for the first reading"
+    },
+    {
+     "code": "TN",
+     "name": "Tunisia",
+     "units": 20,
+     "units_official": 20,
+     "units_start_values": 0,
+     "lines": 73,
+     "official": 73,
+     "start_values": 0,
+     "country_list_official": 23,
+     "sources": [
+      "tn-ont"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "TR",
+     "name": "Turkey",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "UG",
+     "name": "Uganda",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "UA",
+     "name": "Ukraine",
+     "units": 7,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 31,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "GB",
+     "name": "United Kingdom",
+     "units": 97,
+     "units_official": 97,
+     "units_start_values": 0,
+     "lines": 643,
+     "official": 643,
+     "start_values": 0,
+     "country_list_official": 57,
+     "sources": [
+      "gb-ofcom"
+     ],
+     "status": "complete"
+    },
+    {
+     "code": "UZ",
+     "name": "Uzbekistan",
+     "units": 13,
+     "units_official": 13,
+     "units_start_values": 0,
+     "lines": 88,
+     "official": 88,
+     "start_values": 0,
+     "country_list_official": 25,
+     "sources": [
+      "uz-uzdtv"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "VA",
+     "name": "Vatican City",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "VN",
+     "name": "Vietnam",
+     "units": 9,
+     "units_official": 5,
+     "units_start_values": 0,
+     "lines": 91,
+     "official": 72,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [
+      "vn-mst"
+     ],
+     "status": "partly"
+    },
+    {
+     "code": "WF",
+     "name": "Wallis and Futuna",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 7,
+     "sources": [
+      "fr-jorf"
+     ],
+     "status": "only a country list"
+    },
+    {
+     "code": "EH",
+     "name": "Western Sahara",
+     "units": 4,
+     "units_official": 4,
+     "units_start_values": 0,
+     "lines": 8,
+     "official": 8,
+     "start_values": 0,
+     "country_list_official": 10,
+     "sources": [
+      "ma-haca"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "ZW",
+     "name": "Zimbabwe",
+     "units": 48,
+     "units_official": 48,
+     "units_start_values": 0,
+     "lines": 94,
+     "official": 94,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [
+      "zw-baz"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "AX",
+     "name": "Åland Islands",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 2,
+     "sources": [
+      "ax-artv"
+     ],
+     "status": "only a country list"
+    }
+   ],
+   "waiting": [
+    {
+     "source": "th-nbtc",
+     "country": "TH"
+    }
+   ],
+   "not_used": []
+  },
+  "cables": {
+   "lines": 4195,
+   "official": 1595,
+   "measured": 0,
+   "both": 0,
+   "only_open_lists": 2600,
+   "no_source_now": 0,
+   "start_values": 30,
+   "units": 152,
+   "units_official": 85,
+   "units_start_values": 29,
+   "countries": 34,
+   "countries_official": 21,
+   "places": [
+    {
+     "code": "AT",
+     "name": "Austria",
+     "units": 20,
+     "units_official": 13,
+     "units_start_values": 10,
+     "lines": 208,
+     "official": 69,
+     "start_values": 10,
+     "country_list_official": 0,
+     "sources": [
+      "at-kabelplus",
+      "at-kufnet",
+      "at-magenta",
+      "at-rkm",
+      "at-salzburgag"
+     ],
+     "status": "partly"
+    },
+    {
+     "code": "BE",
+     "name": "Belgium",
+     "units": 4,
+     "units_official": 2,
+     "units_start_values": 2,
+     "lines": 427,
+     "official": 3,
+     "start_values": 3,
+     "country_list_official": 0,
+     "sources": [
+      "be-telenet",
+      "be-telenetcompact",
+      "be-voo"
+     ],
+     "status": "start values only"
+    },
+    {
+     "code": "BR",
+     "name": "Brazil",
+     "units": 1,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 1,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "BG",
+     "name": "Bulgaria",
+     "units": 1,
+     "units_official": 1,
+     "units_start_values": 1,
+     "lines": 1,
+     "official": 1,
+     "start_values": 1,
+     "country_list_official": 0,
+     "sources": [
+      "bg-vivacomcable"
+     ],
+     "status": "start values only"
+    },
+    {
+     "code": "HR",
+     "name": "Croatia",
+     "units": 1,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 39,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "CZ",
+     "name": "Czechia",
+     "units": 2,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 44,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "DK",
+     "name": "Denmark",
+     "units": 8,
+     "units_official": 3,
+     "units_start_values": 3,
+     "lines": 49,
+     "official": 3,
+     "start_values": 3,
+     "country_list_official": 0,
+     "sources": [
+      "dk-aura",
+      "dk-glenten",
+      "dk-jordrup"
+     ],
+     "status": "start values only"
+    },
+    {
+     "code": "EE",
+     "name": "Estonia",
+     "units": 2,
+     "units_official": 1,
+     "units_start_values": 0,
+     "lines": 49,
+     "official": 22,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [
+      "ee-elisa"
+     ],
+     "status": "partly"
+    },
+    {
+     "code": "FI",
+     "name": "Finland",
+     "units": 21,
+     "units_official": 12,
+     "units_start_values": 0,
+     "lines": 594,
+     "official": 412,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [
+      "fi-elisa",
+      "fi-kaisanet",
+      "fi-lounea",
+      "fi-mpy",
+      "fi-telia"
+     ],
+     "status": "partly"
+    },
+    {
+     "code": "FR",
+     "name": "France",
+     "units": 1,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 39,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "DE",
+     "name": "Germany",
+     "units": 32,
+     "units_official": 15,
+     "units_start_values": 0,
+     "lines": 1018,
+     "official": 531,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [
+      "de-barmstedt",
+      "de-dachau",
+      "de-dittersdorf",
+      "de-engen",
+      "de-komro",
+      "de-mdcc",
+      "de-netcologne",
+      "de-oschatz",
+      "de-pyur",
+      "de-rftkabel",
+      "de-rkom",
+      "de-wilhelmtel"
+     ],
+     "status": "partly"
+    },
+    {
+     "code": "HU",
+     "name": "Hungary",
+     "units": 3,
+     "units_official": 2,
+     "units_start_values": 2,
+     "lines": 22,
+     "official": 2,
+     "start_values": 2,
+     "country_list_official": 0,
+     "sources": [
+      "hu-one",
+      "hu-tarr"
+     ],
+     "status": "start values only"
+    },
+    {
+     "code": "IE",
+     "name": "Ireland",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "IL",
+     "name": "Israel",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "LI",
+     "name": "Liechtenstein",
+     "units": 1,
+     "units_official": 1,
+     "units_start_values": 0,
+     "lines": 31,
+     "official": 31,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [
+      "li-dorfnetz"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "LT",
+     "name": "Lithuania",
+     "units": 2,
+     "units_official": 2,
+     "units_start_values": 2,
+     "lines": 2,
+     "official": 2,
+     "start_values": 2,
+     "country_list_official": 0,
+     "sources": [
+      "lt-balticum",
+      "lt-balticumregion"
+     ],
+     "status": "start values only"
+    },
+    {
+     "code": "LU",
+     "name": "Luxembourg",
+     "units": 1,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 16,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "MD",
+     "name": "Moldova",
+     "units": 1,
+     "units_official": 1,
+     "units_start_values": 0,
+     "lines": 23,
+     "official": 23,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [
+      "md-idc"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "MC",
+     "name": "Monaco",
+     "units": 1,
+     "units_official": 1,
+     "units_start_values": 1,
+     "lines": 1,
+     "official": 1,
+     "start_values": 1,
+     "country_list_official": 0,
+     "sources": [
+      "mc-monacotelecom"
+     ],
+     "status": "start values only"
+    },
+    {
+     "code": "NL",
+     "name": "Netherlands",
+     "units": 3,
+     "units_official": 1,
+     "units_start_values": 1,
+     "lines": 745,
+     "official": 1,
+     "start_values": 1,
+     "country_list_official": 0,
+     "sources": [
+      "nl-ziggo"
+     ],
+     "status": "start values only"
+    },
+    {
+     "code": "MK",
+     "name": "North Macedonia",
+     "units": 17,
+     "units_official": 17,
+     "units_start_values": 0,
+     "lines": 370,
+     "official": 303,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [
+      "mk-telekabel"
+     ],
+     "status": "partly"
+    },
+    {
+     "code": "NO",
+     "name": "Norway",
+     "units": 2,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 33,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "PL",
+     "name": "Poland",
+     "units": 2,
+     "units_official": 2,
+     "units_start_values": 1,
+     "lines": 33,
+     "official": 33,
+     "start_values": 1,
+     "country_list_official": 0,
+     "sources": [
+      "pl-toya",
+      "pl-zwmedia"
+     ],
+     "status": "partly"
+    },
+    {
+     "code": "PT",
+     "name": "Portugal",
+     "units": 1,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 25,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "RO",
+     "name": "Romania",
+     "units": 3,
+     "units_official": 1,
+     "units_start_values": 1,
+     "lines": 76,
+     "official": 1,
+     "start_values": 1,
+     "country_list_official": 0,
+     "sources": [
+      "ro-digi"
+     ],
+     "status": "start values only"
+    },
+    {
+     "code": "SK",
+     "name": "Slovakia",
+     "units": 1,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 29,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "SI",
+     "name": "Slovenia",
+     "units": 1,
+     "units_official": 1,
+     "units_start_values": 1,
+     "lines": 1,
+     "official": 1,
+     "start_values": 1,
+     "country_list_official": 0,
+     "sources": [
+      "si-telemach"
+     ],
+     "status": "start values only"
+    },
+    {
+     "code": "ES",
+     "name": "Spain",
+     "units": 1,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 14,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "SE",
+     "name": "Sweden",
+     "units": 3,
+     "units_official": 1,
+     "units_start_values": 1,
+     "lines": 46,
+     "official": 1,
+     "start_values": 1,
+     "country_list_official": 0,
+     "sources": [
+      "se-koping"
+     ],
+     "status": "start values only"
+    },
+    {
+     "code": "CH",
+     "name": "Switzerland",
+     "units": 13,
+     "units_official": 6,
+     "units_start_values": 3,
+     "lines": 206,
+     "official": 117,
+     "start_values": 3,
+     "country_list_official": 0,
+     "sources": [
+      "ch-breitband",
+      "ch-leucom",
+      "ch-quickline"
+     ],
+     "status": "partly"
+    },
+    {
+     "code": "UA",
+     "name": "Ukraine",
+     "units": 1,
+     "units_official": 1,
+     "units_start_values": 0,
+     "lines": 6,
+     "official": 6,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [
+      "ua-maxnet"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "GB",
+     "name": "United Kingdom",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "VN",
+     "name": "Vietnam",
+     "units": 1,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 15,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "AX",
+     "name": "Åland Islands",
+     "units": 1,
+     "units_official": 1,
+     "units_start_values": 0,
+     "lines": 32,
+     "official": 32,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [
+      "ax-alcom"
+     ],
+     "status": "all lines confirmed"
+    }
+   ],
+   "waiting": [],
+   "not_used": []
+  },
+  "atsc": {
+   "lines": 2650,
+   "official": 2493,
+   "measured": 0,
+   "both": 0,
+   "only_open_lists": 157,
+   "no_source_now": 0,
+   "start_values": 0,
+   "units": 100,
+   "units_official": 99,
+   "units_start_values": 0,
+   "countries": 6,
+   "countries_official": 3,
+   "places": [
+    {
+     "code": "BS",
+     "name": "Bahamas",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "CA",
+     "name": "Canada",
+     "units": 11,
+     "units_official": 11,
+     "units_start_values": 0,
+     "lines": 143,
+     "official": 143,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [
+      "ca-ised"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "DO",
+     "name": "Dominican Republic",
+     "units": 0,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 0,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "MX",
+     "name": "Mexico",
+     "units": 32,
+     "units_official": 32,
+     "units_start_values": 0,
+     "lines": 816,
+     "official": 816,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [
+      "mx-ine"
+     ],
+     "status": "all lines confirmed"
+    },
+    {
+     "code": "KR",
+     "name": "South Korea",
+     "units": 1,
+     "units_official": 0,
+     "units_start_values": 0,
+     "lines": 157,
+     "official": 0,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [],
+     "status": "no official source"
+    },
+    {
+     "code": "US",
+     "name": "United States",
+     "units": 56,
+     "units_official": 56,
+     "units_start_values": 0,
+     "lines": 1534,
+     "official": 1534,
+     "start_values": 0,
+     "country_list_official": 0,
+     "sources": [
+      "us-fcc",
+      "us-fcctvq"
+     ],
+     "status": "all lines confirmed"
+    }
+   ],
+   "waiting": [],
+   "not_used": []
+  }
+ }
+}
