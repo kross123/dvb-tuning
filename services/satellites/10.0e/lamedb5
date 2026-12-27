@@ -1,0 +1,15 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 10.0E, generated 2026-12-27; 4 transponders, 8 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:00658f15:0000:0000,s:3861000:4042000:3:2:101:2:0:1:2:0:2
+t:00650000:0001:03e8,s:3870000:3333000:3:2:101:2:0:1:2:0:2
+t:00650000:1000:2000,s:3949000:1212000:3:3:101:2:0:1:2:0:2
+t:00658fc7:0001:0001,s:4039000:3333000:3:3:101:2:0:1:2:0:2
+s:0001:00658f15:0000:0000:25:0:0,"Télé Tchad"
+s:0001:00650000:0001:03e8:1:0:0,"Rwanda TV",p:Rwanda TV
+s:0002:00650000:0001:03e8:22:0:0,"KC2",p:Rwanda TV
+s:0001:00650000:1000:2000:22:0:0,"Hip TV"
+s:0001:00658fc7:0001:0001:25:0:0,"TVT",p:TVT
+s:0002:00658fc7:0001:0001:25:0:0,"TVT",p:TVT
+s:0003:00658fc7:0001:0001:2:0:0,"Radio Lomé",p:TVT
+s:0004:00658fc7:0001:0001:2:0:0,"Radio Kara",p:TVT
