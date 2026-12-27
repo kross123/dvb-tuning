@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "49.0e",
+ "satellites": [
+  {"position": 491, "name": "49.0E C-band Yamal 601", "changed": {"lyngsat": {"date": "2026-11-10"}}, "lines": [
+   {"line": "3586 L 8000 DVB-S QPSK 3/4", "frequency": 3586000, "symbol_rate": 8000000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "3622 R PLP 1 5130 DVB-S2 8PSK 3/4", "frequency": 3622000, "symbol_rate": 5130000, "sources": ["lyngsat"]},
+   {"line": "3627 L PLP 0 20580 DVB-S2 QPSK 5/6", "frequency": 3627000, "symbol_rate": 20580000, "sources": ["lyngsat"]},
+   {"line": "3627 L PLP 1 20580 DVB-S2 QPSK 5/6", "frequency": 3627000, "symbol_rate": 20580000, "sources": ["lyngsat"]},
+   {"line": "3643 R PLP 0 15284 DVB-S2 8PSK 3/4", "frequency": 3643000, "symbol_rate": 15284000, "sources": ["lyngsat"]},
+   {"line": "3643 R PLP 1 15284 DVB-S2 8PSK 3/4", "frequency": 3643000, "symbol_rate": 15284000, "sources": ["lyngsat"]},
+   {"line": "3653 L PLP 0 20580 DVB-S2 QPSK 5/6", "frequency": 3653000, "symbol_rate": 20580000, "sources": ["lyngsat"]},
+   {"line": "3662 R PLP 0 15284 DVB-S2 8PSK 3/4", "frequency": 3662000, "symbol_rate": 15284000, "sources": ["lyngsat"]},
+   {"line": "3696 R PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 3696000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "3704 L PLP 0 15284 DVB-S2 8PSK 3/4", "frequency": 3704000, "symbol_rate": 15284000, "sources": ["lyngsat"]},
+   {"line": "3704 L PLP 1 15284 DVB-S2 8PSK 3/4", "frequency": 3704000, "symbol_rate": 15284000, "sources": ["lyngsat"]},
+   {"line": "3704 R PLP 1 5130 DVB-S2 8PSK 3/4", "frequency": 3704000, "symbol_rate": 5130000, "sources": ["lyngsat"]},
+   {"line": "3709 R PLP 1 5130 DVB-S2 8PSK 3/4", "frequency": 3709000, "symbol_rate": 5130000, "sources": ["lyngsat"]},
+   {"line": "3716 R PLP 1 5130 DVB-S2 8PSK 3/4", "frequency": 3716000, "symbol_rate": 5130000, "sources": ["lyngsat"]},
+   {"line": "3722 R PLP 1 5130 DVB-S2 8PSK 3/4", "frequency": 3722000, "symbol_rate": 5130000, "sources": ["lyngsat"]},
+   {"line": "3728 R PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 3728000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "3741 R PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 3741000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "3752 R 3230 DVB-S QPSK 3/4", "frequency": 3752000, "symbol_rate": 3230000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}, "disputed": {"system": [{"value": "DVB-S", "weight": 1.5, "sources": ["lyngsat"]}, {"value": "DVB-S2", "weight": 1.0, "sources": ["kingofsat"]}]}},
+   {"line": "3803 L PLP 1 5130 DVB-S2 8PSK 3/4", "frequency": 3803000, "symbol_rate": 5130000, "sources": ["lyngsat"]},
+   {"line": "3830 R 1500 DVB-S QPSK 3/4", "frequency": 3830000, "symbol_rate": 1500000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "3839 L PLP 1 5130 DVB-S2 8PSK 3/4", "frequency": 3839000, "symbol_rate": 5130000, "sources": ["lyngsat"]},
+   {"line": "3858 L PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 3858000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "3938 R PLP 1 5130 DVB-S2 8PSK 3/4", "frequency": 3938000, "symbol_rate": 5130000, "sources": ["lyngsat"]},
+   {"line": "3964 L PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 3964000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "3977 L PLP 0 15284 DVB-S2 8PSK 3/4", "frequency": 3977000, "symbol_rate": 15284000, "sources": ["lyngsat"]},
+   {"line": "3977 L PLP 1 15284 DVB-S2 8PSK 3/4", "frequency": 3977000, "symbol_rate": 15284000, "sources": ["lyngsat"]},
+   {"line": "4018 L PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 4018000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "4036 L 16000 DVB-S QPSK 3/4", "frequency": 4036000, "symbol_rate": 16000000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}}
+  ]}
+ ]
+}
