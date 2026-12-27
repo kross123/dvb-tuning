@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:13 [UTC] from the source cy-dvbt2 only (terrestrial.xml; licence: © Dialogos; only facts are taken; Source: Dialogos)
+-->
+<locations>
+	<terrestrial name="Cyprus: commercial channels" flags="5" countrycode="CYP">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Famagusta" flags="5" countrycode="CYP">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+</locations>
