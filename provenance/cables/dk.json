@@ -1,0 +1,74 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "cable",
+ "code": "dk",
+ "networks": [
+  {"key": "DK-aarhusantenneforening", "name": "Aarhus Antenneforening", "changed": {"dtv-scan-tables": {"date": "2011-05-14"}}, "lines": [
+   {"line": "346 MHz 6900 kS/s QAM64", "frequency": 346000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]}
+  ]},
+  {"key": "DK-aura", "name": "AURA (start frequency)", "lines": [
+   {"line": "234 MHz 6875 kS/s QAM256", "frequency": 234000, "symbol_rate": 6875000, "sources": ["dk-aura"], "fields": {"fec_inner": [], "inversion": [], "system": []}}
+  ]},
+  {"key": "DK-copenhagenafdk", "name": "Copenhagen AFDK", "changed": {"dtv-scan-tables": {"date": "2009-02-09"}}, "lines": [
+   {"line": "386 MHz 6875 kS/s QAM64", "frequency": 386000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "394 MHz 6875 kS/s QAM64", "frequency": 394000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "402 MHz 6875 kS/s QAM64", "frequency": 402000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "490 MHz 6875 kS/s QAM64", "frequency": 490000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "602 MHz 6875 kS/s QAM64", "frequency": 602000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "610 MHz 6875 kS/s QAM64", "frequency": 610000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "618 MHz 6875 kS/s QAM64", "frequency": 618000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "794 MHz 6875 kS/s QAM64", "frequency": 794000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]}
+  ]},
+  {"key": "DK-glenten", "name": "Glenten (start frequency)", "lines": [
+   {"line": "434 MHz 6875 kS/s QAM256", "frequency": 434000, "symbol_rate": 6875000, "sources": ["dk-glenten"], "fields": {"fec_inner": [], "inversion": [], "system": []}}
+  ]},
+  {"key": "DK-jordrupantenneforening", "name": "Jordrup Antenneforening (start frequency)", "lines": [
+   {"line": "346 MHz 6900 kS/s QAM256", "frequency": 346000, "symbol_rate": 6900000, "sources": ["dk-jordrup"], "fields": {"fec_inner": [], "inversion": [], "system": []}}
+  ]},
+  {"key": "DK-odense", "name": "Odense", "changed": {"dtv-scan-tables": {"date": "2008-07-18"}}, "lines": [
+   {"line": "255 MHz 5000 kS/s QAM256", "frequency": 255000, "symbol_rate": 5000000, "sources": ["dtv-scan-tables"]},
+   {"line": "434 MHz 6875 kS/s QAM256", "frequency": 434000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "442 MHz 6900 kS/s QAM64", "frequency": 442000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "506 MHz 6875 kS/s QAM256", "frequency": 506000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "562 MHz 6875 kS/s QAM256", "frequency": 562000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "610 MHz 6875 kS/s QAM256", "frequency": 610000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "754 MHz 6875 kS/s QAM256", "frequency": 754000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "770 MHz 6875 kS/s QAM256", "frequency": 770000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]}
+  ]},
+  {"key": "DK-stofa", "name": "Stofa", "changed": {"dtv-scan-tables": {"date": "2026-07-01"}}, "lines": [
+   {"line": "346 MHz 6900 kS/s QAM64", "frequency": 346000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]}
+  ]},
+  {"key": "DK-yousee", "name": "YouSee", "changed": {"dtv-scan-tables": {"date": "2016-02-17"}}, "lines": [
+   {"line": "135 MHz 6875 kS/s QAM64", "frequency": 135000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "143 MHz 6875 kS/s QAM64", "frequency": 143000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "156 MHz 6875 kS/s QAM64", "frequency": 156000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "230 MHz 6875 kS/s QAM64", "frequency": 230000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "238 MHz 6875 kS/s QAM64", "frequency": 238000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "248 MHz 6875 kS/s QAM64", "frequency": 248000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "378 MHz 6875 kS/s QAM64", "frequency": 378000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "402 MHz 6875 kS/s QAM64", "frequency": 402000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "418 MHz 6875 kS/s QAM64", "frequency": 418000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "442 MHz 6875 kS/s QAM64", "frequency": 442000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "450 MHz 6875 kS/s QAM64", "frequency": 450000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "458 MHz 6875 kS/s QAM64", "frequency": 458000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "482 MHz 6875 kS/s QAM64", "frequency": 482000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "490 MHz 6875 kS/s QAM64", "frequency": 490000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "498 MHz 6875 kS/s QAM64", "frequency": 498000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "506 MHz 6875 kS/s QAM64", "frequency": 506000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "514 MHz 6875 kS/s QAM64", "frequency": 514000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "522 MHz 6875 kS/s QAM64", "frequency": 522000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "530 MHz 6875 kS/s QAM64", "frequency": 530000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "538 MHz 6875 kS/s QAM64", "frequency": 538000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "546 MHz 6875 kS/s QAM64", "frequency": 546000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "554 MHz 6875 kS/s QAM64", "frequency": 554000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "562 MHz 6875 kS/s QAM64", "frequency": 562000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "570 MHz 6875 kS/s QAM64", "frequency": 570000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "578 MHz 6875 kS/s QAM64", "frequency": 578000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "586 MHz 6875 kS/s QAM64", "frequency": 586000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "594 MHz 6875 kS/s QAM64", "frequency": 594000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]},
+   {"line": "602 MHz 6875 kS/s QAM64", "frequency": 602000, "symbol_rate": 6875000, "sources": ["dtv-scan-tables"]}
+  ]}
+ ]
+}
