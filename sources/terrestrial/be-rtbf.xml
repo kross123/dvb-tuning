@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:13 [UTC] from the source be-rtbf only (terrestrial.xml; licence: © RTBF; only facts are taken; Source: RTBF)
+-->
+<locations>
+	<terrestrial name="RTBF" flags="5" countrycode="BEL">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+</locations>
