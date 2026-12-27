@@ -1,0 +1,13 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "50.0e",
+ "satellites": [
+  {"position": 500, "name": "50.0E Türksat 4B", "changed": {"lyngsat": {"date": "2026-08-09"}}, "lines": [
+   {"line": "11198 V 2082 DVB-S QPSK 1/2", "frequency": 11198000, "symbol_rate": 2082000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "11614 H 2220 DVB-S QPSK 1/2", "frequency": 11614000, "symbol_rate": 2220000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}}
+  ]}
+ ]
+}
