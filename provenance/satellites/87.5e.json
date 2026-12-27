@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "87.5e",
+ "satellites": [
+  {"position": 876, "name": "87.5E C-band ChinaSat 12", "changed": {"lyngsat": {"date": "2021-03-19"}}, "lines": [
+   {"line": "4035 H 1073 DVB-S2 QPSK 3/4", "frequency": 4035000, "symbol_rate": 1073000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
