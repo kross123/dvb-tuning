@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:14 [UTC] from the source si-rtvslo only (terrestrial.xml; licence: © RTV Slovenija; only facts are taken; Source: RTV Slovenija (channels); dvbt.uporabi.net and satbroadcasts.com (areas))
+-->
+<locations>
+	<terrestrial name="Slovenija center" flags="5" countrycode="SVN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Slovenija vzhod" flags="5" countrycode="SVN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Slovenija zahod" flags="5" countrycode="SVN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+</locations>
