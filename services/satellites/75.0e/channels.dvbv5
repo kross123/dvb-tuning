@@ -1,0 +1,12 @@
+# dvb-tuning-services v1: satellite 75.0E, generated 2026-12-27; 1 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json (docs/data/services.md); no PIDs: dvbv5-zap reads them from the PMT with SERVICE_ID
+
+[Kirkuk TV]
+	SERVICE_ID = 1
+	DELIVERY_SYSTEM = DVBS
+	FREQUENCY = 12315000
+	POLARIZATION = HORIZONTAL
+	SYMBOL_RATE = 2500000
+	INNER_FEC = 7/8
+	MODULATION = QPSK
+	INVERSION = AUTO
