@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "159.0e",
+ "satellites": [
+  {"position": 1591, "name": "159.0E C-band ABS 6", "changed": {"lyngsat": {"date": "2025-01-02"}}, "lines": [
+   {"line": "3954 V 5563 DVB-S2 8PSK 3/5", "frequency": 3954000, "symbol_rate": 5563000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
