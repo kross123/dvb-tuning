@@ -1,0 +1,24 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "172.0e",
+ "satellites": [
+  {"position": 1720, "name": "172.0E Ku-band Eutelsat 172B", "changed": {"lyngsat": {"date": "2026-12-05"}}, "lines": [
+   {"line": "11044 V MIS 123 45500 DVB-S2 16APSK 4/5", "frequency": 11044000, "symbol_rate": 45500000, "sources": ["lyngsat"]},
+   {"line": "11044 V MIS 124 45500 DVB-S2 16APSK 4/5", "frequency": 11044000, "symbol_rate": 45500000, "sources": ["lyngsat"]},
+   {"line": "11044 V MIS 126 45500 DVB-S2 16APSK 4/5", "frequency": 11044000, "symbol_rate": 45500000, "sources": ["lyngsat"]},
+   {"line": "11044 V MIS 132 45500 DVB-S2 16APSK 4/5", "frequency": 11044000, "symbol_rate": 45500000, "sources": ["lyngsat"]},
+   {"line": "11044 V MIS 133 45500 DVB-S2 16APSK 4/5", "frequency": 11044000, "symbol_rate": 45500000, "sources": ["lyngsat"]},
+   {"line": "11044 V MIS 135 45500 DVB-S2 16APSK 4/5", "frequency": 11044000, "symbol_rate": 45500000, "sources": ["lyngsat"]},
+   {"line": "12611 H 30000 DVB-S2 8PSK 3/4", "frequency": 12611000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]},
+  {"position": 1721, "name": "172.0E C-band Eutelsat 172B", "changed": {"lyngsat": {"date": "2026-12-17"}}, "lines": [
+   {"line": "3888 H PLP 0 10414 DVB-S2 8PSK 5/6 T2MI PID 64", "frequency": 3888000, "symbol_rate": 10414000, "sources": ["lyngsat"]},
+   {"line": "3916 H 3330 DVB-S2 QPSK 3/4", "frequency": 3916000, "symbol_rate": 3330000, "sources": ["lyngsat"]},
+   {"line": "3947 H 15000 DVB-S2 8PSK 3/5", "frequency": 3947000, "symbol_rate": 15000000, "sources": ["lyngsat"]},
+   {"line": "4198 H 520 DVB-S2 QPSK 5/6", "frequency": 4198000, "symbol_rate": 520000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
