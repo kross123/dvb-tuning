@@ -1,0 +1,797 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<locations>
+	<terrestrial name="Germany: channels in use (Europe DVB-T)" flags="5" countrycode="DEU" id="de:in-use" channelplan="europe" oldnames="Hunau (Europe DVB-T/T2)|Koeln/Bonn (Europe DVB-T/T2)|Rhein-Main (Europe DVB-T/T2)">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Germany: Baden-Württemberg, all sites (Europe DVB-T)" flags="5" countrycode="DEU" id="de:area:DE-BW" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Germany: Bayern, all sites (Europe DVB-T)" flags="5" countrycode="DEU" id="de:area:DE-BY" channelplan="europe" oldnames="Landshut, Passau, Pfarrkirchen (Europe DVB-T/T2)|Muenchen/Suedbayern (Europe DVB-T/T2)|Untersberg bei Salzburg (Europe DVB-T/T2)">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Germany: Berlin, all sites (Europe DVB-T)" flags="5" countrycode="DEU" id="de:area:DE-BE" channelplan="europe" oldnames="Berlin/Brandenburg (Europe DVB-T2)">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Germany: Brandenburg, all sites (Europe DVB-T)" flags="5" countrycode="DEU" id="de:area:DE-BB" channelplan="europe" oldnames="Berlin/Brandenburg (Europe DVB-T2)">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Germany: Bremen, all sites (Europe DVB-T)" flags="5" countrycode="DEU" id="de:area:DE-HB" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Germany: Hamburg, all sites (Europe DVB-T)" flags="5" countrycode="DEU" id="de:area:DE-HH" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Germany: Hessen, all sites (Europe DVB-T)" flags="5" countrycode="DEU" id="de:area:DE-HE" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Germany: Mecklenburg-Vorpommern, all sites (Europe DVB-T)" flags="5" countrycode="DEU" id="de:area:DE-MV" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Germany: Niedersachsen, all sites (Europe DVB-T)" flags="5" countrycode="DEU" id="de:area:DE-NI" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Germany: Nordrhein-Westfalen, all sites (Europe DVB-T)" flags="5" countrycode="DEU" id="de:area:DE-NW" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Germany: Rheinland-Pfalz, all sites (Europe DVB-T)" flags="5" countrycode="DEU" id="de:area:DE-RP" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Germany: Saarland, all sites (Europe DVB-T)" flags="5" countrycode="DEU" id="de:area:DE-SL" channelplan="europe">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Germany: Sachsen, all sites (Europe DVB-T)" flags="5" countrycode="DEU" id="de:area:DE-SN" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Germany: Sachsen-Anhalt, all sites (Europe DVB-T)" flags="5" countrycode="DEU" id="de:area:DE-ST" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Germany: Schleswig-Holstein, all sites (Europe DVB-T)" flags="5" countrycode="DEU" id="de:area:DE-SH" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Germany: Thüringen, all sites (Europe DVB-T)" flags="5" countrycode="DEU" id="de:area:DE-TH" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Germany: all possible channels (Europe DVB-T)" flags="5" countrycode="DEU" id="de:possible" channelplan="europe">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Aachen (Stadt) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:aachenstadt" channelplan="europe">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Augsburg (Hotelturm) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:augsburghotelturm" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Baden-Baden (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:badenbaden" channelplan="europe" oldnames="Heidelberg/BadenBaden/Donnersberg/Pforzheim (Europe DVB-T/T2)">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Berlin (Alexanderplatz) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:berlinalexanderplatz" channelplan="europe">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Berlin (Schäferberg) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:berlinschaferberg" channelplan="europe">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bielefeld (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:bielefeld" channelplan="europe">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bonn (Venusberg) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:bonnvenusberg" channelplan="europe">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Braunschweig (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:braunschweig" channelplan="europe" oldnames="Braunschweig (Broitzem+Kraftwerk) (Europe DVB-T/T2)|Hannover/Braunschweig (Europe DVB-T/T2)">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Braunschweig (KW) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:braunschweigkw" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bremen (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:bremen" channelplan="europe" oldnames="Bremen-Walle/Bremerhaven (Europe DVB-T/T2)">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bremerhaven (Schiffdorf) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:bremerhavenschiffdorf" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Chemnitz (Geyer) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:chemnitzgeyer" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Chemnitz (Reichenhain) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:chemnitzreichenhain" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Darmstadt (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:darmstadt" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dortmund (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:dortmund" channelplan="europe">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dresden (Wachwitz) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:dresdenwachwitz" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Duesseldorf (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:duesseldorf" channelplan="europe" oldnames="Duesseldorf/Ruhrgebiet (Europe DVB-T/T2)">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Erfurt (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:erfurt" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Essen (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:essen" channelplan="europe" oldnames="Essen (Europe DVB-T/T2)">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Frankfurt (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:frankfurt" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Freiburg (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:freiburg" channelplan="europe">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Freiburg (Schönberg) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:freiburgschonberg" channelplan="europe">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gera (Roschütz) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:geraroschutz" channelplan="europe" oldnames="Gera (Roschuetz) (Europe DVB-T/T2)">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Großer Feldberg (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:grosserfeldberg" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Habichtswald (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:habichtswald" channelplan="europe">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hagen (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:hagen" channelplan="europe">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Halle (Stadt) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:hallestadt" channelplan="europe" oldnames="Halle (Stadt) (Europe DVB-T/T2)">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hamburg (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:hamburg" channelplan="europe" oldnames="Hamburg/Luebeck (Europe DVB-T/T2)">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hamburg (Höltigbaum) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:hamburgholtigbaum" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hannover (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:hannover" channelplan="europe" oldnames="Hannover/Braunschweig (Europe DVB-T/T2)">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Heidelberg (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:heidelberg" channelplan="europe" oldnames="Heidelberg/BadenBaden/Donnersberg/Pforzheim (Europe DVB-T/T2)">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Heilbronn (Weinsberg) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:heilbronnweinsberg" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hohe Wurzel (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:hohewurzel" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jena (Kernberge) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:jenakernberge" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kaiserslautern (Dansenber (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:kaiserslauterndansenber" channelplan="europe">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Karlsruhe (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:karlsruhe" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kassel (Söhrewald) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:kasselsohrewald" channelplan="europe">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kiel (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:kiel" channelplan="europe" oldnames="Kiel (Europe DVB-T/T2)">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Koblenz (Kühkopf) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:koblenzkuhkopf" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Köln (Colonius) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:kolncolonius" channelplan="europe">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Langenberg (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:langenberg" channelplan="europe">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Leipzig (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:leipzig" channelplan="europe" oldnames="Leipzig (Europe DVB-T2)">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lübeck-Berkenthin (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:lubeckberkenthin" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lübeck-Stockelsdorf (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:lubeckstockelsdorf" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Magdeburg (Stadt) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:magdeburgstadt" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mannheim (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:mannheim" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="München (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:munchen" channelplan="europe">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Münster (Stadt) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:munsterstadt" channelplan="europe" oldnames="Muenster (Stadt)/NRW (Europe DVB-T2)|Muenster-Baumberge/NRW (Europe DVB-T2)">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nürnberg (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:nurnberg" channelplan="europe" oldnames="Nuernberg (Fernmeldeturm) (Europe DVB-T/T2)">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Osnabrueck (Stadt) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:osnabrueckstadt" channelplan="europe">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Pforzheim (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:pforzheim" channelplan="europe" oldnames="Heidelberg/BadenBaden/Donnersberg/Pforzheim (Europe DVB-T/T2)">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Reutlingen (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:reutlingen" channelplan="europe" oldnames="Reutlingen-Scheibengipfel (Europe DVB-T/T2)">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Rostock (Toitenwinkel) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:rostocktoitenwinkel" channelplan="europe">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Schwerin (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:schwerin" channelplan="europe">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Stuttgart (Frauenkopf) (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:stuttgartfrauenkopf" channelplan="europe" oldnames="Stuttgart-Frauenkopf (Europe DVB-T/T2)">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Trier (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:trier" channelplan="europe">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ulm (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:ulm" channelplan="europe">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Weimar (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:weimar" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wendelstein (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:wendelstein" channelplan="europe">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wesel (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:wesel" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wuppertal (Europe DVB-T)" flags="5" countrycode="DEU" id="de:dvbt2hd:wuppertal" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+</locations>
