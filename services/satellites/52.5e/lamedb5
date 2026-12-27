@@ -1,0 +1,60 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 52.5E, generated 2026-12-27; 4 transponders, 53 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:020dadf6:0001:0001,s:11766000:27500000:1:4:525:2:0
+t:020d0000:0006:0001,s:11881000:27500000:1:3:525:2:0:1:2:0:2
+t:020d0000:000a:0001,s:11977000:29553000:0:2:525:2:0
+t:020d0000:0018:020d,s:12169000:27500000:0:4:525:2:0:1:2:0:2
+s:0001:020dadf6:0001:0001:1:0:0,"Yahsat promo",p:Yahlive
+s:003d:020dadf6:0001:0001:1:0:0,"Iran Beauty",p:Yahlive
+s:003f:020dadf6:0001:0001:1:0:0,"Cinema+",p:Yahlive
+s:0040:020dadf6:0001:0001:1:0:0,"Ruby TV",p:Yahlive
+s:0042:020dadf6:0001:0001:1:0:0,"My TV",p:Yahlive
+s:0043:020dadf6:0001:0001:1:0:0,"Lux TV",p:Yahlive
+s:0044:020dadf6:0001:0001:1:0:0,"Tak TV (1)",p:Yahlive
+s:0045:020dadf6:0001:0001:1:0:0,"Film +",p:Yahlive
+s:0046:020dadf6:0001:0001:1:0:0,"City TV",p:Yahlive
+s:0047:020dadf6:0001:0001:1:0:0,"Ganj e Hozour TV 1",p:Yahlive
+s:0048:020dadf6:0001:0001:1:0:0,"Didgah TV",p:Yahlive
+s:0049:020dadf6:0001:0001:1:0:0,"Hamsafar TV",p:Yahlive
+s:004a:020dadf6:0001:0001:1:0:0,"Tala Kids Club",p:Yahlive
+s:004b:020dadf6:0001:0001:1:0:0,"TV 8 +2",p:Yahlive
+s:004d:020dadf6:0001:0001:1:0:0,"Ganj e Hozour TV 4",p:Yahlive
+s:004f:020dadf6:0001:0001:25:0:0,"Tin TV",p:Yahlive
+s:0050:020dadf6:0001:0001:1:0:0,"QFilm",p:Yahlive
+s:000e:020d0000:0006:0001:25:0:0,"GEM Food",p:GEM Group
+s:000f:020d0000:0006:0001:25:0:0,"GEM Fit",p:GEM Group
+s:0012:020d0000:0006:0001:25:0:0,"GEM Life",p:GEM Group
+s:0013:020d0000:0006:0001:25:0:0,"GEM Bollywood",p:GEM Group
+s:0014:020d0000:0006:0001:25:0:0,"GEM Classic",p:GEM Group
+s:0016:020d0000:0006:0001:25:0:0,"GEM Nature",p:GEM Group
+s:0017:020d0000:0006:0001:25:0:0,"GEM Junior",p:GEM Group
+s:001a:020d0000:0006:0001:25:0:0,"GEM Entertainment",p:GEM Group
+s:001c:020d0000:0006:0001:25:0:0,"GEM Kids",p:GEM Group
+s:001d:020d0000:0006:0001:25:0:0,"GEM Sport 2",p:GEM Group
+s:001e:020d0000:0006:0001:25:0:0,"GEM Film",p:GEM Group
+s:0028:020d0000:0006:0001:25:0:0,"GEM Pixel",p:GEM Group
+s:0001:020d0000:000a:0001:1:0:0,"Asena TV"
+s:0002:020d0000:000a:0001:1:0:0,"Tigrai Media Corporation"
+s:0003:020d0000:000a:0001:25:0:0,"Vilayet TV"
+s:0006:020d0000:000a:0001:25:0:0,"Alabasiya Alhussainia TV"
+s:0007:020d0000:000a:0001:25:0:0,"Dr Pal TV Farsi"
+s:0008:020d0000:000a:0001:22:0:0,"24.7 Music TV"
+s:000a:020d0000:000a:0001:25:0:0,"Gulf Movies"
+s:000e:020d0000:000a:0001:25:0:0,"Ayaz TV"
+s:0010:020d0000:000a:0001:1:0:0,"Axumawian Media Network"
+s:0011:020d0000:000a:0001:22:0:0,"AmharaSat"
+s:0012:020d0000:000a:0001:25:0:0,"Zemed TV"
+s:0013:020d0000:000a:0001:25:0:0,"Channel 8"
+s:0014:020d0000:000a:0001:1:0:0,"Gulf Movies"
+s:0015:020d0000:000a:0001:25:0:0,"Dr Pal TV Arabic"
+s:001b:020d0000:000a:0001:25:0:0,"Al Aghile Talebin TV"
+s:001c:020d0000:000a:0001:25:0:0,"Al-Amir TV"
+s:0001:020d0000:0018:020d:25:0:0,"Star World Middle East",p:Du
+s:0002:020d0000:0018:020d:25:0:0,"Star Movies Middle East",p:Du
+s:0003:020d0000:0018:020d:25:0:0,"Baby TV Europe",p:Du
+s:0007:020d0000:0018:020d:25:0:0,"Star Action",p:Du
+s:000f:020d0000:0018:020d:25:0:0,"National Geographic Middle East",p:Du
+s:0010:020d0000:0018:020d:25:0:0,"National Geographic Wild Middle East",p:Du
+s:0018:020d0000:0018:020d:25:0:0,"Disney Channel Middle East",p:Du
+s:0019:020d0000:0018:020d:25:0:0,"Disney Jr Middle East",p:Du
