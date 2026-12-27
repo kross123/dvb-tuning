@@ -1,0 +1,17 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "127.0w",
+ "satellites": [
+  {"position": -1271, "name": "127.0W C-band Galaxy 37/Horizons 4", "changed": {"lyngsat": {"date": "2026-08-15"}}, "lines": [
+   {"line": "4020 H 30000 DVB-S2 8PSK 5/6", "frequency": 4020000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4040 V 32500 DVB-S2 16APSK 3/4", "frequency": 4040000, "symbol_rate": 32500000, "sources": ["lyngsat"]},
+   {"line": "4100 H 30000 DVB-S2 8PSK 5/6", "frequency": 4100000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4120 V 30000 DVB-S2 8PSK 5/6", "frequency": 4120000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4140 H 30000 DVB-S2 8PSK 5/6", "frequency": 4140000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4180 H 30000 DVB-S2 8PSK 5/6", "frequency": 4180000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
