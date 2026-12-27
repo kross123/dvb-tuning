@@ -1,0 +1,31 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "71.8w",
+ "satellites": [
+  {"position": -718, "name": "71.8W Arsat 1", "changed": {"lyngsat": {"date": "2026-12-15"}}, "lines": [
+   {"line": "11590 V 30000 DVB-S2 8PSK 5/6", "frequency": 11590000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11629 H 8570 DVB-S2 QPSK 3/4", "frequency": 11629000, "symbol_rate": 8570000, "sources": ["lyngsat"]},
+   {"line": "11638 V 6000 DVB-S2 8PSK auto", "frequency": 11638000, "symbol_rate": 6000000, "sources": ["lyngsat"]},
+   {"line": "11642 H 17140 DVB-S2 QPSK 3/4", "frequency": 11642000, "symbol_rate": 17140000, "sources": ["lyngsat"]},
+   {"line": "11670 V 30000 DVB-S2 8PSK 5/6", "frequency": 11670000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12046 V 3900 DVB-S2 8PSK 3/4", "frequency": 12046000, "symbol_rate": 3900000, "sources": ["lyngsat"]},
+   {"line": "12050 V 4400 DVB-S QPSK 5/6", "frequency": 12050000, "symbol_rate": 4400000, "sources": ["lyngsat"]},
+   {"line": "12058 H 4170 DVB-S2 QPSK auto", "frequency": 12058000, "symbol_rate": 4170000, "sources": ["lyngsat"]},
+   {"line": "12062 V 4170 DVB-S QPSK auto", "frequency": 12062000, "symbol_rate": 4170000, "sources": ["lyngsat"]},
+   {"line": "12071 V 2420 DVB-S2 QPSK auto", "frequency": 12071000, "symbol_rate": 2420000, "sources": ["lyngsat"]},
+   {"line": "12075 V 4600 DVB-S2 QPSK auto", "frequency": 12075000, "symbol_rate": 4600000, "sources": ["lyngsat"]},
+   {"line": "12081 V 2500 DVB-S2 QPSK auto", "frequency": 12081000, "symbol_rate": 2500000, "sources": ["lyngsat"]},
+   {"line": "12086 V 4170 DVB-S QPSK 2/3", "frequency": 12086000, "symbol_rate": 4170000, "sources": ["lyngsat"]},
+   {"line": "12097 V 4500 DVB-S2 QPSK 2/3", "frequency": 12097000, "symbol_rate": 4500000, "sources": ["lyngsat"]},
+   {"line": "12100 V 2163 DVB-S QPSK 3/4", "frequency": 12100000, "symbol_rate": 2163000, "sources": ["lyngsat"]},
+   {"line": "12103 H 2700 DVB-S QPSK 3/4", "frequency": 12103000, "symbol_rate": 2700000, "sources": ["lyngsat"]},
+   {"line": "12112 V 4800 DVB-S2 8PSK 3/4", "frequency": 12112000, "symbol_rate": 4800000, "sources": ["lyngsat"]},
+   {"line": "12131 V 3500 DVB-S2 QPSK auto", "frequency": 12131000, "symbol_rate": 3500000, "sources": ["lyngsat"]},
+   {"line": "12136 V 3750 DVB-S2 QPSK auto", "frequency": 12136000, "symbol_rate": 3750000, "sources": ["lyngsat"]},
+   {"line": "12187 V 4800 DVB-S2 QPSK auto", "frequency": 12187000, "symbol_rate": 4800000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
