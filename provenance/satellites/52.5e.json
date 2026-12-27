@@ -1,0 +1,25 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "52.5e",
+ "satellites": [
+  {"position": 525, "name": "52.5E Al Yah 1", "changed": {"lyngsat": {"date": "2026-12-12"}}, "lines": [
+   {"line": "11747 H 27500 DVB-S2 8PSK 5/6", "frequency": 11747000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "11766 V 27500 DVB-S QPSK 5/6", "frequency": 11766000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat", "settings-openpli-community"], "fields": {"pls_mode": ["lyngsat", "settings-openpli-community"], "pls_code": ["lyngsat", "settings-openpli-community"]}, "disputed": {"fec_inner": [{"value": "5/6", "weight": 2.5, "sources": ["kingofsat", "settings-openpli-community"]}, {"value": "7/8", "weight": 1.5, "sources": ["lyngsat"]}]}},
+   {"line": "11785 H 27500 DVB-S2 8PSK 3/4", "frequency": 11785000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "11843 V 27500 DVB-S2 8PSK 2/3", "frequency": 11843000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "11881 V 27500 DVB-S2 8PSK 3/4", "frequency": 11881000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat", "settings-openpli-community"], "fields": {"pls_mode": ["lyngsat", "settings-openpli-community"], "pls_code": ["lyngsat", "settings-openpli-community"]}},
+   {"line": "11938 H 27500 DVB-S2 8PSK 3/4", "frequency": 11938000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "11958 V 27500 DVB-S QPSK 7/8", "frequency": 11958000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "11977 H 29553 DVB-S QPSK 2/3", "frequency": 11977000, "symbol_rate": 29553000, "sources": ["kingofsat", "lyngsat", "settings-openpli-community"], "fields": {"pls_mode": ["lyngsat", "settings-openpli-community"], "pls_code": ["lyngsat", "settings-openpli-community"]}, "disputed": {"fec_inner": [{"value": "2/3", "weight": 2.5, "sources": ["kingofsat", "settings-openpli-community"]}, {"value": "7/8", "weight": 1.5, "sources": ["lyngsat"]}], "symbol_rate": [{"value": 29553000, "weight": 2.5, "sources": ["kingofsat", "settings-openpli-community"]}, {"value": 27500000, "weight": 1.5, "sources": ["lyngsat"]}]}},
+   {"line": "11996 V 27500 DVB-S QPSK 7/8", "frequency": 11996000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}, "disputed": {"fec_inner": [{"value": "7/8", "weight": 1.5, "sources": ["lyngsat"]}, {"value": "5/6", "weight": 1.0, "sources": ["kingofsat"]}]}},
+   {"line": "12015 H 27500 DVB-S2 8PSK 3/4", "frequency": 12015000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "12034 V 27500 DVB-S2 8PSK 3/4", "frequency": 12034000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "12073 V 27500 DVB-S QPSK 5/6", "frequency": 12073000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat", "settings-openpli-community"], "fields": {"pls_mode": ["lyngsat", "settings-openpli-community"], "pls_code": ["lyngsat", "settings-openpli-community"]}},
+   {"line": "12149 V 27500 DVB-S2 8PSK 3/4", "frequency": 12149000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "12169 H 27500 DVB-S2 8PSK 5/6", "frequency": 12169000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat", "settings-openpli-community"], "fields": {"pls_mode": ["lyngsat", "settings-openpli-community"], "pls_code": ["lyngsat", "settings-openpli-community"]}}
+  ]}
+ ]
+}
