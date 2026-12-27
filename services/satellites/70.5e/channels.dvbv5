@@ -1,0 +1,32 @@
+# dvb-tuning-services v1: satellite 70.5E, generated 2026-12-27; 3 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json (docs/data/services.md); no PIDs: dvbv5-zap reads them from the PMT with SERVICE_ID
+
+[Alanwar TV 2]
+	SERVICE_ID = 1
+	DELIVERY_SYSTEM = DVBS2
+	FREQUENCY = 12524000
+	POLARIZATION = VERTICAL
+	SYMBOL_RATE = 1600000
+	INNER_FEC = 5/6
+	MODULATION = PSK/8
+	INVERSION = AUTO
+
+[Thaqalayn TV]
+	SERVICE_ID = 203
+	DELIVERY_SYSTEM = DVBS2
+	FREQUENCY = 12575000
+	POLARIZATION = VERTICAL
+	SYMBOL_RATE = 1500000
+	INNER_FEC = 3/4
+	MODULATION = PSK/8
+	INVERSION = AUTO
+
+[MTA 7 Asia]
+	SERVICE_ID = 1
+	DELIVERY_SYSTEM = DVBS2
+	FREQUENCY = 12682000
+	POLARIZATION = VERTICAL
+	SYMBOL_RATE = 16046000
+	INNER_FEC = 1/2
+	MODULATION = QPSK
+	INVERSION = AUTO
