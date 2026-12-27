@@ -1,0 +1,5 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 24.5W, generated 2026-12-27; 1 transponders, 1 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:0d1b0000:0001:04dd,s:12360000:30000000:0:2:-245:2:0:1:2:0:2
+s:07f8:0d1b0000:0001:04dd:25:0:0,"Ennahar TV",p:Algerian mux
