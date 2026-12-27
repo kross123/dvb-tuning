@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:02 [UTC] from the source mk-telekabel only (cables.xml; licence: no licence stated (© Telekabel DOOEL); only facts are taken; Source: Telekabel)
+-->
+<cables>
+	<cable name="Telekabel Bitola" flags="9" countrycode="MKD">
+		<transponder frequency="290000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="306000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="498000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="578000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="674000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="682000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="690000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="698000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="706000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="714000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="722000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="730000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="738000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Telekabel Delcevo" flags="9" countrycode="MKD">
+		<transponder frequency="522000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="690000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="698000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="706000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="722000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="730000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Telekabel Gevgelija" flags="9" countrycode="MKD">
+		<transponder frequency="482000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="490000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="498000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="506000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="514000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="522000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="626000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Telekabel Kavadarci" flags="9" countrycode="MKD">
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="506000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="514000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="578000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="698000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="714000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="762000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="770000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="778000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Telekabel Kocani" flags="9" countrycode="MKD">
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="434000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="466000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="474000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="626000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="674000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="706000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="714000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="722000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="730000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="738000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="746000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="754000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="762000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Telekabel Negotino" flags="9" countrycode="MKD">
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Telekabel Ohrid" flags="9" countrycode="MKD">
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="626000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="674000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="682000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="690000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="698000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="706000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="714000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="738000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Telekabel Prilep" flags="9" countrycode="MKD">
+		<transponder frequency="306000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Telekabel Probistip" flags="9" countrycode="MKD">
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="466000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="578000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="626000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="674000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="682000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Telekabel Radovis" flags="9" countrycode="MKD">
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="626000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="674000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="682000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="690000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="706000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="714000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="730000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="738000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="754000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="762000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="770000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="778000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Telekabel Resen" flags="9" countrycode="MKD">
+		<transponder frequency="522000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="690000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="698000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="706000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="722000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="730000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Telekabel Skopje" flags="9" countrycode="MKD">
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="448000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="498000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="506000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="698000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="714000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="722000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="730000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="770000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="786000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Telekabel Stip" flags="9" countrycode="MKD">
+		<transponder frequency="394000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="434000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="506000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="522000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="674000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="706000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="714000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="730000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="738000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="746000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="754000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Telekabel Strumica" flags="9" countrycode="MKD">
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="578000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="674000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="698000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="706000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="714000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="722000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="730000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="738000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="746000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="754000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="762000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="770000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Telekabel Sveti Nikole" flags="9" countrycode="MKD">
+		<transponder frequency="498000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="506000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="514000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="522000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="674000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="682000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="706000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="714000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="722000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="730000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="738000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="746000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="754000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="770000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Telekabel Valandovo" flags="9" countrycode="MKD">
+		<transponder frequency="522000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="674000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="690000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="698000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="706000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="722000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="730000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Telekabel Veles" flags="9" countrycode="MKD">
+		<transponder frequency="490000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="498000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="506000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="514000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="674000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="690000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="698000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="706000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="714000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="722000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="730000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="762000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="770000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="786000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+</cables>
