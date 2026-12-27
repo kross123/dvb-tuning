@@ -1,0 +1,10 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 62.0E, generated 2026-12-27; 3 transponders, 4 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:026d0f1f:0001:ffff,s:3871000:2150000:2:4:621:2:0
+t:026d8f4d:0001:0000,s:3917000:5000000:3:3:621:2:0
+t:026d0000:1000:2000,s:3940000:2083000:2:3:621:2:0:1:2:0:2
+s:0001:026d0f1f:0001:ffff:2:0:0,"Hot 96",p:RMS Radio
+s:0001:026d8f4d:0001:0000:1:0:0,"ZNBC TV 2",p:ZNBC
+s:0002:026d8f4d:0001:0000:1:0:0,"ZNBC TV 1",p:ZNBC
+s:0001:026d0000:1000:2000:22:0:0,"NTV"
