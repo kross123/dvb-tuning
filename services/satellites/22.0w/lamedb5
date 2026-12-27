@@ -1,0 +1,78 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 22.0W, generated 2026-12-27; 4 transponders, 71 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:0d330000:0065:0001,s:3809000:5700000:3:1:-221:2:0:1:1:0:2
+t:0d330000:0101:0257,s:4044000:3360000:2:3:-221:2:0:1:1:0:2
+t:0d33902a:0001:0001,s:4138000:2170000:3:1:-221:2:0
+t:0d343180:0001:ffff,s:12672000:27500000:0:3:-220:2:0
+s:0001:0d330000:0065:0001:22:0:0,"RTP Mundo",p:RTP
+s:0002:0d330000:0065:0001:22:0:0,"RTP África",p:RTP
+s:000b:0d330000:0065:0001:2:0:0,"RTP Antena 1",p:RTP
+s:000c:0d330000:0065:0001:2:0:0,"RTP África",p:RTP
+s:000d:0d330000:0065:0001:2:0:0,"RTP Mundo",p:RTP
+s:0101:0d330000:0101:0257:25:0:0,"Gabon 1ère"
+s:0001:0d33902a:0001:0001:2:0:0,"Radio Ndarason Internationale"
+s:0001:0d343180:0001:ffff:1:0:0,"TV 6",p:TDA
+s:0002:0d343180:0001:ffff:1:0:0,"Canal Algérie 2",p:TDA
+s:0003:0d343180:0001:ffff:1:0:0,"Thalitha A3",p:TDA
+s:0004:0d343180:0001:ffff:1:0:0,"ENTV",p:TDA
+s:0005:0d343180:0001:ffff:25:0:0,"AL 24 News International",p:TDA
+s:0006:0d343180:0001:ffff:2:0:0,"Radio Décrochage",p:TDA
+s:0007:0d343180:0001:ffff:2:0:0,"Chaîne 2",p:TDA
+s:0008:0d343180:0001:ffff:2:0:0,"Chaîne 3",p:TDA
+s:0009:0d343180:0001:ffff:2:0:0,"Ifrikya FM",p:TDA
+s:000a:0d343180:0001:ffff:2:0:0,"Radio Ouargla",p:TDA
+s:000b:0d343180:0001:ffff:2:0:0,"Radio Tamanrasset",p:TDA
+s:000c:0d343180:0001:ffff:2:0:0,"Radio Béchar",p:TDA
+s:000d:0d343180:0001:ffff:2:0:0,"Radio Tlemcen",p:TDA
+s:000e:0d343180:0001:ffff:2:0:0,"Radio Adrar",p:TDA
+s:000f:0d343180:0001:ffff:2:0:0,"Radio Ghardaïa",p:TDA
+s:0010:0d343180:0001:ffff:2:0:0,"Radio Illizi",p:TDA
+s:0011:0d343180:0001:ffff:2:0:0,"Radio Algérie Internationale",p:TDA
+s:0012:0d343180:0001:ffff:2:0:0,"Radio El Oued",p:TDA
+s:0013:0d343180:0001:ffff:2:0:0,"Radio Tindouf",p:TDA
+s:0014:0d343180:0001:ffff:2:0:0,"Radio Batna",p:TDA
+s:0015:0d343180:0001:ffff:2:0:0,"Radio Jijel",p:TDA
+s:0016:0d343180:0001:ffff:2:0:0,"Radio Souk Ahras",p:TDA
+s:0017:0d343180:0001:ffff:2:0:0,"Radio Laghouat",p:TDA
+s:0018:0d343180:0001:ffff:2:0:0,"Radio Naâma",p:TDA
+s:0019:0d343180:0001:ffff:2:0:0,"Chaîne 1",p:TDA
+s:001a:0d343180:0001:ffff:1:0:0,"TV 5 Coran",p:TDA
+s:001b:0d343180:0001:ffff:1:0:0,"TV 4 Amazigh",p:TDA
+s:001d:0d343180:0001:ffff:2:0:0,"Radio Blida",p:TDA
+s:001e:0d343180:0001:ffff:2:0:0,"Radio El Tarf",p:TDA
+s:001f:0d343180:0001:ffff:2:0:0,"Radio Médéa",p:TDA
+s:0020:0d343180:0001:ffff:2:0:0,"Radio Mila",p:TDA
+s:0021:0d343180:0001:ffff:2:0:0,"Radio Saïda",p:TDA
+s:0022:0d343180:0001:ffff:2:0:0,"Radio Skikda",p:TDA
+s:0023:0d343180:0001:ffff:2:0:0,"Radio Mascara",p:TDA
+s:0024:0d343180:0001:ffff:2:0:0,"Radio Guelma",p:TDA
+s:0025:0d343180:0001:ffff:2:0:0,"Radio Aïn Témouchent",p:TDA
+s:0026:0d343180:0001:ffff:2:0:0,"Radio Khenchela",p:TDA
+s:0027:0d343180:0001:ffff:2:0:0,"Radio Béjaïa",p:TDA
+s:0028:0d343180:0001:ffff:2:0:0,"Radio Bouira",p:TDA
+s:0029:0d343180:0001:ffff:2:0:0,"Radio Relizane",p:TDA
+s:002a:0d343180:0001:ffff:2:0:0,"Radio Annaba",p:TDA
+s:002b:0d343180:0001:ffff:2:0:0,"Radio Tizi Ouzou",p:TDA
+s:002c:0d343180:0001:ffff:2:0:0,"Radio Tissemsilt",p:TDA
+s:002d:0d343180:0001:ffff:2:0:0,"Radio El Bayadh",p:TDA
+s:002e:0d343180:0001:ffff:2:0:0,"Radio Tebessa",p:TDA
+s:002f:0d343180:0001:ffff:2:0:0,"Radio Djelfa",p:TDA
+s:0030:0d343180:0001:ffff:2:0:0,"Radio Aïn Defla",p:TDA
+s:0031:0d343180:0001:ffff:2:0:0,"Radio Tipaza",p:TDA
+s:0032:0d343180:0001:ffff:2:0:0,"Radio Boumerdès",p:TDA
+s:0033:0d343180:0001:ffff:2:0:0,"Radio Oran",p:TDA
+s:0034:0d343180:0001:ffff:2:0:0,"Radio Tiaret",p:TDA
+s:0035:0d343180:0001:ffff:2:0:0,"Radio Mostaganem",p:TDA
+s:0036:0d343180:0001:ffff:2:0:0,"Radio M'Sila",p:TDA
+s:0037:0d343180:0001:ffff:2:0:0,"Radio Bordj Bou Arreridj",p:TDA
+s:0038:0d343180:0001:ffff:2:0:0,"Radio Sétif",p:TDA
+s:0039:0d343180:0001:ffff:2:0:0,"Radio Biskra",p:TDA
+s:003a:0d343180:0001:ffff:2:0:0,"Radio Constantine",p:TDA
+s:003b:0d343180:0001:ffff:2:0:0,"Radio Oum El Bouaghi",p:TDA
+s:003c:0d343180:0001:ffff:2:0:0,"Radio Chlef",p:TDA
+s:003d:0d343180:0001:ffff:2:0:0,"Radio Sidi Bel Abbès",p:TDA
+s:003f:0d343180:0001:ffff:2:0:0,"Radio Coran",p:TDA
+s:0296:0d343180:0001:ffff:2:0:0,"Radio El Bahdja",p:TDA
+s:0298:0d343180:0001:ffff:2:0:0,"Radio Culture",p:TDA
+s:0299:0d343180:0001:ffff:2:0:0,"Radio Jil FM",p:TDA
