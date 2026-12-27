@@ -1,0 +1,61 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 1.9E, generated 2026-12-27; 11 transponders, 47 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:00130000:001a:0003,s:12073000:30000000:0:2:19:2:0:1:2:0:2
+t:00130000:0019:0003,s:12092000:30000000:1:2:19:2:0:1:2:0:2
+t:00130000:000c:0003,s:12111000:30000000:0:2:19:2:0:1:2:0:2
+t:00130000:0018:0003,s:12169000:30000000:1:2:19:2:0:1:2:0:2
+t:00130000:0015:0003,s:12207000:30000000:1:2:19:2:0:1:2:0:2
+t:00130000:0010:0003,s:12303000:30000000:0:2:19:2:0:1:2:0:2
+t:00130000:0013:0003,s:12322000:30000000:1:2:19:2:0:1:2:0:2
+t:00130000:000f:0003,s:12341000:30000000:0:2:19:2:0:1:2:0:2
+t:00130000:000e:0003,s:12360000:30000000:1:2:19:2:0:1:2:0:2
+t:00130000:0017:0003,s:12380000:30000000:0:2:19:2:0:1:2:0:2
+t:00130000:000a:0002,s:12456000:30000000:0:2:19:2:0:1:2:0:2
+s:025b:00130000:001a:0003:31:0:0,"VNT",p:Neosat
+s:025e:00130000:001a:0003:31:0:0,"Ambience TV",p:Neosat
+s:026a:00130000:001a:0003:2:0:0,"Radio N-Joy",p:Neosat
+s:026b:00130000:001a:0003:2:0:0,"Radio Z-Rock",p:Neosat
+s:026c:00130000:001a:0003:2:0:0,"Radio Veselina",p:Neosat
+s:0255:00130000:0019:0003:2:0:0,"Radio Veronika",p:Neosat
+s:0256:00130000:0019:0003:2:0:0,"The Voice Bulgaria",p:Neosat
+s:0257:00130000:0019:0003:2:0:0,"Magic FM",p:Neosat
+s:004f:00130000:000c:0003:25:0:0,"EuroNews English",p:Neosat
+s:021c:00130000:0018:0003:31:0:0,"TVR International",p:Neosat
+s:022a:00130000:0018:0003:31:0:0,"Kanal 0",p:Neosat
+s:0236:00130000:0018:0003:2:0:0,"Radio 1",p:Neosat
+s:0237:00130000:0018:0003:2:0:0,"BG Radio",p:Neosat
+s:0238:00130000:0018:0003:2:0:0,"Eparkhiiski Glas",p:Neosat
+s:0239:00130000:0018:0003:2:0:0,"BNR Horizont",p:Neosat
+s:023a:00130000:0018:0003:2:0:0,"Darik Radio",p:Neosat
+s:0104:00130000:0015:0003:25:0:0,"Evrokom",p:Neosat
+s:0105:00130000:0015:0003:22:0:0,"Sky News International",p:Neosat
+s:0107:00130000:0015:0003:22:0:0,"Fen Folk",p:Neosat
+s:010d:00130000:0015:0003:25:0:0,"BNT 4",p:Neosat
+s:00a4:00130000:0010:0003:25:0:0,"TV 1",p:Neosat
+s:00a7:00130000:0010:0003:25:0:0,"Bulgaria 24",p:Neosat
+s:00aa:00130000:0010:0003:25:0:0,"Rodina",p:Neosat
+s:00e3:00130000:0013:0003:25:0:0,"CNBC Europe",p:Neosat
+s:00e6:00130000:0013:0003:22:0:0,"VTK",p:Neosat
+s:00e7:00130000:0013:0003:22:0:0,"Planeta Folk",p:Neosat
+s:0091:00130000:000f:0003:25:0:0,"Balkanika Music TV",p:Neosat
+s:0068:00130000:000e:0003:22:0:0,"France 24 English",p:Neosat
+s:006d:00130000:000e:0003:22:0:0,"CNN International Europe",p:Neosat
+s:006f:00130000:000e:0003:22:0:0,"France 24 Français",p:Neosat
+s:0073:00130000:000e:0003:22:0:0,"Nastoyashcheye Vremya",p:Neosat
+s:0080:00130000:000e:0003:22:0:0,"TV5Monde Europe",p:Neosat
+s:01f8:00130000:0017:0003:31:0:0,"TV Shumen",p:Neosat
+s:01fb:00130000:0017:0003:31:0:0,"NHK World Japan",p:Neosat
+s:0202:00130000:0017:0003:31:0:0,"Arirang World",p:Neosat
+s:020a:00130000:0017:0003:31:0:0,"ERT Cosmos",p:Neosat
+s:020b:00130000:0017:0003:31:0:0,"RIK Sat",p:Neosat
+s:0212:00130000:0017:0003:22:0:0,"TRT World",p:Neosat
+s:0215:00130000:0017:0003:22:0:0,"Freedom",p:Neosat
+s:0216:00130000:0017:0003:22:0:0,"Kanal 3",p:Neosat
+s:021a:00130000:0017:0003:2:0:0,"Radio Vega+",p:Neosat
+s:021b:00130000:0017:0003:2:0:0,"Radio Ultra",p:Neosat
+s:00cf:00130000:000a:0002:22:0:0,"DW English",p:Neosat
+s:01aa:00130000:000a:0002:22:0:0,"Espreso TV",p:Neosat
+s:01b2:00130000:000a:0002:22:0:0,"DM Sat",p:Neosat
+s:01b5:00130000:000a:0002:22:0:0,"TVE Internacional Europa",p:Neosat
+s:01b8:00130000:000a:0002:22:0:0,"RTP Mundo",p:Neosat
