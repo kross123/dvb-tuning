@@ -1,0 +1,5 @@
+{"format": "dvb-tuning-services", "version": 1, "delivery": "satellite", "group": "75.0E", "generated": "2026-12-27", "summary": {"transponders": 1, "services": 1, "new": 0, "gone": 0, "kept_missing": 0, "receivers": 0},
+ "transponders": [
+  {"namespace": "02ee0000", "tsid": 4096, "onid": 8192, "position": 750, "frequency": 12315000, "polarization": "H", "symbol_rate": 2500000, "fec": "7/8", "system": "DVB-S", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "Kirkuk TV", "provider": "", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]}
+ ]}
