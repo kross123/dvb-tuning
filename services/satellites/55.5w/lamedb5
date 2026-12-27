@@ -1,0 +1,170 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 55.5W, generated 2026-12-27; 29 transponders, 138 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:0be40000:0003:0001,s:3768000:8330000:1:2:-556:2:0:1:2:0:2
+t:0be40000:0004:0068,s:3812000:19167000:0:3:-556:2:0:1:2:0:2
+t:0be48f0a:0001:0001,s:3850000:8333000:1:3:-556:2:0:1:2:0:2
+t:0be48f13:0001:0001,s:3859000:6400000:1:3:-556:2:0:1:2:0:2
+t:0be40000:012d:0001,s:3885000:30000000:0:4:-556:2:0:1:2:0:2
+t:0be40000:0005:0001,s:3910000:4632000:0:7:-556:2:0:1:2:0:2
+t:0be40f4e:0003:0001,s:3918000:7915000:0:7:-556:2:0:1:2:0:2
+t:0be40000:0002:0001,s:3924000:2000000:0:7:-556:2:0:1:2:0:2
+t:0be40000:00c9:0001,s:3925000:30000000:1:4:-556:2:0:1:2:0:2
+t:0be40f56:0000:0000,s:3926000:1360000:0:7:-556:2:0:1:2:0:2
+t:0be40000:0007:0001,s:3934000:10560000:0:7:-556:2:0:1:2:0:2
+t:0be40000:0009:0001,s:3959000:2400000:0:7:-556:2:0:1:2:0:2
+t:0be40f7a:0000:0000,s:3962000:3333000:0:3:-556:2:0:1:2:0:2
+t:0be40f7f:0001:0001,s:3967000:5000000:0:4:-556:2:0:1:2:0:2
+t:0be40000:0006:0001,s:3978000:13332000:0:2:-556:2:0:1:2:0:2
+t:0be40f95:0001:0001,s:3989000:5000000:0:7:-556:2:0:1:2:0:2
+t:0be48faf:00c9:0001,s:4015000:30000000:1:4:-556:2:0:1:2:0:2
+t:0be40000:00c9:0459,s:4042000:7500000:1:3:-556:2:0:1:2:0:2
+t:0be40000:0191:0001,s:4086000:15000000:0:4:-556:2:0:1:2:0:2
+t:0be48ff6:012d:0001,s:4086000:15000000:1:4:-556:2:0:1:2:0:2
+t:0be49003:0001:0000,s:4099000:4953000:1:4:-556:2:0:1:1:0:2
+t:0be40000:00b1:00b1,s:4105000:4000000:1:7:-556:2:0:1:2:0:2
+t:0be40000:0012:0022,s:4107000:2917000:0:3:-556:2:0:1:2:0:2
+t:0be4100f:0001:0001,s:4111000:3750000:0:4:-556:2:0:1:1:0:2
+t:0be49017:0065:ff01,s:4119000:2500000:1:4:-556:2:0:1:2:0:2
+t:0be40000:03b1:2001,s:4120000:4167000:0:7:-556:2:0:1:2:0:2
+t:0be4901b:0001:0001,s:4123000:5000000:1:3:-556:2:0:1:2:0:2
+t:0be4902b:0001:0001,s:4139000:12500000:1:4:-556:2:0:1:2:0:2
+t:0be40000:001c:0888,s:4175000:30000000:0:3:-556:2:0:1:2:0:2
+s:0001:0be40000:0003:0001:25:0:0,"Win Sports"
+s:0002:0be40000:0004:0068:25:0:0,"Love Nature",p:IKOMG
+s:0004:0be40000:0004:0068:25:0:0,"RT Español",p:IKOMG
+s:0005:0be40000:0004:0068:25:0:0,"EuroNews Español",p:IKOMG
+s:0006:0be40000:0004:0068:25:0:0,"Eurochannel",p:IKOMG
+s:0007:0be40000:0004:0068:25:0:0,"Trace Sport Stars",p:IKOMG
+s:0008:0be40000:0004:0068:25:0:0,"Trace Brasil",p:IKOMG
+s:0009:0be40000:0004:0068:25:0:0,"Israel+",p:IKOMG
+s:0002:0be48f0a:0001:0001:1:0:0,"Teleradio América",p:Sertel
+s:0004:0be48f0a:0001:0001:1:0:0,"RTVD 4",p:Sertel
+s:000e:0be48f0a:0001:0001:22:0:0,"Catorce TV",p:Sertel
+s:0011:0be48f0a:0001:0001:22:0:0,"En TV",p:Sertel
+s:001a:0be48f0a:0001:0001:22:0:0,"Cinevisión Canal 19",p:Sertel
+s:0020:0be48f0a:0001:0001:22:0:0,"VTV 32",p:Sertel
+s:0023:0be48f0a:0001:0001:22:0:0,"Sport Visión 35",p:Sertel
+s:0024:0be48f0a:0001:0001:22:0:0,"CDN Deportes",p:Sertel
+s:0025:0be48f0a:0001:0001:1:0:0,"CDN",p:Sertel
+s:0064:0be48f0a:0001:0001:22:0:0,"Cielo TV",p:Sertel
+s:0003:0be48f13:0001:0001:22:0:0,"TSi",p:Televicentro
+s:0005:0be48f13:0001:0001:22:0:0,"Canal 5 El Lider",p:Televicentro
+s:0007:0be48f13:0001:0001:22:0:0,"Telecadena 7 y 4",p:Televicentro
+s:002f:0be48f13:0001:0001:22:0:0,"Mega",p:Televicentro
+s:0030:0be48f13:0001:0001:22:0:0,"Canal 5 El Lider tests",p:Televicentro
+s:0021:0be40000:012d:0001:25:0:0,"El Trece Internacional",p:Artear
+s:0022:0be40000:012d:0001:22:0:0,"Metro",p:Artear
+s:0023:0be40000:012d:0001:22:0:0,"Ciudad Magazine",p:Artear
+s:0024:0be40000:012d:0001:25:0:0,"Latam Rural",p:Artear
+s:0026:0be40000:012d:0001:25:0:0,"Volver",p:Artear
+s:0027:0be40000:012d:0001:22:0:0,"Canal (á)",p:Artear
+s:0028:0be40000:012d:0001:25:0:0,"Quiero Musica en mi Idioma",p:Artear
+s:0030:0be40000:012d:0001:22:0:0,"Canal Rural",p:Artear
+s:0031:0be40000:012d:0001:22:0:0,"America Sports",p:Artear
+s:0035:0be40000:012d:0001:25:0:0,"TyC Sports Latinoamérica",p:Artear
+s:0036:0be40000:012d:0001:25:0:0,"TyC Sports Estados Unidos",p:Artear
+s:0001:0be40000:0005:0001:25:0:0,"Canal 13 Tabasco"
+s:0002:0be40000:0005:0001:25:0:0,"Unife México"
+s:0002:0be40f4e:0003:0001:22:0:0,"Canal 10",p:Albavisión
+s:0003:0be40f4e:0003:0001:22:0:0,"Canal 9",p:Albavisión
+s:0004:0be40f4e:0003:0001:22:0:0,"TN8",p:Albavisión
+s:0005:0be40f4e:0003:0001:22:0:0,"Canal 2",p:Albavisión
+s:0006:0be40f4e:0003:0001:22:0:0,"Canal 11",p:Albavisión
+s:0001:0be40000:0002:0001:22:0:0,"RTS"
+s:0001:0be40000:00c9:0001:25:0:0,"Disney Channel Sur",p:Disney Entertainment TV
+s:0002:0be40000:00c9:0001:25:0:0,"Disney Jr Sur",p:Disney Entertainment TV
+s:0003:0be40000:00c9:0001:25:0:0,"ESPN 5 Chile",p:Disney Entertainment TV
+s:0007:0be40000:00c9:0001:25:0:0,"ESPN 5 América Latina",p:Disney Entertainment TV
+s:0009:0be40000:00c9:0001:25:0:0,"ESPN 6 Argentina",p:Disney Entertainment TV
+s:000a:0be40000:00c9:0001:25:0:0,"ESPN 7 Argentina",p:Disney Entertainment TV
+s:00d3:0be40000:00c9:0001:22:0:0,"Star Channel Argentina",p:Disney Entertainment TV
+s:00f1:0be40000:00c9:0001:25:0:0,"ESPN Premium Argentina",p:Disney Entertainment TV
+s:0001:0be40f56:0000:0000:22:0:0,"TVC"
+s:0001:0be40000:0007:0001:22:0:0,"Canal 3",p:Guatemalan mux
+s:0002:0be40000:0007:0001:22:0:0,"Televisiete",p:Guatemalan mux
+s:0003:0be40000:0007:0001:22:0:0,"TeleOnce",p:Guatemalan mux
+s:0004:0be40000:0007:0001:22:0:0,"TreceVision",p:Guatemalan mux
+s:0005:0be40000:0007:0001:2:0:0,"Radio Sonora",p:Guatemalan mux
+s:0006:0be40000:0007:0001:22:0:0,"TN 23",p:Guatemalan mux
+s:0007:0be40000:0007:0001:22:0:0,"TeleCentro 429",p:Guatemalan mux
+s:0015:0be40000:0007:0001:2:0:0,"Fiesta",p:Guatemalan mux
+s:0016:0be40000:0007:0001:2:0:0,"Radio Ranchera",p:Guatemalan mux
+s:0017:0be40000:0007:0001:2:0:0,"Tropicálida",p:Guatemalan mux
+s:0018:0be40000:0007:0001:2:0:0,"Galaxia",p:Guatemalan mux
+s:0019:0be40000:0007:0001:2:0:0,"Alfa",p:Guatemalan mux
+s:001a:0be40000:0007:0001:2:0:0,"Joya",p:Guatemalan mux
+s:0001:0be40000:0009:0001:25:0:0,"Antena 7",p:Antena 7
+s:0002:0be40000:0009:0001:25:0:0,"Antena 21",p:Antena 7
+s:0001:0be40f7a:0000:0000:25:0:0,"Canal 27"
+s:0002:0be40f7a:0000:0000:25:0:0,"RCTV"
+s:0003:0be40f7a:0000:0000:2:0:0,"Radio Exclusiva"
+s:0008:0be40f7f:0001:0001:25:0:0,"Telemedios Canal 8"
+s:0009:0be40f7f:0001:0001:25:0:0,"Color Visión 9"
+s:01f5:0be40000:0006:0001:22:0:0,"ATV",p:Grupo ATV
+s:01f6:0be40000:0006:0001:22:0:0,"Global TV",p:Grupo ATV
+s:025b:0be40000:0006:0001:25:0:0,"ATV",p:Grupo ATV
+s:025d:0be40000:0006:0001:25:0:0,"ATV Sur",p:Grupo ATV
+s:0265:0be40000:0006:0001:25:0:0,"ATV+",p:Grupo ATV
+s:026f:0be40000:0006:0001:25:0:0,"Latele",p:Grupo ATV
+s:0279:0be40000:0006:0001:25:0:0,"Global TV",p:Grupo ATV
+s:0001:0be40f95:0001:0001:22:0:0,"Picosa TV",p:Honduras mux
+s:0002:0be40f95:0001:0001:22:0:0,"VTV",p:Honduras mux
+s:0003:0be40f95:0001:0001:22:0:0,"Canal 12 TV",p:Honduras mux
+s:000a:0be40f95:0001:0001:2:0:0,"Acción 92.5 FM",p:Honduras mux
+s:000c:0be40f95:0001:0001:2:0:0,"Reactor FM",p:Honduras mux
+s:000d:0be40f95:0001:0001:2:0:0,"Los 40 Honduras",p:Honduras mux
+s:000e:0be40f95:0001:0001:2:0:0,"Master FM",p:Honduras mux
+s:000f:0be40f95:0001:0001:2:0:0,"Stereo Mass",p:Honduras mux
+s:0010:0be40f95:0001:0001:2:0:0,"Radio Hit 99.7 FM",p:Honduras mux
+s:0010:0be48faf:00c9:0001:25:0:0,"HTV",p:Turner
+s:0038:0be48faf:00c9:0001:25:0:0,"Cartoon Network Argentina",p:Turner
+s:003e:0be48faf:00c9:0001:25:0:0,"Space Latinoamérica",p:Turner
+s:0040:0be48faf:00c9:0001:25:0:0,"TNT Sports Argentina",p:Turner
+s:0043:0be48faf:00c9:0001:25:0:0,"Cartoonito Latinoamérica",p:Turner
+s:0046:0be48faf:00c9:0001:25:0:0,"TNT Sports Argentina",p:Turner
+s:0048:0be48faf:00c9:0001:25:0:0,"TNT Argentina",p:Turner
+s:004c:0be48faf:00c9:0001:25:0:0,"TNT Venezuela",p:Turner
+s:0051:0be48faf:00c9:0001:25:0:0,"Cartoon Network México",p:Turner
+s:0055:0be48faf:00c9:0001:25:0:0,"TCM América Latina",p:Turner
+s:0057:0be48faf:00c9:0001:25:0:0,"Tooncast",p:Turner
+s:006d:0be48faf:00c9:0001:25:0:0,"Space Sur",p:Turner
+s:008e:0be48faf:00c9:0001:25:0:0,"Cartoonito Argentina",p:Turner
+s:000b:0be40000:00c9:0459:25:0:0,"Bloomberg TV Brazil",p:Bloomberg TV
+s:000c:0be40000:00c9:0459:25:0:0,"Bloomberg TV Latin America",p:Bloomberg TV
+s:001f:0be40000:0191:0001:25:0:0,"El Trece Satelital",p:Artear
+s:0020:0be40000:0191:0001:25:0:0,"El Trece Internacional",p:Artear
+s:0025:0be40000:0191:0001:25:0:0,"TN",p:Artear
+s:0033:0be40000:0191:0001:25:0:0,"TyC Sports",p:Artear
+s:0015:0be48ff6:012d:0001:25:0:0,"Cinecanal Este",p:Disney Entertainment TV
+s:001a:0be48ff6:012d:0001:25:0:0,"Cinecanal Oeste",p:Disney Entertainment TV
+s:001c:0be48ff6:012d:0001:25:0:0,"FX Andina",p:Disney Entertainment TV
+s:001e:0be48ff6:012d:0001:25:0:0,"Star Channel Andino",p:Disney Entertainment TV
+s:001f:0be48ff6:012d:0001:25:0:0,"National Geographic Panregional",p:Disney Entertainment TV
+s:0069:0be49003:0001:0000:25:0:0,"Aljazeera English"
+s:0001:0be40000:00b1:00b1:25:0:0,"Igreja Cristã Maranata",p:Igreja Cristã Maranata
+s:0002:0be40000:00b1:00b1:25:0:0,"Igreja Cristã Maranata",p:Igreja Cristã Maranata
+s:000f:0be40000:0012:0022:25:0:0,"Globo Internacional"
+s:0001:0be4100f:0001:0001:25:0:0,"Telesur"
+s:0001:0be49017:0065:ff01:25:0:0,"Willax TV"
+s:0001:0be40000:03b1:2001:25:0:0,"Canal Um"
+s:0005:0be40000:03b1:2001:1:0:0,"Rede Internacional de TV"
+s:0007:0be40000:03b1:2001:2:0:0,"Nossa Rádio"
+s:0009:0be40000:03b1:2001:2:0:0,"Rádio Relógio"
+s:0015:0be4901b:0001:0001:22:0:0,"Latina",p:Latina
+s:0016:0be4901b:0001:0001:25:0:0,"Latina",p:Latina
+s:0001:0be4902b:0001:0001:2:0:0,"Aspen 102.3"
+s:0002:0be4902b:0001:0001:2:0:0,"Aspen 101.5"
+s:0005:0be4902b:0001:0001:25:0:0,"El Nueve"
+s:0006:0be4902b:0001:0001:25:0:0,"Argentina 12"
+s:0065:0be4902b:0001:0001:22:0:0,"América Repetidora Interior"
+s:00c9:0be4902b:0001:0001:25:0:0,"América Internacional"
+s:01f5:0be4902b:0001:0001:25:0:0,"Canal 10 de Junin"
+s:0259:0be4902b:0001:0001:2:0:0,"La Red AM 910"
+s:0321:0be4902b:0001:0001:25:0:0,"América TV"
+s:0385:0be4902b:0001:0001:25:0:0,"A24"
+s:0372:0be40000:001c:0888:25:0:0,"CCTV 4 America",p:CCTV
+s:0373:0be40000:001c:0888:25:0:0,"CGTN",p:CCTV
+s:0374:0be40000:001c:0888:25:0:0,"CGTN Documentary",p:CCTV
+s:0375:0be40000:001c:0888:25:0:0,"CGTN Español",p:CCTV
+s:0376:0be40000:001c:0888:25:0:0,"CGTN Français",p:CCTV
