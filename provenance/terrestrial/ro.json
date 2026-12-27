@@ -1,0 +1,457 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "terrestrial",
+ "code": "ro",
+ "site_names": {
+  "RO-abrud": "Abrud",
+  "RO-adunatiicopaceni": "Adunații Copăceni",
+  "RO-aiud": "Aiud",
+  "RO-alexandria": "Alexandria",
+  "RO-aradsiria": "Arad Șiria",
+  "RO-arionesti": "Arionești",
+  "RO-asau": "Asău",
+  "RO-avramiancu": "Avram Iancu",
+  "RO-bacau": "Bacău",
+  "RO-balan": "Bălan",
+  "RO-baleni": "Băleni",
+  "RO-balota": "Balota",
+  "RO-baneasa": "Băneasa",
+  "RO-baraolt": "Baraolt",
+  "RO-barlad": "Bârlad",
+  "RO-barladtrestiana": "Bârlad Trestiana",
+  "RO-beceni": "Beceni",
+  "RO-bicaz": "Bicaz",
+  "RO-bicazardelean": "Bicaz Ardelean",
+  "RO-bihor": "Bihor",
+  "RO-bistritaheniu": "Bistrița Heniu",
+  "RO-blaj": "Blaj",
+  "RO-bocsa": "Bocșa",
+  "RO-borca": "Borca",
+  "RO-borosneumare": "Boroșneu Mare",
+  "RO-borsa": "Borsa",
+  "RO-botosanisaveni": "Botoșani Săveni",
+  "RO-bozovici": "Bozovici",
+  "RO-brad": "Brad",
+  "RO-brasovtampa": "Brașov Tâmpa",
+  "RO-breazu": "Breazu",
+  "RO-bucegicostila": "Bucegi Coștila",
+  "RO-bucharest": "Bucharest",
+  "RO-buzauistrita": "Buzău Istrița",
+  "RO-calarasi": "Călărași",
+  "RO-calareti": "Călăreți",
+  "RO-campeni": "Câmpeni",
+  "RO-campulunglatisa": "Câmpulung la Tisa",
+  "RO-campulungmoldovenesc": "Câmpulung Moldovenesc",
+  "RO-campulungmuscel": "Câmpulung Muscel",
+  "RO-capalnas": "Căpâlnaș",
+  "RO-carasova": "Carașova",
+  "RO-ceahlau": "Ceahlău",
+  "RO-cehusilvaniei": "Cehu Silvaniei",
+  "RO-cerbunovaci": "Cerbu Novaci",
+  "RO-cernatesti": "Cernătești",
+  "RO-cernavoda": "Cernavodă",
+  "RO-certejudesus": "Certeju de Sus",
+  "RO-cicau": "Cicău",
+  "RO-ciumani": "Ciumani",
+  "RO-clujfeleac": "Cluj Feleac",
+  "RO-cncr": "CNCR",
+  "RO-coadasmeurei": "Coada Smeurei",
+  "RO-comanesti": "Comănești",
+  "RO-comarnic": "Comarnic",
+  "RO-corabia": "Corabia",
+  "RO-corbeni": "Corbeni",
+  "RO-cotargasi": "Cotârgași",
+  "RO-covasna": "Covasna",
+  "RO-cozia": "Cozia",
+  "RO-craiovasimnic": "Craiova Șimnic",
+  "RO-cristolt": "Cristolt",
+  "RO-crucea": "Crucea",
+  "RO-curteadearges": "Curtea de Argeș",
+  "RO-dabuleni": "Dăbuleni",
+  "RO-deag": "Deag",
+  "RO-dealu": "Dealu",
+  "RO-dealucupini": "Dealu cu Pini",
+  "RO-dealulciuhei": "Dealul Ciuhei",
+  "RO-dej": "Dej",
+  "RO-deva": "Deva",
+  "RO-domasnea": "Domașnea",
+  "RO-dragosvoda": "Dragoș Vodă",
+  "RO-fagetcosevita": "Făget Coșevița",
+  "RO-faraoani": "Faraoani",
+  "RO-farcasa": "Farcașa",
+  "RO-ferneziu": "Ferneziu",
+  "RO-fundumoldovei": "Fundu Moldovei",
+  "RO-galativacareni": "Galați Văcăreni",
+  "RO-garbou": "Gârbou",
+  "RO-ghelari": "Ghelari",
+  "RO-giurgiu": "Giurgiu",
+  "RO-gohor": "Gohor",
+  "RO-gurahumorului": "Gura Humorului",
+  "RO-harghita": "Harghita",
+  "RO-harsova": "Hârșova",
+  "RO-hateg": "Hațeg",
+  "RO-herastrau": "Herăstrău",
+  "RO-herculane": "Herculane",
+  "RO-hida": "Hida",
+  "RO-hotarele": "Hotarele",
+  "RO-huedin": "Huedin",
+  "RO-hunedoara": "Hunedoara",
+  "RO-husi": "Huși",
+  "RO-iara": "Iara",
+  "RO-iasipietraria": "Iași Pietrăria",
+  "RO-izbasesti": "Izbăsești",
+  "RO-lipova": "Lipova",
+  "RO-lisa": "Lisa",
+  "RO-lita": "Lița",
+  "RO-liteni": "Liteni",
+  "RO-litoral": "Litoral",
+  "RO-lopatari": "Lopătari",
+  "RO-lupsamusca": "Lupșa Mușca",
+  "RO-maciova": "Maciova",
+  "RO-maguraboiudeva": "Măgura Boiu Deva",
+  "RO-maguraodobesti": "Măgura Odobești",
+  "RO-mahmudia": "Mahmudia",
+  "RO-malucuflori": "Malu cu Flori",
+  "RO-mangalia": "Mangalia",
+  "RO-margau": "Mărgău",
+  "RO-margineni": "Mărgineni",
+  "RO-medgidia": "Medgidia",
+  "RO-medias": "Mediaș",
+  "RO-mehadia": "Mehadia",
+  "RO-mehadica": "Mehadica",
+  "RO-mirceavoda": "Mircea Vodă",
+  "RO-mogosabaiamare": "Mogoșa Baia Mare",
+  "RO-moisei": "Moisei",
+  "RO-moldovanoua": "Moldova Nouă",
+  "RO-moldovita": "Moldovița",
+  "RO-moneasa": "Moneasa",
+  "RO-moraresti": "Morărești",
+  "RO-movilamiresii": "Movila Miresii",
+  "RO-naruja": "Naruja",
+  "RO-nasaud": "Năsăud",
+  "RO-negrestioas": "Negrești Oaș",
+  "RO-negrestivaslui": "Negrești Vaslui",
+  "RO-nehoiu": "Nehoiu",
+  "RO-nereju": "Nereju",
+  "RO-niculitel": "Niculițel",
+  "RO-nucsoara": "Nucșoara",
+  "RO-ocolis": "Ocoliș",
+  "RO-oradea": "Oradea",
+  "RO-oravita": "Oravița",
+  "RO-orsova": "Orșova",
+  "RO-pangarati": "Pângărați",
+  "RO-parang": "Parâng",
+  "RO-pardosi": "Pardoși",
+  "RO-parjol": "Pârjol",
+  "RO-pascani": "Pașcani",
+  "RO-patarlagele": "Pătârlagele",
+  "RO-pechea": "Pechea",
+  "RO-perisani": "Perișani",
+  "RO-piatraneamt": "Piatra Neamț",
+  "RO-pipirig": "Pipirig",
+  "RO-pisculcainelui": "Piscul Câinelui",
+  "RO-pitesti": "Pitești",
+  "RO-plaiulmagurii": "Plaiul Măgurii",
+  "RO-plenitacalafat": "Plenița Calafat",
+  "RO-poianamare": "Poiana Mare",
+  "RO-poianateiului": "Poiana Teiului",
+  "RO-poieni": "Poieni",
+  "RO-poieniledesubmunte": "Poienile de sub Munte",
+  "RO-pojejena": "Pojejena",
+  "RO-port": "Port",
+  "RO-posaga": "Posaga",
+  "RO-posesti": "Posești",
+  "RO-praid": "Praid",
+  "RO-priseaca": "Priseaca",
+  "RO-probota": "Probota",
+  "RO-putna": "Putna",
+  "RO-racari": "Răcari",
+  "RO-radautiprut": "Rădăuți Prut",
+  "RO-ramnicusarat": "Râmnicu Sărat",
+  "RO-rarau": "Rarău",
+  "RO-rasca": "Râșca",
+  "RO-rausadului": "Râu Sadului",
+  "RO-reghin": "Reghin",
+  "RO-resita": "Reșița",
+  "RO-rodna": "Rodna",
+  "RO-sabed": "Săbed",
+  "RO-sacosumare": "Sacoșu Mare",
+  "RO-sadovaveche": "Sadova Veche",
+  "RO-salciua": "Sălciua",
+  "RO-sangeorzbai": "Sângeorz Băi",
+  "RO-sant": "Șanț",
+  "RO-saratamonteoru": "Sărata Monteoru",
+  "RO-sarateni": "Sărățeni",
+  "RO-sascamontana": "Sasca Montană",
+  "RO-sascut": "Sascut",
+  "RO-satumare": "Satu Mare",
+  "RO-scarisoara": "Scărișoara",
+  "RO-segarcea": "Segarcea",
+  "RO-semenic": "Semenic",
+  "RO-sfantugheorghe": "Sfântu Gheorghe",
+  "RO-sibiupaltinis": "Sibiu Păltiniș",
+  "RO-sighet": "Sighet",
+  "RO-sighisoara": "Sighișoara",
+  "RO-silivasudecampie": "Silivașu de Câmpie",
+  "RO-sinteu": "Șinteu",
+  "RO-siret": "Siret",
+  "RO-slobozia": "Slobozia",
+  "RO-soci": "Soci",
+  "RO-sovata": "Sovata",
+  "RO-straja": "Straja",
+  "RO-strehaia": "Strehaia",
+  "RO-stulpicani": "Stulpicani",
+  "RO-suceava": "Suceava",
+  "RO-sulina": "Sulina",
+  "RO-tansa": "Tansa",
+  "RO-tarcau": "Tarcău",
+  "RO-targoviste": "Târgoviște",
+  "RO-targumures": "Târgu Mureș",
+  "RO-targuneamt": "Târgu Neamț",
+  "RO-targuocna": "Târgu Ocna",
+  "RO-targusecuiesc": "Târgu Secuiesc",
+  "RO-teioasadarabani": "Teioasa Darabani",
+  "RO-timisoaraurseni": "Timișoara Urseni",
+  "RO-toplet": "Topleț",
+  "RO-toplitaborsec": "Toplița Borsec",
+  "RO-topolog": "Topolog",
+  "RO-tulcea": "Tulcea",
+  "RO-turnumagurele": "Turnu Măgurele",
+  "RO-ulma": "Ulma",
+  "RO-vadumotilor": "Vadu Moților",
+  "RO-valeaierii": "Valea Ierii",
+  "RO-valeniidemunte": "Vălenii de Munte",
+  "RO-varatec": "Văratec",
+  "RO-varfulstanii": "Vârful Stânii",
+  "RO-vaslui": "Vaslui",
+  "RO-vatradornei": "Vatra Dornei",
+  "RO-vidra": "Vidra",
+  "RO-viseu": "Vișeu",
+  "RO-voineasa": "Voineasa",
+  "RO-vorta": "Vorța",
+  "RO-zalau": "Zalău",
+  "RO-zam": "Zam",
+  "RO-zemes": "Zemeș",
+  "RO-zimnicea": "Zimnicea"
+ },
+ "networks": [
+  {"key": "RO-allchannelsinuse", "name": "Romania: channels in use (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2026-07-01"}}, "lines": [
+   {"line": "474 MHz 8 MHz DVB-T2", "sources": ["dtv-scan-tables", "ro-radiocom"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-abrud", "RO-aradsiria", "RO-campeni", "RO-campulunglatisa", "RO-cehusilvaniei", "RO-certejudesus", "RO-cicau", "RO-ferneziu", "RO-hunedoara", "RO-lipova", "RO-lupsamusca", "RO-maguraboiudeva", "RO-mogosabaiamare", "RO-negrestioas", "RO-port", "RO-sacosumare", "RO-salciua", "RO-satumare", "RO-timisoaraurseni", "RO-varfulstanii"]}, {"sources": ["dtv-scan-tables"], "keys": ["RO-deva"]}]},
+   {"line": "482 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-arionesti", "RO-bucegicostila", "RO-cerbunovaci", "RO-comarnic", "RO-malucuflori", "RO-parang", "RO-pisculcainelui", "RO-poianamare", "RO-posesti", "RO-strehaia", "RO-targoviste", "RO-valeniidemunte", "RO-voineasa"]}]},
+   {"line": "490 MHz 8 MHz", "sources": ["dtv-scan-tables"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dtv-scan-tables"], "keys": ["RO-deva"]}]},
+   {"line": "498 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-aiud", "RO-baleni", "RO-blaj", "RO-deag", "RO-galativacareni", "RO-niculitel", "RO-pechea", "RO-praid", "RO-reghin", "RO-sabed", "RO-silivasudecampie", "RO-targumures"]}]},
+   {"line": "514 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-asau", "RO-bicaz", "RO-borca", "RO-ceahlau", "RO-clujfeleac", "RO-farcasa", "RO-huedin", "RO-iara", "RO-liteni", "RO-margau", "RO-ocolis", "RO-pangarati", "RO-parjol", "RO-piatraneamt", "RO-plaiulmagurii", "RO-poianateiului", "RO-poieni", "RO-posaga", "RO-rasca", "RO-tarcau", "RO-targuneamt", "RO-valeaierii"]}]},
+   {"line": "522 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-campulungmuscel", "RO-coadasmeurei", "RO-corbeni", "RO-cozia", "RO-curteadearges", "RO-izbasesti", "RO-moraresti", "RO-nucsoara", "RO-perisani", "RO-pitesti", "RO-plenitacalafat"]}]},
+   {"line": "530 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-buzauistrita", "RO-cernatesti", "RO-corabia", "RO-craiovasimnic", "RO-dabuleni", "RO-lopatari", "RO-nehoiu", "RO-pardosi", "RO-patarlagele", "RO-priseaca", "RO-saratamonteoru", "RO-segarcea"]}]},
+   {"line": "546 MHz 8 MHz", "sources": ["dtv-scan-tables", "ro-radiocom"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-adunatiicopaceni", "RO-avramiancu", "RO-bihor", "RO-brad", "RO-calareti", "RO-cernavoda", "RO-cncr", "RO-cristolt", "RO-dej", "RO-garbou", "RO-giurgiu", "RO-herastrau", "RO-hida", "RO-hotarele", "RO-litoral", "RO-mangalia", "RO-medgidia", "RO-mirceavoda", "RO-moneasa", "RO-movilamiresii", "RO-racari", "RO-scarisoara", "RO-vadumotilor", "RO-zalau"]}, {"sources": ["dtv-scan-tables"], "keys": ["RO-bucharest"]}]},
+   {"line": "554 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-botosanisaveni", "RO-radautiprut", "RO-teioasadarabani"]}]},
+   {"line": "562 MHz DVB-T2", "sources": ["dtv-scan-tables", "ro-radiocom"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-balan", "RO-bicazardelean", "RO-borsa", "RO-ciumani", "RO-dealu", "RO-harghita", "RO-moisei", "RO-poieniledesubmunte", "RO-sarateni", "RO-sighet", "RO-sovata", "RO-toplitaborsec", "RO-varatec", "RO-viseu"]}, {"sources": ["dtv-scan-tables"], "keys": ["RO-deva"]}]},
+   {"line": "586 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-baraolt", "RO-borosneumare", "RO-brasovtampa", "RO-covasna", "RO-sfantugheorghe", "RO-targusecuiesc"]}]},
+   {"line": "594 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-baneasa", "RO-calarasi", "RO-dragosvoda", "RO-harsova", "RO-slobozia"]}]},
+   {"line": "602 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-capalnas", "RO-dealulciuhei", "RO-fagetcosevita", "RO-ghelari", "RO-hateg", "RO-medias", "RO-rausadului", "RO-sibiupaltinis", "RO-sighisoara", "RO-vorta", "RO-zam"]}]},
+   {"line": "610 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-beceni", "RO-campulungmoldovenesc", "RO-cotargasi", "RO-crucea", "RO-fundumoldovei", "RO-gurahumorului", "RO-maguraodobesti", "RO-mahmudia", "RO-moldovita", "RO-pipirig", "RO-putna", "RO-ramnicusarat", "RO-rarau", "RO-siret", "RO-straja", "RO-stulpicani", "RO-suceava", "RO-sulina", "RO-topolog", "RO-tulcea", "RO-ulma", "RO-vidra"]}]},
+   {"line": "618 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-bacau", "RO-barlad", "RO-barladtrestiana", "RO-gohor", "RO-husi", "RO-negrestivaslui", "RO-sascut", "RO-vaslui"]}]},
+   {"line": "626 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-balota", "RO-bistritaheniu", "RO-comanesti", "RO-faraoani", "RO-herculane", "RO-margineni", "RO-mehadica", "RO-naruja", "RO-nasaud", "RO-nereju", "RO-rodna", "RO-sangeorzbai", "RO-sant", "RO-targuocna", "RO-vatradornei", "RO-zemes"]}]},
+   {"line": "642 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-alexandria", "RO-lisa", "RO-lita", "RO-turnumagurele", "RO-zimnicea"]}]},
+   {"line": "650 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-breazu", "RO-iasipietraria", "RO-pascani", "RO-probota", "RO-soci", "RO-tansa"]}]},
+   {"line": "658 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-bocsa", "RO-bozovici", "RO-carasova", "RO-dealucupini", "RO-domasnea", "RO-maciova", "RO-mehadia", "RO-moldovanoua", "RO-oradea", "RO-oravita", "RO-orsova", "RO-pojejena", "RO-resita", "RO-sadovaveche", "RO-sascamontana", "RO-semenic", "RO-sinteu", "RO-toplet"]}]},
+   {"line": "666 MHz 10 MHz", "sources": ["dtv-scan-tables"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dtv-scan-tables"], "keys": ["RO-deva"]}]}
+  ]},
+  {"key": "RO-albaallsites", "name": "Romania: Alba, all sites (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-abrud", "RO-campeni", "RO-cicau", "RO-lupsamusca", "RO-salciua", "RO-varfulstanii"]}]},
+   {"line": "498 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-aiud", "RO-blaj"]}]},
+   {"line": "514 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-ocolis", "RO-posaga"]}]},
+   {"line": "546 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-avramiancu", "RO-bihor", "RO-scarisoara", "RO-vadumotilor"]}]}
+  ]},
+  {"key": "RO-aradallsites", "name": "Romania: Arad, all sites (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-aradsiria", "RO-lipova"]}]},
+   {"line": "546 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-moneasa"]}]},
+   {"line": "602 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-capalnas"]}]}
+  ]},
+  {"key": "RO-argesallsites", "name": "Romania: Argeș, all sites (Europe DVB-T)", "lines": [
+   {"line": "522 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-campulungmuscel", "RO-coadasmeurei", "RO-corbeni", "RO-curteadearges", "RO-moraresti", "RO-nucsoara", "RO-pitesti"]}]}
+  ]},
+  {"key": "RO-bacauallsites", "name": "Romania: Bacău, all sites (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-asau", "RO-parjol"]}]},
+   {"line": "618 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-bacau", "RO-sascut"]}]},
+   {"line": "626 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-comanesti", "RO-faraoani", "RO-margineni", "RO-targuocna", "RO-zemes"]}]}
+  ]},
+  {"key": "RO-bihorallsites", "name": "Romania: Bihor, all sites (Europe DVB-T)", "lines": [
+   {"line": "658 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-dealucupini", "RO-oradea", "RO-sinteu"]}]}
+  ]},
+  {"key": "RO-bistritanasaudallsites", "name": "Romania: Bistrița-Năsăud, all sites (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-silivasudecampie"]}]},
+   {"line": "626 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-bistritaheniu", "RO-nasaud", "RO-rodna", "RO-sangeorzbai", "RO-sant"]}]}
+  ]},
+  {"key": "RO-botosaniallsites", "name": "Romania: Botoșani, all sites (Europe DVB-T)", "lines": [
+   {"line": "554 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-botosanisaveni", "RO-radautiprut", "RO-teioasadarabani"]}]}
+  ]},
+  {"key": "RO-brasovallsites", "name": "Romania: Brașov, all sites (Europe DVB-T)", "lines": [
+   {"line": "586 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-brasovtampa"]}]}
+  ]},
+  {"key": "RO-bucurestiallsites", "name": "Romania: București, all sites (Europe DVB-T)", "lines": [
+   {"line": "546 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-cncr", "RO-herastrau"]}]}
+  ]},
+  {"key": "RO-buzauallsites", "name": "Romania: Buzău, all sites (Europe DVB-T)", "lines": [
+   {"line": "530 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-buzauistrita", "RO-cernatesti", "RO-lopatari", "RO-nehoiu", "RO-pardosi", "RO-patarlagele", "RO-saratamonteoru"]}]},
+   {"line": "610 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-beceni", "RO-ramnicusarat"]}]}
+  ]},
+  {"key": "RO-carasseverinallsites", "name": "Romania: Caraș-Severin, all sites (Europe DVB-T)", "lines": [
+   {"line": "626 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-herculane", "RO-mehadica"]}]},
+   {"line": "658 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-bocsa", "RO-bozovici", "RO-carasova", "RO-domasnea", "RO-maciova", "RO-mehadia", "RO-moldovanoua", "RO-oravita", "RO-pojejena", "RO-resita", "RO-sadovaveche", "RO-sascamontana", "RO-semenic", "RO-toplet"]}]}
+  ]},
+  {"key": "RO-clujallsites", "name": "Romania: Cluj, all sites (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-clujfeleac", "RO-iara", "RO-liteni", "RO-margau", "RO-plaiulmagurii", "RO-poieni", "RO-valeaierii"]}]},
+   {"line": "546 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-dej"]}]}
+  ]},
+  {"key": "RO-constantaallsites", "name": "Romania: Constanța, all sites (Europe DVB-T)", "lines": [
+   {"line": "546 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-cernavoda", "RO-litoral", "RO-mangalia", "RO-medgidia", "RO-mirceavoda", "RO-movilamiresii"]}]},
+   {"line": "594 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-baneasa", "RO-harsova"]}]}
+  ]},
+  {"key": "RO-covasnaallsites", "name": "Romania: Covasna, all sites (Europe DVB-T)", "lines": [
+   {"line": "586 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-baraolt", "RO-borosneumare", "RO-covasna", "RO-sfantugheorghe", "RO-targusecuiesc"]}]}
+  ]},
+  {"key": "RO-calarasiallsites", "name": "Romania: Călărași, all sites (Europe DVB-T)", "lines": [
+   {"line": "546 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-calareti"]}]},
+   {"line": "594 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-calarasi", "RO-dragosvoda"]}]}
+  ]},
+  {"key": "RO-doljallsites", "name": "Romania: Dolj, all sites (Europe DVB-T)", "lines": [
+   {"line": "522 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-plenitacalafat"]}]},
+   {"line": "530 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-craiovasimnic", "RO-dabuleni", "RO-segarcea"]}]}
+  ]},
+  {"key": "RO-dambovitaallsites", "name": "Romania: Dâmbovița, all sites (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-malucuflori", "RO-targoviste"]}]},
+   {"line": "546 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-racari"]}]}
+  ]},
+  {"key": "RO-galatiallsites", "name": "Romania: Galați, all sites (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-baleni", "RO-pechea"]}]},
+   {"line": "618 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-gohor"]}]}
+  ]},
+  {"key": "RO-giurgiuallsites", "name": "Romania: Giurgiu, all sites (Europe DVB-T)", "lines": [
+   {"line": "546 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-adunatiicopaceni", "RO-giurgiu", "RO-hotarele"]}]}
+  ]},
+  {"key": "RO-gorjallsites", "name": "Romania: Gorj, all sites (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-cerbunovaci"]}]}
+  ]},
+  {"key": "RO-harghitaallsites", "name": "Romania: Harghita, all sites (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-praid"]}]},
+   {"line": "562 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-balan", "RO-ciumani", "RO-dealu", "RO-harghita", "RO-toplitaborsec"]}]}
+  ]},
+  {"key": "RO-hunedoaraallsites", "name": "Romania: Hunedoara, all sites (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-certejudesus", "RO-hunedoara", "RO-maguraboiudeva"]}]},
+   {"line": "482 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-parang"]}]},
+   {"line": "546 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-brad"]}]},
+   {"line": "602 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-ghelari", "RO-hateg", "RO-vorta", "RO-zam"]}]}
+  ]},
+  {"key": "RO-ialomitaallsites", "name": "Romania: Ialomița, all sites (Europe DVB-T)", "lines": [
+   {"line": "594 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-slobozia"]}]}
+  ]},
+  {"key": "RO-iasiallsites", "name": "Romania: Iași, all sites (Europe DVB-T)", "lines": [
+   {"line": "650 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-breazu", "RO-iasipietraria", "RO-pascani", "RO-soci", "RO-tansa"]}]}
+  ]},
+  {"key": "RO-maramuresallsites", "name": "Romania: Maramureș, all sites (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-campulunglatisa", "RO-ferneziu", "RO-mogosabaiamare"]}]},
+   {"line": "562 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-borsa", "RO-moisei", "RO-poieniledesubmunte", "RO-sighet", "RO-varatec", "RO-viseu"]}]}
+  ]},
+  {"key": "RO-mehedintiallsites", "name": "Romania: Mehedinți, all sites (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-strehaia"]}]},
+   {"line": "626 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-balota"]}]},
+   {"line": "658 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-orsova"]}]}
+  ]},
+  {"key": "RO-muresallsites", "name": "Romania: Mureș, all sites (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-deag", "RO-reghin", "RO-sabed", "RO-targumures"]}]},
+   {"line": "562 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-sarateni", "RO-sovata"]}]},
+   {"line": "602 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-dealulciuhei", "RO-sighisoara"]}]}
+  ]},
+  {"key": "RO-neamtallsites", "name": "Romania: Neamț, all sites (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-bicaz", "RO-borca", "RO-ceahlau", "RO-farcasa", "RO-pangarati", "RO-piatraneamt", "RO-poianateiului", "RO-tarcau", "RO-targuneamt"]}]},
+   {"line": "562 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-bicazardelean"]}]},
+   {"line": "610 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-pipirig"]}]}
+  ]},
+  {"key": "RO-oltallsites", "name": "Romania: Olt, all sites (Europe DVB-T)", "lines": [
+   {"line": "530 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-corabia", "RO-priseaca"]}]}
+  ]},
+  {"key": "RO-prahovaallsites", "name": "Romania: Prahova, all sites (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-arionesti", "RO-bucegicostila", "RO-comarnic", "RO-pisculcainelui", "RO-poianamare", "RO-posesti", "RO-valeniidemunte"]}]}
+  ]},
+  {"key": "RO-satumareallsites", "name": "Romania: Satu Mare, all sites (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-negrestioas", "RO-satumare"]}]}
+  ]},
+  {"key": "RO-sibiuallsites", "name": "Romania: Sibiu, all sites (Europe DVB-T)", "lines": [
+   {"line": "602 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-medias", "RO-rausadului", "RO-sibiupaltinis"]}]}
+  ]},
+  {"key": "RO-suceavaallsites", "name": "Romania: Suceava, all sites (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-rasca"]}]},
+   {"line": "610 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-campulungmoldovenesc", "RO-cotargasi", "RO-crucea", "RO-fundumoldovei", "RO-gurahumorului", "RO-moldovita", "RO-putna", "RO-rarau", "RO-siret", "RO-straja", "RO-stulpicani", "RO-suceava", "RO-ulma"]}]},
+   {"line": "626 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-vatradornei"]}]},
+   {"line": "650 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-probota"]}]}
+  ]},
+  {"key": "RO-salajallsites", "name": "Romania: Sălaj, all sites (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-cehusilvaniei", "RO-port"]}]},
+   {"line": "514 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-huedin"]}]},
+   {"line": "546 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-cristolt", "RO-garbou", "RO-hida", "RO-zalau"]}]}
+  ]},
+  {"key": "RO-teleormanallsites", "name": "Romania: Teleorman, all sites (Europe DVB-T)", "lines": [
+   {"line": "642 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-alexandria", "RO-lisa", "RO-lita", "RO-turnumagurele", "RO-zimnicea"]}]}
+  ]},
+  {"key": "RO-timisallsites", "name": "Romania: Timiș, all sites (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-sacosumare", "RO-timisoaraurseni"]}]},
+   {"line": "602 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-fagetcosevita"]}]}
+  ]},
+  {"key": "RO-tulceaallsites", "name": "Romania: Tulcea, all sites (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-galativacareni", "RO-niculitel"]}]},
+   {"line": "610 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-mahmudia", "RO-sulina", "RO-topolog", "RO-tulcea"]}]}
+  ]},
+  {"key": "RO-vasluiallsites", "name": "Romania: Vaslui, all sites (Europe DVB-T)", "lines": [
+   {"line": "618 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-barlad", "RO-barladtrestiana", "RO-husi", "RO-negrestivaslui", "RO-vaslui"]}]}
+  ]},
+  {"key": "RO-vranceaallsites", "name": "Romania: Vrancea, all sites (Europe DVB-T)", "lines": [
+   {"line": "610 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-maguraodobesti", "RO-vidra"]}]},
+   {"line": "626 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-naruja", "RO-nereju"]}]}
+  ]},
+  {"key": "RO-valceaallsites", "name": "Romania: Vâlcea, all sites (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-voineasa"]}]},
+   {"line": "522 MHz 8 MHz DVB-T2", "sources": ["ro-radiocom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ro-radiocom"], "keys": ["RO-cozia", "RO-izbasesti", "RO-perisani"]}]}
+  ]},
+  {"key": "RO-allchannelsscanlist", "name": "Romania: all possible channels (Europe DVB-T)", "lines": [
+   {"line": "177.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "184.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "191.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "198.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "205.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "212.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "219.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "226.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "474 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "482 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "490 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "498 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "506 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "514 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "522 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "530 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "538 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "546 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "554 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "562 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "570 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "578 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "586 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "594 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "602 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "610 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "618 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "626 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "634 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "642 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "650 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "658 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "666 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "674 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "682 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "690 MHz 8 MHz", "sources": ["scan-lists"]}
+  ]}
+ ]
+}
