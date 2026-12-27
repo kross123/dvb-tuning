@@ -1,0 +1,867 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:13 [UTC] from the source de-dvbt2hd only (terrestrial.xml; licence: no licence stated (© DVB-T2 HD initiative, "ohne Gewähr"); only facts are taken; Source: DVB-T2 HD (dvb-t2hd.de, ARD Digital))
+-->
+<locations>
+	<terrestrial name="Aachen (Stadt)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Aachen (Stolberg)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Aalen" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Alfeld" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Augsburg (Hotelturm)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Aurich" flags="5" countrycode="DEU">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bad Lauterberg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bad Pyrmont" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Baden-Baden" flags="5" countrycode="DEU">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bamberg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Berlin (Alexanderplatz)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Berlin (Scholzplatz)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Berlin (Schäferberg)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Berus" flags="5" countrycode="DEU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bielefeld" flags="5" countrycode="DEU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bonn (Venusberg)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Booßen" flags="5" countrycode="DEU">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Braunlage" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Braunschweig" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Braunschweig (KW)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bredstedt" flags="5" countrycode="DEU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bremen" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bremerhaven (Schiffdorf)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Brotjacklriegel" flags="5" countrycode="DEU">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Brunsbüttel" flags="5" countrycode="DEU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bungsberg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Chemnitz (Geyer)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Chemnitz (Reichenhain)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Cottbus (Calau)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Cuxhaven (Stadt)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dannenberg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Darmstadt" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dillberg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Donaueschingen" flags="5" countrycode="DEU">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Donnersberg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dortmund" flags="5" countrycode="DEU">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dresden (Wachwitz)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Duesseldorf" flags="5" countrycode="DEU">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Eifel" flags="5" countrycode="DEU">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Erfurt" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Essen" flags="5" countrycode="DEU">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Flensburg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Frankfurt" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Freiburg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Freiburg (Schönberg)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gelbelsee" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gelsenkirchen (Scholven)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gera (Roschütz)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Greifswald" flags="5" countrycode="DEU">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Großenbroderfähre" flags="5" countrycode="DEU">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Großer Feldberg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Grünten" flags="5" countrycode="DEU">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gummersbach" flags="5" countrycode="DEU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Göttelborner Höhe" flags="5" countrycode="DEU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Göttingen (Espol)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Göttingen (Hetjershausen)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Habichtswald" flags="5" countrycode="DEU">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hagen" flags="5" countrycode="DEU">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Halle (Stadt)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hamburg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hamburg (Höltigbaum)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hamburg (Moorfleet)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hannover" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hannover (Hemmingen)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Heide" flags="5" countrycode="DEU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Heidelberg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Heilbronn (Weinsberg)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Helgoland" flags="5" countrycode="DEU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Helpterberg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Heringsdorf" flags="5" countrycode="DEU">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hochsauerland" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hohe Linie" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hohe Wurzel" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hohe-Warte" flags="5" countrycode="DEU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hoher Meissner" flags="5" countrycode="DEU">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Holzminden" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jena (Kernberge)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kaiserslautern (Dansenber" flags="5" countrycode="DEU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Karlsruhe" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kassel (Söhrewald)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kiel" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kleve" flags="5" countrycode="DEU">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Koblenz (Kühkopf)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kreuzberg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Köln (Colonius)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Landshut" flags="5" countrycode="DEU">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Langenberg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Leipzig" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lingen" flags="5" countrycode="DEU">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lübeck-Berkenthin" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lübeck-Stockelsdorf" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lüneburg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Magdeburg (Stadt)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mannheim" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Minden" flags="5" countrycode="DEU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="München" flags="5" countrycode="DEU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Münster (Baumberge)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Münster (Stadt)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nordhelle" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nürnberg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ochsenkopf" flags="5" countrycode="DEU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Osnabrueck (Stadt)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Osnabrück" flags="5" countrycode="DEU">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Passau" flags="5" countrycode="DEU">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Pforzheim" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ravensburg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Reutlingen" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Rhön (Bischhofsheim)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Rimberg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Rostock (Toitenwinkel)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Röbel" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Saarbrücken" flags="5" countrycode="DEU">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Saarbrücken (Halberg)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Schleswig" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Schwerin" flags="5" countrycode="DEU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sibbesse" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Siegen (Stadt)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Spiesen" flags="5" countrycode="DEU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Steinkimmen" flags="5" countrycode="DEU">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Stralsund (Garz)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Stuttgart (Frauenkopf)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Teutoburger Wald" flags="5" countrycode="DEU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Torfhaus" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Trier" flags="5" countrycode="DEU">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Uelzen (Stadt)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ulm" flags="5" countrycode="DEU">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Untersberg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Visselhövede" flags="5" countrycode="DEU">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Waldenburg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Waren" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wedel (Wittsmoor)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Weimar" flags="5" countrycode="DEU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wendelstein" flags="5" countrycode="DEU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wesel" flags="5" countrycode="DEU">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Westerland (Sylt)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wolfsburg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wuppertal" flags="5" countrycode="DEU">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Würzberg" flags="5" countrycode="DEU">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Würzburg (BR-Standort)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Würzburg (MB Standort)" flags="5" countrycode="DEU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+</locations>
