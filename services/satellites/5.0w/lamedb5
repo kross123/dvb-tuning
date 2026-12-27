@@ -1,0 +1,141 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 5.0W, generated 2026-12-27; 4 transponders, 134 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:0dde0000:4fb0:055f,s:11096000:29950000:1:3:-50:2:0:1:2:0:2
+t:0dde0000:4e84:055f,s:11471000:29950000:1:3:-50:2:0:1:2:0:2
+t:0dde0000:32d2:055f,s:11472000:9900000:0:8:-50:2:0:1:1:0:2
+t:0dde0000:4f4c:055f,s:11554000:29950000:1:3:-50:2:0:1:2:0:2
+s:01aa:0dde0000:4fb0:055f:22:0:0,"Vosges TV",p:Fransat
+s:01ab:0dde0000:4fb0:055f:1:0:0,"KTO",p:Fransat
+s:0bcc:0dde0000:4e84:055f:2:0:0,"Ici Paris Île-de-France",p:Fransat
+s:0bcd:0dde0000:4e84:055f:2:0:0,"Ici Alsace",p:Fransat
+s:0bce:0dde0000:4e84:055f:2:0:0,"Ici Armorique",p:Fransat
+s:0bcf:0dde0000:4e84:055f:2:0:0,"Ici Auxerre",p:Fransat
+s:0bd0:0dde0000:4e84:055f:2:0:0,"Ici Azur",p:Fransat
+s:0bd1:0dde0000:4e84:055f:2:0:0,"Ici Normandie Calvados - Orne",p:Fransat
+s:0bd2:0dde0000:4e84:055f:2:0:0,"Ici Béarn Bigorre",p:Fransat
+s:0bd3:0dde0000:4e84:055f:2:0:0,"Ici Belfort-Montbéliard",p:Fransat
+s:0bd4:0dde0000:4e84:055f:2:0:0,"Ici Berry",p:Fransat
+s:0bd5:0dde0000:4e84:055f:2:0:0,"Ici Besançon",p:Fransat
+s:0bd6:0dde0000:4e84:055f:2:0:0,"Ici Bourgogne",p:Fransat
+s:0bd7:0dde0000:4e84:055f:2:0:0,"Ici Breizh Izel",p:Fransat
+s:0bd8:0dde0000:4e84:055f:2:0:0,"Ici Champagne-Ardenne",p:Fransat
+s:0bd9:0dde0000:4e84:055f:2:0:0,"Ici Cotentin",p:Fransat
+s:0bda:0dde0000:4e84:055f:2:0:0,"Ici Creuse",p:Fransat
+s:0bdb:0dde0000:4e84:055f:2:0:0,"Ici Drôme Ardèche",p:Fransat
+s:0bdc:0dde0000:4e84:055f:2:0:0,"Ici RCFM",p:Fransat
+s:0bdd:0dde0000:4e84:055f:2:0:0,"Ici Gard Lozère",p:Fransat
+s:0bde:0dde0000:4e84:055f:2:0:0,"Ici Gascogne",p:Fransat
+s:0bdf:0dde0000:4e84:055f:2:0:0,"Ici Gironde",p:Fransat
+s:0be0:0dde0000:4e84:055f:2:0:0,"Ici Normandie Seine-Maritime - Eure",p:Fransat
+s:0be1:0dde0000:4e84:055f:2:0:0,"Ici Hérault",p:Fransat
+s:0be2:0dde0000:4e84:055f:2:0:0,"Ici Isère",p:Fransat
+s:0be3:0dde0000:4e84:055f:2:0:0,"Ici La Rochelle",p:Fransat
+s:0be4:0dde0000:4e84:055f:2:0:0,"Ici Limousin",p:Fransat
+s:0be5:0dde0000:4e84:055f:2:0:0,"Ici Loire Océan",p:Fransat
+s:0be6:0dde0000:4e84:055f:2:0:0,"Ici Lorraine Moselle et Pays Haut",p:Fransat
+s:0be7:0dde0000:4e84:055f:2:0:0,"Ici Maine",p:Fransat
+s:0be8:0dde0000:4e84:055f:2:0:0,"Ici Mayenne",p:Fransat
+s:0be9:0dde0000:4e84:055f:2:0:0,"Ici Nord",p:Fransat
+s:0bea:0dde0000:4e84:055f:2:0:0,"Ici Orléans",p:Fransat
+s:0beb:0dde0000:4e84:055f:2:0:0,"Ici Pays Basque",p:Fransat
+s:0bec:0dde0000:4e84:055f:2:0:0,"Ici Pays d'Auvergne",p:Fransat
+s:0bed:0dde0000:4e84:055f:2:0:0,"Ici Pays de Savoie",p:Fransat
+s:0bee:0dde0000:4e84:055f:2:0:0,"Ici Périgord",p:Fransat
+s:0bef:0dde0000:4e84:055f:2:0:0,"Ici Picardie",p:Fransat
+s:0bf0:0dde0000:4e84:055f:2:0:0,"Ici Poitou",p:Fransat
+s:0bf1:0dde0000:4e84:055f:2:0:0,"Ici Provence",p:Fransat
+s:0bf2:0dde0000:4e84:055f:2:0:0,"Ici Roussillon",p:Fransat
+s:0bf3:0dde0000:4e84:055f:2:0:0,"Ici Saint-Étienne Loire",p:Fransat
+s:0bf4:0dde0000:4e84:055f:2:0:0,"Ici Lorraine Meurthe-et-Moselle et Vosges",p:Fransat
+s:0bf5:0dde0000:4e84:055f:2:0:0,"Ici Occitanie",p:Fransat
+s:0bf6:0dde0000:4e84:055f:2:0:0,"Ici Touraine",p:Fransat
+s:0bf7:0dde0000:4e84:055f:2:0:0,"Ici Vaucluse",p:Fransat
+s:0bf8:0dde0000:4e84:055f:2:0:0,"France Inter",p:Fransat
+s:0bf9:0dde0000:4e84:055f:2:0:0,"France Culture",p:Fransat
+s:0bfa:0dde0000:4e84:055f:2:0:0,"France Musique",p:Fransat
+s:0bfb:0dde0000:4e84:055f:2:0:0,"FIP",p:Fransat
+s:0bfc:0dde0000:4e84:055f:2:0:0,"Franceinfo:",p:Fransat
+s:0c00:0dde0000:4e84:055f:2:0:0,"Nostalgie",p:Fransat
+s:0c01:0dde0000:4e84:055f:2:0:0,"NRJ France",p:Fransat
+s:0c02:0dde0000:4e84:055f:2:0:0,"Rire & Chansons",p:Fransat
+s:0c03:0dde0000:4e84:055f:2:0:0,"Chérie FM",p:Fransat
+s:0c04:0dde0000:4e84:055f:2:0:0,"Europe 1",p:Fransat
+s:0c05:0dde0000:4e84:055f:2:0:0,"Europe 2",p:Fransat
+s:0c06:0dde0000:4e84:055f:2:0:0,"RFM",p:Fransat
+s:0c07:0dde0000:4e84:055f:2:0:0,"Africa Radio",p:Fransat
+s:0c08:0dde0000:4e84:055f:2:0:0,"Radio Nova",p:Fransat
+s:0064:0dde0000:32d2:055f:2:0:0,"Ici Paris Île-de-France"
+s:0065:0dde0000:32d2:055f:2:0:0,"Ici Alsace"
+s:0066:0dde0000:32d2:055f:2:0:0,"Ici Armorique"
+s:0067:0dde0000:32d2:055f:2:0:0,"Ici Auxerre"
+s:0068:0dde0000:32d2:055f:2:0:0,"Ici Azur"
+s:0069:0dde0000:32d2:055f:2:0:0,"Ici Normandie Calvados - Orne"
+s:006a:0dde0000:32d2:055f:2:0:0,"Ici Béarn Bigorre"
+s:006b:0dde0000:32d2:055f:2:0:0,"Ici Belfort-Montbéliard"
+s:006c:0dde0000:32d2:055f:2:0:0,"Ici Berry"
+s:006d:0dde0000:32d2:055f:2:0:0,"Ici Besançon"
+s:006e:0dde0000:32d2:055f:2:0:0,"Ici Bourgogne"
+s:006f:0dde0000:32d2:055f:2:0:0,"Ici Breizh Izel"
+s:0070:0dde0000:32d2:055f:2:0:0,"Ici Champagne-Ardenne"
+s:0071:0dde0000:32d2:055f:2:0:0,"Ici Cotentin"
+s:0072:0dde0000:32d2:055f:2:0:0,"Ici Creuse"
+s:0073:0dde0000:32d2:055f:2:0:0,"Ici Drôme Ardèche"
+s:0074:0dde0000:32d2:055f:2:0:0,"Ici RCFM"
+s:0075:0dde0000:32d2:055f:2:0:0,"Ici Gard Lozère"
+s:0076:0dde0000:32d2:055f:2:0:0,"Ici Gascogne"
+s:0077:0dde0000:32d2:055f:2:0:0,"Ici Gironde"
+s:0078:0dde0000:32d2:055f:2:0:0,"Ici Normandie Seine-Maritime - Eure"
+s:0079:0dde0000:32d2:055f:2:0:0,"Ici Hérault"
+s:007a:0dde0000:32d2:055f:2:0:0,"Ici Isère"
+s:007b:0dde0000:32d2:055f:2:0:0,"Ici La Rochelle"
+s:007c:0dde0000:32d2:055f:2:0:0,"Ici Limousin"
+s:007d:0dde0000:32d2:055f:2:0:0,"Ici Loire Océan"
+s:007e:0dde0000:32d2:055f:2:0:0,"Ici Lorraine Moselle et Pays Haut"
+s:007f:0dde0000:32d2:055f:2:0:0,"Ici Maine"
+s:0080:0dde0000:32d2:055f:2:0:0,"Ici Mayenne"
+s:0081:0dde0000:32d2:055f:2:0:0,"Ici National"
+s:0082:0dde0000:32d2:055f:2:0:0,"Ici Nord"
+s:0083:0dde0000:32d2:055f:2:0:0,"Ici Orléans"
+s:0084:0dde0000:32d2:055f:2:0:0,"Ici Pays Basque"
+s:0085:0dde0000:32d2:055f:2:0:0,"Ici Pays d'Auvergne"
+s:0086:0dde0000:32d2:055f:2:0:0,"Ici Pays de Savoie"
+s:0087:0dde0000:32d2:055f:2:0:0,"Ici Périgord"
+s:0088:0dde0000:32d2:055f:2:0:0,"Ici Picardie"
+s:0089:0dde0000:32d2:055f:2:0:0,"Ici Poitou"
+s:008a:0dde0000:32d2:055f:2:0:0,"Ici Provence"
+s:008b:0dde0000:32d2:055f:2:0:0,"Ici Roussillon"
+s:008c:0dde0000:32d2:055f:2:0:0,"Ici Saint-Étienne Loire"
+s:008d:0dde0000:32d2:055f:2:0:0,"Ici Lorraine Meurthe-et-Moselle et Vosges"
+s:008e:0dde0000:32d2:055f:2:0:0,"Ici Occitanie"
+s:008f:0dde0000:32d2:055f:2:0:0,"Ici Touraine"
+s:0090:0dde0000:32d2:055f:2:0:0,"Ici Vaucluse"
+s:0096:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame National"
+s:0097:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Pays de l'Ain"
+s:0099:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Alpes-Provence"
+s:009a:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Orne"
+s:009c:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame en Berry"
+s:009d:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame en Bourgogne"
+s:009e:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Besançon"
+s:009f:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Drôme"
+s:00a0:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Bordeaux"
+s:00a1:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Alpha"
+s:00a2:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Touraine"
+s:00a3:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Isère"
+s:00a4:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Loir-et-Cher"
+s:00a5:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Haute-Loire"
+s:00a6:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Anjou"
+s:00a7:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Reims-Ardennes"
+s:00a8:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Cœur de Champagne"
+s:00a9:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Lyon"
+s:00aa:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Savoie"
+s:00ab:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Haute-Savoie"
+s:00ac:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Haute-Normandie"
+s:00ad:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Vaucluse"
+s:00ae:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Vendée"
+s:00af:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Poitou"
+s:00b0:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Limousin"
+s:00b2:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Jerico Moselle"
+s:00c2:0dde0000:32d2:055f:2:0:0,"Radio Espérance"
+s:00c3:0dde0000:32d2:055f:2:0:0,"Radio Norba"
+s:0142:0dde0000:4f4c:055f:25:0:0,"Fransat promo",p:Fransat
