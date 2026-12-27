@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<satellites>
+	<sat name="37.5W C-band NSS 10" flags="1" position="-376">
+		<transponder frequency="3868000" symbol_rate="6666000" polarization="1" fec_inner="3" system="0" modulation="1" />
+		<transponder frequency="3955000" symbol_rate="2400000" polarization="0" fec_inner="3" system="1" modulation="1" />
+		<transponder frequency="3958000" symbol_rate="2222000" polarization="0" fec_inner="3" system="0" modulation="1" />
+		<transponder frequency="4176000" symbol_rate="4411000" polarization="1" fec_inner="3" system="0" modulation="1" />
+	</sat>
+</satellites>
