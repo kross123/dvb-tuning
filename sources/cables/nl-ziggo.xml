@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:02 [UTC] from the source nl-ziggo only (cables.xml; licence: no licence stated (© VodafoneZiggo); only facts are taken; Source: Ziggo)
+-->
+<cables>
+	<cable name="Ziggo" flags="9" countrycode="NLD">
+		<transponder frequency="474000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+</cables>
