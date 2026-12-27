@@ -1,0 +1,24 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "77.0w",
+ "satellites": [
+  {"position": -770, "name": "77.0W QuetzSat 1", "changed": {"lyngsat": {"date": "2026-08-09"}}, "lines": [
+   {"line": "12239 L 22000 DVB-S2 8PSK 5/6", "frequency": 12239000, "symbol_rate": 22000000, "sources": ["lyngsat"]},
+   {"line": "12253 R 20000 DVB-S QPSK 7/8", "frequency": 12253000, "symbol_rate": 20000000, "sources": ["lyngsat"]},
+   {"line": "12276 R 10500 DVB-S2 8PSK 3/4", "frequency": 12276000, "symbol_rate": 10500000, "sources": ["lyngsat"]},
+   {"line": "12297 L 20000 DVB-S QPSK 7/8", "frequency": 12297000, "symbol_rate": 20000000, "sources": ["lyngsat"]},
+   {"line": "12311 R 22000 DVB-S2 8PSK 5/6", "frequency": 12311000, "symbol_rate": 22000000, "sources": ["lyngsat"]},
+   {"line": "12399 R 20000 DVB-S QPSK 7/8", "frequency": 12399000, "symbol_rate": 20000000, "sources": ["lyngsat"]},
+   {"line": "12428 R 20000 DVB-S QPSK 7/8", "frequency": 12428000, "symbol_rate": 20000000, "sources": ["lyngsat"]},
+   {"line": "12472 L 20000 DVB-S QPSK 7/8", "frequency": 12472000, "symbol_rate": 20000000, "sources": ["lyngsat"]},
+   {"line": "12486 R 20000 DVB-S QPSK 5/6", "frequency": 12486000, "symbol_rate": 20000000, "sources": ["lyngsat"]},
+   {"line": "12530 L 22500 DVB-S2 8PSK 5/6", "frequency": 12530000, "symbol_rate": 22500000, "sources": ["lyngsat"]},
+   {"line": "12545 R 22500 DVB-S2 8PSK 5/6", "frequency": 12545000, "symbol_rate": 22500000, "sources": ["lyngsat"]},
+   {"line": "12603 R 22500 DVB-S2 8PSK 5/6", "frequency": 12603000, "symbol_rate": 22500000, "sources": ["lyngsat"]},
+   {"line": "12661 R 20000 DVB-S QPSK 7/8", "frequency": 12661000, "symbol_rate": 20000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
