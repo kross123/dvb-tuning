@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<satellites>
+	<sat name="38.2E Ku-band Paksat MM1" flags="1" position="382">
+		<transponder frequency="10794000" symbol_rate="1300000" polarization="1" fec_inner="6" system="0" modulation="1" />
+	</sat>
+</satellites>
