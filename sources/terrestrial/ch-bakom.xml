@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:13 [UTC] from the source ch-bakom only (terrestrial.xml; licence: © Bundesamt für Kommunikation (disclaimer.admin.ch); only facts are taken; Source: Bundesamt für Kommunikation (BAKOM))
+-->
+<locations>
+	<terrestrial name="Altstätten (Hoher Kasten)" flags="5" countrycode="CHE">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Genève (Monnetier-Mornex)" flags="5" countrycode="CHE">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Gingins (La Barillette)" flags="5" countrycode="CHE">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+</locations>
