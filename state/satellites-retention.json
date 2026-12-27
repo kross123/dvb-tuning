@@ -1,0 +1,208 @@
+{
+ "format": 1,
+ "updated": "2026-12-27",
+ "remove_after_days": 3,
+ "missing": [
+  {
+   "position": 48,
+   "satellite": "4.8E Ku-band Astra 4A & SES 5",
+   "transponder": {
+    "frequency": 11727000,
+    "polarization": 0,
+    "symbol_rate": 27500000,
+    "fec_inner": 3,
+    "system": 1,
+    "modulation": 1,
+    "is_id": null,
+    "pls_mode": null,
+    "pls_code": null,
+    "t2mi_plp_id": null,
+    "t2mi_pid": null
+   },
+   "days": [
+    "2026-12-27"
+   ],
+   "last_sources": [
+    "kingofsat",
+    "lyngsat",
+    "settings-openpli-community"
+   ]
+  },
+  {
+   "position": 425,
+   "satellite": "42.5E Ku-band NigComSat 1R",
+   "transponder": {
+    "frequency": 12578000,
+    "polarization": 1,
+    "symbol_rate": 4800000,
+    "fec_inner": 3,
+    "system": 1,
+    "modulation": 2,
+    "is_id": null,
+    "pls_mode": null,
+    "pls_code": null,
+    "t2mi_plp_id": null,
+    "t2mi_pid": null
+   },
+   "days": [
+    "2026-12-27"
+   ],
+   "last_sources": [
+    "lyngsat"
+   ]
+  },
+  {
+   "position": 571,
+   "satellite": "57.0E C-band NSS 12",
+   "transponder": {
+    "frequency": 3941000,
+    "polarization": 2,
+    "symbol_rate": 3585000,
+    "fec_inner": 2,
+    "system": 1,
+    "modulation": 1,
+    "is_id": null,
+    "pls_mode": null,
+    "pls_code": null,
+    "t2mi_plp_id": null,
+    "t2mi_pid": null
+   },
+   "days": [
+    "2026-12-27"
+   ],
+   "last_sources": [
+    "kingofsat",
+    "lyngsat"
+   ]
+  },
+  {
+   "position": 865,
+   "satellite": "86.5E KazSat 2",
+   "transponder": {
+    "frequency": 11664000,
+    "polarization": 1,
+    "symbol_rate": 5000000,
+    "fec_inner": 9,
+    "system": 1,
+    "modulation": 2,
+    "is_id": null,
+    "pls_mode": null,
+    "pls_code": null,
+    "t2mi_plp_id": null,
+    "t2mi_pid": null
+   },
+   "days": [
+    "2026-12-27"
+   ],
+   "last_sources": [
+    "lyngsat"
+   ]
+  },
+  {
+   "position": 865,
+   "satellite": "86.5E KazSat 2",
+   "transponder": {
+    "frequency": 11674000,
+    "polarization": 1,
+    "symbol_rate": 10165000,
+    "fec_inner": 9,
+    "system": 1,
+    "modulation": 2,
+    "is_id": null,
+    "pls_mode": null,
+    "pls_code": null,
+    "t2mi_plp_id": null,
+    "t2mi_pid": null
+   },
+   "days": [
+    "2026-12-27"
+   ],
+   "last_sources": [
+    "lyngsat"
+   ]
+  },
+  {
+   "position": 1251,
+   "satellite": "125.0E C-band ChinaSat 6D",
+   "transponder": {
+    "frequency": 3886000,
+    "polarization": 1,
+    "symbol_rate": 5960000,
+    "fec_inner": 3,
+    "system": 1,
+    "modulation": 2,
+    "is_id": null,
+    "pls_mode": null,
+    "pls_code": null,
+    "t2mi_plp_id": null,
+    "t2mi_pid": null
+   },
+   "days": [
+    "2026-12-27"
+   ],
+   "last_sources": [
+    "lyngsat"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "position": 48,
+   "satellite": "4.8E Ku-band Astra 4A & SES 5",
+   "transponder": "11727 H",
+   "days": 1,
+   "last_sources": [
+    "kingofsat",
+    "lyngsat",
+    "settings-openpli-community"
+   ]
+  },
+  {
+   "position": 425,
+   "satellite": "42.5E Ku-band NigComSat 1R",
+   "transponder": "12578 V",
+   "days": 1,
+   "last_sources": [
+    "lyngsat"
+   ]
+  },
+  {
+   "position": 571,
+   "satellite": "57.0E C-band NSS 12",
+   "transponder": "3941 L",
+   "days": 1,
+   "last_sources": [
+    "kingofsat",
+    "lyngsat"
+   ]
+  },
+  {
+   "position": 865,
+   "satellite": "86.5E KazSat 2",
+   "transponder": "11664 V",
+   "days": 1,
+   "last_sources": [
+    "lyngsat"
+   ]
+  },
+  {
+   "position": 865,
+   "satellite": "86.5E KazSat 2",
+   "transponder": "11674 V",
+   "days": 1,
+   "last_sources": [
+    "lyngsat"
+   ]
+  },
+  {
+   "position": 1251,
+   "satellite": "125.0E C-band ChinaSat 6D",
+   "transponder": "3886 V",
+   "days": 1,
+   "last_sources": [
+    "lyngsat"
+   ]
+  }
+ ],
+ "removed": []
+}
