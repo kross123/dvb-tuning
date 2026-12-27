@@ -1,0 +1,588 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 26.0E, generated 2026-12-27; 46 transponders, 539 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:010428fc:aaaa:ffff,s:10492000:1500000:0:8:260:2:0:1:1:0:2
+t:01040000:0442:00e0,s:10730000:30000000:0:3:260:2:0
+t:01040000:0816:00e0,s:10730000:27500000:1:2:260:2:0:1:2:0:2
+t:01040000:1029:00e0,s:10770000:27500000:0:3:260:2:0:1:2:0:2
+t:01040000:0002:0001,s:10770000:27500000:1:3:260:2:0:1:2:0:2
+t:01040000:1f7c:00e0,s:10810000:27500000:1:2:260:2:0:1:2:0:2
+t:01040000:07f8:00e0,s:10850000:27500000:0:2:260:2:0:1:2:0:2
+t:01040000:0802:00e0,s:11310000:30000000:1:2:260:2:0:1:2:0:2
+t:01040000:0820:00e0,s:11350000:27500000:0:3:260:2:0:1:2:0:2
+t:01040000:082a:00e0,s:11430000:27500000:0:2:260:2:0:1:2:0:2
+t:0104ad05:0001:ffff,s:11525000:4166000:1:2:260:2:0:1:2:0:2
+t:01040000:012d:02be,s:11747000:27500000:1:3:260:2:0
+t:01040000:01f9:02be,s:11785000:27500000:1:3:260:2:0
+t:01040000:1fa9:02be,s:11804000:30000000:0:3:260:2:0:1:2:0:2
+t:01040000:026c:0322,s:11823000:30000000:1:3:260:2:0:1:2:0:2
+t:01040000:0002:02be,s:11843000:27500000:0:4:260:2:0
+t:01040000:01f7:02be,s:11862000:27500000:1:3:260:2:0
+t:01040000:0065:0e26,s:11881000:27500000:0:2:260:2:0:1:2:0:2
+t:01040000:13f7:02be,s:11919000:27500000:0:3:260:2:0:1:2:0:2
+t:01040000:01f6:02be,s:11938000:27500000:1:4:260:2:0
+t:01040000:001a:001a,s:11958000:27500000:0:3:260:2:0:1:2:0:2
+t:01040000:0001:02be,s:11977000:27500000:1:3:260:2:0:1:2:0:2
+t:01040000:01fd:02be,s:11996000:27500000:0:3:260:2:0
+t:01040000:1fb5:02be,s:12034000:27500000:0:3:260:2:0:1:2:0:2
+t:01040000:01fa:02be,s:12054000:27500000:1:4:260:2:0
+t:01040000:01fe:02be,s:12073000:27500000:0:3:260:2:0:1:2:0:2
+t:01040000:0208:02be,s:12092000:27500000:1:4:260:2:0
+t:01040000:01ff:02be,s:12111000:27500000:0:4:260:2:0
+t:01040000:01fc:02be,s:12130000:30000000:1:3:260:2:0:1:2:0:2
+t:01040000:001a:02be,s:12149000:27500000:0:4:260:2:0:1:2:0:2
+t:01040000:0003:0001,s:12169000:27500000:1:3:260:2:0:1:2:0:2
+t:01040000:1fbe:02be,s:12207000:27500000:1:3:260:2:0:1:2:0:2
+t:01040000:0202:02be,s:12226000:27500000:0:4:260:2:0:1:1:0:2
+t:01040000:022b:02be,s:12245000:27500000:1:3:260:2:0:1:2:0:2
+t:01040000:2025:02be,s:12265000:27500000:0:4:260:2:0:1:1:0:2
+t:01040000:146e:02be,s:12284000:27500000:1:4:260:2:0
+t:01043035:0820:00e0,s:12341000:27500000:0:3:260:2:0:1:2:0:2
+t:0104b048:0002:02be,s:12360000:27500000:1:4:260:2:0
+t:01040000:1fc7:02be,s:12380000:27500000:0:3:260:2:0:1:2:0:2
+t:01040000:0262:02be,s:12437000:27500000:1:3:260:2:0:1:2:0:2
+t:01040000:022c:02be,s:12456000:27500000:0:3:260:2:0:1:2:0:2
+t:01040000:022f:0510,s:12476000:27500000:1:3:260:2:0:1:2:0:2
+t:01040000:7594:077e,s:12523000:27500000:0:2:260:2:0:1:2:0:2
+t:0104b0eb:0002:ffff,s:12523000:30000000:1:2:260:2:0:1:2:0:2
+t:01040000:001a:0088,s:12563000:27500000:1:2:260:2:0:1:2:0:2
+t:01050000:0064:006f,s:4099000:20000000:2:2:261:2:0:1:2:0:2
+s:0001:010428fc:aaaa:ffff:25:0:0,"Es'hailSat promo"
+s:2a97:01040000:0442:00e0:22:0:0,"Qatar Today"
+s:2a98:01040000:0442:00e0:1:0:0,"Al Mamlaka TV"
+s:50dd:01040000:0816:00e0:25:0:0,"Al Rayyan"
+s:50de:01040000:0816:00e0:25:0:0,"Al Rayyan Al Qadeem"
+s:50df:01040000:0816:00e0:2:0:0,"Al Rayyan Radio"
+s:50e0:01040000:0816:00e0:2:0:0,"Sout Al Islam"
+s:50e1:01040000:0816:00e0:25:0:0,"Visit Qatar"
+s:50e2:01040000:0816:00e0:25:0:0,"Roya TV"
+s:50e3:01040000:0816:00e0:25:0:0,"Roya News"
+s:50e4:01040000:0816:00e0:25:0:0,"Roya Kids"
+s:50e6:01040000:0816:00e0:1:0:0,"Misk TV"
+s:006f:01040000:1029:00e0:25:0:0,"Al Kass Five",p:Al Kass
+s:0070:01040000:1029:00e0:25:0:0,"Al Kass Six",p:Al Kass
+s:0071:01040000:1029:00e0:25:0:0,"Al Kass Seven",p:Al Kass
+s:0072:01040000:1029:00e0:25:0:0,"Al Kass Eight",p:Al Kass
+s:0001:01040000:0002:0001:25:0:0,"Qatar TV",p:Qatar TV
+s:0002:01040000:0002:0001:25:0:0,"Qatar TV 2",p:Qatar TV
+s:0003:01040000:0002:0001:25:0:0,"Qatar TV The Holy Quran",p:Qatar TV
+s:0005:01040000:0002:0001:25:0:0,"QBC",p:Qatar TV
+s:0006:01040000:0002:0001:31:0:0,"QBC",p:Qatar TV
+s:000a:01040000:0002:0001:2:0:0,"Sout al Khaleej 2",p:Qatar TV
+s:000b:01040000:0002:0001:2:0:0,"Sout al Khaleej 3",p:Qatar TV
+s:000c:01040000:0002:0001:2:0:0,"Sout al Khaleej 4",p:Qatar TV
+s:000d:01040000:0002:0001:2:0:0,"Sout al Khaleej Europe",p:Qatar TV
+s:0015:01040000:0002:0001:2:0:0,"Qatar Radio",p:Qatar TV
+s:0016:01040000:0002:0001:2:0:0,"Holy Quran Radio 103.4 FM",p:Qatar TV
+s:0017:01040000:0002:0001:2:0:0,"Oryx FM",p:Qatar TV
+s:0018:01040000:0002:0001:2:0:0,"QBS Radio",p:Qatar TV
+s:0019:01040000:0002:0001:2:0:0,"Urdu Radio",p:Qatar TV
+s:001a:01040000:0002:0001:2:0:0,"Holy Quran Radio 106 FM",p:Qatar TV
+s:001b:01040000:0002:0001:2:0:0,"Hola Qatar Radio",p:Qatar TV
+s:219f:01040000:1f7c:00e0:25:0:0,"BeIn Sports News",p:BeIn
+s:4fc1:01040000:07f8:00e0:25:0:0,"BeIn Sports",p:BeIn
+s:5015:01040000:0802:00e0:25:0:0,"Alaraby TV"
+s:5016:01040000:0802:00e0:25:0:0,"Syria TV"
+s:5018:01040000:0802:00e0:25:0:0,"Alaraby TV 2"
+s:5019:01040000:0802:00e0:1:0:0,"Al Rahma"
+s:501d:01040000:0802:00e0:25:0:0,"Majan TV"
+s:5020:01040000:0802:00e0:1:0:0,"Thalitha A3"
+s:5021:01040000:0802:00e0:2:0:0,"Chaîne 1"
+s:5022:01040000:0802:00e0:2:0:0,"Radio Algérie Internationale"
+s:5023:01040000:0802:00e0:2:0:0,"Chaîne 3"
+s:5024:01040000:0802:00e0:2:0:0,"Radio Coran"
+s:5025:01040000:0802:00e0:2:0:0,"Ifrikya FM"
+s:5027:01040000:0802:00e0:1:0:0,"Tayba TV"
+s:5028:01040000:0802:00e0:25:0:0,"Tanasuh TV"
+s:502c:01040000:0802:00e0:25:0:0,"Alikhbaria Syria"
+s:502d:01040000:0802:00e0:25:0:0,"Altaghier TV"
+s:5141:01040000:0820:00e0:25:0:0,"Rotana Cinema Saudi Arabia",p:Rotana
+s:5142:01040000:0820:00e0:25:0:0,"Rotana Comedy",p:Rotana
+s:5143:01040000:0820:00e0:25:0:0,"Rotana Classic",p:Rotana
+s:5144:01040000:0820:00e0:25:0:0,"Rotana Khalejia",p:Rotana
+s:5145:01040000:0820:00e0:25:0:0,"Rotana Drama",p:Rotana
+s:5146:01040000:0820:00e0:25:0:0,"Rotana Music",p:Rotana
+s:5147:01040000:0820:00e0:25:0:0,"LBC",p:Rotana
+s:5148:01040000:0820:00e0:25:0:0,"Alresalah TV",p:Rotana
+s:5149:01040000:0820:00e0:25:0:0,"Rotana Clip",p:Rotana
+s:51a5:01040000:082a:00e0:25:0:0,"Alikhbaria Syria",p:Syrian mux
+s:51a6:01040000:082a:00e0:25:0:0,"Alsouriya TV",p:Syrian mux
+s:0001:0104ad05:0001:ffff:25:0:0,"Alsouriya TV",p:Syrian mux
+s:0002:0104ad05:0001:ffff:2:0:0,"Damascus Radio",p:Syrian mux
+s:0002:01040000:012d:02be:22:0:0,"Atfal & Mawaheb",p:Jordan Media City
+s:0004:01040000:012d:02be:2:0:0,"AlUla FM",p:Jordan Media City
+s:0107:01040000:012d:02be:2:0:0,"Mdlbeast Radio",p:Jordan Media City
+s:0193:01040000:012d:02be:25:0:0,"Alkawthar TV",p:Jordan Media City
+s:06a7:01040000:012d:02be:25:0:0,"RT Arabic",p:Jordan Media City
+s:073c:01040000:012d:02be:22:0:0,"IFilm Arabic",p:Jordan Media City
+s:0002:01040000:01f9:02be:25:0:0,"Iran International",p:Arabsat
+s:0003:01040000:01f9:02be:1:0:0,"Tivi5Monde",p:Arabsat
+s:0004:01040000:01f9:02be:25:0:0,"SSBC TV",p:Arabsat
+s:000b:01040000:01f9:02be:25:0:0,"CGTN Arabic",p:Arabsat
+s:0012:01040000:01f9:02be:25:0:0,"Alwatania TV",p:Arabsat
+s:0259:01040000:01f9:02be:22:0:0,"CNN International Europe",p:Arabsat
+s:0001:01040000:1fa9:02be:25:0:0,"Abu Dhabi TV",p:Abu Dhabi Media Network
+s:0003:01040000:1fa9:02be:25:0:0,"Majid TV",p:Abu Dhabi Media Network
+s:0005:01040000:1fa9:02be:25:0:0,"Abu Dhabi Sports TV 1",p:Abu Dhabi Media Network
+s:0006:01040000:1fa9:02be:25:0:0,"Abu Dhabi Sports TV 2",p:Abu Dhabi Media Network
+s:0007:01040000:1fa9:02be:25:0:0,"Yas TV",p:Abu Dhabi Media Network
+s:0008:01040000:1fa9:02be:25:0:0,"National Geographic Abu Dhabi",p:Abu Dhabi Media Network
+s:0001:01040000:026c:0322:25:0:0,"Sharjah TV",p:Sharjah Broadcasting Authority
+s:0002:01040000:026c:0322:25:0:0,"Sharjah Sports",p:Sharjah Broadcasting Authority
+s:0003:01040000:026c:0322:25:0:0,"Sharjah Sports 2",p:Sharjah Broadcasting Authority
+s:0004:01040000:026c:0322:25:0:0,"Sharqiya TV",p:Sharjah Broadcasting Authority
+s:0005:01040000:026c:0322:25:0:0,"Al Wousta TV",p:Sharjah Broadcasting Authority
+s:0006:01040000:026c:0322:25:0:0,"Sharjah Quran TV",p:Sharjah Broadcasting Authority
+s:0007:01040000:026c:0322:2:0:0,"Sharjah Radio",p:Sharjah Broadcasting Authority
+s:0008:01040000:026c:0322:2:0:0,"Sharjah Quran",p:Sharjah Broadcasting Authority
+s:0009:01040000:026c:0322:2:0:0,"Pulse 95",p:Sharjah Broadcasting Authority
+s:000a:01040000:026c:0322:2:0:0,"Watar FM",p:Sharjah Broadcasting Authority
+s:07da:01040000:0002:02be:1:0:0,"Sudan TV",p:Sudan TV
+s:07db:01040000:0002:02be:25:0:0,"Neelain TV",p:Sudan TV
+s:07e5:01040000:0002:02be:25:0:0,"Sudan TV",p:Sudan TV
+s:0001:01040000:01f7:02be:1:0:0,"Sharjah TV",p:Du
+s:0003:01040000:01f7:02be:1:0:0,"MBC Iraq",p:Du
+s:0006:01040000:01f7:02be:1:0:0,"Sharqiya TV",p:Du
+s:000b:01040000:01f7:02be:2:0:0,"Sharjah Radio",p:Du
+s:000c:01040000:01f7:02be:25:0:0,"MBC Iraq",p:Du
+s:0016:01040000:01f7:02be:2:0:0,"Abu Dhabi Athan Radio",p:Du
+s:0017:01040000:01f7:02be:2:0:0,"Al Ain Athan Radio",p:Du
+s:0018:01040000:01f7:02be:2:0:0,"Fujairah Athan Radio",p:Du
+s:0019:01040000:01f7:02be:2:0:0,"Ajman Athan Radio",p:Du
+s:001a:01040000:01f7:02be:2:0:0,"UAQ Athan Radio",p:Du
+s:001b:01040000:01f7:02be:2:0:0,"RAK Athan Radio",p:Du
+s:001c:01040000:01f7:02be:2:0:0,"Ghayathi Athan Radio",p:Du
+s:001d:01040000:01f7:02be:2:0:0,"Liwa Athan Radio",p:Du
+s:001e:01040000:01f7:02be:2:0:0,"Sila Athan Radio",p:Du
+s:001f:01040000:01f7:02be:2:0:0,"Dubai Athan Radio",p:Du
+s:0020:01040000:01f7:02be:2:0:0,"Sharjah Athan Radio",p:Du
+s:0065:01040000:0065:0e26:22:0:0,"IRIB 1",p:IRIB
+s:0066:01040000:0065:0e26:22:0:0,"IRIB 2",p:IRIB
+s:0067:01040000:0065:0e26:22:0:0,"IRIB 3",p:IRIB
+s:0068:01040000:0065:0e26:22:0:0,"IRIB 4",p:IRIB
+s:0069:01040000:0065:0e26:22:0:0,"Nasim",p:IRIB
+s:006a:01040000:0065:0e26:22:0:0,"IRINN",p:IRIB
+s:006b:01040000:0065:0e26:22:0:0,"Amouzesh TV",p:IRIB
+s:006c:01040000:0065:0e26:22:0:0,"Quran TV",p:IRIB
+s:006d:01040000:0065:0e26:22:0:0,"Doc TV",p:IRIB
+s:006e:01040000:0065:0e26:22:0:0,"Omid TV",p:IRIB
+s:006f:01040000:0065:0e26:22:0:0,"Pooya TV",p:IRIB
+s:0070:01040000:0065:0e26:22:0:0,"Namayesh TV",p:IRIB
+s:0071:01040000:0065:0e26:22:0:0,"Ofogh TV",p:IRIB
+s:0072:01040000:0065:0e26:22:0:0,"IFilm Persian",p:IRIB
+s:0073:01040000:0065:0e26:22:0:0,"Tamasha",p:IRIB
+s:0074:01040000:0065:0e26:25:0:0,"IRINN 2",p:IRIB
+s:0075:01040000:0065:0e26:22:0:0,"Varzesh TV",p:IRIB
+s:0077:01040000:0065:0e26:22:0:0,"Salamat TV",p:IRIB
+s:0078:01040000:0065:0e26:22:0:0,"Tehran TV",p:IRIB
+s:007f:01040000:0065:0e26:22:0:0,"Sahar Azeri",p:IRIB
+s:00a8:01040000:0065:0e26:22:0:0,"Abadan TV",p:IRIB
+s:00b1:01040000:0065:0e26:22:0:0,"Hamoon TV",p:IRIB
+s:00c0:01040000:0065:0e26:22:0:0,"Khorasan Jonoobi TV",p:IRIB
+s:00f1:01040000:0065:0e26:2:0:0,"Radio Iran",p:IRIB
+s:00f2:01040000:0065:0e26:2:0:0,"Radio Ava",p:IRIB
+s:00f3:01040000:0065:0e26:2:0:0,"Radio Javan",p:IRIB
+s:00f4:01040000:0065:0e26:2:0:0,"Radio Payam",p:IRIB
+s:00f5:01040000:0065:0e26:2:0:0,"Radio Varzesh",p:IRIB
+s:00f6:01040000:0065:0e26:2:0:0,"Radio Maaref",p:IRIB
+s:00f7:01040000:0065:0e26:2:0:0,"Radio Quran",p:IRIB
+s:00f8:01040000:0065:0e26:2:0:0,"Radio Farhang",p:IRIB
+s:00f9:01040000:0065:0e26:2:0:0,"Radio Salamat",p:IRIB
+s:00fa:01040000:0065:0e26:2:0:0,"Radio Eghtesad",p:IRIB
+s:00fb:01040000:0065:0e26:2:0:0,"Radio Goftogoo",p:IRIB
+s:00fc:01040000:0065:0e26:2:0:0,"Radio Namayesh",p:IRIB
+s:00fd:01040000:0065:0e26:2:0:0,"Radio Tehran",p:IRIB
+s:00fe:01040000:0065:0e26:2:0:0,"Radio Saba",p:IRIB
+s:00ff:01040000:0065:0e26:2:0:0,"Radio Monasebati",p:IRIB
+s:0100:01040000:0065:0e26:2:0:0,"Radio Talavat",p:IRIB
+s:0101:01040000:0065:0e26:2:0:0,"Radio Tartil",p:IRIB
+s:0102:01040000:0065:0e26:2:0:0,"IRIB World Service Radio 7",p:IRIB
+s:0103:01040000:0065:0e26:2:0:0,"IRIB World Service Radio 3",p:IRIB
+s:0106:01040000:0065:0e26:2:0:0,"Radio Ziarat",p:IRIB
+s:015f:01040000:0065:0e26:2:0:0,"Radio Iran",p:IRIB
+s:01d4:01040000:0065:0e26:2:0:0,"Radio Abadan",p:IRIB
+s:01dd:01040000:0065:0e26:2:0:0,"Radio Zahedan",p:IRIB
+s:01ec:01040000:0065:0e26:2:0:0,"Radio Khorasan Jonoobi",p:IRIB
+s:0065:01040000:13f7:02be:25:0:0,"Asharq Business Bloomberg",p:Asharq
+s:0066:01040000:13f7:02be:25:0:0,"Asharq Documentary",p:Asharq
+s:0067:01040000:13f7:02be:25:0:0,"Asharq Discovery",p:Asharq
+s:0068:01040000:13f7:02be:25:0:0,"Al Thaqafeya",p:Asharq
+s:0069:01040000:13f7:02be:2:0:0,"Radio Asharq",p:Asharq
+s:006b:01040000:13f7:02be:22:0:0,"Thmanyah.1",p:Asharq
+s:006d:01040000:13f7:02be:22:0:0,"Thmanyah.3",p:Asharq
+s:0007:01040000:01f6:02be:25:0:0,"Alarabiya",p:Jordan Media City
+s:0015:01040000:01f6:02be:25:0:0,"ERI TV 1",p:Jordan Media City
+s:019a:01040000:01f6:02be:2:0:0,"Radio Zara FM",p:Jordan Media City
+s:019b:01040000:01f6:02be:2:0:0,"Dimtsi Hafash",p:Jordan Media City
+s:019c:01040000:01f6:02be:2:0:0,"Radio Zara FM",p:Jordan Media City
+s:019d:01040000:01f6:02be:2:0:0,"Dimtsi Hafash",p:Jordan Media City
+s:023a:01040000:01f6:02be:22:0:0,"Makkah TV",p:Jordan Media City
+s:0250:01040000:01f6:02be:1:0:0,"Alarabiya",p:Jordan Media City
+s:0253:01040000:01f6:02be:25:0:0,"Al-Mashhad",p:Jordan Media City
+s:0255:01040000:01f6:02be:25:0:0,"Alarabiya Business",p:Jordan Media City
+s:0258:01040000:01f6:02be:22:0:0,"Sad Satellite Channel",p:Jordan Media City
+s:0488:01040000:001a:001a:25:0:0,"Palestine TV",p:Palsat
+s:0492:01040000:001a:001a:25:0:0,"Musawa",p:Palsat
+s:049c:01040000:001a:001a:25:0:0,"Palestine Mobasher",p:Palsat
+s:04a6:01040000:001a:001a:25:0:0,"Palestine TV",p:Palsat
+s:0ba4:01040000:001a:001a:1:0:0,"Musawa",p:Palsat
+s:0bae:01040000:001a:001a:1:0:0,"Palestine TV",p:Palsat
+s:0d02:01040000:001a:001a:1:0:0,"Palestine Mobasher",p:Palsat
+s:0d16:01040000:001a:001a:1:0:0,"Palestine TV",p:Palsat
+s:0d20:01040000:001a:001a:25:0:0,"Awdeh",p:Palsat
+s:0d2a:01040000:001a:001a:1:0:0,"Awdeh",p:Palsat
+s:0d66:01040000:001a:001a:25:0:0,"Palestine Sport",p:Palsat
+s:0d70:01040000:001a:001a:1:0:0,"Falestinona Channel",p:Palsat
+s:1389:01040000:001a:001a:2:0:0,"Voice of Palestine",p:Palsat
+s:138f:01040000:001a:001a:2:0:0,"Radio Mawtiny",p:Palsat
+s:18e2:01040000:001a:001a:25:0:0,"Voice of Palestine TV",p:Palsat
+s:0015:01040000:0001:02be:25:0:0,"MTV",p:Twofour54
+s:0016:01040000:0001:02be:25:0:0,"One TV",p:Twofour54
+s:0017:01040000:0001:02be:25:0:0,"LBC International",p:Twofour54
+s:0018:01040000:0001:02be:25:0:0,"Al Jadeed",p:Twofour54
+s:0019:01040000:0001:02be:25:0:0,"Red TV",p:Twofour54
+s:001a:01040000:0001:02be:25:0:0,"OTV",p:Twofour54
+s:001b:01040000:0001:02be:25:0:0,"NBN",p:Twofour54
+s:001c:01040000:0001:02be:25:0:0,"Arabica TV",p:Twofour54
+s:001d:01040000:0001:02be:25:0:0,"Aghani Aghani TV",p:Twofour54
+s:001e:01040000:0001:02be:25:0:0,"Télé Liban",p:Twofour54
+s:0014:01040000:01fd:02be:2:0:0,"Radio France Internationale",p:Arabsat
+s:0016:01040000:01fd:02be:1:0:0,"France 24 Arabic",p:Arabsat
+s:0017:01040000:01fd:02be:1:0:0,"BBC News Arabic",p:Arabsat
+s:0019:01040000:01fd:02be:22:0:0,"Sky News Arabia",p:Arabsat
+s:001a:01040000:01fd:02be:25:0:0,"Sky News Arabia",p:Arabsat
+s:001b:01040000:01fd:02be:25:0:0,"Alghad TV",p:Arabsat
+s:001e:01040000:01fd:02be:25:0:0,"BBC News Arabic",p:Arabsat
+s:001f:01040000:01fd:02be:1:0:0,"France 24 Français",p:Arabsat
+s:0023:01040000:01fd:02be:2:0:0,"Sky News Arabia 90.3 FM",p:Arabsat
+s:002a:01040000:01fd:02be:2:0:0,"Sawt Al Alam",p:Arabsat
+s:002e:01040000:01fd:02be:2:0:0,"BBC World Service English",p:Arabsat
+s:002f:01040000:01fd:02be:2:0:0,"BBC World Service Horn of Africa",p:Arabsat
+s:0033:01040000:01fd:02be:2:0:0,"Monte Carlo Doualiya",p:Arabsat
+s:0034:01040000:01fd:02be:1:0:0,"EuroNews English",p:Arabsat
+s:0036:01040000:01fd:02be:22:0:0,"RTI 1",p:Arabsat
+s:06a5:01040000:1fb5:02be:31:0:0,"Starzplay Sports 1",p:Starzplay
+s:06a6:01040000:1fb5:02be:25:0:0,"Starzplay Sports 2",p:Starzplay
+s:06a7:01040000:1fb5:02be:25:0:0,"Starzplay Sports 3",p:Starzplay
+s:06a8:01040000:1fb5:02be:25:0:0,"Starzplay Cricket",p:Starzplay
+s:06a9:01040000:1fb5:02be:25:0:0,"Starzplay Series",p:Starzplay
+s:06aa:01040000:1fb5:02be:25:0:0,"Starzplay Comedy",p:Starzplay
+s:06ab:01040000:1fb5:02be:25:0:0,"Starzplay Action",p:Starzplay
+s:06ac:01040000:1fb5:02be:25:0:0,"Starzplay Movies",p:Starzplay
+s:070a:01040000:01fa:02be:25:0:0,"Jordan TV",p:Jordan Media City
+s:070b:01040000:01fa:02be:25:0:0,"Aden TV 64",p:Jordan Media City
+s:070c:01040000:01fa:02be:1:0:0,"Hadhramaut TV",p:Jordan Media City
+s:070d:01040000:01fa:02be:25:0:0,"Yemen TV",p:Jordan Media City
+s:070e:01040000:01fa:02be:22:0:0,"Saba TV",p:Jordan Media City
+s:0714:01040000:01fa:02be:2:0:0,"Radio Amman",p:Jordan Media City
+s:0718:01040000:01fa:02be:2:0:0,"Jordan Radio",p:Jordan Media City
+s:0729:01040000:01fa:02be:1:0:0,"RTD 4",p:Jordan Media City
+s:072b:01040000:01fa:02be:1:0:0,"Télé Liban",p:Jordan Media City
+s:072d:01040000:01fa:02be:2:0:0,"Radio Djibouti 1",p:Jordan Media City
+s:072e:01040000:01fa:02be:2:0:0,"Radio Djibouti 2",p:Jordan Media City
+s:072f:01040000:01fa:02be:2:0:0,"Radio Djibouti 3",p:Jordan Media City
+s:0733:01040000:01fa:02be:1:0:0,"RT Arabic",p:Jordan Media City
+s:073a:01040000:01fa:02be:22:0:0,"RT News",p:Jordan Media City
+s:073b:01040000:01fa:02be:25:0:0,"Jordan Sports Channel",p:Jordan Media City
+s:073c:01040000:01fa:02be:2:0:0,"Jordan Radio",p:Jordan Media City
+s:073d:01040000:01fa:02be:2:0:0,"Holy Quran Radio",p:Jordan Media City
+s:012c:01040000:01fe:02be:25:0:0,"Tivi5Monde",p:Arabsat
+s:012d:01040000:01fe:02be:25:0:0,"TV5Monde Maghreb-Orient",p:Arabsat
+s:012f:01040000:01fe:02be:25:0:0,"France 24 Français",p:Arabsat
+s:0130:01040000:01fe:02be:25:0:0,"France 24 English",p:Arabsat
+s:0131:01040000:01fe:02be:25:0:0,"France 24 Arabic",p:Arabsat
+s:0133:01040000:01fe:02be:25:0:0,"BBC News Middle East",p:Arabsat
+s:0134:01040000:01fe:02be:25:0:0,"TRT World",p:Arabsat
+s:0135:01040000:01fe:02be:25:0:0,"TRT Arabi",p:Arabsat
+s:0141:01040000:01fe:02be:2:0:0,"Monte Carlo Doualiya",p:Arabsat
+s:0142:01040000:01fe:02be:2:0:0,"Radio France Internationale",p:Arabsat
+s:0018:01040000:0208:02be:1:0:0,"TRT Arabi",p:Profen
+s:001b:01040000:0208:02be:1:0:0,"Al Hadath",p:Profen
+s:0003:01040000:01ff:02be:25:0:0,"CNBC Arabiya",p:Du
+s:0010:01040000:01ff:02be:25:0:0,"Peace TV English",p:Du
+s:0001:01040000:01fc:02be:25:0:0,"Dubai TV",p:Dubai Media
+s:0002:01040000:01fc:02be:25:0:0,"Sama Dubai",p:Dubai Media
+s:0003:01040000:01fc:02be:25:0:0,"Dubai One",p:Dubai Media
+s:0005:01040000:01fc:02be:25:0:0,"Dubai Sports",p:Dubai Media
+s:0006:01040000:01fc:02be:25:0:0,"Dubai Sports 2",p:Dubai Media
+s:0007:01040000:01fc:02be:25:0:0,"Dubai Racing",p:Dubai Media
+s:0008:01040000:01fc:02be:25:0:0,"Dubai Racing 2",p:Dubai Media
+s:000b:01040000:01fc:02be:2:0:0,"Noor Dubai Radio",p:Dubai Media
+s:000d:01040000:01fc:02be:2:0:0,"Dubai Radio 93",p:Dubai Media
+s:0a29:01040000:001a:02be:25:0:0,"Saudi TV",p:Saudi Broadcasting Authority
+s:0a2a:01040000:001a:02be:25:0:0,"Thikrayat TV",p:Saudi Broadcasting Authority
+s:0a2b:01040000:001a:02be:25:0:0,"SBC",p:Saudi Broadcasting Authority
+s:0a2c:01040000:001a:02be:25:0:0,"Ekhbariya TV",p:Saudi Broadcasting Authority
+s:0a2d:01040000:001a:02be:25:0:0,"Saudia Alaan TV",p:Saudi Broadcasting Authority
+s:0a3c:01040000:001a:02be:2:0:0,"Holly Quran Radio",p:Saudi Broadcasting Authority
+s:0a3d:01040000:001a:02be:2:0:0,"Riyadh Radio",p:Saudi Broadcasting Authority
+s:0a3e:01040000:001a:02be:2:0:0,"Jeddah Radio",p:Saudi Broadcasting Authority
+s:0a3f:01040000:001a:02be:2:0:0,"Saudia Radio",p:Saudi Broadcasting Authority
+s:0a40:01040000:001a:02be:2:0:0,"Nida Alislam Radio",p:Saudi Broadcasting Authority
+s:0a41:01040000:001a:02be:2:0:0,"Ekhbariya Radio",p:Saudi Broadcasting Authority
+s:0a43:01040000:001a:02be:2:0:0,"Saudi Radio Bengali",p:Saudi Broadcasting Authority
+s:0a44:01040000:001a:02be:2:0:0,"Saudi Radio French",p:Saudi Broadcasting Authority
+s:0a45:01040000:001a:02be:2:0:0,"Saudi Radio Pashto",p:Saudi Broadcasting Authority
+s:0a46:01040000:001a:02be:2:0:0,"Alazm Radio",p:Saudi Broadcasting Authority
+s:0a47:01040000:001a:02be:2:0:0,"Khuzama Radio",p:Saudi Broadcasting Authority
+s:15e1:01040000:001a:02be:25:0:0,"Quran TV",p:Saudi Broadcasting Authority
+s:15e2:01040000:001a:02be:25:0:0,"Sunna TV",p:Saudi Broadcasting Authority
+s:15e3:01040000:001a:02be:25:0:0,"KSA Sport 1",p:Saudi Broadcasting Authority
+s:15e4:01040000:001a:02be:25:0:0,"KSA Sport 2",p:Saudi Broadcasting Authority
+s:15e5:01040000:001a:02be:25:0:0,"KSA Sport 3",p:Saudi Broadcasting Authority
+s:15e7:01040000:001a:02be:25:0:0,"KSA Sport 4",p:Saudi Broadcasting Authority
+s:0002:01040000:0003:0001:25:0:0,"Qatar TV 2",p:Qatar TV
+s:0003:01040000:0003:0001:25:0:0,"Qatar TV The Holy Quran",p:Qatar TV
+s:0004:01040000:0003:0001:25:0:0,"Qatar TV",p:Qatar TV
+s:0005:01040000:0003:0001:25:0:0,"QBC",p:Qatar TV
+s:0006:01040000:0003:0001:31:0:0,"QBC",p:Qatar TV
+s:000a:01040000:0003:0001:2:0:0,"Sout al Khaleej 2",p:Qatar TV
+s:000b:01040000:0003:0001:2:0:0,"Sout al Khaleej 3",p:Qatar TV
+s:000c:01040000:0003:0001:2:0:0,"Sout al Khaleej 4",p:Qatar TV
+s:000d:01040000:0003:0001:2:0:0,"Sout al Khaleej Europe",p:Qatar TV
+s:0015:01040000:0003:0001:2:0:0,"Qatar Radio",p:Qatar TV
+s:0016:01040000:0003:0001:2:0:0,"Holy Quran Radio 103.4 FM",p:Qatar TV
+s:0017:01040000:0003:0001:2:0:0,"Oryx FM",p:Qatar TV
+s:0018:01040000:0003:0001:2:0:0,"QBS Radio",p:Qatar TV
+s:0019:01040000:0003:0001:2:0:0,"Urdu Radio",p:Qatar TV
+s:001a:01040000:0003:0001:2:0:0,"Holy Quran Radio 106 FM",p:Qatar TV
+s:001b:01040000:0003:0001:2:0:0,"Hola Qatar Radio",p:Qatar TV
+s:0004:01040000:1fbe:02be:31:0:0,"Thmanyah.4",p:Thmanyah
+s:0005:01040000:1fbe:02be:31:0:0,"Thmanyah.5",p:Thmanyah
+s:0006:01040000:1fbe:02be:31:0:0,"Thmanyah.6",p:Thmanyah
+s:0007:01040000:1fbe:02be:31:0:0,"Thmanyah.7",p:Thmanyah
+s:0008:01040000:1fbe:02be:31:0:0,"Thmanyah.8",p:Thmanyah
+s:000a:01040000:1fbe:02be:31:0:0,"Thmanyah 4K",p:Thmanyah
+s:0001:01040000:0202:02be:25:0:0,"Bahrain TV",p:Bahrain TV
+s:0002:01040000:0202:02be:25:0:0,"Bahrain International",p:Bahrain TV
+s:0003:01040000:0202:02be:25:0:0,"Bahrain Sport 1",p:Bahrain TV
+s:0004:01040000:0202:02be:25:0:0,"Bahrain Sport 2",p:Bahrain TV
+s:0006:01040000:0202:02be:25:0:0,"Bahrain The Holy Quran",p:Bahrain TV
+s:000b:01040000:0202:02be:2:0:0,"Radio Bahrain 102.3",p:Bahrain TV
+s:000c:01040000:0202:02be:2:0:0,"Bahrain FM 93.3",p:Bahrain TV
+s:000d:01040000:0202:02be:2:0:0,"Radio Bahrain 96.5",p:Bahrain TV
+s:000e:01040000:0202:02be:2:0:0,"Arab Classical Radio 96.0",p:Bahrain TV
+s:000f:01040000:0202:02be:2:0:0,"Arabian Gulf Radio",p:Bahrain TV
+s:0011:01040000:0202:02be:2:0:0,"Quran Kareem 106.1",p:Bahrain TV
+s:0012:01040000:0202:02be:2:0:0,"Traditional Radio 95.0",p:Bahrain TV
+s:0001:01040000:022b:02be:25:0:0,"Al Kass Three",p:Al Kass
+s:0003:01040000:022b:02be:25:0:0,"Al Kass One",p:Al Kass
+s:0004:01040000:022b:02be:25:0:0,"Al Kass Two",p:Al Kass
+s:0005:01040000:022b:02be:25:0:0,"Al Kass Four",p:Al Kass
+s:02c1:01040000:2025:02be:22:0:0,"Call TV",p:Ghanian mux
+s:02c2:01040000:2025:02be:22:0:0,"Gye No Di TV",p:Ghanian mux
+s:02cb:01040000:2025:02be:22:0:0,"Lixdof TV",p:Ghanian mux
+s:02cc:01040000:2025:02be:25:0:0,"Worldwide Word TV",p:Ghanian mux
+s:02ce:01040000:2025:02be:25:0:0,"NAB TV",p:Ghanian mux
+s:02cf:01040000:2025:02be:25:0:0,"Kayi TV",p:Ghanian mux
+s:02d3:01040000:2025:02be:25:0:0,"Altar TV",p:Ghanian mux
+s:02d6:01040000:2025:02be:25:0:0,"Nasara TV",p:Ghanian mux
+s:02de:01040000:2025:02be:25:0:0,"Fire Service TV",p:Ghanian mux
+s:02e1:01040000:2025:02be:25:0:0,"Agbeve TV",p:Ghanian mux
+s:02e2:01040000:2025:02be:25:0:0,"Bino TV",p:Ghanian mux
+s:02e3:01040000:2025:02be:25:0:0,"Neesim TV",p:Ghanian mux
+s:02e4:01040000:2025:02be:22:0:0,"Remnant TV",p:Ghanian mux
+s:02e5:01040000:2025:02be:22:0:0,"Hero TV",p:Ghanian mux
+s:02ef:01040000:2025:02be:25:0:0,"Adoa TV",p:Ghanian mux
+s:0001:01040000:146e:02be:1:0:0,"Al Hadath",p:MBC
+s:0002:01040000:146e:02be:25:0:0,"Alarabiya",p:MBC
+s:0003:01040000:146e:02be:1:0:0,"MBC 5",p:MBC
+s:0004:01040000:146e:02be:1:0:0,"MBC 4",p:MBC
+s:0005:01040000:146e:02be:1:0:0,"MBC 3",p:MBC
+s:0007:01040000:146e:02be:1:0:0,"MBC 2",p:MBC
+s:0008:01040000:146e:02be:1:0:0,"MBC Max",p:MBC
+s:0009:01040000:146e:02be:1:0:0,"MBC Bollywood",p:MBC
+s:000a:01040000:146e:02be:1:0:0,"MBC Drama",p:MBC
+s:000c:01040000:146e:02be:25:0:0,"MBC Mood",p:MBC
+s:5141:01043035:0820:00e0:25:0:0,"Rotana Cinema Saudi Arabia",p:Rotana
+s:5142:01043035:0820:00e0:25:0:0,"Rotana Comedy",p:Rotana
+s:5143:01043035:0820:00e0:25:0:0,"Rotana Classic",p:Rotana
+s:5144:01043035:0820:00e0:25:0:0,"Rotana Khalejia",p:Rotana
+s:5145:01043035:0820:00e0:25:0:0,"Rotana Drama",p:Rotana
+s:5146:01043035:0820:00e0:25:0:0,"Rotana Music",p:Rotana
+s:5147:01043035:0820:00e0:25:0:0,"LBC",p:Rotana
+s:5148:01043035:0820:00e0:25:0:0,"Alresalah TV",p:Rotana
+s:5149:01043035:0820:00e0:25:0:0,"Rotana Clip",p:Rotana
+s:020c:0104b048:0002:02be:25:0:0,"Alwatania TV"
+s:020d:0104b048:0002:02be:25:0:0,"Libya Sport TV 1"
+s:0518:0104b048:0002:02be:1:0:0,"Libya Alrasmia Channel"
+s:08fe:0104b048:0002:02be:25:0:0,"Libya Sport TV 2"
+s:08ff:0104b048:0002:02be:1:0:0,"Al Hedaya TV"
+s:0001:01040000:1fc7:02be:25:0:0,"FilmBox Basic"
+s:0002:01040000:1fc7:02be:25:0:0,"FilmBox+ Action"
+s:0003:01040000:1fc7:02be:25:0:0,"Fast & FunBox HD"
+s:0004:01040000:1fc7:02be:25:0:0,"Dizi"
+s:0005:01040000:1fc7:02be:25:0:0,"Gametoon"
+s:0006:01040000:1fc7:02be:25:0:0,"FightBox HD"
+s:0007:01040000:1fc7:02be:25:0:0,"FunBox UHD"
+s:0008:01040000:1fc7:02be:25:0:0,"DocuBox HD"
+s:0009:01040000:1fc7:02be:25:0:0,"FilmBox+ Comedy"
+s:000a:01040000:1fc7:02be:25:0:0,"FashionBox HD"
+s:000b:01040000:1fc7:02be:25:0:0,"FilmBox+ Festival Africa & Turkey & Middle East"
+s:000c:01040000:1fc7:02be:25:0:0,"360 Tune Box"
+s:0001:01040000:0262:02be:1:0:0,"IEN Doros 1",p:IEN Doros
+s:0003:01040000:0262:02be:1:0:0,"IEN Doros 3",p:IEN Doros
+s:0004:01040000:0262:02be:1:0:0,"IEN Doros 4",p:IEN Doros
+s:0006:01040000:0262:02be:1:0:0,"IEN Doros 6",p:IEN Doros
+s:0007:01040000:0262:02be:1:0:0,"IEN Doros 7",p:IEN Doros
+s:0008:01040000:0262:02be:1:0:0,"IEN Doros 8",p:IEN Doros
+s:0009:01040000:0262:02be:1:0:0,"IEN Doros 9",p:IEN Doros
+s:000a:01040000:0262:02be:1:0:0,"IEN Doros 10",p:IEN Doros
+s:000d:01040000:0262:02be:25:0:0,"IEN Doros TV",p:IEN Doros
+s:0010:01040000:0262:02be:1:0:0,"IEN Doros 14",p:IEN Doros
+s:0012:01040000:0262:02be:1:0:0,"IEN Doros 16",p:IEN Doros
+s:0015:01040000:0262:02be:1:0:0,"IEN Doros 19",p:IEN Doros
+s:0016:01040000:0262:02be:1:0:0,"IEN Doros 20",p:IEN Doros
+s:0018:01040000:0262:02be:1:0:0,"IEN Doros 22",p:IEN Doros
+s:0019:01040000:0262:02be:1:0:0,"IEN Doros 23",p:IEN Doros
+s:001a:01040000:0262:02be:25:0:0,"IEN Rawdati",p:IEN Doros
+s:000a:01040000:022c:02be:1:0:0,"Oman TV",p:Oman TV
+s:000b:01040000:022c:02be:2:0:0,"Radio Oman",p:Oman TV
+s:0016:01040000:022c:02be:2:0:0,"Holy Quran Radio",p:Oman TV
+s:001e:01040000:022c:02be:25:0:0,"Oman TV",p:Oman TV
+s:0021:01040000:022c:02be:2:0:0,"Sawt Oman 2",p:Oman TV
+s:0046:01040000:022c:02be:25:0:0,"Oman TV Sport",p:Oman TV
+s:0050:01040000:022c:02be:25:0:0,"Oman TV Mubashir",p:Oman TV
+s:005a:01040000:022c:02be:25:0:0,"Oman TV Cultural",p:Oman TV
+s:006f:01040000:022c:02be:2:0:0,"Al-Shabab",p:Oman TV
+s:00de:01040000:022c:02be:2:0:0,"Oman Classic Radio",p:Oman TV
+s:0457:01040000:022c:02be:2:0:0,"Radio Oman FM",p:Oman TV
+s:08ae:01040000:022c:02be:2:0:0,"Sawt Oman 1",p:Oman TV
+s:0001:01040000:022f:0510:25:0:0,"Al-Majd Channel",p:Al-Majd Network
+s:0002:01040000:022f:0510:22:0:0,"Holy Quran Channel",p:Al-Majd Network
+s:0003:01040000:022f:0510:22:0:0,"Prophet's Al Hadeth Channel",p:Al-Majd Network
+s:0004:01040000:022f:0510:22:0:0,"Elmia Channel",p:Al-Majd Network
+s:0005:01040000:022f:0510:22:0:0,"Al-Majd News",p:Al-Majd Network
+s:0006:01040000:022f:0510:22:0:0,"Wathaqya Channel",p:Al-Majd Network
+s:0007:01040000:022f:0510:22:0:0,"Taabeaa Channel",p:Al-Majd Network
+s:0008:01040000:022f:0510:2:0:0,"Radio Daal",p:Al-Majd Network
+s:0009:01040000:022f:0510:25:0:0,"Al-Majd Kids",p:Al-Majd Network
+s:000a:01040000:022f:0510:25:0:0,"Basma Channel",p:Al-Majd Network
+s:000b:01040000:022f:0510:25:0:0,"Roda Channel",p:Al-Majd Network
+s:000c:01040000:022f:0510:25:0:0,"Fakir wa Ela'ab",p:Al-Majd Network
+s:000d:01040000:022f:0510:25:0:0,"Masa Channel",p:Al-Majd Network
+s:000f:01040000:022f:0510:25:0:0,"Ajawid Channel",p:Al-Majd Network
+s:0010:01040000:022f:0510:25:0:0,"Al-Majd Zaman tests",p:Al-Majd Network
+s:000b:01040000:7594:077e:2:0:0,"Kuwait Radio One",p:Kuwait TV
+s:000c:01040000:7594:077e:2:0:0,"Kuwait Radio Two",p:Kuwait TV
+s:000d:01040000:7594:077e:2:0:0,"AlQuran Alkarem",p:Kuwait TV
+s:000e:01040000:7594:077e:2:0:0,"Easy 92.5",p:Kuwait TV
+s:000f:01040000:7594:077e:2:0:0,"Kuwait FM",p:Kuwait TV
+s:0010:01040000:7594:077e:2:0:0,"Super Station",p:Kuwait TV
+s:0011:01040000:7594:077e:2:0:0,"Old Arabic Singing",p:Kuwait TV
+s:0012:01040000:7594:077e:2:0:0,"Dar Al-Ethaa",p:Kuwait TV
+s:0013:01040000:7594:077e:2:0:0,"Al-Danah",p:Kuwait TV
+s:0014:01040000:7594:077e:2:0:0,"Al-Thikr Al-Hakeem",p:Kuwait TV
+s:044d:01040000:7594:077e:25:0:0,"KTV 1",p:Kuwait TV
+s:044e:01040000:7594:077e:25:0:0,"KTV Al-Akhbar",p:Kuwait TV
+s:044f:01040000:7594:077e:25:0:0,"KTV 2",p:Kuwait TV
+s:0450:01040000:7594:077e:25:0:0,"KTV Sport",p:Kuwait TV
+s:0451:01040000:7594:077e:25:0:0,"KTV Sport 2",p:Kuwait TV
+s:0001:0104b0eb:0002:ffff:25:0:0,"ENTV",p:TDA
+s:0002:0104b0eb:0002:ffff:25:0:0,"Canal Algérie 2",p:TDA
+s:0004:0104b0eb:0002:ffff:22:0:0,"TV 4 Amazigh",p:TDA
+s:0005:0104b0eb:0002:ffff:22:0:0,"TV 5 Coran",p:TDA
+s:0006:0104b0eb:0002:ffff:25:0:0,"TV 6",p:TDA
+s:0007:0104b0eb:0002:ffff:1:0:0,"TV 7",p:TDA
+s:0008:0104b0eb:0002:ffff:1:0:0,"TV 8",p:TDA
+s:0009:0104b0eb:0002:ffff:25:0:0,"TV 9",p:TDA
+s:000a:0104b0eb:0002:ffff:2:0:0,"Radio Ouargla",p:TDA
+s:000b:0104b0eb:0002:ffff:2:0:0,"Chaîne 1",p:TDA
+s:000c:0104b0eb:0002:ffff:2:0:0,"Chaîne 2",p:TDA
+s:000d:0104b0eb:0002:ffff:2:0:0,"Chaîne 3",p:TDA
+s:000e:0104b0eb:0002:ffff:2:0:0,"Radio Décrochage",p:TDA
+s:000f:0104b0eb:0002:ffff:2:0:0,"Radio El Bahdja",p:TDA
+s:0010:0104b0eb:0002:ffff:2:0:0,"Radio Culture",p:TDA
+s:0011:0104b0eb:0002:ffff:2:0:0,"Radio Algérie Internationale",p:TDA
+s:0012:0104b0eb:0002:ffff:2:0:0,"Ifrikya FM",p:TDA
+s:0013:0104b0eb:0002:ffff:2:0:0,"Radio Jil FM",p:TDA
+s:0014:0104b0eb:0002:ffff:2:0:0,"Radio Coran",p:TDA
+s:0015:0104b0eb:0002:ffff:2:0:0,"Radio Tamanrasset",p:TDA
+s:0016:0104b0eb:0002:ffff:2:0:0,"Radio Béchar",p:TDA
+s:0017:0104b0eb:0002:ffff:2:0:0,"Radio Tlemcen",p:TDA
+s:0018:0104b0eb:0002:ffff:2:0:0,"Zaman FM",p:TDA
+s:0019:0104b0eb:0002:ffff:2:0:0,"Radio Adrar",p:TDA
+s:001a:0104b0eb:0002:ffff:2:0:0,"Radio Ghardaïa",p:TDA
+s:001b:0104b0eb:0002:ffff:2:0:0,"Radio Illizi",p:TDA
+s:001c:0104b0eb:0002:ffff:2:0:0,"Radio El Oued",p:TDA
+s:001d:0104b0eb:0002:ffff:2:0:0,"Radio Tindouf",p:TDA
+s:001e:0104b0eb:0002:ffff:2:0:0,"Radio Batna",p:TDA
+s:001f:0104b0eb:0002:ffff:2:0:0,"Radio Jijel",p:TDA
+s:0020:0104b0eb:0002:ffff:2:0:0,"Radio Souk Ahras",p:TDA
+s:0021:0104b0eb:0002:ffff:2:0:0,"Radio Laghouat",p:TDA
+s:0022:0104b0eb:0002:ffff:2:0:0,"Radio Naâma",p:TDA
+s:0023:0104b0eb:0002:ffff:2:0:0,"Radio Blida",p:TDA
+s:0024:0104b0eb:0002:ffff:2:0:0,"Radio El Tarf",p:TDA
+s:0025:0104b0eb:0002:ffff:2:0:0,"Radio Médéa",p:TDA
+s:0026:0104b0eb:0002:ffff:2:0:0,"Radio Mila",p:TDA
+s:0027:0104b0eb:0002:ffff:2:0:0,"Radio Saïda",p:TDA
+s:0028:0104b0eb:0002:ffff:2:0:0,"Radio Skikda",p:TDA
+s:0029:0104b0eb:0002:ffff:2:0:0,"Radio Mascara",p:TDA
+s:002a:0104b0eb:0002:ffff:2:0:0,"Radio Guelma",p:TDA
+s:002b:0104b0eb:0002:ffff:2:0:0,"Radio Aïn Témouchent",p:TDA
+s:002c:0104b0eb:0002:ffff:2:0:0,"Radio Khenchela",p:TDA
+s:002d:0104b0eb:0002:ffff:2:0:0,"Radio Béjaïa",p:TDA
+s:002e:0104b0eb:0002:ffff:2:0:0,"Radio Bouira",p:TDA
+s:002f:0104b0eb:0002:ffff:2:0:0,"Radio Relizane",p:TDA
+s:0030:0104b0eb:0002:ffff:2:0:0,"Radio Annaba",p:TDA
+s:0031:0104b0eb:0002:ffff:2:0:0,"Radio Tizi Ouzou",p:TDA
+s:0032:0104b0eb:0002:ffff:2:0:0,"Radio Tissemsilt",p:TDA
+s:0033:0104b0eb:0002:ffff:2:0:0,"Radio El Bayadh",p:TDA
+s:0034:0104b0eb:0002:ffff:2:0:0,"Radio Tebessa",p:TDA
+s:0035:0104b0eb:0002:ffff:2:0:0,"Radio Djelfa",p:TDA
+s:0036:0104b0eb:0002:ffff:2:0:0,"Radio Aïn Defla",p:TDA
+s:0037:0104b0eb:0002:ffff:2:0:0,"Radio Tipaza",p:TDA
+s:0038:0104b0eb:0002:ffff:2:0:0,"Radio Boumerdès",p:TDA
+s:0039:0104b0eb:0002:ffff:2:0:0,"Radio Oran",p:TDA
+s:003a:0104b0eb:0002:ffff:2:0:0,"Radio Tiaret",p:TDA
+s:003b:0104b0eb:0002:ffff:2:0:0,"Radio Mostaganem",p:TDA
+s:003c:0104b0eb:0002:ffff:2:0:0,"Radio M'Sila",p:TDA
+s:003d:0104b0eb:0002:ffff:2:0:0,"Radio Bordj Bou Arreridj",p:TDA
+s:003e:0104b0eb:0002:ffff:2:0:0,"Radio Sétif",p:TDA
+s:003f:0104b0eb:0002:ffff:2:0:0,"Radio Biskra",p:TDA
+s:0040:0104b0eb:0002:ffff:2:0:0,"Radio Constantine",p:TDA
+s:0041:0104b0eb:0002:ffff:2:0:0,"Radio Oum El Bouaghi",p:TDA
+s:0042:0104b0eb:0002:ffff:2:0:0,"Radio Chlef",p:TDA
+s:0043:0104b0eb:0002:ffff:2:0:0,"Radio Sidi Bel Abbès",p:TDA
+s:0001:01040000:001a:0088:25:0:0,"Elmouritaniya",p:TDM
+s:0002:01040000:001a:0088:22:0:0,"Elmouritaniya",p:TDM
+s:0003:01040000:001a:0088:22:0:0,"Elmouritaniya 2",p:TDM
+s:0005:01040000:001a:0088:22:0:0,"Athagavia",p:TDM
+s:0006:01040000:001a:0088:22:0:0,"Arriadia",p:TDM
+s:0007:01040000:001a:0088:22:0:0,"Al Barlemania",p:TDM
+s:0008:01040000:001a:0088:22:0:0,"TDM promo",p:TDM
+s:000a:01040000:001a:0088:22:0:0,"Elwataniya TV",p:TDM
+s:000b:01040000:001a:0088:22:0:0,"Elmourabiton TV",p:TDM
+s:000c:01040000:001a:0088:22:0:0,"Chinguit TV",p:TDM
+s:000d:01040000:001a:0088:22:0:0,"Dava TV",p:TDM
+s:000f:01040000:001a:0088:25:0:0,"El Medina TV",p:TDM
+s:0010:01040000:001a:0088:25:0:0,"Ghimem TV",p:TDM
+s:0011:01040000:001a:0088:25:0:0,"Sahel TV",p:TDM
+s:0012:01040000:001a:0088:25:0:0,"El Oussra TV",p:TDM
+s:0017:01040000:001a:0088:25:0:0,"Sahara 24",p:TDM
+s:0018:01040000:001a:0088:25:0:0,"El Mahadra",p:TDM
+s:0082:01040000:001a:0088:2:0:0,"Radio Mauritanie",p:TDM
+s:0083:01040000:001a:0088:2:0:0,"Radio Coran",p:TDM
+s:0084:01040000:001a:0088:2:0:0,"Radio Jeunesse",p:TDM
+s:0085:01040000:001a:0088:2:0:0,"Radio Mauritanie Culturelle",p:TDM
+s:0001:01050000:0064:006f:22:0:0,"Télé Sahel",p:TNT Niger
+s:0002:01050000:0064:006f:22:0:0,"Tal TV",p:TNT Niger
+s:0003:01050000:0064:006f:22:0:0,"Espérance TV",p:TNT Niger
+s:0004:01050000:0064:006f:22:0:0,"Liptako TV",p:TNT Niger
+s:0005:01050000:0064:006f:22:0:0,"Ténéré TV",p:TNT Niger
+s:0006:01050000:0064:006f:22:0:0,"Dounia TV",p:TNT Niger
+s:0007:01050000:0064:006f:22:0:0,"Canal 3 Niger",p:TNT Niger
+s:0008:01050000:0064:006f:22:0:0,"Canal 3 Monde",p:TNT Niger
+s:0009:01050000:0064:006f:22:0:0,"Saraounia TV",p:TNT Niger
+s:000a:01050000:0064:006f:22:0:0,"Bonferey",p:TNT Niger
+s:000b:01050000:0064:006f:22:0:0,"Tambara TV",p:TNT Niger
+s:000c:01050000:0064:006f:22:0:0,"Anfani TV",p:TNT Niger
+s:000d:01050000:0064:006f:22:0:0,"Tafouk TV",p:TNT Niger
+s:000e:01050000:0064:006f:22:0:0,"Labari TV",p:TNT Niger
+s:000f:01050000:0064:006f:22:0:0,"TV Fidelité",p:TNT Niger
+s:0010:01050000:0064:006f:22:0:0,"Medi 1 TV Afrique",p:TNT Niger
+s:0011:01050000:0064:006f:22:0:0,"Niger 24",p:TNT Niger
+s:0012:01050000:0064:006f:22:0:0,"Tal TV",p:TNT Niger
+s:0013:01050000:0064:006f:22:0:0,"Télé Sahel",p:TNT Niger
+s:0014:01050000:0064:006f:22:0:0,"Télé Sahel",p:TNT Niger
+s:0015:01050000:0064:006f:2:0:0,"Voix du Sahel",p:TNT Niger
