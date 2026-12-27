@@ -1,0 +1,821 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:14 [UTC] from the source ma-haca only (terrestrial.xml; licence: terms of haca.ma: electronic reproduction with the source and "droits réservés" named, non-commercial use only; only facts are taken; Source: HACA (www.haca.ma), droits réservés)
+-->
+<locations>
+	<terrestrial name="Boujdour" flags="5" countrycode="ESH">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Boukraa" flags="5" countrycode="ESH">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Dakhla" flags="5" countrycode="ESH">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Laayoune" flags="5" countrycode="ESH">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Smara" flags="5" countrycode="ESH">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Abteh" flags="5" countrycode="MAR">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Aday" flags="5" countrycode="MAR">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Adrej" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Afourar" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Afra Ait Khalfoun" flags="5" countrycode="MAR">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Agadir" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Agdz" flags="5" countrycode="MAR">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Aghbala" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Aghbalou Nkerdous" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ahfir" flags="5" countrycode="MAR">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ain Chair" flags="5" countrycode="MAR">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ain Chwater" flags="5" countrycode="MAR">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ait Bouali" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ait Hani" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ait Mhamed" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ait Ouaarda" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ait Sedrate Jbel Soufla" flags="5" countrycode="MAR">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ajdir" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Akhfennir" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Akka" flags="5" countrycode="MAR">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Akka Ighan" flags="5" countrycode="MAR">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Aknoul" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Al Houceima" flags="5" countrycode="MAR">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Al Menzel" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Allougoum" flags="5" countrycode="MAR">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Alnif" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Amelagou" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ammelene" flags="5" countrycode="MAR">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Amouguer" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Amtzguine" flags="5" countrycode="MAR">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Anefgou" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Anemzi" flags="5" countrycode="MAR">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Anzi" flags="5" countrycode="MAR">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Aoufous" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Aoulouz" flags="5" countrycode="MAR">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Aourir" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Argana" flags="5" countrycode="MAR">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Askal" flags="5" countrycode="MAR">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Assa" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Assoul" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Azagar N.Ris" flags="5" countrycode="MAR">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Azilal" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Azougar" flags="5" countrycode="MAR">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Azrou" flags="5" countrycode="MAR">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Babet" flags="5" countrycode="MAR">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ben Yaacoub" flags="5" countrycode="MAR">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Beni Bounsar" flags="5" countrycode="MAR">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Bni Gmil" flags="5" countrycode="MAR">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Bni Oulid" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Bni Tajit" flags="5" countrycode="MAR">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Bouanane Ville" flags="5" countrycode="MAR">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Bouarfa" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Boudenib Ville" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Bouizakarne" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Boukhouali" flags="5" countrycode="MAR">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Boulmane" flags="5" countrycode="MAR">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Boumalen Dades" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Boumia" flags="5" countrycode="MAR">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Bouzemlane" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Bouzineb" flags="5" countrycode="MAR">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Bzou" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Cap Spartel" flags="5" countrycode="MAR">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Casablanca" flags="5" countrycode="MAR">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Chefchaouen" flags="5" countrycode="MAR">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Debdou" flags="5" countrycode="MAR">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Demnate" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="El Jadida" flags="5" countrycode="MAR">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="El Ksiba" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Enjil" flags="5" countrycode="MAR">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Essaouira" flags="5" countrycode="MAR">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Fask" flags="5" countrycode="MAR">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Fes" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Figuig" flags="5" countrycode="MAR">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Fogo" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Foum Lahcen" flags="5" countrycode="MAR">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Foum Zguid" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Fritissa" flags="5" countrycode="MAR">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Goulmima" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Guelmim" flags="5" countrycode="MAR">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Had Tahla" flags="5" countrycode="MAR">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Hafa Safa" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Idaoutanane" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ifrane Atlas Sghir" flags="5" countrycode="MAR">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ighrem" flags="5" countrycode="MAR">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Imi N Tilit" flags="5" countrycode="MAR">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Imider" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Imilchil" flags="5" countrycode="MAR">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Imintanoute" flags="5" countrycode="MAR">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Imouzar Marmoucha" flags="5" countrycode="MAR">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Issafen" flags="5" countrycode="MAR">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Izeft" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="J. Oussoud" flags="5" countrycode="MAR">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Jbel Lahdid" flags="5" countrycode="MAR">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Jerada" flags="5" countrycode="MAR">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Kaf El Ghar" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Kbab" flags="5" countrycode="MAR">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Kelaa Magouna" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ketama" flags="5" countrycode="MAR">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Khenifra" flags="5" countrycode="MAR">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Khmis Oul Ayad" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Khouribga" flags="5" countrycode="MAR">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ksar Sghir" flags="5" countrycode="MAR">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="M Semrir" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Massa" flags="5" countrycode="MAR">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Mdieq" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Mehdia" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Mhamed El Ghizlaine" flags="5" countrycode="MAR">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Mhamid Oulad Hlal" flags="5" countrycode="MAR">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Mire Left" flags="5" countrycode="MAR">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Missour" flags="5" countrycode="MAR">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Moqrisset" flags="5" countrycode="MAR">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Moulay Bouazza" flags="5" countrycode="MAR">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Moulay Driss Zrehoun" flags="5" countrycode="MAR">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Mrirt" flags="5" countrycode="MAR">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Msemrir 2" flags="5" countrycode="MAR">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Msied" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Mzouda" flags="5" countrycode="MAR">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Nkoub" flags="5" countrycode="MAR">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Oualidia" flags="5" countrycode="MAR">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ouaouizart" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ouaoumana" flags="5" countrycode="MAR">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ouarzazate" flags="5" countrycode="MAR">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ouazzane" flags="5" countrycode="MAR">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Oued Ifrane" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Oujda Megrez" flags="5" countrycode="MAR">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Oukaimeden" flags="5" countrycode="MAR">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Oulad Ali" flags="5" countrycode="MAR">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Oulad Berhil" flags="5" countrycode="MAR">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Outat El Haj" flags="5" countrycode="MAR">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Rabat" flags="5" countrycode="MAR">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ras El Ain" flags="5" countrycode="MAR">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Rich" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Roumani" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="S. Moussa B.Ali" flags="5" countrycode="MAR">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Safi" flags="5" countrycode="MAR">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Saidia" flags="5" countrycode="MAR">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Sar Sar" flags="5" countrycode="MAR">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Sefrou" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Settat" flags="5" countrycode="MAR">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Sidi Abed" flags="5" countrycode="MAR">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Sidi Bounouara" flags="5" countrycode="MAR">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Sidi Ifni" flags="5" countrycode="MAR">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Sidi Yahya Ousaad" flags="5" countrycode="MAR">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Skhour Rhamna" flags="5" countrycode="MAR">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Souk Tnine" flags="5" countrycode="MAR">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tadighoust" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tafraoute" flags="5" countrycode="MAR">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Taghazoute" flags="5" countrycode="MAR">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Taghjijt" flags="5" countrycode="MAR">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tagmoute" flags="5" countrycode="MAR">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tagounite" flags="5" countrycode="MAR">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tainaste" flags="5" countrycode="MAR">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Takatissoufra" flags="5" countrycode="MAR">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Talatn Yacoub" flags="5" countrycode="MAR">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Talembout" flags="5" countrycode="MAR">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Taliwine 2" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Taliwine Ville" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Talsinnt" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tamanar" flags="5" countrycode="MAR">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tamezmoute" flags="5" countrycode="MAR">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tamri" flags="5" countrycode="MAR">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tanalt" flags="5" countrycode="MAR">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tandrara" flags="5" countrycode="MAR">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tanger Ville" flags="5" countrycode="MAR">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tantan" flags="5" countrycode="MAR">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tantan Plage Ouatia" flags="5" countrycode="MAR">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Taounate" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Taoururt" flags="5" countrycode="MAR">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tarfaya" flags="5" countrycode="MAR">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tata" flags="5" countrycode="MAR">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Taza Lkoucha" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tazakka" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tazarine" flags="5" countrycode="MAR">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tazemmourt" flags="5" countrycode="MAR">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tazerkounte" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Taznakht" flags="5" countrycode="MAR">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tellite" flags="5" countrycode="MAR">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tetouane Bouanane" flags="5" countrycode="MAR">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Thar Es-Souk" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tillouguite" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Timguessin" flags="5" countrycode="MAR">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Timoulay" flags="5" countrycode="MAR">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tinghire" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tissint" flags="5" countrycode="MAR">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tizi El Khatab" flags="5" countrycode="MAR">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tizi Ouasli" flags="5" countrycode="MAR">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tizinnesli Ville" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tiznit" flags="5" countrycode="MAR">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tlat Lakhsas" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tores" flags="5" countrycode="MAR">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tounfit" flags="5" countrycode="MAR">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Touzarine" flags="5" countrycode="MAR">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Youssoufia" flags="5" countrycode="MAR">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Zag" flags="5" countrycode="MAR">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Zagora" flags="5" countrycode="MAR">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Zaio" flags="5" countrycode="MAR">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Zaouiat Sidi Hamza" flags="5" countrycode="MAR">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Zaouite Chikh" flags="5" countrycode="MAR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Zerhoune" flags="5" countrycode="MAR">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+</locations>
