@@ -1,0 +1,27 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 17.0E, generated 2026-12-27; 2 transponders, 22 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:00ab0000:0002:0001,s:3757000:11645000:0:9:171:2:0:1:2:0:2
+t:00ab0f8d:0001:0001,s:3981000:2620000:0:4:171:2:0:1:2:0:2
+s:0001:00ab0000:0002:0001:2:0:0,"Rhythm",p:Nigerian mux
+s:0008:00ab0000:0002:0001:2:0:0,"Ray Power FM",p:Nigerian mux
+s:00c9:00ab0000:0002:0001:22:0:0,"Lagos TV",p:Nigerian mux
+s:00ca:00ab0000:0002:0001:22:0:0,"MITV Ibadan",p:Nigerian mux
+s:00cb:00ab0000:0002:0001:22:0:0,"Silverbird TV",p:Nigerian mux
+s:00cc:00ab0000:0002:0001:22:0:0,"NTA 2 Lagos",p:Nigerian mux
+s:00cd:00ab0000:0002:0001:22:0:0,"Pop Central",p:Nigerian mux
+s:00ce:00ab0000:0002:0001:22:0:0,"Sunna TV",p:Nigerian mux
+s:00cf:00ab0000:0002:0001:2:0:0,"Wazobia FM Lagos",p:Nigerian mux
+s:00d0:00ab0000:0002:0001:22:0:0,"Trybe TV",p:Nigerian mux
+s:00d1:00ab0000:0002:0001:22:0:0,"Spice",p:Nigerian mux
+s:00d2:00ab0000:0002:0001:22:0:0,"Televista",p:Nigerian mux
+s:00d3:00ab0000:0002:0001:22:0:0,"OnMax",p:Nigerian mux
+s:00d4:00ab0000:0002:0001:22:0:0,"Soundcity TV",p:Nigerian mux
+s:00d5:00ab0000:0002:0001:22:0:0,"Wazobia Max TV Lagos",p:Nigerian mux
+s:00d6:00ab0000:0002:0001:22:0:0,"Arewa 24",p:Nigerian mux
+s:00d7:00ab0000:0002:0001:22:0:0,"Lumen Christi Catholic TV",p:Nigerian mux
+s:0101:00ab0000:0002:0001:2:0:0,"Star FM 101.5",p:Nigerian mux
+s:0001:00ab0f8d:0001:0001:25:0:0,"RTG",p:RTG
+s:0002:00ab0f8d:0001:0001:2:0:0,"Radio Guinée",p:RTG
+s:0003:00ab0f8d:0001:0001:25:0:0,"RTG 2",p:RTG
+s:0004:00ab0f8d:0001:0001:2:0:0,"RKS Guinée",p:RTG
