@@ -1,0 +1,20 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "133.0w",
+ "satellites": [
+  {"position": -1331, "name": "133.0W C-band Galaxy 33", "changed": {"lyngsat": {"date": "2026-08-15"}}, "lines": [
+   {"line": "4060 V 34286 DVB-S2 16APSK 2/3", "frequency": 4060000, "symbol_rate": 34286000, "sources": ["lyngsat"]},
+   {"line": "4080 H 34286 DVB-S2 16APSK 2/3", "frequency": 4080000, "symbol_rate": 34286000, "sources": ["lyngsat"]},
+   {"line": "4100 V 32500 DVB-S2 16APSK 3/4", "frequency": 4100000, "symbol_rate": 32500000, "sources": ["lyngsat"]},
+   {"line": "4150 H 11936 DVB-S QPSK 3/4", "frequency": 4150000, "symbol_rate": 11936000, "sources": ["lyngsat"]},
+   {"line": "4168 H 16303 DVB-S2 8PSK 3/4", "frequency": 4168000, "symbol_rate": 16303000, "sources": ["lyngsat"]},
+   {"line": "4180 V 31245 DVB-S2 8PSK 3/4", "frequency": 4180000, "symbol_rate": 31245000, "sources": ["lyngsat"]}
+  ]},
+  {"position": -1330, "name": "133.0W Ku-band Galaxy 33", "changed": {"lyngsat": {"date": "2022-12-11"}}, "lines": [
+   {"line": "11980 H 12260 DVB-S2 QPSK 3/4", "frequency": 11980000, "symbol_rate": 12260000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
