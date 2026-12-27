@@ -1,0 +1,168 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 52.0E, generated 2026-12-27; 12 transponders, 153 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:02080000:117e:117e,s:10762000:30000000:0:3:520:2:0:1:1:0:2
+t:02080000:1566:1566,s:10762000:27500000:1:2:520:2:0
+t:02080000:1d36:1d36,s:10804000:27500000:0:3:520:2:0
+t:02080000:194e:194e,s:10846000:27500000:1:2:520:2:0
+t:02080000:211e:211e,s:10887000:27500000:1:2:520:2:0
+t:02080000:0068:0e26,s:11205000:2500000:0:3:520:2:0:1:2:0:2
+t:02080000:2506:2506,s:11221000:27500000:1:2:520:2:0
+t:02080000:34a6:34a6,s:11382000:27500000:0:2:520:2:0
+t:02080000:28ee:28ee,s:11420000:27500000:1:3:520:2:0
+t:0208afe9:0001:0001,s:12265000:27500000:1:2:520:2:0:1:1:0:2
+t:0208b00f:0001:0001,s:12303000:27500000:1:2:520:2:0:1:1:0:2
+t:02080000:020b:0073,s:12380000:28000000:1:9:520:2:0:1:2:0:2
+s:0001:02080000:117e:117e:22:0:0,"Nahad Azadi",p:Wide Network Solutions
+s:0002:02080000:117e:117e:25:0:0,"Radio Javan TV",p:Wide Network Solutions
+s:0004:02080000:117e:117e:25:0:0,"Derakhte Zendegi TV",p:Wide Network Solutions
+s:0007:02080000:117e:117e:25:0:0,"Meta Film TV",p:Wide Network Solutions
+s:0008:02080000:117e:117e:25:0:0,"Afghanistan International",p:Wide Network Solutions
+s:000c:02080000:117e:117e:2:0:0,"PMC Planeta",p:Wide Network Solutions
+s:000d:02080000:117e:117e:25:0:0,"Moallem TV",p:Wide Network Solutions
+s:000e:02080000:117e:117e:25:0:0,"4U Family",p:Wide Network Solutions
+s:000f:02080000:117e:117e:25:0:0,"Iran Wire",p:Wide Network Solutions
+s:0011:02080000:117e:117e:25:0:0,"1TV",p:Wide Network Solutions
+s:0013:02080000:117e:117e:25:0:0,"Afra Film",p:Wide Network Solutions
+s:001a:02080000:117e:117e:25:0:0,"PMC Royale",p:Wide Network Solutions
+s:001b:02080000:117e:117e:25:0:0,"Tapesh 2",p:Wide Network Solutions
+s:0022:02080000:117e:117e:25:0:0,"PBC Tapesh",p:Wide Network Solutions
+s:0023:02080000:117e:117e:25:0:0,"Sun Music TV",p:Wide Network Solutions
+s:0024:02080000:117e:117e:2:0:0,"PMC Select",p:Wide Network Solutions
+s:0027:02080000:117e:117e:25:0:0,"Setareh TV",p:Wide Network Solutions
+s:0001:02080000:1566:1566:25:0:0,"Avang TV",p:Wide Network Solutions
+s:0002:02080000:1566:1566:25:0:0,"Mellig TV",p:Wide Network Solutions
+s:0003:02080000:1566:1566:25:0:0,"VoA 365",p:Wide Network Solutions
+s:0005:02080000:1566:1566:25:0:0,"Pulse Media",p:Wide Network Solutions
+s:0007:02080000:1566:1566:25:0:0,"Net TV",p:Wide Network Solutions
+s:0008:02080000:1566:1566:25:0:0,"Persiana Sports 1",p:Wide Network Solutions
+s:000d:02080000:1566:1566:25:0:0,"Cinex",p:Wide Network Solutions
+s:000f:02080000:1566:1566:25:0:0,"Cafe Film",p:Wide Network Solutions
+s:0010:02080000:1566:1566:25:0:0,"FX 1",p:Wide Network Solutions
+s:0013:02080000:1566:1566:25:0:0,"Rahe Nejat TV",p:Wide Network Solutions
+s:0015:02080000:1566:1566:25:0:0,"Gord Afarid TV",p:Wide Network Solutions
+s:0016:02080000:1566:1566:1:0:0,"Gord Afarid TV",p:Wide Network Solutions
+s:0017:02080000:1566:1566:25:0:0,"FX 2",p:Wide Network Solutions
+s:001a:02080000:1566:1566:25:0:0,"Dej TV",p:Wide Network Solutions
+s:001c:02080000:1566:1566:25:0:0,"Samad TV",p:Wide Network Solutions
+s:001d:02080000:1566:1566:22:0:0,"Radio Farda TV",p:Wide Network Solutions
+s:0020:02080000:1566:1566:25:0:0,"Iran Shahr promo",p:Wide Network Solutions
+s:0001:02080000:1d36:1d36:25:0:0,"Persiana Family",p:Persiana Media Group
+s:0002:02080000:1d36:1d36:25:0:0,"TBN Nejat TV",p:Persiana Media Group
+s:0003:02080000:1d36:1d36:25:0:0,"Persiana Cinema",p:Persiana Media Group
+s:0004:02080000:1d36:1d36:25:0:0,"Persiana Junior",p:Persiana Media Group
+s:0005:02080000:1d36:1d36:25:0:0,"Persiana Iranian",p:Persiana Media Group
+s:0007:02080000:1d36:1d36:25:0:0,"Persiana Comedy",p:Persiana Media Group
+s:0008:02080000:1d36:1d36:25:0:0,"Persiana Series",p:Persiana Media Group
+s:000c:02080000:1d36:1d36:25:0:0,"Persiana Sports 2",p:Persiana Media Group
+s:000d:02080000:1d36:1d36:25:0:0,"Persiana Music",p:Persiana Media Group
+s:000e:02080000:1d36:1d36:25:0:0,"Persiana Nostalgia",p:Persiana Media Group
+s:0012:02080000:1d36:1d36:25:0:0,"Gold Star",p:Persiana Media Group
+s:0013:02080000:1d36:1d36:25:0:0,"Persiana Docs",p:Persiana Media Group
+s:0014:02080000:1d36:1d36:25:0:0,"Persiana Teen",p:Persiana Media Group
+s:0017:02080000:1d36:1d36:25:0:0,"Persiana Folk",p:Persiana Media Group
+s:0018:02080000:1d36:1d36:25:0:0,"Persiana Korea",p:Persiana Media Group
+s:002f:02080000:1d36:1d36:25:0:0,"4 Kurd",p:Persiana Media Group
+s:0031:02080000:1d36:1d36:25:0:0,"Classic TV",p:Persiana Media Group
+s:0001:02080000:194e:194e:1:0:0,"Kalemeh TV",p:Wide Network Solutions
+s:0003:02080000:194e:194e:25:0:0,"YourTime TV",p:Wide Network Solutions
+s:0004:02080000:194e:194e:2:0:0,"Haray Radio",p:Wide Network Solutions
+s:0005:02080000:194e:194e:25:0:0,"Moj TV",p:Wide Network Solutions
+s:0008:02080000:194e:194e:1:0:0,"Iran Wire",p:Wide Network Solutions
+s:000c:02080000:194e:194e:1:0:0,"Iran TV Network",p:Wide Network Solutions
+s:0015:02080000:194e:194e:25:0:0,"AVA Series",p:Wide Network Solutions
+s:001d:02080000:194e:194e:25:0:0,"Solhsports",p:Wide Network Solutions
+s:0021:02080000:194e:194e:2:0:0,"Persian BMS",p:Wide Network Solutions
+s:0023:02080000:194e:194e:1:0:0,"Iranefarda TV",p:Wide Network Solutions
+s:0026:02080000:194e:194e:1:0:0,"Kanal Jadid",p:Wide Network Solutions
+s:0028:02080000:194e:194e:22:0:0,"Pars TV",p:Wide Network Solutions
+s:0029:02080000:194e:194e:25:0:0,"Honarmandan TV",p:Wide Network Solutions
+s:02bd:02080000:194e:194e:22:0:0,"Sharq Global TV",p:Wide Network Solutions
+s:02c7:02080000:194e:194e:25:0:0,"Eslah TV",p:Wide Network Solutions
+s:0328:02080000:194e:194e:25:0:0,"Dunya-e-Naw TV",p:Wide Network Solutions
+s:0329:02080000:194e:194e:25:0:0,"SL 2",p:Wide Network Solutions
+s:0330:02080000:194e:194e:25:0:0,"Navahang TV",p:Wide Network Solutions
+s:0331:02080000:194e:194e:25:0:0,"AVA Family",p:Wide Network Solutions
+s:0001:02080000:211e:211e:25:0:0,"Navid TV",p:Wide Network Solutions
+s:0003:02080000:211e:211e:1:0:0,"Radio Javan TV",p:Wide Network Solutions
+s:0004:02080000:211e:211e:25:0:0,"Maah TV",p:Wide Network Solutions
+s:0005:02080000:211e:211e:25:0:0,"SL 1",p:Wide Network Solutions
+s:0006:02080000:211e:211e:25:0:0,"Payame Aramesh TV",p:Wide Network Solutions
+s:0007:02080000:211e:211e:25:0:0,"Zan Zendegi Azadi TV",p:Wide Network Solutions
+s:0008:02080000:211e:211e:25:0:0,"ICnet 3",p:Wide Network Solutions
+s:000c:02080000:211e:211e:25:0:0,"Iran Republic TV",p:Wide Network Solutions
+s:000e:02080000:211e:211e:25:0:0,"Khane Film",p:Wide Network Solutions
+s:000f:02080000:211e:211e:25:0:0,"ICnet 1",p:Wide Network Solutions
+s:0011:02080000:211e:211e:25:0:0,"Tamadon TV",p:Wide Network Solutions
+s:0012:02080000:211e:211e:25:0:0,"Radio Javan TV",p:Wide Network Solutions
+s:0014:02080000:211e:211e:25:0:0,"Radio Shemroon",p:Wide Network Solutions
+s:0016:02080000:211e:211e:25:0:0,"Araz News",p:Wide Network Solutions
+s:0018:02080000:211e:211e:2:0:0,"Radio Payam Azadi",p:Wide Network Solutions
+s:0019:02080000:211e:211e:25:0:0,"Omid Dana TV",p:Wide Network Solutions
+s:0020:02080000:211e:211e:1:0:0,"MBC Persia",p:Wide Network Solutions
+s:0028:02080000:211e:211e:25:0:0,"ICnet 2",p:Wide Network Solutions
+s:0029:02080000:211e:211e:25:0:0,"Simay-Azadi Iran National TV",p:Wide Network Solutions
+s:0036:02080000:211e:211e:22:0:0,"Mozhda TV",p:Wide Network Solutions
+s:0037:02080000:211e:211e:1:0:0,"Erfan Halgheh TV",p:Wide Network Solutions
+s:0088:02080000:0068:0e26:22:0:0,"IFilm 2",p:IRIB
+s:008c:02080000:0068:0e26:22:0:0,"Sahar Afghanistan",p:IRIB
+s:0001:02080000:2506:2506:25:0:0,"Iran Comedy",p:Wide Network Solutions
+s:0003:02080000:2506:2506:25:0:0,"Iran TV Network",p:Wide Network Solutions
+s:0004:02080000:2506:2506:1:0:0,"Setareh TV",p:Wide Network Solutions
+s:0005:02080000:2506:2506:22:0:0,"247box",p:Wide Network Solutions
+s:0009:02080000:2506:2506:1:0:0,"Simay-Azadi Iran National TV",p:Wide Network Solutions
+s:000a:02080000:2506:2506:22:0:0,"Omid-e-Iran",p:Wide Network Solutions
+s:000b:02080000:2506:2506:25:0:0,"PMC Music",p:Wide Network Solutions
+s:000d:02080000:2506:2506:2:0:0,"Radio Payam Azadi",p:Wide Network Solutions
+s:0012:02080000:2506:2506:25:0:0,"MTC",p:Wide Network Solutions
+s:0018:02080000:2506:2506:25:0:0,"4U TV",p:Wide Network Solutions
+s:0019:02080000:2506:2506:25:0:0,"See TV",p:Wide Network Solutions
+s:001a:02080000:2506:2506:25:0:0,"Meraj TV",p:Wide Network Solutions
+s:001b:02080000:2506:2506:22:0:0,"Iran Film",p:Wide Network Solutions
+s:001c:02080000:2506:2506:25:0:0,"MBC Persia",p:Wide Network Solutions
+s:001d:02080000:2506:2506:25:0:0,"Arax TV",p:Wide Network Solutions
+s:001e:02080000:2506:2506:22:0:0,"Datis TV",p:Wide Network Solutions
+s:0028:02080000:2506:2506:25:0:0,"Project Leon",p:Wide Network Solutions
+s:003c:02080000:2506:2506:25:0:0,"Afghanistan International",p:Wide Network Solutions
+s:003d:02080000:2506:2506:1:0:0,"Afghanistan International",p:Wide Network Solutions
+s:003e:02080000:2506:2506:2:0:0,"Afghanistan International Radio",p:Wide Network Solutions
+s:0001:02080000:34a6:34a6:25:0:0,"Persiana Sports 1",p:Persiana Media Group
+s:0003:02080000:34a6:34a6:25:0:0,"Persiana Sports 2",p:Persiana Media Group
+s:0004:02080000:34a6:34a6:25:0:0,"Persiana Sports 3",p:Persiana Media Group
+s:0008:02080000:34a6:34a6:25:0:0,"Persiana SetMix",p:Persiana Media Group
+s:0009:02080000:34a6:34a6:25:0:0,"Persiana Sports 4 Women",p:Persiana Media Group
+s:000a:02080000:34a6:34a6:25:0:0,"Persiana Fight",p:Persiana Media Group
+s:000b:02080000:34a6:34a6:25:0:0,"Persiana Reality",p:Persiana Media Group
+s:000c:02080000:34a6:34a6:25:0:0,"Persiana Medical",p:Persiana Media Group
+s:000d:02080000:34a6:34a6:25:0:0,"4 Türk",p:Persiana Media Group
+s:000e:02080000:34a6:34a6:25:0:0,"Persiana Asia",p:Persiana Media Group
+s:000f:02080000:34a6:34a6:25:0:0,"Persiana Podcast",p:Persiana Media Group
+s:0010:02080000:34a6:34a6:25:0:0,"Persiana Voyage",p:Persiana Media Group
+s:0011:02080000:34a6:34a6:25:0:0,"Persiana Beats",p:Persiana Media Group
+s:0003:02080000:28ee:28ee:25:0:0,"Seven",p:Wide Network Solutions
+s:0005:02080000:28ee:28ee:25:0:0,"Iran International",p:Wide Network Solutions
+s:0008:02080000:28ee:28ee:1:0:0,"Iran International",p:Wide Network Solutions
+s:0009:02080000:28ee:28ee:22:0:0,"Nour TV",p:Wide Network Solutions
+s:000b:02080000:28ee:28ee:25:0:0,"Mardom TV",p:Wide Network Solutions
+s:000e:02080000:28ee:28ee:25:0:0,"Ravi TV",p:Wide Network Solutions
+s:000f:02080000:28ee:28ee:25:0:0,"Zed TV",p:Wide Network Solutions
+s:0010:02080000:28ee:28ee:25:0:0,"Komala TV",p:Wide Network Solutions
+s:0011:02080000:28ee:28ee:25:0:0,"Kurd Channel",p:Wide Network Solutions
+s:0012:02080000:28ee:28ee:22:0:0,"Sat 7 Pars",p:Wide Network Solutions
+s:0013:02080000:28ee:28ee:25:0:0,"Mohabat TV",p:Wide Network Solutions
+s:0015:02080000:28ee:28ee:25:0:0,"3.16 Channel",p:Wide Network Solutions
+s:0016:02080000:28ee:28ee:25:0:0,"Balochistan TV",p:Wide Network Solutions
+s:00c9:0208afe9:0001:0001:25:0:0,"Altyn Asyr",p:TMT
+s:00ca:0208afe9:0001:0001:25:0:0,"Yaslyk",p:TMT
+s:00cb:0208afe9:0001:0001:25:0:0,"Miras",p:TMT
+s:00cc:0208afe9:0001:0001:25:0:0,"Türkmenistan",p:TMT
+s:012d:0208afe9:0001:0001:2:0:0,"Radio Watan",p:TMT
+s:012f:0208afe9:0001:0001:2:0:0,"Radio Char-Tarapdan",p:TMT
+s:0131:0208afe9:0001:0001:2:0:0,"Miras Radio",p:TMT
+s:0135:0208afe9:0001:0001:2:0:0,"Owaz Radio",p:TMT
+s:0001:0208b00f:0001:0001:2:0:0,"Owaz Radio",p:TMT
+s:00cd:0208b00f:0001:0001:25:0:0,"Asgabat",p:TMT
+s:00ce:0208b00f:0001:0001:25:0:0,"Türkmen Owazy",p:TMT
+s:00cf:0208b00f:0001:0001:25:0:0,"Türkmenistan Sport",p:TMT
+s:00d0:0208b00f:0001:0001:25:0:0,"Arkadag",p:TMT
+s:02e8:02080000:020b:0073:25:0:0,"Biz TV",p:Älem TV
