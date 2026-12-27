@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "45.0w",
+ "satellites": [
+  {"position": -451, "name": "45.0W C-band Intelsat 14", "changed": {"lyngsat": {"date": "2011-07-10"}}, "lines": [
+   {"line": "4192 H 2075 DVB-S QPSK 3/4", "frequency": 4192000, "symbol_rate": 2075000, "sources": ["lyngsat"]}
+  ]},
+  {"position": -450, "name": "45.0W Ku-band Intelsat 14", "changed": {"lyngsat": {"date": "2026-03-12"}}, "lines": [
+   {"line": "11605 H 990 DVB-S QPSK 2/3", "frequency": 11605000, "symbol_rate": 990000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
