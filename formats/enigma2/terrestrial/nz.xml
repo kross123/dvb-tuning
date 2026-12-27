@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<locations>
+	<terrestrial name="New Zealand: channels in use (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:in-use" channelplan="new-zealand" oldnames="All Regions, New Zealand, (Europe DVB-T/T2)">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="New Zealand: all possible channels (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:possible" channelplan="new-zealand">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Auckland Infill (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:aucklandinfill" channelplan="new-zealand">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Auckland Waiatarua (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:aucklandwaiatarua" channelplan="new-zealand">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Cape Wanbrow (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:capewanbrow" channelplan="new-zealand">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Christchurch (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:christchurch" channelplan="new-zealand">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Dunedin (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:dunedin" channelplan="new-zealand">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Gisborne (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:gisborne" channelplan="new-zealand">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Hamilton (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:hamilton" channelplan="new-zealand">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Hawkes Bay Mt Erin (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:hawkesbaymterin" channelplan="new-zealand">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Hawkes Bay Napier (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:hawkesbaynapier" channelplan="new-zealand">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Invercargill (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:invercargill" channelplan="new-zealand">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Manawatu (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:manawatu" channelplan="new-zealand">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Nelson (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:nelson" channelplan="new-zealand">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Northland (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:northland" channelplan="new-zealand">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Rotorua (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:rotorua" channelplan="new-zealand">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Taranaki (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:taranaki" channelplan="new-zealand">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Tasman (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:tasman" channelplan="new-zealand">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Taupo (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:taupo" channelplan="new-zealand">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Tauranga (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:tauranga" channelplan="new-zealand">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Timaru (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:timaru" channelplan="new-zealand">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Waikato (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:waikato" channelplan="new-zealand">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Wairarapa (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:wairarapa" channelplan="new-zealand">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Wanganui (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:wanganui" channelplan="new-zealand">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Wellington Infill (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:wellingtoninfill" channelplan="new-zealand">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Wellington Kaukau (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:wellingtonkaukau" channelplan="new-zealand">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Wellington Ngarara (New Zealand DVB-T)" flags="5" countrycode="NZL" id="nz:rsm:wellingtonngarara" channelplan="new-zealand">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+</locations>
