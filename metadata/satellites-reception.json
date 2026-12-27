@@ -1,0 +1,13 @@
+{
+ "format": 1,
+ "generated": "2026-12-27",
+ "min_accounts": 3,
+ "scan_max_age_days": 90,
+ "dish_bands": [
+  "up to 60 cm",
+  "65-80 cm",
+  "85-100 cm",
+  "120 cm and more"
+ ],
+ "cells": []
+}
