@@ -1,0 +1,247 @@
+{
+	"about": "the last request per source and the mark of its parser then (dvbgen/official/feeds.py fetch: at most one request a week per source): written before and after every request, failed ones too",
+	"sources": {
+		"at-kabelplus": {
+			"last_request": "2026-12-26T18:13:06Z",
+			"parser": "e0f4b21bf951cfec528f55a866e7949973ba036004b85afddf2e4b2bc1761c1d",
+			"result": "the time the feed of the last run was read"
+		},
+		"at-magenta": {
+			"last_request": "2026-12-21T23:43:14Z",
+			"parser": "b0df8cba20a352b80555c909d19416bf2fe14bc650862d999e44eb2af894cd30",
+			"result": "the time the feed of the last run was read"
+		},
+		"at-rkm": {
+			"last_request": "2026-12-26T18:13:16Z",
+			"parser": "73b406c4687a7876e4d30d7e82c67d22e7f3e147a386e41326921437f3034a3f",
+			"result": "the time the feed of the last run was read"
+		},
+		"at-rtr": {
+			"last_request": "2026-12-27T12:02:05Z",
+			"parser": "2f1625af762b44215cfb15a9acfc19b4c3467968643edd64ff8f1e43dd310da8",
+			"result": "error: URLError: <urlopen error [Errno 111] Connection refused>"
+		},
+		"at-salzburgag": {
+			"last_request": "2026-12-26T18:13:21Z",
+			"parser": "9528adf423da032fce052001b46301119f2c32d45258519aac48c29620d34b69",
+			"result": "the time the feed of the last run was read"
+		},
+		"ax-alcom": {
+			"last_request": "2026-12-26T18:13:27Z",
+			"parser": "c87f787c486d39b4472e20c0b2fdaed77b5019627aec1512e886613c60260e9f",
+			"result": "the time the feed of the last run was read"
+		},
+		"be-telenet": {
+			"last_request": "2026-12-21T23:43:19Z",
+			"parser": "1d9978ba162a72753c7b51e8a8ab690803e97ba87111ef9ce950a6e82f61b05e",
+			"result": "the time the feed of the last run was read"
+		},
+		"be-voo": {
+			"last_request": "2026-12-21T23:43:25Z",
+			"parser": "7ff2b998c8851ab1ea880c0dc385965306aad720f7372f8a403b0f7cb08cb509",
+			"result": "the time the feed of the last run was read"
+		},
+		"ca-ised": {
+			"last_request": "2026-12-26T18:13:48Z",
+			"parser": "ce852fe0271eda5dc064bd13f00975fd3b4c591dba71acb6f28182fb6d22a3fc",
+			"result": "the time the feed of the last run was read"
+		},
+		"ch-quickline": {
+			"last_request": "2026-12-26T18:14:08Z",
+			"parser": "57a6ce2a9686a73661e6c09976b9b5e6ad4c480befea4330241b588d2e8d16e3",
+			"result": "the time the feed of the last run was read"
+		},
+		"de-dachau": {
+			"last_request": "2026-12-26T18:14:18Z",
+			"parser": "978b0bd410f8d034b9b1e2a6b4fdd53e3c4e6be0c4685b72c4e1ab65dbf33ebb",
+			"result": "the time the feed of the last run was read"
+		},
+		"de-dvbt2hd": {
+			"last_request": "2026-12-21T23:43:08Z",
+			"parser": "0bf46f3eb542cd78369b648a1a5b547a6be20b6254913b3ee00c946da810a986",
+			"result": "the time the feed of the last run was read"
+		},
+		"de-engen": {
+			"last_request": "2026-12-26T18:14:28Z",
+			"parser": "637db797c89f524c5ed8ebc80c80e39be86ab9d1bfd83e61888d75201aee80bf",
+			"result": "the time the feed of the last run was read"
+		},
+		"de-mdcc": {
+			"last_request": "2026-12-26T18:14:39Z",
+			"parser": "ce27c6964f65fe47a8cdb33790792b9e6ce2c4844db3fe0bfc64598db897a476",
+			"result": "the time the feed of the last run was read"
+		},
+		"de-netcologne": {
+			"last_request": "2026-12-26T18:14:49Z",
+			"parser": "616daab83f5180313c1fda8fe5301a7b42ee9899f15b570a57e7fae80ac99659",
+			"result": "the time the feed of the last run was read"
+		},
+		"de-pyur": {
+			"last_request": "2026-12-26T18:14:59Z",
+			"parser": "38d25367f1c0c39f80fcca716a36774e955a8022299affbb3d6567aad0a78c0c",
+			"result": "the time the feed of the last run was read"
+		},
+		"de-rftkabel": {
+			"last_request": "2026-12-26T18:15:04Z",
+			"parser": "662e25f8c14375199b94eb71abf4fcb9694121b24300897af4e035fb251a3733",
+			"result": "the time the feed of the last run was read"
+		},
+		"de-wilhelmtel": {
+			"last_request": "2026-12-26T18:15:10Z",
+			"parser": "1c7546181fe09afcf7b8582a13eb58ba5ea91d468eb6b1e7a463be5d323fcb17",
+			"result": "the time the feed of the last run was read"
+		},
+		"dk-digst": {
+			"last_request": "2026-12-26T18:15:21Z",
+			"parser": "27c7cbad6539fbdc93e88a84e0940b2991ea8bf4a9a616e1c1df2c1b60dfcf10",
+			"result": "the time the feed of the last run was read"
+		},
+		"ee-elisa": {
+			"last_request": "2026-12-26T18:15:27Z",
+			"parser": "3c728c75cbabb36c99d17b8cf0161f153f1354b533d5638a05cb8717f4eae2ef",
+			"result": "the time the feed of the last run was read"
+		},
+		"ee-levira": {
+			"last_request": "2026-12-21T23:50:35Z",
+			"parser": "672aea424c712c587091659ced760a56ba0909a5bc27c36c3c02d9de274e63b9",
+			"result": "the time the feed of the last run was read"
+		},
+		"es-mtdfp": {
+			"last_request": "2026-12-21T23:45:55Z",
+			"parser": "4e790574468c35b895b5497416c19dd5dde10005dc372d27ed4c0cdeecf3c1b9",
+			"result": "the time the feed of the last run was read"
+		},
+		"es-mtdfpregional": {
+			"last_request": "2026-12-21T23:47:51Z",
+			"parser": "16876afcd0561039a1f35f8857d69ace5f04b9ed92418d932dce478c1becf5d9",
+			"result": "the time the feed of the last run was read"
+		},
+		"fi-elisa": {
+			"last_request": "2026-12-26T18:15:32Z",
+			"parser": "95caafed0fb82a9a78479a701093ae665dc0e2904d7b2ba2c4c9ccf6ac4cc24e",
+			"result": "the time the feed of the last run was read"
+		},
+		"fi-lounea": {
+			"last_request": "2026-12-21T23:48:18Z",
+			"parser": "5d5c9e504111a324d02c7024b6bb4e6b0cfe0cde36dbd92821610fe86052475c",
+			"result": "the time the feed of the last run was read"
+		},
+		"fi-telia": {
+			"last_request": "2026-12-21T23:48:24Z",
+			"parser": "67b32d79af48ffa936d14664caa32693496920aae3acae8ae1df17b1779ba589",
+			"result": "the time the feed of the last run was read"
+		},
+		"fi-traficom": {
+			"last_request": "2026-12-21T23:42:58Z",
+			"parser": "0460f6a7694641e264897c2e1b25dfb55a5f90c06ee79ee559584bf416ac690e",
+			"result": "the time the feed of the last run was read"
+		},
+		"fr-jorf": {
+			"kept": [],
+			"last_request": "2026-12-24T09:35:42Z",
+			"parser": "0c68fe07cca7b06d735806ef320f78cebc905876722d79e179a7e385cd56c4e5",
+			"read_to": "20261201-220211",
+			"result": "the time the feed of the last run was read"
+		},
+		"hu-nmhh": {
+			"last_request": "2026-12-21T23:46:16Z",
+			"parser": "d938a5b730b6745c1d3f7ed1c19e53d8819172904f3743b7401bac8102714171",
+			"result": "the time the feed of the last run was read"
+		},
+		"hu-tarr": {
+			"last_request": "2026-12-26T20:18:30Z",
+			"parser": "070e31d6723e112e866d74cf68ec18d0135ba99295c9fa3e8495565c4e091444",
+			"result": "the time the feed of the last run was read"
+		},
+		"ie-2rn": {
+			"last_request": "2026-12-21T23:50:30Z",
+			"parser": "2be85d9b8b744386b7a9ee6d7449e9d97f935f79a79c898b2a0025a2967d70fc",
+			"result": "the time the feed of the last run was read"
+		},
+		"is-fjarskiptastofa": {
+			"last_request": "2026-12-21T23:48:07Z",
+			"parser": "b59bfa03913aa2f71374455acbbc8e29398f46f32522257818a1ad3930fee31f",
+			"result": "the time the feed of the last run was read"
+		},
+		"li-dorfnetz": {
+			"last_request": "2026-12-21T23:49:59Z",
+			"parser": "007ec88053cee29111bdb5c4891a6180c8b9094de00e83d051da0f8ce39e98ad",
+			"result": "the time the feed of the last run was read"
+		},
+		"lt-rrt": {
+			"last_request": "2026-12-21T23:48:02Z",
+			"parser": "3c4546e7bc51b8f18d3a78562994f2b3c48a75aae49a053fbfc1bb36b20087cc",
+			"result": "the time the feed of the last run was read"
+		},
+		"lv-lvrtc": {
+			"last_request": "2026-12-21T23:50:45Z",
+			"parser": "5636efcb7d10f886b2ab157315eff0728ae39ac7bc8d875913b088e1c3ed9c84",
+			"result": "the time the feed of the last run was read"
+		},
+		"ma-haca": {
+			"last_request": "2026-12-27T01:05:17Z",
+			"parser": "f15be2edf25fc7e0db0fcf42b92f178b798ec25c71f5a2e03287cffee2908bed",
+			"result": "the time the feed of the last run was read"
+		},
+		"mk-telekabel": {
+			"last_request": "2026-12-21T23:49:49Z",
+			"parser": "e15305d75962dc114760a3621f9f95c2a37c6f6223edf627cc6a881788d99c2c",
+			"result": "the time the feed of the last run was read"
+		},
+		"nl-rdi": {
+			"last_request": "2026-12-21T23:46:26Z",
+			"parser": "54326e3da3c6f39ec4afce3e66f23ad3bad08a200ccf6c99b2613382fb708b82",
+			"result": "the time the feed of the last run was read"
+		},
+		"nz-rsm": {
+			"last_request": "2026-12-21T23:50:40Z",
+			"parser": "7b57447619974f1f7d8fdb5a4beb49eb487cec1b232e0d71a4ae356962760d21",
+			"result": "the time the feed of the last run was read"
+		},
+		"pl-uke": {
+			"last_request": "2026-12-21T23:50:10Z",
+			"parser": "ede3cb704a87a488a7913444eb69f0b4f10806cb98b80ca043d48140bfe124d4",
+			"result": "the time the feed of the last run was read"
+		},
+		"pl-zwmedia": {
+			"last_request": "2026-12-26T18:16:03Z",
+			"parser": "618138dc6c4f8a329435558682b9c212e4682243f68b03bc66ff6be8483606f7",
+			"result": "the time the feed of the last run was read"
+		},
+		"pt-meo": {
+			"last_request": "2026-12-21T23:47:57Z",
+			"parser": "3703054f715e317bacf6e69cb0d1fe2d2f34d6643e5eb48a99041828aa4351ec",
+			"result": "the time the feed of the last run was read"
+		},
+		"ro-radiocom": {
+			"last_request": "2026-12-26T18:16:08Z",
+			"parser": "4d494555daa02fdbbba0477ffd6f918e71f50e8625e439a793f5eed19c42fc03",
+			"result": "the time the feed of the last run was read"
+		},
+		"se-teracom": {
+			"last_request": "2026-12-21T23:45:15Z",
+			"parser": "38451d9f05664047aff90de5b7947215c00c7bbaadfe701644d547f006011c96",
+			"result": "the time the feed of the last run was read"
+		},
+		"sk-teleoff": {
+			"last_request": "2026-12-21T23:46:06Z",
+			"parser": "63c35c730ca14b4b56803a477762682734541807062f989bf26a5f4f03e23592",
+			"result": "the time the feed of the last run was read"
+		},
+		"ua-maxnet": {
+			"last_request": "2026-12-26T18:16:14Z",
+			"parser": "5bdb9802d29b74f462a4d810bd7a991f53e3dd81961effa25ae0a8a3a1135d32",
+			"result": "the time the feed of the last run was read"
+		},
+		"us-fcc": {
+			"last_request": "2026-12-22T08:49:47Z",
+			"parser": "185785320eb4b8b87b73e80cb732cc680f5636e9a19276e91374984edc72b3e5",
+			"result": "the time the feed was read, outside the workflow"
+		},
+		"uz-uzdtv": {
+			"last_request": "2026-12-26T18:16:19Z",
+			"parser": "fed2ba2874543fa0409b1684766d185922d2af2f143f06d16ea5c510625dfef7",
+			"result": "the time the feed of the last run was read"
+		}
+	}
+}

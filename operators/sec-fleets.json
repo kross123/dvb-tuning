@@ -1,0 +1,48 @@
+{
+	"EchoStar": {
+		"fetched": "2026-11-03",
+		"format": "satgen-fleet",
+		"operator": "EchoStar",
+		"satellites": [
+			{
+				"name": "EchoStar 10",
+				"position": -110.0
+			},
+			{
+				"name": "EchoStar 11",
+				"position": -110.0
+			},
+			{
+				"name": "EchoStar 14",
+				"position": -119.0
+			},
+			{
+				"name": "EchoStar 15",
+				"position": -119.0
+			},
+			{
+				"name": "EchoStar 16",
+				"position": -61.5
+			},
+			{
+				"name": "EchoStar 18",
+				"position": -61.5
+			},
+			{
+				"name": "EchoStar 23",
+				"position": -110.0
+			},
+			{
+				"name": "EchoStar 25",
+				"position": -110.0
+			}
+		],
+		"source": {
+			"accession": "0001104659-26-121675",
+			"form": "10-Q",
+			"period": "2026-09-30",
+			"url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-20260930x10q.htm"
+		},
+		"version": 1
+	}
+}
