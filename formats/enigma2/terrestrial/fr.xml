@@ -1,0 +1,585 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<locations>
+	<terrestrial name="France: channels in use (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:in-use" channelplan="europe" oldnames="France TNT (Europe DVB-T/T2)">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="France: all possible channels (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:possible" channelplan="europe">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Abbeville (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:abbeville" channelplan="europe">
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Agen (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:agen" channelplan="europe">
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Alençon (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:alencon" channelplan="europe">
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Alès, Privas (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:alesprivas" channelplan="europe">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Amiens, Saint-Quentin, Creil (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:amienssaintquentincreil" channelplan="europe">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Angers (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:angers" channelplan="europe">
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Angoulême, Niort, Saintes, Châtellerault (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:angoulemeniortsainteschatellerault" channelplan="europe">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="650166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Annecy (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:annecy" channelplan="europe">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Auxerre, Sens (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:auxerresens" channelplan="europe">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Avignon (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:avignon" channelplan="europe">
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Besançon, Montbéliard, Belfort (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:besanconmontbeliardbelfort" channelplan="europe">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Bordeaux (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:bordeaux" channelplan="europe">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bourges, Vierzon (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:bourgesvierzon" channelplan="europe">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Brest, Quimper, Lannion (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:brestquimperlannion" channelplan="europe">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="650166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Carcassonne (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:carcassonne" channelplan="europe">
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Clermont-Ferrand, Bellerive-sur-Allier (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:clermontferrandbellerivesurallier" channelplan="europe">
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Cours-la-Ville (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:courslaville" channelplan="europe">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Forbach (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:forbach" channelplan="europe">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Gap (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:gap" channelplan="europe">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Gournay-en-Bray (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:gournayenbray" channelplan="europe">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Grasse (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:grasse" channelplan="europe">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Hirson (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:hirson" channelplan="europe">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Laval (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:laval" channelplan="europe">
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Lavelanet, Bélesta (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:lavelanetbelesta" channelplan="europe">
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Le Mans, Saumur (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:lemanssaumur" channelplan="europe">
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Le Puy, Lachapelle-Graillouse (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:lepuylachapellegraillouse" channelplan="europe">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Lesparre (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:lesparre" channelplan="europe">
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Limoges (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:limoges" channelplan="europe">
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Lyon, Saint-Étienne, Roanne, Romans-sur-Isère (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:lyonsaintetienneroanneromanssurisere" channelplan="europe">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="650166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Manosque (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:manosque" channelplan="europe">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Mantes (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:mantes" channelplan="europe">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Marseille (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:marseille" channelplan="europe">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Meaux, Souppes-sur-Loing (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:meauxsouppessurloing" channelplan="europe">
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mende (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:mende" channelplan="europe">
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Millau (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:millau" channelplan="europe">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Monsols (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:monsols" channelplan="europe">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Montpellier, Durban-Corbières (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:montpellierdurbancorbieres" channelplan="europe">
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Mézières Sury (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:mezieressury" channelplan="europe">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Nancy (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:nancy" channelplan="europe">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nantes, Saint-Nazaire, La Roche-sur-Yon (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:nantessaintnazairelarochesuryon" channelplan="europe">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Nevers (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:nevers" channelplan="europe">
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Orléans (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:orleans" channelplan="europe">
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Paris (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:paris" channelplan="europe">
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="4" guard_interval="0" transmission_mode="6" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="2" code_rate_hp="2" guard_interval="0" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Pau, Aire-sur-l'Adour (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:pauairesurladour" channelplan="europe">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Perpignan, Prades (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:perpignanprades" channelplan="europe">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658166000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Poncin (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:poncin" channelplan="europe">
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Reims, Soissons (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:reimssoissons" channelplan="europe">
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Rennes, Saint-Malo, Saint-Brieuc (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:rennessaintmalosaintbrieuc" channelplan="europe">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Rouen, Évreux (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:rouenevreux" channelplan="europe">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Saint-Chamond (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:saintchamond" channelplan="europe">
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Saint-Galmier (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:saintgalmier" channelplan="europe">
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Saint-Paul-sur-Isère, Aigueblanche (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:saintpaulsurisereaigueblanche" channelplan="europe">
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Strasbourg (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:strasbourg" channelplan="europe">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Toulouse (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:toulouse" channelplan="europe">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Tours, Blois (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:toursblois" channelplan="europe">
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Troyes (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:troyes" channelplan="europe">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Valenciennes, Maubeuge (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:valenciennesmaubeuge" channelplan="europe">
+		<transponder centre_frequency="474166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="490166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634166000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Vannes, Lorient (Europe DVB-T)" flags="5" countrycode="FRA" id="fr:arcom:vanneslorient" channelplan="europe">
+		<transponder centre_frequency="482166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="506166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="514166000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570166000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690166000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+</locations>
