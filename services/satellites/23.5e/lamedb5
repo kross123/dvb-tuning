@@ -1,0 +1,633 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 23.5E, generated 2026-12-27; 25 transponders, 605 services (0 new, 0 gone since the previous version), confirmed by 3 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:00eb0000:0c82:0003,s:11739000:29900000:1:3:235:2:0:1:2:0:2
+t:00eb0000:0c88:0003,s:11856000:29900000:1:3:235:2:0:1:2:0:2
+t:00eb0000:0c8b:0003,s:11914000:30000000:0:3:235:2:0:1:2:0:2
+t:00eb0000:0c8c:0003,s:11934000:29900000:1:3:235:2:0:1:2:0:2
+t:00eb0000:0c8e:0003,s:11973000:29900000:1:3:235:2:0:1:2:0:2
+t:00eb0000:0c90:0003,s:12012000:29900000:1:3:235:2:0:1:2:0:2
+t:00eb0000:0c91:0003,s:12032000:27500000:0:9:235:2:0:1:1:0:2
+t:00eb0000:0c93:0003,s:12070000:27500000:0:3:235:2:0
+t:00eb0000:0c94:0003,s:12090000:29900000:1:3:235:2:0:1:2:0:2
+t:00eb0000:0c95:0003,s:12110000:29900000:0:3:235:2:0:1:2:0:2
+t:00eb0000:0c96:0003,s:12129000:29900000:1:3:235:2:0:1:2:0:2
+t:00eb0000:0c97:0003,s:12148000:30000000:0:2:235:2:0:1:2:0:2
+t:00eb0000:0c98:0003,s:12168000:27500000:1:3:235:2:0
+t:00eb0000:0c99:0003,s:12188000:29900000:0:3:235:2:0:1:2:0:2
+t:00eb0000:0c9c:0003,s:12246000:30000000:1:3:235:2:0:1:2:0:2
+t:00eb0000:0c9d:0003,s:12266000:29900000:0:3:235:2:0:1:2:0:2
+t:00eb0000:0c9e:0003,s:12285000:30000000:1:2:235:2:0:1:2:0:2
+t:00eb0000:0c9f:0003,s:12304000:30000000:0:3:235:2:0:1:2:0:2
+t:00eb0000:0ca1:0003,s:12344000:29900000:0:3:235:2:0:1:2:0:2
+t:00eb0000:0ca2:0003,s:12363000:29500000:1:3:235:2:0:1:2:0:2
+t:00eb0000:0ca4:0003,s:12402000:30000000:1:3:235:2:0:1:2:0:2
+t:00eb0000:0ca5:0003,s:12422000:30000000:0:3:235:2:0:1:2:0:2
+t:00eb0000:0ca6:0003,s:12441000:30000000:1:3:235:2:0:1:2:0:2
+t:00eb0000:0ca7:0003,s:12460000:30000000:0:3:235:2:0:1:2:0:2
+t:00eb0000:0ca8:0003,s:12480000:30000000:1:3:235:2:0:1:2:0:2
+s:178e:00eb0000:0c82:0003:22:0:0,"Star Channel",p:M7 Group
+s:17b1:00eb0000:0c82:0003:22:0:0,"Disney Channel",p:M7 Group
+s:17b3:00eb0000:0c82:0003:22:0:0,"ONS",p:M7 Group
+s:17b4:00eb0000:0c82:0003:25:0:0,"ESPN 4 HD",p:M7 Group
+s:17c0:00eb0000:0c82:0003:25:0:0,"NPO2 HD",p:M7 Group
+s:17ca:00eb0000:0c82:0003:25:0:0,"SBS6 HD",p:M7 Group
+s:17cc:00eb0000:0c82:0003:25:0:0,"ESPN HD",p:M7 Group
+s:17ce:00eb0000:0c82:0003:25:0:0,"FILMBOX+ One",p:M7 Group
+s:17cf:00eb0000:0c82:0003:25:0:0,"CANAL+ Action",p:M7 Group
+s:17d0:00eb0000:0c82:0003:25:0:0,"AutoMotorSport HD",p:M7 Group
+s:17e0:00eb0000:0c82:0003:22:0:0,"CD Infokanaal",p:M7 Group
+s:17e1:00eb0000:0c82:0003:22:0:0,"TVV Infokanaal",p:M7 Group
+s:17e2:00eb0000:0c82:0003:25:0:0,"Vixen HD",p:M7 Group
+s:17e3:00eb0000:0c82:0003:22:0:0,"HirTV",p:M7 Group
+s:17e5:00eb0000:0c82:0003:22:0:0,"M1",p:M7 Group
+s:17e6:00eb0000:0c82:0003:22:0:0,"M2 / Petofi",p:M7 Group
+s:17e7:00eb0000:0c82:0003:22:0:0,"M4",p:M7 Group
+s:17e8:00eb0000:0c82:0003:22:0:0,"RTL",p:M7 Group
+s:17e9:00eb0000:0c82:0003:22:0:0,"TV2",p:M7 Group
+s:17ea:00eb0000:0c82:0003:22:0:0,"FIGHTBOX",p:M7 Group
+s:17eb:00eb0000:0c82:0003:22:0:0,"Story 4 CZ",p:M7 Group
+s:17ee:00eb0000:0c82:0003:2:0:0,"Q-Music",p:M7 Group
+s:17ef:00eb0000:0c82:0003:2:0:0,"Joe",p:M7 Group
+s:17f0:00eb0000:0c82:0003:2:0:0,"Arrow Classic Rock",p:M7 Group
+s:17f1:00eb0000:0c82:0003:2:0:0,"Alleen Klassiek",p:M7 Group
+s:17f2:00eb0000:0c82:0003:2:0:0,"Radio Veronica",p:M7 Group
+s:182f:00eb0000:0c82:0003:2:0:0,"FunX",p:M7 Group
+s:1830:00eb0000:0c82:0003:2:0:0,"L1Radio",p:M7 Group
+s:1831:00eb0000:0c82:0003:2:0:0,"Radio Veronica De Beste 80s",p:M7 Group
+s:1b6c:00eb0000:0c88:0003:25:0:0,"RTL4 HD",p:M7 Group
+s:1b6f:00eb0000:0c88:0003:25:0:0,"RTL5 HD",p:M7 Group
+s:1b73:00eb0000:0c88:0003:25:0:0,"RTL7 HD",p:M7 Group
+s:1b76:00eb0000:0c88:0003:25:0:0,"VTM HD",p:M7 Group
+s:1b7c:00eb0000:0c88:0003:25:0:0,"RTL8 HD",p:M7 Group
+s:1b90:00eb0000:0c88:0003:25:0:0,"VTM 2 HD",p:M7 Group
+s:1b91:00eb0000:0c88:0003:25:0:0,"Play",p:M7 Group
+s:1b92:00eb0000:0c88:0003:22:0:0,"RTL Z",p:M7 Group
+s:1b95:00eb0000:0c88:0003:22:0:0,"Play Actie",p:M7 Group
+s:1b97:00eb0000:0c88:0003:22:0:0,"Crime+Investigation",p:M7 Group
+s:1bfc:00eb0000:0c88:0003:25:0:0,"ESPN 2 HD",p:M7 Group
+s:1bfd:00eb0000:0c88:0003:25:0:0,"Nautical HD",p:M7 Group
+s:1bfe:00eb0000:0c88:0003:25:0:0,"Penthouse Gold",p:M7 Group
+s:1bff:00eb0000:0c88:0003:25:0:0,"Penthouse Reality TV",p:M7 Group
+s:1c0c:00eb0000:0c88:0003:25:0:0,"Penthouse Gold CZ",p:M7 Group
+s:1c0d:00eb0000:0c88:0003:25:0:0,"Penthouse Reality TV CZ",p:M7 Group
+s:1c10:00eb0000:0c88:0003:22:0:0,"Duna World / M4 Sport+",p:M7 Group
+s:1c15:00eb0000:0c88:0003:22:0:0,"Film+ Hungary",p:M7 Group
+s:1c16:00eb0000:0c88:0003:22:0:0,"Duna SD",p:M7 Group
+s:1c17:00eb0000:0c88:0003:22:0:0,"Cool",p:M7 Group
+s:4e20:00eb0000:0c8b:0003:1:0:0,"mSAT Info",p:Telekom Srbija
+s:4e21:00eb0000:0c8b:0003:25:0:0,"RTS 1 HD",p:Telekom Srbija
+s:4e22:00eb0000:0c8b:0003:25:0:0,"RTS 2 HD",p:Telekom Srbija
+s:4e23:00eb0000:0c8b:0003:25:0:0,"SUPERSTAR TV HD",p:Telekom Srbija
+s:4e2c:00eb0000:0c8b:0003:1:0:0,"Superstar 2",p:Telekom Srbija
+s:4e32:00eb0000:0c8b:0003:25:0:0,"Agro TV HD",p:Telekom Srbija
+s:4e33:00eb0000:0c8b:0003:1:0:0,"Dexy TV",p:Telekom Srbija
+s:4e6f:00eb0000:0c8b:0003:1:0:0,"RTS Klasika",p:Telekom Srbija
+s:4e7a:00eb0000:0c8b:0003:1:0:0,"RTS Život",p:Telekom Srbija
+s:4e7b:00eb0000:0c8b:0003:1:0:0,"RTS Drama",p:Telekom Srbija
+s:4e7c:00eb0000:0c8b:0003:1:0:0,"RTS Kolo",p:Telekom Srbija
+s:4e7d:00eb0000:0c8b:0003:1:0:0,"RTS Trezor",p:Telekom Srbija
+s:4e7e:00eb0000:0c8b:0003:1:0:0,"RTS Muzika",p:Telekom Srbija
+s:4e7f:00eb0000:0c8b:0003:1:0:0,"RTS Poletarac",p:Telekom Srbija
+s:4e82:00eb0000:0c8b:0003:1:0:0,"RTS 3 HD",p:Telekom Srbija
+s:4e83:00eb0000:0c8b:0003:25:0:0,"RTS Svet HD",p:Telekom Srbija
+s:4ea3:00eb0000:0c8b:0003:1:0:0,"Dox TV",p:Telekom Srbija
+s:4ec4:00eb0000:0c8b:0003:1:0:0,"Blic TV HD",p:Telekom Srbija
+s:4ef2:00eb0000:0c8b:0003:1:0:0,"M1",p:Telekom Srbija
+s:4ef3:00eb0000:0c8b:0003:1:0:0,"Arena_Sport 5",p:Telekom Srbija
+s:4ef4:00eb0000:0c8b:0003:1:0:0,"RTL",p:Telekom Srbija
+s:4ef8:00eb0000:0c8b:0003:1:0:0,"RTL KETTŐ",p:Telekom Srbija
+s:4ef9:00eb0000:0c8b:0003:1:0:0,"Duna",p:Telekom Srbija
+s:4efa:00eb0000:0c8b:0003:1:0:0,"Duna world"
+s:5154:00eb0000:0c8b:0003:2:0:0,"Radio Beograd 1",p:Telekom Srbija
+s:5155:00eb0000:0c8b:0003:2:0:0,"Radio Beograd 2",p:Telekom Srbija
+s:5156:00eb0000:0c8b:0003:2:0:0,"Radio Beograd 202",p:Telekom Srbija
+s:5172:00eb0000:0c8b:0003:2:0:0,"AS FM radio",p:Telekom Srbija
+s:5173:00eb0000:0c8b:0003:2:0:0,"Play radio",p:Telekom Srbija
+s:36e5:00eb0000:0c8c:0003:25:0:0,"Prima MAX HD",p:M7 Group
+s:36e6:00eb0000:0c8c:0003:25:0:0,"Nova Sport 3 HD",p:M7 Group
+s:36e7:00eb0000:0c8c:0003:25:0:0,"Nova Sport 4 HD",p:M7 Group
+s:36e8:00eb0000:0c8c:0003:25:0:0,"Prima ZOOM HD",p:M7 Group
+s:36e9:00eb0000:0c8c:0003:25:0:0,"FILMBOX+ One CZ",p:M7 Group
+s:36ea:00eb0000:0c8c:0003:22:0:0,"CS Film/CS Horror",p:M7 Group
+s:36ec:00eb0000:0c8c:0003:25:0:0,"Prima Krimi HD",p:M7 Group
+s:36ed:00eb0000:0c8c:0003:22:0:0,"Prima STAR",p:M7 Group
+s:36ee:00eb0000:0c8c:0003:22:0:0,"Prima Show",p:M7 Group
+s:36ef:00eb0000:0c8c:0003:22:0:0,"Prima Love",p:M7 Group
+s:36f1:00eb0000:0c8c:0003:22:0:0,"Senzi",p:M7 Group
+s:36f2:00eb0000:0c8c:0003:22:0:0,"FILMBOX+ One SK",p:M7 Group
+s:36f3:00eb0000:0c8c:0003:22:0:0,"Viasat True Crime",p:M7 Group
+s:36f5:00eb0000:0c8c:0003:22:0:0,"Cartoon Network CZ",p:M7 Group
+s:36f6:00eb0000:0c8c:0003:22:0:0,"Spektrum Home",p:M7 Group
+s:36f8:00eb0000:0c8c:0003:22:0:0,"Film+ SK",p:M7 Group
+s:36fb:00eb0000:0c8c:0003:22:0:0,"AMC",p:M7 Group
+s:36fc:00eb0000:0c8c:0003:22:0:0,"Disney CZ",p:M7 Group
+s:36fe:00eb0000:0c8c:0003:22:0:0,"TV Paprika",p:M7 Group
+s:36ff:00eb0000:0c8c:0003:25:0:0,"CNN Prima News HD",p:M7 Group
+s:3700:00eb0000:0c8c:0003:25:0:0,"Viasat Epic Drama HD",p:M7 Group
+s:3701:00eb0000:0c8c:0003:22:0:0,"JOJ Svet CZ",p:M7 Group
+s:371e:00eb0000:0c8e:0003:25:0:0,"Nova Sport 2 HD",p:M7 Group
+s:371f:00eb0000:0c8e:0003:22:0:0,"Galaxy4",p:M7 Group
+s:3720:00eb0000:0c8e:0003:22:0:0,"Markiza International",p:M7 Group
+s:3721:00eb0000:0c8e:0003:22:0:0,"Nova Krimi",p:M7 Group
+s:3722:00eb0000:0c8e:0003:25:0:0,"Nova Fun HD",p:M7 Group
+s:3723:00eb0000:0c8e:0003:22:0:0,"Nova Lady",p:M7 Group
+s:3724:00eb0000:0c8e:0003:25:0:0,"Kanal1 Xtra",p:M7 Group
+s:3725:00eb0000:0c8e:0003:25:0:0,"Prima COOL HD SK",p:M7 Group
+s:3726:00eb0000:0c8e:0003:25:0:0,"Prima Love HD SK",p:M7 Group
+s:372b:00eb0000:0c8e:0003:22:0:0,"AMC SK",p:M7 Group
+s:372c:00eb0000:0c8e:0003:25:0:0,"Nova Sport 5 HD (CZ)",p:M7 Group
+s:372e:00eb0000:0c8e:0003:22:0:0,"SuperTV2",p:M7 Group
+s:3731:00eb0000:0c8e:0003:25:0:0,"Markiza HD",p:M7 Group
+s:3732:00eb0000:0c8e:0003:25:0:0,"DOMA HD",p:M7 Group
+s:3733:00eb0000:0c8e:0003:25:0:0,"CANAL+ Sport (CZ)",p:M7 Group
+s:3734:00eb0000:0c8e:0003:25:0:0,"CANAL+ Sport (SK)",p:M7 Group
+s:3736:00eb0000:0c8e:0003:25:0:0,"CANAL+ Action",p:M7 Group
+s:3746:00eb0000:0c8e:0003:2:0:0,"Proglas",p:M7 Group
+s:3c29:00eb0000:0c90:0003:25:0:0,"Kanal1 Sport",p:M7 Group
+s:3c2a:00eb0000:0c90:0003:22:0:0,"LALA TV",p:M7 Group
+s:3c2b:00eb0000:0c90:0003:22:0:0,"Markiza Klasik",p:M7 Group
+s:3c2c:00eb0000:0c90:0003:25:0:0,"Cinemax HD",p:M7 Group
+s:3c2d:00eb0000:0c90:0003:25:0:0,"Film Europe HD",p:M7 Group
+s:3c2e:00eb0000:0c90:0003:25:0:0,"FILMBOX+ Emotion HD",p:M7 Group
+s:3c2f:00eb0000:0c90:0003:22:0:0,"Viasat Explore",p:M7 Group
+s:3c30:00eb0000:0c90:0003:25:0:0,"Sport 1 HD CZ",p:M7 Group
+s:3c34:00eb0000:0c90:0003:22:0:0,"FILMBOX+ Comedy",p:M7 Group
+s:3c37:00eb0000:0c90:0003:22:0:0,"JimJam CZ",p:M7 Group
+s:3c38:00eb0000:0c90:0003:25:0:0,"CANAL+ Sport 2 (SK)",p:M7 Group
+s:3c3a:00eb0000:0c90:0003:22:0:0,"Retro Music TV",p:M7 Group
+s:3c3c:00eb0000:0c90:0003:25:0:0,"JEDNOTKA",p:M7 Group
+s:3c3d:00eb0000:0c90:0003:25:0:0,"DVOJKA",p:M7 Group
+s:3c3e:00eb0000:0c90:0003:25:0:0,"STVR 24",p:M7 Group
+s:3c3f:00eb0000:0c90:0003:25:0:0,"STVR SPORT",p:M7 Group
+s:17d8:00eb0000:0c91:0003:1:0:0,"TVGE Internacional"
+s:17d9:00eb0000:0c91:0003:2:0:0,"Radio Nacional"
+s:334b:00eb0000:0c93:0003:25:0:0,"Sport 1 SK HD",p:M7 Group
+s:334c:00eb0000:0c93:0003:25:0:0,"CANAL+",p:M7 Group
+s:334d:00eb0000:0c93:0003:22:0:0,"CS Mystery",p:M7 Group
+s:334e:00eb0000:0c93:0003:22:0:0,"Slager Original",p:M7 Group
+s:334f:00eb0000:0c93:0003:25:0:0,"JOJ KRIMI",p:M7 Group
+s:3350:00eb0000:0c93:0003:22:0:0,"JOJ Family",p:M7 Group
+s:3359:00eb0000:0c93:0003:25:0:0,"JOJ Cinema HD",p:M7 Group
+s:335a:00eb0000:0c93:0003:22:0:0,"CS History",p:M7 Group
+s:335b:00eb0000:0c93:0003:25:0:0,"Seznam.cz HD",p:M7 Group
+s:0302:00eb0000:0c94:0003:25:0:0,"Nat Geo HD",p:M7 Group
+s:0303:00eb0000:0c94:0003:25:0:0,"Nat Geo HD CZ",p:M7 Group
+s:0304:00eb0000:0c94:0003:25:0:0,"National Geographic Wild HD",p:M7 Group
+s:0305:00eb0000:0c94:0003:25:0:0,"National Geographic Wild HD CZ",p:M7 Group
+s:0306:00eb0000:0c94:0003:25:0:0,"National Geographic Wild HD DUT",p:M7 Group
+s:0307:00eb0000:0c94:0003:25:0:0,"HBO HD",p:M7 Group
+s:0308:00eb0000:0c94:0003:25:0:0,"Prima KRIMI SK HD",p:M7 Group
+s:0309:00eb0000:0c94:0003:22:0:0,"OCKO STAR",p:M7 Group
+s:030a:00eb0000:0c94:0003:22:0:0,"Premium",p:M7 Group
+s:030b:00eb0000:0c94:0003:22:0:0,"Cartoonito",p:M7 Group
+s:030c:00eb0000:0c94:0003:25:0:0,"JOJ Sport 2 HD",p:M7 Group
+s:030d:00eb0000:0c94:0003:22:0:0,"Daystar",p:M7 Group
+s:030f:00eb0000:0c94:0003:25:0:0,"Love Nature HD CZ",p:M7 Group
+s:0310:00eb0000:0c94:0003:25:0:0,"Spektrum HD",p:M7 Group
+s:0311:00eb0000:0c94:0003:22:0:0,"Golf Channel",p:M7 Group
+s:0312:00eb0000:0c94:0003:25:0:0,"Nova Sport 6 HD",p:M7 Group
+s:0314:00eb0000:0c94:0003:22:0:0,"Fishing and Hunting",p:M7 Group
+s:0315:00eb0000:0c94:0003:22:0:0,"AXN CZ",p:M7 Group
+s:0318:00eb0000:0c94:0003:25:0:0,"Sport 2 HD",p:M7 Group
+s:0319:00eb0000:0c94:0003:22:0:0,"FEM3",p:M7 Group
+s:031a:00eb0000:0c94:0003:25:0:0,"Love Nature HD INT",p:M7 Group
+s:031b:00eb0000:0c94:0003:25:0:0,"Love Nature HD BNL",p:M7 Group
+s:031c:00eb0000:0c94:0003:22:0:0,"TV Barrandov",p:M7 Group
+s:031d:00eb0000:0c94:0003:22:0:0,"Kino Barrandov",p:M7 Group
+s:031e:00eb0000:0c94:0003:22:0:0,"Barrandov Krimi",p:M7 Group
+s:3cf0:00eb0000:0c95:0003:25:0:0,"Viasat History HD",p:M7 Group
+s:3cf1:00eb0000:0c95:0003:25:0:0,"Viasat Nature HD",p:M7 Group
+s:3cf2:00eb0000:0c95:0003:25:0:0,"Film+ HD",p:M7 Group
+s:3cf3:00eb0000:0c95:0003:25:0:0,"HBO2 HD",p:M7 Group
+s:3cf4:00eb0000:0c95:0003:25:0:0,"HBO3 HD",p:M7 Group
+s:3cf5:00eb0000:0c95:0003:25:0:0,"FILMBOX+ Hits HD",p:M7 Group
+s:3cf6:00eb0000:0c95:0003:25:0:0,"Cinemax2 HD",p:M7 Group
+s:3cf7:00eb0000:0c95:0003:25:0:0,"Film Europe+ HD",p:M7 Group
+s:3cf8:00eb0000:0c95:0003:22:0:0,"Test3",p:M7 Group
+s:3cf9:00eb0000:0c95:0003:22:0:0,"FILMBOX+ Love and Crime",p:M7 Group
+s:3cfa:00eb0000:0c95:0003:25:0:0,"CANAL+ Drama",p:M7 Group
+s:3cfb:00eb0000:0c95:0003:22:0:0,"Minimax",p:M7 Group
+s:3cfc:00eb0000:0c95:0003:22:0:0,"Leo TV (22-06)",p:M7 Group
+s:3cff:00eb0000:0c95:0003:25:0:0,"History HD",p:M7 Group
+s:3d00:00eb0000:0c95:0003:22:0:0,"AXN Black Central Europe",p:M7 Group
+s:3d01:00eb0000:0c95:0003:22:0:0,"AXN White Central Europe",p:M7 Group
+s:3d02:00eb0000:0c95:0003:25:0:0,"Prima Sport",p:M7 Group
+s:51ae:00eb0000:0c96:0003:22:0:0,"Film1 Family",p:M7 Group
+s:51b3:00eb0000:0c96:0003:22:0:0,"Film1 Drama",p:M7 Group
+s:51b8:00eb0000:0c96:0003:22:0:0,"Film1 Action",p:M7 Group
+s:51bd:00eb0000:0c96:0003:22:0:0,"Ziggo Sport 2",p:M7 Group
+s:51c2:00eb0000:0c96:0003:22:0:0,"Ziggo Sport 6",p:M7 Group
+s:51d1:00eb0000:0c96:0003:25:0:0,"SBS9",p:M7 Group
+s:51d5:00eb0000:0c96:0003:22:0:0,"Ment 55",p:M7 Group
+s:51da:00eb0000:0c96:0003:22:0:0,"Eclips TV",p:M7 Group
+s:51db:00eb0000:0c96:0003:25:0:0,"Film1 Premiere HD",p:M7 Group
+s:51e0:00eb0000:0c96:0003:25:0:0,"Ziggo Sport 1",p:M7 Group
+s:51e5:00eb0000:0c96:0003:25:0:0,"NGC HD",p:M7 Group
+s:5273:00eb0000:0c96:0003:22:0:0,"History NL",p:M7 Group
+s:5276:00eb0000:0c96:0003:22:0:0,"VTM Gold",p:M7 Group
+s:5278:00eb0000:0c96:0003:22:0:0,"Ketnet",p:M7 Group
+s:527c:00eb0000:0c96:0003:22:0:0,"VTM XMAS",p:M7 Group
+s:5280:00eb0000:0c96:0003:22:0:0,"VTM 3",p:M7 Group
+s:5282:00eb0000:0c96:0003:22:0:0,"VTM 4",p:M7 Group
+s:5284:00eb0000:0c96:0003:22:0:0,"Man-X",p:M7 Group
+s:5286:00eb0000:0c96:0003:22:0:0,"Play Fictie",p:M7 Group
+s:5287:00eb0000:0c96:0003:22:0:0,"Play Reality",p:M7 Group
+s:52da:00eb0000:0c96:0003:2:0:0,"MNM",p:M7 Group
+s:52db:00eb0000:0c96:0003:2:0:0,"Studio Brussel",p:M7 Group
+s:52dc:00eb0000:0c96:0003:2:0:0,"Klara",p:M7 Group
+s:52eb:00eb0000:0c96:0003:2:0:0,"Sky Radio",p:M7 Group
+s:52ed:00eb0000:0c96:0003:22:0:0,"Sport 10",p:M7 Group
+s:52f3:00eb0000:0c96:0003:22:0:0,"Muzsika TV",p:M7 Group
+s:52f5:00eb0000:0c96:0003:22:0:0,"Slager TV",p:M7 Group
+s:5314:00eb0000:0c96:0003:22:0:0,"RTL GOLD",p:M7 Group
+s:5315:00eb0000:0c96:0003:22:0:0,"TV2 Sef",p:M7 Group
+s:5316:00eb0000:0c96:0003:25:0:0,"Nova Sport 5 HD (SK)",p:M7 Group
+s:5317:00eb0000:0c96:0003:22:0:0,"DOCUBOX",p:M7 Group
+s:5318:00eb0000:0c96:0003:22:0:0,"TV8",p:M7 Group
+s:5319:00eb0000:0c96:0003:22:0:0,"RTL GOLD.",p:M7 Group
+s:189d:00eb0000:0c97:0003:22:0:0,"Test 1"
+s:189e:00eb0000:0c97:0003:22:0:0,"Test 2"
+s:189f:00eb0000:0c97:0003:22:0:0,"Test 3"
+s:18a0:00eb0000:0c97:0003:22:0:0,"Test 4"
+s:18a1:00eb0000:0c97:0003:22:0:0,"Test 5"
+s:18a2:00eb0000:0c97:0003:22:0:0,"Test 6"
+s:18a3:00eb0000:0c97:0003:22:0:0,"Test 7"
+s:18a4:00eb0000:0c97:0003:22:0:0,"Test 8"
+s:18a5:00eb0000:0c97:0003:22:0:0,"Test 9"
+s:18a6:00eb0000:0c97:0003:22:0:0,"Test 10"
+s:18a7:00eb0000:0c97:0003:22:0:0,"Test 11"
+s:18a8:00eb0000:0c97:0003:22:0:0,"Test 12"
+s:18a9:00eb0000:0c97:0003:22:0:0,"Test 13"
+s:18aa:00eb0000:0c97:0003:22:0:0,"Test 14"
+s:18ab:00eb0000:0c97:0003:22:0:0,"Test 15"
+s:18ac:00eb0000:0c97:0003:22:0:0,"Test 16"
+s:1469:00eb0000:0c98:0003:1:0:0,"Chamber TV HD",p:SES ASTRA
+s:1478:00eb0000:0c98:0003:1:0:0,"RTL Tele Letzebuerg 23.5",p:SES ASTRA
+s:147d:00eb0000:0c98:0003:2:0:0,"RTL Radio Letzebuerg",p:SES ASTRA
+s:147e:00eb0000:0c98:0003:2:0:0,"Radio 100.7 Letzebuerg",p:SES ASTRA
+s:14a6:00eb0000:0c98:0003:1:0:0,"SBN International"
+s:4ed1:00eb0000:0c99:0003:2:0:0,"BNR Nieuwsradio",p:M7 Group
+s:521c:00eb0000:0c99:0003:25:0:0,"NET5 HD",p:M7 Group
+s:5221:00eb0000:0c99:0003:25:0:0,"VRT 1",p:M7 Group
+s:5225:00eb0000:0c99:0003:25:0:0,"NPO1 HD",p:M7 Group
+s:5226:00eb0000:0c99:0003:25:0:0,"VRT Canvas HD",p:M7 Group
+s:522b:00eb0000:0c99:0003:25:0:0,"Veronica / Disney Jr.",p:M7 Group
+s:5230:00eb0000:0c99:0003:25:0:0,"NPO3 HD",p:M7 Group
+s:523f:00eb0000:0c99:0003:22:0:0,"24Kitchen",p:M7 Group
+s:524d:00eb0000:0c99:0003:22:0:0,"Omrop Fryslan Televisie",p:M7 Group
+s:524f:00eb0000:0c99:0003:22:0:0,"TV Drenthe",p:M7 Group
+s:5250:00eb0000:0c99:0003:22:0:0,"TV Gelderland",p:M7 Group
+s:5252:00eb0000:0c99:0003:22:0:0,"Oost",p:M7 Group
+s:5253:00eb0000:0c99:0003:2:0:0,"100% NL",p:M7 Group
+s:5258:00eb0000:0c99:0003:2:0:0,"NPO Radio1",p:M7 Group
+s:5259:00eb0000:0c99:0003:2:0:0,"NPO Radio2",p:M7 Group
+s:525a:00eb0000:0c99:0003:2:0:0,"NPO 3FM",p:M7 Group
+s:525b:00eb0000:0c99:0003:2:0:0,"NPO KLASSIEK",p:M7 group
+s:525c:00eb0000:0c99:0003:2:0:0,"NPO Radio5",p:M7 group
+s:525d:00eb0000:0c99:0003:2:0:0,"Radio 10",p:M7 Group
+s:525e:00eb0000:0c99:0003:2:0:0,"Radio Gelderland",p:M7 Group
+s:525f:00eb0000:0c99:0003:2:0:0,"Radio Oost",p:M7 Group
+s:5260:00eb0000:0c99:0003:2:0:0,"Radio 538",p:M7 Group
+s:5262:00eb0000:0c99:0003:2:0:0,"SLAM!",p:M7 Group
+s:5265:00eb0000:0c99:0003:22:0:0,"TV Noord",p:M7 Group
+s:5268:00eb0000:0c99:0003:22:0:0,"Omroep Brabant Televisie",p:M7 Group
+s:5292:00eb0000:0c99:0003:22:0:0,"TV Oranje",p:M7 Group
+s:529f:00eb0000:0c99:0003:22:0:0,"RTL HAROM",p:M7 Group
+s:52a0:00eb0000:0c99:0003:22:0:0,"RTL KETTO",p:M7 Group
+s:52a1:00eb0000:0c99:0003:22:0:0,"Sorozat+",p:M7 Group
+s:52b0:00eb0000:0c99:0003:25:0:0,"BBC NL",p:M7 Group
+s:52b1:00eb0000:0c99:0003:22:0:0,"Story 4",p:M7 Group
+s:52b3:00eb0000:0c99:0003:25:0:0,"CANAL+ Crime",p:M7 Group
+s:52b7:00eb0000:0c99:0003:22:0:0,"RTL HAROM.",p:M7 Group
+s:52b8:00eb0000:0c99:0003:22:0:0,"RTL KETTO.",p:M7 Group
+s:4e3d:00eb0000:0c9c:0003:1:0:0,"SOS kanal",p:Telekom Srbija
+s:4e42:00eb0000:0c9c:0003:1:0:0,"Nova S",p:Telekom Srbija
+s:4e43:00eb0000:0c9c:0003:1:0:0,"Arena Tenis HD",p:Telekom Srbija
+s:4e50:00eb0000:0c9c:0003:1:0:0,"Pink Crime&Mistery",p:Telekom Srbija
+s:4e5a:00eb0000:0c9c:0003:1:0:0,"AMC",p:Telekom Srbija
+s:4e5f:00eb0000:0c9c:0003:1:0:0,"DIVA",p:Telekom Srbija
+s:4e72:00eb0000:0c9c:0003:1:0:0,"Kuvo TV",p:Telekom Srbija
+s:4e89:00eb0000:0c9c:0003:1:0:0,"TV Hram",p:Telekom Srbija
+s:4e95:00eb0000:0c9c:0003:1:0:0,"TLC",p:Telekom Srbija
+s:4ea5:00eb0000:0c9c:0003:1:0:0,"Belle Amie",p:Telekom Srbija
+s:4eb9:00eb0000:0c9c:0003:1:0:0,"Pink n Roll",p:Telekom Srbija
+s:4ebe:00eb0000:0c9c:0003:1:0:0,"City Play",p:Telekom Srbija
+s:4ec9:00eb0000:0c9c:0003:1:0:0,"Cartoonito",p:Telekom Srbija
+s:4ed2:00eb0000:0c9c:0003:1:0:0,"N1",p:Telekom Srbija
+s:4ed6:00eb0000:0c9c:0003:1:0:0,"TV Lav Plus",p:Telekom Srbija
+s:4ed8:00eb0000:0c9c:0003:1:0:0,"Euro Cinema 1",p:Telekom Srbija
+s:4eda:00eb0000:0c9c:0003:1:0:0,"Hustler TV",p:Telekom Srbija
+s:4edb:00eb0000:0c9c:0003:1:0:0,"Euro Cinema 3",p:Telekom Srbija
+s:4edd:00eb0000:0c9c:0003:1:0:0,"Prva Kick",p:Telekom Srbija
+s:4ee4:00eb0000:0c9c:0003:1:0:0,"TV 5",p:Telekom Srbija
+s:4ee6:00eb0000:0c9c:0003:1:0:0,"Telemark",p:Telekom Srbija
+s:4ee7:00eb0000:0c9c:0003:1:0:0,"Arena M1 premium",p:Telekom Srbija
+s:4eef:00eb0000:0c9c:0003:1:0:0,"Love Nature",p:Telekom Srbija
+s:4ef1:00eb0000:0c9c:0003:1:0:0,"N1 BH",p:Telekom Srbija
+s:4ef6:00eb0000:0c9c:0003:1:0:0,"Story 4",p:Telekom Srbija
+s:4efd:00eb0000:0c9c:0003:1:0:0,"Bor TV",p:Telekom Srbija
+s:4f07:00eb0000:0c9c:0003:1:0:0,"Arena M2 premium",p:Telekom Srbija
+s:4f0f:00eb0000:0c9c:0003:1:0:0,"TVE International",p:Telekom Srbija
+s:4f10:00eb0000:0c9c:0003:1:0:0,"TV Mreza Most",p:Telekom Srbija
+s:4f18:00eb0000:0c9c:0003:1:0:0,"France 24",p:Telekom Srbija
+s:4f1f:00eb0000:0c9c:0003:1:0:0,"Elita live 1",p:Telekom Srbija
+s:4f21:00eb0000:0c9c:0003:1:0:0,"Elita live 3",p:Telekom Srbija
+s:4f23:00eb0000:0c9c:0003:1:0:0,"Arena Premium 4 HD",p:Telekom Srbija
+s:4f24:00eb0000:0c9c:0003:1:0:0,"Baby TV",p:Telekom Srbija
+s:4f3b:00eb0000:0c9c:0003:1:0:0,"Euronews Montenegro",p:Telekom Srbija
+s:4f3c:00eb0000:0c9c:0003:1:0:0,"Dokumentarna TV",p:Telekom Srbija
+s:4f3f:00eb0000:0c9c:0003:1:0:0,"Arena Premium_5",p:Telekom Srbija
+s:3391:00eb0000:0c9d:0003:25:0:0,"Nova HD",p:M7 Group
+s:3392:00eb0000:0c9d:0003:25:0:0,"Prima HD",p:M7 Group
+s:3393:00eb0000:0c9d:0003:25:0:0,"Nova Sport 1 HD",p:M7 Group
+s:3394:00eb0000:0c9d:0003:25:0:0,"Nova Action HD",p:M7 Group
+s:3395:00eb0000:0c9d:0003:25:0:0,"Nova Cinema HD",p:M7 Group
+s:3396:00eb0000:0c9d:0003:25:0:0,"Prima COOL HD",p:M7 Group
+s:3397:00eb0000:0c9d:0003:25:0:0,"DAJTO HD",p:M7 Group
+s:3398:00eb0000:0c9d:0003:25:0:0,"TV JOJ HD",p:M7 Group
+s:3399:00eb0000:0c9d:0003:25:0:0,"JOJ PLUS HD",p:M7 Group
+s:339a:00eb0000:0c9d:0003:22:0:0,"Jojko",p:M7 Group
+s:339b:00eb0000:0c9d:0003:22:0:0,"Nova International",p:M7 Group
+s:339d:00eb0000:0c9d:0003:22:0:0,"Slager Muzika",p:M7 Group
+s:339e:00eb0000:0c9d:0003:25:0:0,"JOJ Sport HD",p:M7 Group
+s:339f:00eb0000:0c9d:0003:25:0:0,"Markiza Krimi HD",p:M7 Group
+s:33a0:00eb0000:0c9d:0003:25:0:0,"JOJ 24 HD",p:M7 Group
+s:1e1e:00eb0000:0c9e:0003:2:0:0,"Ukrayinske Radio"
+s:1e20:00eb0000:0c9e:0003:2:0:0,"Radio Promin"
+s:1e22:00eb0000:0c9e:0003:2:0:0,"Radio Culture"
+s:1e24:00eb0000:0c9e:0003:2:0:0,"RadioTochka"
+s:1e26:00eb0000:0c9e:0003:2:0:0,"Voice"
+s:1e2a:00eb0000:0c9e:0003:2:0:0,"ARMY FM"
+s:1e2c:00eb0000:0c9e:0003:2:0:0,"radio nv",p:TRC ERA
+s:1e33:00eb0000:0c9e:0003:1:0:0,"Pershiy"
+s:1e35:00eb0000:0c9e:0003:1:0:0,"Suspilne Kultura"
+s:1e46:00eb0000:0c9e:0003:25:0:0,"Espreso TV HD"
+s:1e50:00eb0000:0c9e:0003:25:0:0,"Inter HD"
+s:1e5a:00eb0000:0c9e:0003:22:0:0,"/////PRYAMIY"
+s:1e5b:00eb0000:0c9e:0003:22:0:0,"WE-UKRAINE+",p:Streamline Media
+s:1e5f:00eb0000:0c9e:0003:22:0:0,"WE-UKRAINE",p:WE-UKRAINE
+s:1e64:00eb0000:0c9e:0003:22:0:0,"ICTV"
+s:1e65:00eb0000:0c9e:0003:22:0:0,"STB"
+s:1e66:00eb0000:0c9e:0003:22:0:0,"NOVY CHANNEL"
+s:4e2e:00eb0000:0c9f:0003:1:0:0,"Prva Max",p:Telekom Srbija
+s:4e53:00eb0000:0c9f:0003:1:0:0,"Pink Western",p:Telekom Srbija
+s:4e54:00eb0000:0c9f:0003:1:0:0,"LFCTV",p:Telekom Srbija
+s:4e65:00eb0000:0c9f:0003:1:0:0,"DaVinci",p:Telekom Srbija
+s:4e74:00eb0000:0c9f:0003:1:0:0,"Pink World Cinema",p:Telekom Srbija
+s:4e76:00eb0000:0c9f:0003:1:0:0,"Prva World",p:Telekom Srbija
+s:4e93:00eb0000:0c9f:0003:1:0:0,"Cartoon Network",p:Telekom Srbija
+s:4e94:00eb0000:0c9f:0003:1:0:0,"History",p:Telekom Srbija
+s:4e9a:00eb0000:0c9f:0003:1:0:0,"Arena Adrenalin",p:Telekom Srbija
+s:4ead:00eb0000:0c9f:0003:1:0:0,"Pink Folk",p:Telekom Srbija
+s:4ebb:00eb0000:0c9f:0003:1:0:0,"DM SAT",p:Telekom Srbija
+s:4ebf:00eb0000:0c9f:0003:1:0:0,"Bravo Music",p:Telekom Srbija
+s:4ec0:00eb0000:0c9f:0003:1:0:0,"Pink Music 2",p:Telekom Srbija
+s:4ec1:00eb0000:0c9f:0003:1:0:0,"JimJam",p:Telekom Srbija
+s:4ec2:00eb0000:0c9f:0003:1:0:0,"Duga Plus",p:Telekom Srbija
+s:4ece:00eb0000:0c9f:0003:1:0:0,"Novi Pazar",p:Telekom Srbija
+s:4ed1:00eb0000:0c9f:0003:1:0:0,"Viasat Kino",p:Telekom Srbija
+s:4ed3:00eb0000:0c9f:0003:1:0:0,"Vision plus",p:Telekom Srbija
+s:4ed7:00eb0000:0c9f:0003:1:0:0,"TimlessDiziChannel",p:Telekom Srbija
+s:4ed9:00eb0000:0c9f:0003:1:0:0,"Euro Cinema 2",p:Telekom Srbija
+s:4edc:00eb0000:0c9f:0003:1:0:0,"Euro Cinema 4",p:Telekom Srbija
+s:4ee0:00eb0000:0c9f:0003:1:0:0,"Panon TV",p:Telekom Srbija
+s:4ee3:00eb0000:0c9f:0003:1:0:0,"TV Galaksija 32",p:Telekom Srbija
+s:4ee5:00eb0000:0c9f:0003:1:0:0,"Prva Plus",p:Telekom Srbija
+s:4eee:00eb0000:0c9f:0003:1:0:0,"Crime and Investigation",p:Telekom Srbija
+s:4ef0:00eb0000:0c9f:0003:1:0:0,"Travelxp",p:Telekom Srbija
+s:4f02:00eb0000:0c9f:0003:1:0:0,"Digi 24",p:Telekom Srbija
+s:4f0e:00eb0000:0c9f:0003:1:0:0,"RAI 1",p:Telekom Srbija
+s:4f17:00eb0000:0c9f:0003:1:0:0,"BBC News",p:Telekom Srbija
+s:4f19:00eb0000:0c9f:0003:1:0:0,"Epic Drama",p:Telekom Srbija
+s:4f20:00eb0000:0c9f:0003:1:0:0,"Elita live 2",p:Telekom Srbija
+s:4f22:00eb0000:0c9f:0003:1:0:0,"Elita live 4",p:Telekom Srbija
+s:4f2f:00eb0000:0c9f:0003:1:0:0,"Arena Premium 5 HD",p:Telekom Srbija
+s:4f3d:00eb0000:0c9f:0003:1:0:0,"Arena M3 premium",p:Telekom Srbija
+s:4f40:00eb0000:0c9f:0003:1:0:0,"Arena Sport_7",p:Telekom Srbija
+s:504b:00eb0000:0c9f:0003:1:0:0,"NIT_TEST",p:Telekom Srbija
+s:1f41:00eb0000:0ca1:0003:25:0:0,"CT 1 PHA HD",p:CESKA TELEVIZE
+s:1f42:00eb0000:0ca1:0003:25:0:0,"CT 2 HD",p:CESKA TELEVIZE
+s:1f43:00eb0000:0ca1:0003:25:0:0,"CT 24 HD",p:CESKA TELEVIZE
+s:1f44:00eb0000:0ca1:0003:25:0:0,"CT sport HD",p:CESKA TELEVIZE
+s:1f45:00eb0000:0ca1:0003:25:0:0,"CT :D/art HD",p:CESKA TELEVIZE
+s:1f47:00eb0000:0ca1:0003:25:0:0,"CT 1 SM HD",p:CESKA TELEVIZE
+s:1f48:00eb0000:0ca1:0003:25:0:0,"CT 1 JM HD",p:CESKA TELEVIZE
+s:1f49:00eb0000:0ca1:0003:25:0:0,"Prima SK",p:M7 Group
+s:1f4a:00eb0000:0ca1:0003:25:0:0,"CT 1 SVC HD",p:CESKA TELEVIZE
+s:1f4b:00eb0000:0ca1:0003:25:0:0,"CANAL+ Sport 2 (CZ)",p:M7 Group
+s:1f4c:00eb0000:0ca1:0003:25:0:0,"CT 1 JZC HD",p:CESKA TELEVIZE
+s:1f4e:00eb0000:0ca1:0003:25:0:0,"TV Lux HD",p:M7 Group
+s:1f4f:00eb0000:0ca1:0003:22:0:0,"JOJ Svet SK",p:M7 Group
+s:1f51:00eb0000:0ca1:0003:22:0:0,"M5",p:M7 Group
+s:1f53:00eb0000:0ca1:0003:25:0:0,"CANAL+ Classics",p:M7 Group
+s:1f73:00eb0000:0ca1:0003:10:0:0,"CRo RADIOZURNAL",p:Cesky Rozhlas
+s:1f74:00eb0000:0ca1:0003:10:0:0,"CRo DVOJKA",p:Cesky Rozhlas
+s:1f75:00eb0000:0ca1:0003:10:0:0,"CRo VLTAVA",p:Cesky Rozhlas
+s:1f76:00eb0000:0ca1:0003:10:0:0,"CRo PLUS",p:Cesky Rozhlas
+s:1f77:00eb0000:0ca1:0003:10:0:0,"CRo RADIO WAVE",p:Cesky Rozhlas
+s:1f78:00eb0000:0ca1:0003:10:0:0,"CRo RADIO JUNIOR",p:Cesky Rozhlas
+s:1f79:00eb0000:0ca1:0003:10:0:0,"CRo D-DUR",p:Cesky Rozhlas
+s:1f7a:00eb0000:0ca1:0003:10:0:0,"CRo JAZZ",p:Cesky Rozhlas
+s:1f7b:00eb0000:0ca1:0003:10:0:0,"CRo RADIO PRAHA",p:Cesky Rozhlas
+s:1f7c:00eb0000:0ca1:0003:10:0:0,"CRo STREDNI CECHY",p:Cesky Rozhlas
+s:1f7d:00eb0000:0ca1:0003:10:0:0,"CRo RADIO PRAGUE Int",p:Cesky Rozhlas
+s:1f7e:00eb0000:0ca1:0003:10:0:0,"CRo BRNO",p:Cesky Rozhlas
+s:1f7f:00eb0000:0ca1:0003:10:0:0,"CRo C.BUDEJOVICE",p:Cesky Rozhlas
+s:1f80:00eb0000:0ca1:0003:10:0:0,"CRo H.KRALOVE",p:Cesky Rozhlas
+s:1f81:00eb0000:0ca1:0003:10:0:0,"CRo KARLOVY VARY",p:Cesky Rozhlas
+s:1f82:00eb0000:0ca1:0003:10:0:0,"CRo LIBEREC",p:Cesky Rozhlas
+s:1f83:00eb0000:0ca1:0003:10:0:0,"CRo VYSOCINA",p:Cesky Rozhlas
+s:1f84:00eb0000:0ca1:0003:10:0:0,"CRo PARDUBICE",p:Cesky Rozhlas
+s:1f85:00eb0000:0ca1:0003:10:0:0,"CRo PLZEN",p:Cesky Rozhlas
+s:1f86:00eb0000:0ca1:0003:10:0:0,"CRo OLOMOUC",p:Cesky Rozhlas
+s:1f87:00eb0000:0ca1:0003:10:0:0,"CRo OSTRAVA",p:Cesky Rozhlas
+s:1f88:00eb0000:0ca1:0003:10:0:0,"CRo SEVER",p:Cesky Rozhlas
+s:1f89:00eb0000:0ca1:0003:10:0:0,"CRo ZLIN",p:Cesky Rozhlas
+s:1328:00eb0000:0ca2:0003:25:0:0,"TA3 HD",p:Towercom
+s:1339:00eb0000:0ca2:0003:2:0:0,"Slovensko",p:Towercom
+s:133a:00eb0000:0ca2:0003:2:0:0,"ReginaBA",p:Towercom
+s:133b:00eb0000:0ca2:0003:2:0:0,"ReginaBB",p:Towercom
+s:133c:00eb0000:0ca2:0003:2:0:0,"ReginaKE",p:Towercom
+s:133d:00eb0000:0ca2:0003:2:0:0,"Devin",p:Towercom
+s:133e:00eb0000:0ca2:0003:2:0:0,"Radio_FM",p:Towercom
+s:1340:00eb0000:0ca2:0003:2:0:0,"Litera",p:Towercom
+s:1341:00eb0000:0ca2:0003:2:0:0,"Junior",p:Towercom
+s:1342:00eb0000:0ca2:0003:2:0:0,"PatriaFM",p:Towercom
+s:1343:00eb0000:0ca2:0003:2:0:0,"PatriaRD",p:Towercom
+s:1344:00eb0000:0ca2:0003:2:0:0,"Slovakia",p:Towercom
+s:1345:00eb0000:0ca2:0003:2:0:0,"Melody Z",p:Towercom
+s:1346:00eb0000:0ca2:0003:2:0:0,"Melody S",p:Towercom
+s:1347:00eb0000:0ca2:0003:2:0:0,"Melody V",p:Towercom
+s:1348:00eb0000:0ca2:0003:2:0:0,"Radio Lumen",p:Towercom
+s:1349:00eb0000:0ca2:0003:2:0:0,"ROCK",p:Towercom
+s:134a:00eb0000:0ca2:0003:2:0:0,"Patria",p:Towercom
+s:134b:00eb0000:0ca2:0003:2:0:0,"PROSTOR",p:Towercom
+s:134c:00eb0000:0ca2:0003:2:0:0,"BEAT",p:Towercom
+s:134d:00eb0000:0ca2:0003:2:0:0,"BEAT JM",p:Towercom
+s:134e:00eb0000:0ca2:0003:2:0:0,"BEAT SM",p:Towercom
+s:134f:00eb0000:0ca2:0003:2:0:0,"BEAT JZ",p:Towercom
+s:1350:00eb0000:0ca2:0003:2:0:0,"BEAT SV",p:Towercom
+s:1351:00eb0000:0ca2:0003:2:0:0,"COUNTRY JM",p:Towercom
+s:1352:00eb0000:0ca2:0003:2:0:0,"COUNTRY JZ",p:Towercom
+s:1353:00eb0000:0ca2:0003:2:0:0,"COUNTRY SV",p:Towercom
+s:1356:00eb0000:0ca2:0003:2:0:0,"BEAT V",p:Towercom
+s:1357:00eb0000:0ca2:0003:2:0:0,"Expres Z",p:Towercom
+s:1358:00eb0000:0ca2:0003:2:0:0,"Expres S",p:Towercom
+s:1359:00eb0000:0ca2:0003:2:0:0,"Expres V",p:Towercom
+s:135a:00eb0000:0ca2:0003:2:0:0,"Europa 2 Z",p:Towercom
+s:135b:00eb0000:0ca2:0003:2:0:0,"Europa 2 S",p:Towercom
+s:135c:00eb0000:0ca2:0003:2:0:0,"Europa 2 V",p:Towercom
+s:135d:00eb0000:0ca2:0003:2:0:0,"FUNRADIO Z",p:Towercom
+s:135e:00eb0000:0ca2:0003:2:0:0,"FUNRADIO S",p:Towercom
+s:135f:00eb0000:0ca2:0003:2:0:0,"FUNRADIO V",p:Towercom
+s:1427:00eb0000:0ca2:0003:2:0:0,"VLNA ZS",p:Towercom
+s:1428:00eb0000:0ca2:0003:2:0:0,"VLNA SS",p:Towercom
+s:1429:00eb0000:0ca2:0003:2:0:0,"VLNA VS",p:Towercom
+s:1432:00eb0000:0ca2:0003:2:0:0,"European Radio for Belarus",p:SES
+s:1437:00eb0000:0ca2:0003:25:0:0,"Belarus Tomorrow"
+s:143c:00eb0000:0ca2:0003:1:0:0,"TBN Ukraine"
+s:4e84:00eb0000:0ca2:0003:1:0:0,"RTS Nauka",p:Telekom Srbija
+s:4f26:00eb0000:0ca2:0003:1:0:0,"RTS Poletarac 2",p:Telekom Srbija
+s:4e63:00eb0000:0ca4:0003:1:0:0,"Star Life HD",p:Telekom Srbija
+s:4e64:00eb0000:0ca4:0003:1:0:0,"Star Crime HD",p:Telekom Srbija
+s:4e8f:00eb0000:0ca4:0003:1:0:0,"ATV",p:Telekom Srbija
+s:4e97:00eb0000:0ca4:0003:1:0:0,"RTRS Plus",p:Telekom Srbija
+s:4e98:00eb0000:0ca4:0003:1:0:0,"Discovery Channel",p:Telekom Srbija
+s:4e99:00eb0000:0ca4:0003:1:0:0,"BBC Earth",p:Telekom Srbija
+s:4e9b:00eb0000:0ca4:0003:1:0:0,"National Geographic",p:Telekom Srbija
+s:4e9c:00eb0000:0ca4:0003:25:0:0,"National Geographic Wild",p:Telekom Srbija
+s:4e9d:00eb0000:0ca4:0003:25:0:0,"History 2",p:Telekom Srbija
+s:4e9e:00eb0000:0ca4:0003:25:0:0,"Viasat History",p:Telekom Srbija
+s:4e9f:00eb0000:0ca4:0003:25:0:0,"Viasat Explore",p:Telekom Srbija
+s:4ea0:00eb0000:0ca4:0003:25:0:0,"Arena Premium_2",p:Telekom Srbija
+s:4ea4:00eb0000:0ca4:0003:1:0:0,"ID",p:Telekom Srbija
+s:4ea6:00eb0000:0ca4:0003:1:0:0,"KCN 1",p:Telekom Srbija
+s:4ea7:00eb0000:0ca4:0003:1:0:0,"Toxic Folk",p:Telekom Srbija
+s:4ea9:00eb0000:0ca4:0003:1:0:0,"Arena Premium_1",p:Telekom Srbija
+s:4eac:00eb0000:0ca4:0003:1:0:0,"24Kitchen",p:Telekom Srbija
+s:4eae:00eb0000:0ca4:0003:1:0:0,"Arena Sport 10 HD",p:Telekom Srbija
+s:4eaf:00eb0000:0ca4:0003:1:0:0,"Arena Premium 1",p:Telekom Srbija
+s:4eb0:00eb0000:0ca4:0003:1:0:0,"RTL Croatia",p:Telekom Srbija
+s:4eb1:00eb0000:0ca4:0003:1:0:0,"TV Hayat",p:Telekom Srbija
+s:4eb2:00eb0000:0ca4:0003:1:0:0,"TV Hayat 2",p:Telekom Srbija
+s:4eb3:00eb0000:0ca4:0003:1:0:0,"TV Hayatovci",p:Telekom Srbija
+s:4eb4:00eb0000:0ca4:0003:1:0:0,"TV Hayat Folk Box",p:Telekom Srbija
+s:4eb5:00eb0000:0ca4:0003:1:0:0,"TV Hayat Music Box",p:Telekom Srbija
+s:4eb6:00eb0000:0ca4:0003:1:0:0,"Nova BH",p:Telekom Srbija
+s:4eb8:00eb0000:0ca4:0003:1:0:0,"Pink Hits 1",p:Telekom Srbija
+s:4eba:00eb0000:0ca4:0003:1:0:0,"BN Music",p:Telekom Srbija
+s:4ebc:00eb0000:0ca4:0003:1:0:0,"Toxic Rap",p:Telekom Srbija
+s:4ebd:00eb0000:0ca4:0003:1:0:0,"Arena 1x2",p:Telekom Srbija
+s:4ec5:00eb0000:0ca4:0003:1:0:0,"CNN",p:Telekom Srbija
+s:4ec6:00eb0000:0ca4:0003:1:0:0,"Euronews",p:Telekom Srbija
+s:4ec7:00eb0000:0ca4:0003:1:0:0,"DW English",p:Telekom Srbija
+s:4ed5:00eb0000:0ca4:0003:1:0:0,"Brazzers"
+s:4eed:00eb0000:0ca4:0003:1:0:0,"Arena Sport 8 HD"
+s:4e30:00eb0000:0ca5:0003:1:0:0,"UNA TV",p:Telekom Srbija
+s:4e4d:00eb0000:0ca5:0003:1:0:0,"Kurir TV",p:Telekom Srbija
+s:4e56:00eb0000:0ca5:0003:1:0:0,"Balkan Trip",p:Telekom Srbija
+s:4e60:00eb0000:0ca5:0003:1:0:0,"Toxic"
+s:4e6b:00eb0000:0ca5:0003:1:0:0,"Arena Fight",p:Telekom Srbija
+s:4eca:00eb0000:0ca5:0003:1:0:0,"Arena Premium 3",p:Telekom Srbija
+s:4ecb:00eb0000:0ca5:0003:1:0:0,"FOX News",p:Telekom Srbija
+s:4ecc:00eb0000:0ca5:0003:1:0:0,"Tanjug TV",p:Telekom Srbija
+s:4ecd:00eb0000:0ca5:0003:1:0:0,"TVCG3",p:Telekom Srbija
+s:4ed4:00eb0000:0ca5:0003:1:0:0,"Dorcel",p:Telekom Srbija
+s:4ede:00eb0000:0ca5:0003:1:0:0,"Zona Plus",p:Telekom Srbija
+s:4ee1:00eb0000:0ca5:0003:1:0:0,"Novosadska TV",p:Telekom Srbija
+s:4ee8:00eb0000:0ca5:0003:1:0:0,"Arena Sport_1 HD",p:Telekom Srbija
+s:4ee9:00eb0000:0ca5:0003:1:0:0,"Arena Sport 1 HD CG",p:Telekom Srbija
+s:4eea:00eb0000:0ca5:0003:1:0:0,"Superstar TV_HD",p:Telekom Srbija
+s:4efb:00eb0000:0ca5:0003:1:0:0,"Arena_Sport 4",p:Telekom Srbija
+s:4efe:00eb0000:0ca5:0003:1:0:0,"Film 4",p:Telekom Srbija
+s:4eff:00eb0000:0ca5:0003:1:0:0,"RTL Harom",p:Telekom Srbija
+s:4f00:00eb0000:0ca5:0003:1:0:0,"Film +",p:Telekom Srbija
+s:4f01:00eb0000:0ca5:0003:1:0:0,"Cool TV",p:Telekom Srbija
+s:4f03:00eb0000:0ca5:0003:1:0:0,"Pro TV International",p:Telekom Srbija
+s:4f04:00eb0000:0ca5:0003:1:0:0,"Informer TV",p:Telekom Srbija
+s:4f05:00eb0000:0ca5:0003:1:0:0,"Trinitas",p:Telekom Srbija
+s:4f06:00eb0000:0ca5:0003:1:0:0,"Etno",p:Telekom Srbija
+s:4f08:00eb0000:0ca5:0003:1:0:0,"Arena Premium_3",p:Telekom Srbija
+s:4f09:00eb0000:0ca5:0003:1:0:0,"Arena_Sport 6",p:Telekom Srbija
+s:4f0a:00eb0000:0ca5:0003:1:0:0,"RTL Gold",p:Telekom Srbija
+s:4f0b:00eb0000:0ca5:0003:1:0:0,"Sorozat +",p:Telekom Srbija
+s:4f0c:00eb0000:0ca5:0003:1:0:0,"TV 2",p:Telekom Srbija
+s:4f0d:00eb0000:0ca5:0003:1:0:0,"Super TV2",p:Telekom Srbija
+s:4f11:00eb0000:0ca5:0003:1:0:0,"OBN",p:Telekom Srbija
+s:4f12:00eb0000:0ca5:0003:1:0:0,"RTL",p:Telekom Srbija
+s:4f13:00eb0000:0ca5:0003:1:0:0,"Pink BiH",p:Telekom Srbija
+s:4f14:00eb0000:0ca5:0003:1:0:0,"Face TV",p:Telekom Srbija
+s:4f15:00eb0000:0ca5:0003:1:0:0,"RTL 2",p:Telekom Srbija
+s:4f16:00eb0000:0ca5:0003:1:0:0,"K3",p:Telekom Srbija
+s:4f1a:00eb0000:0ca5:0003:1:0:0,"TV Niksic",p:Telekom Srbija
+s:4f1b:00eb0000:0ca5:0003:1:0:0,"Adria TV",p:Telekom Srbija
+s:4f1c:00eb0000:0ca5:0003:1:0:0,"TV Pljevlja",p:Telekom Srbija
+s:5157:00eb0000:0ca6:0003:2:0:0,"BN radio",p:Telekom Srbija
+s:4e24:00eb0000:0ca7:0003:1:0:0,"TV Pink",p:Telekom Srbija
+s:4e25:00eb0000:0ca7:0003:1:0:0,"Prva",p:Telekom Srbija
+s:4e26:00eb0000:0ca7:0003:1:0:0,"B92",p:Telekom Srbija
+s:4e27:00eb0000:0ca7:0003:1:0:0,"Happy TV",p:Telekom Srbija
+s:4e28:00eb0000:0ca7:0003:1:0:0,"Studio B",p:Telekom Srbija
+s:4e2a:00eb0000:0ca7:0003:1:0:0,"Red TV",p:Telekom Srbija
+s:4e2b:00eb0000:0ca7:0003:1:0:0,"Vesti",p:Telekom Srbija
+s:4e2d:00eb0000:0ca7:0003:1:0:0,"Superstar 3",p:Telekom Srbija
+s:4e2f:00eb0000:0ca7:0003:1:0:0,"Niš TV",p:Telekom Srbija
+s:4e34:00eb0000:0ca7:0003:25:0:0,"Arena Sport 1 HD",p:Telekom Srbija
+s:4e35:00eb0000:0ca7:0003:25:0:0,"Arena Sport 2 HD",p:Telekom Srbija
+s:4e36:00eb0000:0ca7:0003:25:0:0,"Arena Sport 3 HD",p:Telekom Srbija
+s:4e37:00eb0000:0ca7:0003:25:0:0,"Arena Sport 4 HD",p:Telekom Srbija
+s:4e38:00eb0000:0ca7:0003:25:0:0,"Arena Sport 5 HD",p:Telekom Srbija
+s:4e3a:00eb0000:0ca7:0003:25:0:0,"Eurosport 1",p:Telekom Srbija
+s:4e3b:00eb0000:0ca7:0003:25:0:0,"Eurosport 2",p:Telekom Srbija
+s:4e3c:00eb0000:0ca7:0003:1:0:0,"Viasat Nature",p:Telekom Srbija
+s:4e3e:00eb0000:0ca7:0003:1:0:0,"Nickelodeon",p:Telekom Srbija
+s:4e3f:00eb0000:0ca7:0003:1:0:0,"Minimax",p:Telekom Srbija
+s:4e40:00eb0000:0ca7:0003:1:0:0,"Nickelodeon Junior",p:Telekom Srbija
+s:4e41:00eb0000:0ca7:0003:1:0:0,"Euronews Serbia",p:Telekom Srbija
+s:4e44:00eb0000:0ca7:0003:1:0:0,"Hype TV",p:Telekom Srbija
+s:4e45:00eb0000:0ca7:0003:1:0:0,"Disney",p:Telekom Srbija
+s:4e47:00eb0000:0ca7:0003:1:0:0,"Disney Jr",p:Telekom Srbija
+s:4e48:00eb0000:0ca7:0003:1:0:0,"HRT 1",p:Telekom Srbija
+s:4e49:00eb0000:0ca7:0003:1:0:0,"HRT 2",p:Telekom Srbija
+s:4e4b:00eb0000:0ca7:0003:1:0:0,"HRT 3",p:Telekom Srbija
+s:4e4c:00eb0000:0ca7:0003:1:0:0,"Pink Premium",p:Telekom Srbija
+s:4e4e:00eb0000:0ca7:0003:1:0:0,"Pink Action",p:Telekom Srbija
+s:4e4f:00eb0000:0ca7:0003:1:0:0,"Pink Thriller",p:Telekom Srbija
+s:4e51:00eb0000:0ca7:0003:1:0:0,"Pink Comedy",p:Telekom Srbija
+s:4e52:00eb0000:0ca7:0003:1:0:0,"Arena ESport"
+s:4e55:00eb0000:0ca7:0003:1:0:0,"Pink Sci-Fi & Fantasy",p:Telekom Srbija
+s:4e6c:00eb0000:0ca7:0003:1:0:0,"Klasik TV",p:Telekom Srbija
+s:4e58:00eb0000:0ca8:0003:1:0:0,"Pink Film",p:Telekom Srbija
+s:4e59:00eb0000:0ca8:0003:1:0:0,"M2",p:Telekom Srbija
+s:4e5b:00eb0000:0ca8:0003:1:0:0,"Arena Premium 2",p:Telekom Srbija
+s:4e5d:00eb0000:0ca8:0003:1:0:0,"Muzsika TV",p:Telekom Srbija
+s:4e5e:00eb0000:0ca8:0003:1:0:0,"Hype 2 TV",p:Telekom Srbija
+s:4e61:00eb0000:0ca8:0003:1:0:0,"Star HD",p:Telekom Srbija
+s:4e62:00eb0000:0ca8:0003:1:0:0,"Star Movies HD",p:Telekom Srbija
+s:4e66:00eb0000:0ca8:0003:25:0:0,"HBO HD",p:Telekom Srbija
+s:4e67:00eb0000:0ca8:0003:25:0:0,"HBO 2 HD",p:Telekom Srbija
+s:4e68:00eb0000:0ca8:0003:25:0:0,"HBO 3",p:Telekom Srbija
+s:4e69:00eb0000:0ca8:0003:25:0:0,"Cinemax",p:Telekom Srbija
+s:4e6a:00eb0000:0ca8:0003:25:0:0,"Cinemax 2",p:Telekom Srbija
+s:4e71:00eb0000:0ca8:0003:1:0:0,"Pink Serije",p:Telekom Srbija
+s:4e73:00eb0000:0ca8:0003:1:0:0,"Pink Classic",p:Telekom Srbija
+s:4e75:00eb0000:0ca8:0003:1:0:0,"Newsmax Balkans",p:Telekom Srbija
+s:4e77:00eb0000:0ca8:0003:1:0:0,"K1",p:Telekom Srbija
+s:4e78:00eb0000:0ca8:0003:1:0:0,"Pink Movies",p:Telekom Srbija
+s:4e79:00eb0000:0ca8:0003:1:0:0,"Kazbuka",p:Telekom Srbija
+s:4e80:00eb0000:0ca8:0003:1:0:0,"RTV 1",p:Telekom Srbija
+s:4e81:00eb0000:0ca8:0003:1:0:0,"RTV 2",p:Telekom Srbija
+s:4e85:00eb0000:0ca8:0003:1:0:0,"RTRS",p:Telekom Srbija
+s:4e87:00eb0000:0ca8:0003:1:0:0,"BN 2",p:Telekom Srbija
+s:4e88:00eb0000:0ca8:0003:1:0:0,"BN HD",p:Telekom Srbija
+s:4e8a:00eb0000:0ca8:0003:1:0:0,"TVCG1",p:Telekom Srbija
+s:4e8b:00eb0000:0ca8:0003:1:0:0,"TVCG2",p:Telekom Srbija
+s:4e8c:00eb0000:0ca8:0003:1:0:0,"TV Vijesti",p:Telekom Srbija
+s:4e8d:00eb0000:0ca8:0003:1:0:0,"TV Prva (Crna Gora)",p:Telekom Srbija
+s:4e8e:00eb0000:0ca8:0003:1:0:0,"TV Pink M",p:Telekom Srbija
+s:4e90:00eb0000:0ca8:0003:1:0:0,"BHTV",p:Telekom Srbija
+s:4e91:00eb0000:0ca8:0003:1:0:0,"FTV",p:Telekom Srbija
+s:4e96:00eb0000:0ca8:0003:1:0:0,"Pink Reality",p:Telekom Srbija
+s:4eeb:00eb0000:0ca8:0003:1:0:0,"Arena Sport 6 HD"
+s:4eec:00eb0000:0ca8:0003:1:0:0,"Arena Sport 7 HD"
