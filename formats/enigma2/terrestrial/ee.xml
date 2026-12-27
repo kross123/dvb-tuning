@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<locations>
+	<terrestrial name="Estonia: channels in use (Europe DVB-T)" flags="5" countrycode="EST" id="ee:in-use" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Estonia: all possible channels (Europe DVB-T)" flags="5" countrycode="EST" id="ee:possible" channelplan="europe">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="AbjaPaluoja (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:abjapaluoja" channelplan="europe">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Eisma (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:eisma" channelplan="europe">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ellamaa (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:ellamaa" channelplan="europe" oldnames="Estonia - Ellamaa (Europe DVB-T/T2)">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Haanja (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:haanja" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Haapsalu Uuemõisa (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:haapsaluuuemoisa" channelplan="europe" oldnames="Estonia - Haapsalu/Uuemõisa (Europe DVB-T/T2)|Estonia - Tallinn/Kristiine (Europe DVB-T/T2)">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Järvakandi (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:jarvakandi" channelplan="europe">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kihnu (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:kihnu" channelplan="europe" oldnames="Estonia - Kihnu (Europe DVB-T/T2)">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Koeru (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:koeru" channelplan="europe" oldnames="Estonia - Koeru (Europe DVB-T/T2)">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kohtla-Nõmme (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:kohtlanomme" channelplan="europe" oldnames="Estonia - Kohtla-Nõmme (Europe DVB-T/T2)">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Koljaku (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:koljaku" channelplan="europe">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kärdla (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:kardla" channelplan="europe">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kõpu (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:kopu" channelplan="europe">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lauli (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:lauli" channelplan="europe">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Männamaa (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:mannamaa" channelplan="europe" oldnames="Estonia - Männamaa (Europe DVB-T/T2)">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Narva (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:narva" channelplan="europe" oldnames="Estonia - Narva (Europe DVB-T/T2)">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Orissaare (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:orissaare" channelplan="europe" oldnames="Estonia - Orissaare (Europe DVB-T/T2)">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Paldiski (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:paldiski" channelplan="europe">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Pehka (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:pehka" channelplan="europe" oldnames="Estonia - Pehka (Europe DVB-T/T2)">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Pärnu (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:parnu" channelplan="europe" oldnames="Estonia - Pärnu (Europe DVB-T/T2)">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Põltsamaa (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:poltsamaa" channelplan="europe" oldnames="Estonia - Põltsamaa (Europe DVB-T/T2)">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ruhnu (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:ruhnu" channelplan="europe" oldnames="Estonia - Ruhnu (Europe DVB-T/T2)">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ruusmäe (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:ruusmae" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sauvere (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:sauvere" channelplan="europe" oldnames="Estonia - Sauvere (Europe DVB-T/T2)">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sõrve (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:sorve" channelplan="europe" oldnames="Estonia - Sõrve (Europe DVB-T/T2)">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tallinn Kristiina (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:tallinnkristiina" channelplan="europe">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tallinn Teletorn (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:tallinnteletorn" channelplan="europe" oldnames="Estonia - Tallinn/Kristiine (Europe DVB-T/T2)|Estonia - Tallinn/Teletorn (Europe DVB-T/T2)">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tartu Soinaste (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:tartusoinaste" channelplan="europe" oldnames="Estonia - Tartu/Soinaste (Europe DVB-T/T2)">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Torila (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:torila" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Valga (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:valga" channelplan="europe" oldnames="Estonia - Valga (Europe DVB-T/T2)">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Valgjärve (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:valgjarve" channelplan="europe" oldnames="Estonia - Valgjärve (Europe DVB-T/T2)">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vastseliina (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:vastseliina" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Vihasoo (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:vihasoo" channelplan="europe">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Viljandi (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:viljandi" channelplan="europe" oldnames="Estonia - Viljandi (Europe DVB-T/T2)">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ähijärve (Europe DVB-T)" flags="5" countrycode="EST" id="ee:levira:ahijarve" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+</locations>
