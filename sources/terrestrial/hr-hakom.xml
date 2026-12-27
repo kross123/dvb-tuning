@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:14 [UTC] from the source hr-hakom only (terrestrial.xml; licence: © HAKOM, © Hrvatski Telekom, © OIV; no licence stated; only facts are taken; Source: HAKOM (Hrvatska regulatorna agencija za mrežne djelatnosti), Hrvatski Telekom, OIV (Odašiljači i veze))
+-->
+<locations>
+	<terrestrial name="D1 Osijek" flags="5" countrycode="HRV">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="D2 Virovitica" flags="5" countrycode="HRV">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="D3 Varaždin" flags="5" countrycode="HRV">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="D4 Zagreb" flags="5" countrycode="HRV">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="D5 Rijeka" flags="5" countrycode="HRV">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="D6 Lika" flags="5" countrycode="HRV">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="D7 Zadar" flags="5" countrycode="HRV">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="D8 Split" flags="5" countrycode="HRV">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="D9 Dubrovnik" flags="5" countrycode="HRV">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sveta Nedelja local" flags="5" countrycode="HRV">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Zagreb local" flags="5" countrycode="HRV">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+</locations>
