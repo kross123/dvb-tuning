@@ -1,0 +1,385 @@
+Position in the memory, name, orbital position, MHz, polarization (H also for left, V also for right), kS/s, FEC, satellites.
+
+"also": the meter can lock on these satellites too with the same settings. So a lock there does not prove that the dish points to the
+right one: look at the name and the orbital position the meter shows. All others are on one satellite only, as far as the lists know.
+
+Europe: europe.smd, 30.0W to 45.0E, 26 satellites, 78 transponders,
+60 of them on one satellite only
+
+    1  Hispa30W    30.0W  11515 V   4000  2/3  Hispasat 30W-5/30W-6
+    2  Hispa30W    30.0W  12052 V  27500  3/4  Hispasat 30W-5/30W-6  also: 7.0W, 4.8E, 19.2E, 26.0E
+    3  Hispa30W    30.0W  12132 H  27500  3/4  Hispasat 30W-5/30W-6  also: 0.8W
+    4  Alcom24W    24.5W  12232 H  15910  3/4  Alcomsat 1
+    5  Alcom24W    24.5W  12250 H  12510  3/4  Alcomsat 1
+    6  SES4 22W    22.0W  11671 V  30000  5/6  SES 4
+    7  SES4 22W    22.0W  12672 H  27500  3/4  SES 4  also: 16.0E
+    8  Telst15W    15.0W  11026 H  12500  1/2  Telstar 12 Vantage  also: 16.0E
+    9  Telst15W    15.0W  12550 H   4411  2/3  Telstar 12 Vantage  also: 19.2E
+   10  Expre14W    14.0W  10974 H   2963  1/2  Express AM8  also: 8.0W
+   11  Expre14W    14.0W  11456 H   3000  3/4  Express AM8
+   12  Eutel 8W     8.0W  11013 V  27500  5/6  Eutelsat 8 West B
+   13  Eutel 8W     8.0W  11096 H  27500  7/8  Eutelsat 8 West B
+   14  Eutel 8W     8.0W  12563 H  27500  5/6  Eutelsat 8 West B
+   15  Eutel 8W     8.0W  12604 V  27500  7/8  Eutelsat 8 West B
+   16  Niles 7W     7.0W  11277 V  27500  5/6  Nilesat 201/301 & Eutelsat 7 West A
+   17  Niles 7W     7.0W  11488 H  27500  7/8  Nilesat 201/301 & Eutelsat 7 West A
+   18  Niles 7W     7.0W  11766 H  27500  5/6  Nilesat 201/301 & Eutelsat 7 West A
+   19  Niles 7W     7.0W  12207 V  27500  5/6  Nilesat 201/301 & Eutelsat 7 West A
+   20  Dror1 4W     4.0W  11140 V  27500  3/4  Dror 1
+   21  Dror1 4W     4.0W  11175 V  27500  5/6  Dror 1  also: 8.0W
+   22  Dror1 4W     4.0W  11212 V   2963  1/2  Dror 1
+   23  ABS3A 3W     3.0W  11615 H   2100  3/4  ABS 3A
+   24  Thor5 1W     0.8W  11247 V  24500  7/8  Thor 5/6/7 & Intelsat 10-02
+   25  Thor5 1W     0.8W  11389 H  24500  7/8  Thor 5/6/7 & Intelsat 10-02
+   26  Thor5 1W     0.8W  11938 H  28000  7/8  Thor 5/6/7 & Intelsat 10-02
+   27  Thor5 1W     0.8W  12073 V  28000  7/8  Thor 5/6/7 & Intelsat 10-02
+   28  Astra 5E     4.8E  11727 H  27500  3/4  Astra 4A & SES 5
+   29  Astra 5E     4.8E  11919 H  27500  3/4  Astra 4A & SES 5
+   30  Astra 5E     4.8E  12054 V  27500  3/4  Astra 4A & SES 5  also: 30.0W, 7.0W, 19.2E, 26.0E
+   31  Astra 5E     4.8E  12130 V  27500  3/4  Astra 4A & SES 5
+   32  Eutel 7E     7.0E  10721 V  27500  3/4  Eutelsat 7C
+   33  Eutel 7E     7.0E  11410 V  30000  5/6  Eutelsat 7C  also: 19.2E
+   34  Eutel 9E     9.0E  11823 H  27500  3/4  Eutelsat 9B & Ka-Sat 9A
+   35  Eutel 9E     9.0E  11996 V  27500  3/4  Eutelsat 9B & Ka-Sat 9A  also: 0.8W
+   36  Hotbi13E    13.0E  11296 H  27500  5/6  Hotbird 13F/13G
+   37  Hotbi13E    13.0E  11881 V  27500  3/4  Hotbird 13F/13G
+   38  Hotbi13E    13.0E  12111 V  27500  3/4  Hotbird 13F/13G
+   39  Hotbi13E    13.0E  12322 H  27500  3/4  Hotbird 13F/13G
+   40  Eutel16E    16.0E  11024 H   3333  5/6  Eutelsat 16D  also: 15.0W
+   41  Eutel16E    16.0E  12593 V   2500  2/3  Eutelsat 16D
+   42  Eutel16E    16.0E  12690 H   2963  3/4  Eutelsat 16D  also: 8.0W, 0.8W
+   43  Eutel16E    16.0E  12700 H   9880  2/3  Eutelsat 16D
+   44  Astra19E    19.2E  11127 V  22000  5/6  Astra 1N/1P
+   45  Astra19E    19.2E  11244 H  22000  5/6  Astra 1N/1P
+   46  Astra19E    19.2E  12188 H  27500  3/4  Astra 1N/1P
+   47  Astra19E    19.2E  12480 V  27500  3/4  Astra 1N/1P
+   48  Eutel21E    21.5E  11482 V   2200  3/4  Eutelsat 21B
+   49  Eutel21E    21.5E  11583 V   2850  7/8  Eutelsat 21B
+   50  Eutel21E    21.5E  11678 V   2850  7/8  Eutelsat 21B  also: 8.0W
+   51  Astra23E    23.5E  12070 H  27500  3/4  Astra 3C
+   52  Astra23E    23.5E  12168 V  27500  3/4  Astra 3C
+   53  Eshai25E    25.5E  11604 H  27500  3/4  Es'hail 1  also: 7.0W, 21.5E
+   54  Badr726E    26.0E  11230 H  27500  3/4  Badr 7/8 & Es'hail 2
+   55  Badr726E    26.0E  11270 V  27500  5/6  Badr 7/8 & Es'hail 2
+   56  Badr726E    26.0E  12111 H  27500  5/6  Badr 7/8 & Es'hail 2  also: 19.2E
+   57  Badr726E    26.0E  12284 V  27500  5/6  Badr 7/8 & Es'hail 2
+   58  Astra28E    28.2E  11224 H  27500  2/3  Astra 2E/2F/2G
+   59  Astra28E    28.2E  11264 V  27500  2/3  Astra 2E/2F/2G
+   60  Astra28E    28.2E  11426 H  27500  2/3  Astra 2E/2F/2G
+   61  Astra28E    28.2E  11778 V  27500  2/3  Astra 2E/2F/2G
+   62  Arabs30E    30.5E  10901 H   2600  3/4  Arabsat 5A/6A
+   63  Arabs30E    30.5E  11142 H   2960  1/2  Arabsat 5A/6A  also: 13.0E
+   64  Arabs30E    30.5E  11341 H  17000  3/4  Arabsat 5A/6A
+   65  Arabs30E    30.5E  11354 H   3133  3/4  Arabsat 5A/6A
+   66  Turks31E    31.0E  10992 V   2220  3/4  Türksat 5A  also: 13.0E
+   67  Eutel36E    36.0E  12174 H   4340  3/4  Eutelsat 36D & Express AMU1
+   68  Eutel36E    36.0E  12226 H  27500  3/4  Eutelsat 36D & Express AMU1  also: 7.0W, 19.2E
+   69  Eutel36E    36.0E  12265 H  27500  3/4  Eutelsat 36D & Express AMU1
+   70  Eutel36E    36.0E  12341 H  27500  3/4  Eutelsat 36D & Express AMU1
+   71  Hella39E    39.0E  12175 V  30000  7/8  Hellas Sat 3/4
+   72  Hella39E    39.0E  12405 V  30000  7/8  Hellas Sat 3/4
+   73  Hella39E    39.0E  12565 V  30000  7/8  Hellas Sat 3/4
+   74  Hella39E    39.0E  12688 V  30000  7/8  Hellas Sat 3/4
+   75  Turks42E    42.0E  11345 V  29750  5/6  Türksat 3A/4A/5B/6A
+   76  Turks42E    42.0E  11977 H  27500  5/6  Türksat 3A/4A/5B/6A
+   77  Turks42E    42.0E  12379 H  30000  3/4  Türksat 3A/4A/5B/6A
+   78  Turks42E    42.0E  12380 V  27500  3/4  Türksat 3A/4A/5B/6A
+
+  EasyFind 30-8W: positions 1, 4, 6, 8, 11, 12
+  EasyFind 8W-5E: positions 12, 16, 20, 23, 24, 28
+  EasyFind 5-19E: positions 28, 32, 34, 36, 41, 44
+  EasyFind 19-28E: positions 44, 48, 51, 53, 54, 58
+  EasyFind 28-42E: positions 58, 64, 66, 69, 71, 75
+
+Middle East and Africa: middle-east-africa.smd, 30.0W to 75.0E, 49 satellites, 100 transponders,
+73 of them on one satellite only
+
+    1  Hispa30W    30.0W  12052 V  27500  3/4  Hispasat 30W-5/30W-6  also: 7.0W, 4.8E, 19.2E, 26.0E
+    2  Hispa30W    30.0W  12132 H  27500  3/4  Hispasat 30W-5/30W-6  also: 0.8W
+    3  Alcom24W    24.5W  12232 H  15910  3/4  Alcomsat 1
+    4  Alcom24W    24.5W  12250 H  12510  3/4  Alcomsat 1
+    5  SES4C22W    22.0W   3970 H   3332  3/4  SES 4
+    6  SES4C22W    22.0W   4138 V   2170  1/2  SES 4
+    7  SES4 22W    22.0W  11671 V  30000  5/6  SES 4  also: 45.1E
+    8  SES4 22W    22.0W  12672 H  27500  3/4  SES 4  also: 16.0E
+    9  Telst15W    15.0W  11026 H  12500  1/2  Telstar 12 Vantage  also: 16.0E
+   10  Telst15W    15.0W  12550 H   4411  2/3  Telstar 12 Vantage  also: 19.2E
+   11  Expre14W    14.0W  10974 H   2963  1/2  Express AM8  also: 8.0W, 53.0E
+   12  Expre14W    14.0W  11456 H   3000  3/4  Express AM8
+   13  Eutel 8W     8.0W  11013 V  27500  5/6  Eutelsat 8 West B
+   14  Eutel 8W     8.0W  11096 H  27500  7/8  Eutelsat 8 West B
+   15  Eutel 8W     8.0W  12563 H  27500  5/6  Eutelsat 8 West B
+   16  Niles 7W     7.0W  11392 V  27500  7/8  Nilesat 201/301 & Eutelsat 7 West A
+   17  Niles 7W     7.0W  11488 H  27500  7/8  Nilesat 201/301 & Eutelsat 7 West A
+   18  Niles 7W     7.0W  12207 V  27500  5/6  Nilesat 201/301 & Eutelsat 7 West A
+   19  Dror1 4W     4.0W  11140 V  27500  3/4  Dror 1
+   20  Dror1 4W     4.0W  11175 V  27500  5/6  Dror 1  also: 8.0W
+   21  ABS3C 3W     3.0W   3972 V   3750  3/4  ABS 3A
+   22  ABS3A 3W     3.0W  11615 H   2100  3/4  ABS 3A  also: 50.0E
+   23  Thor5 1W     0.8W  11247 V  24500  7/8  Thor 5/6/7 & Intelsat 10-02
+   24  Thor5 1W     0.8W  11938 H  28000  7/8  Thor 5/6/7 & Intelsat 10-02
+   25  Thor5 1W     0.8W  12226 V  27500  5/6  Thor 5/6/7 & Intelsat 10-02
+   26  EuteC 3E     3.0E   3987 V  16300  5/6  Eutelsat 3B & Rascom QAF 1R
+   27  Astra 5E     4.8E  11727 H  27500  3/4  Astra 4A & SES 5
+   28  Astra 5E     4.8E  11919 H  27500  3/4  Astra 4A & SES 5
+   29  Astra 5E     4.8E  12130 V  27500  3/4  Astra 4A & SES 5
+   30  Eutel 7E     7.0E  10721 V  27500  3/4  Eutelsat 7C
+   31  Eutel 7E     7.0E  11410 V  30000  5/6  Eutelsat 7C  also: 19.2E
+   32  Eutel 9E     9.0E  11823 H  27500  3/4  Eutelsat 9B & Ka-Sat 9A
+   33  Eutel 9E     9.0E  11996 V  27500  3/4  Eutelsat 9B & Ka-Sat 9A  also: 0.8W, 52.5E
+   34  EuteC10E    10.0E   4108 H   2170  1/2  Eutelsat 10B
+   35  Hotbi13E    13.0E  11296 H  27500  5/6  Hotbird 13F/13G
+   36  Hotbi13E    13.0E  12111 V  27500  3/4  Hotbird 13F/13G
+   37  Hotbi13E    13.0E  12322 H  27500  3/4  Hotbird 13F/13G
+   38  Eutel16E    16.0E  11024 H   3333  5/6  Eutelsat 16D  also: 15.0W
+   39  Eutel16E    16.0E  12593 V   2500  2/3  Eutelsat 16D  also: 53.0E
+   40  Eutel16E    16.0E  12700 H   9880  2/3  Eutelsat 16D
+   41  Astra19E    19.2E  11127 V  22000  5/6  Astra 1N/1P
+   42  Astra19E    19.2E  11244 H  22000  5/6  Astra 1N/1P
+   43  Astra19E    19.2E  12188 H  27500  3/4  Astra 1N/1P
+   44  ArabC20E    20.0E   3884 V  27500  5/6  Arabsat 5C  also: 68.5E
+   45  ArabC20E    20.0E   3894 H  27500  7/8  Arabsat 5C
+   46  Eutel21E    21.5E  11482 V   2200  3/4  Eutelsat 21B
+   47  Eutel21E    21.5E  11583 V   2850  7/8  Eutelsat 21B
+   48  Astra23E    23.5E  12070 H  27500  3/4  Astra 3C
+   49  Astra23E    23.5E  12168 V  27500  3/4  Astra 3C
+   50  Eshai25E    25.5E  11604 H  27500  3/4  Es'hail 1  also: 7.0W, 21.5E
+   51  Badr726E    26.0E  11230 H  27500  3/4  Badr 7/8 & Es'hail 2
+   52  Badr726E    26.0E  11270 V  27500  5/6  Badr 7/8 & Es'hail 2
+   53  Badr726E    26.0E  12111 H  27500  5/6  Badr 7/8 & Es'hail 2  also: 19.2E
+   54  Astra28E    28.2E  11224 H  27500  2/3  Astra 2E/2F/2G
+   55  Astra28E    28.2E  11264 V  27500  2/3  Astra 2E/2F/2G
+   56  Astra28E    28.2E  11778 V  27500  2/3  Astra 2E/2F/2G
+   57  Arabs30E    30.5E  10901 H   2600  3/4  Arabsat 5A/6A
+   58  Arabs30E    30.5E  11341 H  17000  3/4  Arabsat 5A/6A
+   59  Turks31E    31.0E  10992 V   2220  3/4  Türksat 5A  also: 13.0E
+   60  Eutel36E    36.0E  12226 H  27500  3/4  Eutelsat 36D & Express AMU1  also: 7.0W, 19.2E, 56.0E
+   61  Eutel36E    36.0E  12265 H  27500  3/4  Eutelsat 36D & Express AMU1
+   62  Eutel36E    36.0E  12341 H  27500  3/4  Eutelsat 36D & Express AMU1
+   63  PaksC38E    38.2E   3733 H   8000  3/4  Paksat MM1
+   64  Hella39E    39.0E  12175 V  30000  7/8  Hellas Sat 3/4
+   65  Hella39E    39.0E  12405 V  30000  7/8  Hellas Sat 3/4
+   66  Turks42E    42.0E  11345 V  29750  5/6  Türksat 3A/4A/5B/6A
+   67  Turks42E    42.0E  12379 H  30000  3/4  Türksat 3A/4A/5B/6A
+   68  Turks42E    42.0E  12380 V  27500  3/4  Türksat 3A/4A/5B/6A
+   69  Azers45E    45.1E  11592 V  23333  1/2  Azerspace 2/Intelsat 38
+   70  Azers45E    45.1E  11637 V  27690  5/6  Azerspace 2/Intelsat 38
+   71  YamaC49E    49.0E   3752 V   3230  3/4  Yamal 601
+   72  YamaC49E    49.0E   4036 H  16000  3/4  Yamal 601  also: 22.0W
+   73  Turks50E    50.0E  11198 V   2082  1/2  Türksat 4B
+   74  Turks50E    50.0E  11614 H   2220  1/2  Türksat 4B  also: 3.0W
+   75  BeliC51E    51.5E   3634 V   4808  5/6  Belintersat 1
+   76  BeliC51E    51.5E   3645 V   4915  5/6  Belintersat 1
+   77  Belin51E    51.5E  11054 H   5924  3/4  Belintersat 1
+   78  Turkm52E    52.0E  11221 V  27500  2/3  TurkmenÄlem/MonacoSat
+   79  Turkm52E    52.0E  11382 H  27500  2/3  TurkmenÄlem/MonacoSat
+   80  AlYah52E    52.5E  11766 V  27500  5/6  Al Yah 1
+   81  AlYah52E    52.5E  11977 H  29553  2/3  Al Yah 1  also: 42.0E
+   82  Expre53E    53.0E  10992 H   3500  3/4  Express AM6
+   83  Expre53E    53.0E  12594 V  27500  2/3  Express AM6  also: 16.0E
+   84  GSat155E    54.9E  11276 V  10858  1/2  G-Sat 16 & Yamal 402  also: 7.0W
+   85  Expre56E    56.0E  12226 H  27500  3/4  Express AT2  also: 7.0W, 19.2E, 36.0E
+   86  Expre56E    56.0E  12284 V  27500  3/4  Express AT2  also: 26.0E
+   87  InteC62E    62.0E   3871 H   2150  5/6  Intelsat 39
+   88  InteC62E    62.0E   3917 V   5000  3/4  Intelsat 39  also: 68.5E
+   89  Intel66E    66.0E  11089 V  36000  1/2  Intelsat 17
+   90  Intel66E    66.0E  11505 H  13271  3/4  Intelsat 17
+   91  InteC68E    68.5E   3774 V   2944  3/4  Intelsat 20/36
+   92  InteC68E    68.5E   3900 H  22222  5/6  Intelsat 20/36
+   93  InteC68E    68.5E   4064 H  19850  7/8  Intelsat 20/36
+   94  Intel68E    68.5E  12522 V  27500  3/4  Intelsat 20/36  also: 30.0W, 39.0E, 45.1E
+   95  Intel68E    68.5E  12657 V   4883  3/4  Intelsat 20/36
+   96  Intel68E    68.5E  12682 V  30000  2/3  Intelsat 20/36
+   97  Eutel70E    70.5E  12513 V   2220  3/4  Eutelsat 70B
+   98  ABS2C75E    75.0E   4007 H   8333  3/4  ABS 2/2A
+   99  ABS2 75E    75.0E  11665 V  44922  5/6  ABS 2/2A
+  100  ABS2 75E    75.0E  12524 H  30000  1/2  ABS 2/2A
+
+  EasyFind 30-7W: positions 1, 5, 7, 9, 13, 16
+  EasyFind 1W-16E: positions 23, 26, 27, 32, 35, 40
+  EasyFind 19-36E: positions 41, 46, 48, 51, 54, 61
+  EasyFind 38-52E: positions 63, 64, 66, 71, 78, 80
+  EasyFind 53-75E: positions 82, 85, 92, 96, 97, 99
+
+Asia and the Pacific: asia-pacific.smd, 45.0E to 180.0E, 48 satellites, 100 transponders,
+59 of them on one satellite only
+
+    1  Azers45E    45.1E  11592 V  23333  1/2  Azerspace 2/Intelsat 38
+    2  Azers45E    45.1E  11637 V  27690  5/6  Azerspace 2/Intelsat 38
+    3  YamaC49E    49.0E   3586 H   8000  3/4  Yamal 601
+    4  YamaC49E    49.0E   3752 V   3230  3/4  Yamal 601  also: 83.0E
+    5  YamaC49E    49.0E   4036 H  16000  3/4  Yamal 601  also: 125.0E
+    6  Turks50E    50.0E  11198 V   2082  1/2  Türksat 4B
+    7  Turks50E    50.0E  11614 H   2220  1/2  Türksat 4B
+    8  BeliC51E    51.5E   3634 V   4808  5/6  Belintersat 1
+    9  BeliC51E    51.5E   3645 V   4915  5/6  Belintersat 1
+   10  Belin51E    51.5E  11054 H   5924  3/4  Belintersat 1
+   11  Turkm52E    52.0E  11221 V  27500  2/3  TurkmenÄlem/MonacoSat
+   12  Turkm52E    52.0E  11382 H  27500  2/3  TurkmenÄlem/MonacoSat
+   13  Turkm52E    52.0E  11420 V  27500  3/4  TurkmenÄlem/MonacoSat
+   14  AlYah52E    52.5E  11766 V  27500  5/6  Al Yah 1
+   15  AlYah52E    52.5E  11977 H  29553  2/3  Al Yah 1
+   16  AlYah52E    52.5E  12073 V  27500  5/6  Al Yah 1
+   17  Expre53E    53.0E  10974 H   4850  3/4  Express AM6  also: 90.0E
+   18  Expre53E    53.0E  10992 H   3500  3/4  Express AM6  also: 80.0E
+   19  Expre53E    53.0E  12594 V  27500  2/3  Express AM6  also: 134.0E, 144.0E
+   20  GSat155E    54.9E  11276 V  10858  1/2  G-Sat 16 & Yamal 402
+   21  Expre56E    56.0E  12226 H  27500  3/4  Express AT2
+   22  Expre56E    56.0E  12284 V  27500  3/4  Express AT2
+   23  InteC62E    62.0E   3871 H   2150  5/6  Intelsat 39
+   24  InteC62E    62.0E   3917 V   5000  3/4  Intelsat 39  also: 68.5E, 115.5E, 125.0E
+   25  Intel66E    66.0E  11089 V  36000  1/2  Intelsat 17  also: 93.5E
+   26  Intel66E    66.0E  11505 H  13271  3/4  Intelsat 17
+   27  InteC68E    68.5E   3900 H  22222  5/6  Intelsat 20/36
+   28  InteC68E    68.5E   4064 H  19850  7/8  Intelsat 20/36  also: 115.5E, 125.0E
+   29  InteC68E    68.5E   4076 V   3906  5/6  Intelsat 20/36
+   30  Intel68E    68.5E  12522 V  27500  3/4  Intelsat 20/36  also: 45.1E
+   31  Intel68E    68.5E  12639 H   7780  1/2  Intelsat 20/36
+   32  Intel68E    68.5E  12682 V  30000  2/3  Intelsat 20/36  also: 78.5E
+   33  Eutel70E    70.5E  12513 V   2220  3/4  Eutelsat 70B  also: 134.0E, 144.0E
+   34  ABS2C75E    75.0E   4007 H   8333  3/4  ABS 2/2A  also: 125.0E
+   35  ABS2 75E    75.0E  11665 V  44922  5/6  ABS 2/2A  also: 140.0E
+   36  ABS2 75E    75.0E  12315 H   2500  7/8  ABS 2/2A  also: 91.5E
+   37  ABS2 75E    75.0E  12524 H  30000  1/2  ABS 2/2A
+   38  ApstC76E    76.5E   3788 H  10700  1/2  Apstar 7
+   39  ThaiC78E    78.5E   3760 H  30000  5/6  Thaicom 6/8  also: 105.5E, 125.0E
+   40  ThaiC78E    78.5E   3880 H  30000  3/4  Thaicom 6/8  also: 83.0E, 115.5E, 125.0E
+   41  ThaiC78E    78.5E   3920 H  30000  3/4  Thaicom 6/8  also: 93.5E, 125.0E
+   42  Thaic78E    78.5E  11560 H  30000  5/6  Thaicom 6/8
+   43  Thaic78E    78.5E  12687 V  30000  5/6  Thaicom 6/8  also: 68.5E
+   44  Expre80E    80.0E  10981 V  44950  2/3  Express 80  also: 140.0E
+   45  Expre80E    80.0E  10993 H   4775  1/2  Express 80  also: 53.0E
+   46  Expre80E    80.0E  11544 V  45000  2/3  Express 80
+   47  GSatC83E    83.0E   3749 V   2900  3/4  G-Sat 10/24/30  also: 49.0E, 145.0E
+   48  GSatC83E    83.0E   3753 V   2900  3/4  G-Sat 10/24/30  also: 49.0E
+   49  GSatC83E    83.0E   4090 H   7500  5/6  G-Sat 10/24/30  also: 93.5E, 115.5E, 125.0E
+   50  ST2  88E    88.0E  10952 V   3666  7/8  ST 2
+   51  ST2  88E    88.0E  12740 H   2960  3/4  ST 2
+   52  YamaC90E    90.0E   3605 H   2626  3/4  Yamal 401
+   53  YamaC90E    90.0E   3645 H  28000  3/4  Yamal 401
+   54  YamaC90E    90.0E   3675 H  17500  3/4  Yamal 401
+   55  Yamal90E    90.0E  10972 H  11200  3/4  Yamal 401  also: 53.0E
+   56  Yamal90E    90.0E  11536 V   3333  3/4  Yamal 401
+   57  Measa91E    91.5E  11062 V  30000  7/8  Measat 3b/3d
+   58  Measa91E    91.5E  12476 H  32000  5/6  Measat 3b/3d
+   59  Measa91E    91.5E  12563 V  32000  5/6  Measat 3b/3d
+   60  GSatC93E    93.5E   3711 H   6250  3/4  G-Sat 15/17
+   61  GSatC93E    93.5E   3721 H   6250  3/4  G-Sat 15/17
+   62  GSatC93E    93.5E   3925 H  27500  3/4  G-Sat 15/17  also: 78.5E, 125.0E
+   63  GSat193E    93.5E  11170 V  29500  3/4  G-Sat 15/17
+   64  GSat193E    93.5E  11470 V  29500  3/4  G-Sat 15/17
+   65  GSat193E    93.5E  11550 V  29500  3/4  G-Sat 15/17
+   66  AsiC105E   105.5E   3760 H  26000  7/8  AsiaSat 7  also: 78.5E, 125.0E
+   67  AsiC105E   105.5E   4120 H  27500  7/8  AsiaSat 7  also: 93.5E, 115.5E, 125.0E
+   68  SESC108E   108.1E   3946 H   6660  3/4  SES 7/9 & Merah Putih  also: 93.5E, 125.0E
+   69  SESC108E   108.1E   3997 H   4333  5/6  SES 7/9 & Merah Putih  also: 93.5E, 115.5E, 125.0E
+   70  SESC108E   108.1E   4145 H   4600  5/6  SES 7/9 & Merah Putih  also: 93.5E, 115.5E, 125.0E
+   71  SES7108E   108.1E  11481 H  18750  7/8  SES 7/9 & Merah Putih
+   72  SES7108E   108.1E  11656 H  18750  7/8  SES 7/9 & Merah Putih
+   73  SES7108E   108.1E  11685 H  18750  7/8  SES 7/9 & Merah Putih
+   74  Kore113E   113.0E  12347 V  10740  2/3  Koreasat 5A
+   75  ChiC115E   115.5E   3750 H  10490  3/4  ChinaSat 6E
+   76  ChiC115E   115.5E   4100 V  27500  3/4  ChinaSat 6E
+   77  ChiC115E   115.5E   4175 V  18000  1/2  ChinaSat 6E
+   78  Kore116E   116.0E  12390 V  26700  7/8  Koreasat 6A/7  also: 134.0E
+   79  Kore116E   116.0E  12498 V   8866  7/8  Koreasat 6A/7
+   80  AsiC120E   120.0E   3780 H  27500  7/8  AsiaSat 6/Thaicom 7
+   81  AsiC122E   122.0E   4156 H   2170  3/4  AsiaSat 9  also: 115.5E, 125.0E
+   82  Asia122E   122.0E  12415 V  40000  7/8  AsiaSat 9
+   83  ChiC125E   125.0E   3760 H  28800  3/4  ChinaSat 6D  also: 78.5E, 105.5E
+   84  ChiC125E   125.0E   3845 H  17778  3/4  ChinaSat 6D  also: 93.5E, 115.5E
+   85  ChiC125E   125.0E   4130 V  14800  3/4  ChinaSat 6D
+   86  ApsC134E   134.0E   3980 V  27500  3/4  Apstar 6C
+   87  Apst134E   134.0E  12269 V  18000  1/2  Apstar 6C
+   88  Apst134E   134.0E  12435 V  27500  3/4  Apstar 6C
+   89  Expr140E   140.0E  10981 V  44948  5/6  Express AM5  also: 80.0E
+   90  Expr140E   140.0E  11665 V  38400  5/6  Express AM5  also: 75.0E
+   91  JCSA144E   144.0E  12508 V  21096  3/4  JCSAT 144C  also: 70.5E
+   92  JCSA144E   144.0E  12598 V  21096  3/4  JCSAT 144C  also: 53.0E, 91.5E, 134.0E
+   93  ExpC145E   145.0E   3745 V   3150  3/4  Express AMU7  also: 83.0E
+   94  NusC146E   146.0E   3579 V  17985  5/6  Nusantara Satu
+   95  JCSA154E   154.0E  12564 H   3096  3/4  JCSAT 2B
+   96  Optu156E   156.0E  12358 H  27800  3/4  Optus 10
+   97  Optu156E   156.0E  12438 H  27800  3/4  Optus 10  also: 91.5E
+   98  IntC166E   166.0E   4145 V   5185  3/4  Intelsat 19  also: 125.0E
+   99  Inte166E   166.0E  12446 H  26660  3/4  Intelsat 19
+  100  Inte166E   166.0E  12606 H  30000  5/6  Intelsat 19
+
+  EasyFind 45-55E: positions 1, 3, 11, 14, 19, 20
+  EasyFind 56-76E: positions 21, 27, 31, 33, 37, 38
+  EasyFind 83-93E: positions 47, 50, 53, 57, 60, 63
+  EasyFind 105-125E: positions 66, 68, 71, 75, 79, 85
+  EasyFind 134-166E: positions 87, 89, 93, 96, 98, 99
+
+North and South America: americas.smd, 140.0W to 30.0W, 29 satellites, 63 transponders,
+48 of them on one satellite only
+
+    1  SESC139W   139.0W   4056 H  13250  3/4  SES 22  also: 123.0W
+    2  GalC133W   133.0W   4150 H  11936  3/4  Galaxy 33
+    3  GalC123W   123.0W   4060 H  29270  3/4  Galaxy 18  also: 139.0W
+    4  Gala123W   123.0W  11731 V   5500  3/4  Galaxy 18
+    5  Gala123W   123.0W  12008 H  12660  3/4  Galaxy 18
+    6  Gala123W   123.0W  12078 V   3680  3/4  Galaxy 18
+    7  Anik119W   119.0W  12224 V  20000  7/8  Anik F3 & T8 & EchoStar 14
+    8  Anik119W   119.0W  12239 H  20000  7/8  Anik F3 & T8 & EchoStar 14
+    9  Anik119W   119.0W  12268 H  20000  7/8  Anik F3 & T8 & EchoStar 14
+   10  Anik119W   119.0W  12282 V  20000  7/8  Anik F3 & T8 & EchoStar 14
+   11  EutC117W   116.9W   3720 V  27000  3/4  Eutelsat 117 West A/B
+   12  EutC117W   116.9W   3786 V   4000  3/4  Eutelsat 117 West A/B
+   13  EutC117W   116.9W   3925 H   4400  3/4  Eutelsat 117 West A/B
+   14  EutC117W   116.9W   4031 V  15200  5/6  Eutelsat 117 West A/B
+   15  Eute117W   116.9W  12100 V  30000  3/4  Eutelsat 117 West A/B  also: 71.8W, 58.0W
+   16  EchC105W   105.0W   4043 V  10127  3/4  EchoStar 105/SES 11
+   17  T16C101W   100.9W   4005 V   4442  3/4  T16 & SES 1
+   18  T16C101W   100.9W   4140 H  29268  3/4  T16 & SES 1  also: 55.5W
+   19  T16 101W   100.9W  12000 V  20000  3/4  T16 & SES 1
+   20  GalaC99W    99.1W   4157 H   3407  5/6  Galaxy 16 & T11/T14
+   21  Galax97W    97.0W  11966 H  21600  5/6  Galaxy 19
+   22  Galax97W    97.0W  12084 V  20760  3/4  Galaxy 19  also: 71.8W
+   23  Galax97W    97.0W  12146 V  22000  3/4  Galaxy 19
+   24  Galax97W    97.0W  12152 H  20000  3/4  Galaxy 19
+   25  GalaC91W    91.0W   4051 V  13333  7/8  Galaxy 32 & Nimiq 6
+   26  GalaC91W    91.0W   4066 H   6620  1/2  Galaxy 32 & Nimiq 6
+   27  SES2C87W    87.1W   3682 V   3300  3/4  SES 2 & TKSat 1
+   28  SkyMe79W    78.8W  11960 H  30000  3/4  Sky Mexico 1  also: 58.0W
+   29  SkyMe79W    78.8W  11980 V  30000  3/4  Sky Mexico 1  also: 67.0W, 58.0W
+   30  SkyMe79W    78.8W  12160 H  30000  3/4  Sky Mexico 1  also: 58.0W
+   31  Quetz77W    77.0W  12428 V  20000  7/8  QuetzSat 1
+   32  Quetz77W    77.0W  12472 H  20000  7/8  QuetzSat 1
+   33  Quetz77W    77.0W  12486 V  20000  5/6  QuetzSat 1
+   34  Quetz77W    77.0W  12661 V  20000  7/8  QuetzSat 1
+   35  StarC75W    75.0W   3793 H   3333  3/4  Star One C3
+   36  StarC75W    75.0W   3804 H   4340  3/4  Star One C3
+   37  Arsat72W    71.8W  12050 V   4400  5/6  Arsat 1  also: 97.0W, 30.0W
+   38  Arsat72W    71.8W  12086 V   4170  2/3  Arsat 1  also: 97.0W
+   39  Arsat72W    71.8W  12100 V   2163  3/4  Arsat 1  also: 116.9W, 58.0W
+   40  Arsat72W    71.8W  12103 H   2700  3/4  Arsat 1
+   41  StarO70W    70.0W  12160 V  29892  5/6  Star One C4/D2
+   42  StarO70W    70.0W  12220 H  29892  5/6  Star One C4/D2
+   43  StarO70W    70.0W  12320 V  29892  5/6  Star One C4/D2
+   44  StarO70W    70.0W  12340 H  29892  3/4  Star One C4/D2
+   45  Telst63W    63.0W  11870 H   3200  2/3  Telstar 19 Vantage
+   46  EchoS61W    61.5W  12414 H  20000  7/8  EchoStar 16
+   47  Amazo61W    61.0W  12230 V  30000  2/3  Amazonas 3/5/Nexus
+   48  Amazo61W    61.0W  12270 V  30000  2/3  Amazonas 3/5/Nexus
+   49  Amazo61W    61.0W  12310 V  30000  2/3  Amazonas 3/5/Nexus
+   50  Amazo61W    61.0W  12350 V  30000  2/3  Amazonas 3/5/Nexus
+   51  InteC58W    58.0W   3840 H  27690  7/8  Intelsat 21
+   52  InteC58W    58.0W   4144 V   3720  7/8  Intelsat 21
+   53  Intel58W    58.0W  11840 H  30000  5/6  Intelsat 21  also: 97.0W
+   54  Intel53W    53.0W  11911 V   2821  3/4  Intelsat 23
+   55  Intel53W    53.0W  12138 H   3111  3/4  Intelsat 23
+   56  InteC45W    45.0W   4192 H   2075  3/4  Intelsat 14
+   57  SES6C40W    40.5W   3867 H   3255  3/4  SES 6
+   58  SES6C40W    40.5W   4042 H   2570  7/8  SES 6
+   59  NSS1C37W    37.5W   3868 V   6666  3/4  NSS 10
+   60  NSS1C37W    37.5W   3958 H   2222  3/4  NSS 10  also: 70.0W
+   61  NSS1C37W    37.5W   4176 V   4411  3/4  NSS 10  also: 105.0W
+   62  Hispa30W    30.0W  12052 V  27500  3/4  Hispasat 30W-5/30W-6  also: 97.0W, 71.8W
+   63  Hispa30W    30.0W  12132 H  27500  3/4  Hispasat 30W-5/30W-6
+
+  EasyFind 139-117W: positions 1, 2, 3, 5, 7, 11
+  EasyFind 117-99W: positions 11, 15, 16, 17, 19, 20
+  EasyFind 97-75W: positions 21, 25, 27, 28, 31, 35
+  EasyFind 72-58W: positions 40, 41, 45, 46, 47, 51
+  EasyFind 58-30W: positions 53, 54, 56, 57, 59, 63
