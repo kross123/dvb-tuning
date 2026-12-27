@@ -1,0 +1,32 @@
+{
+ "format": 1,
+ "delivery": "terrestrial",
+ "file": "terrestrial.xml",
+ "generated": "2026-12-27 22:24 UTC",
+ "summary": "1 region changed: 1 changed transponders on Russia: channels in use.",
+ "first_version": false,
+ "counts": {
+  "networks": 1,
+  "new_networks": 0,
+  "removed_networks": 0,
+  "new_transponders": 0,
+  "removed_transponders": 0,
+  "changed_transponders": 1
+ },
+ "networks": [
+  {
+   "key": "RU-allchannelsinuse",
+   "name": "Russia: channels in use",
+   "status": "changed",
+   "new": 0,
+   "removed": 0,
+   "changed": 1,
+   "lines": [
+    "Changed: 652 MHz system DVB-T2 → DVB-T/T2"
+   ]
+  }
+ ],
+ "checked": "2026-12-27 22:24 UTC",
+ "full_file": "metadata/terrestrial-changes-full.json",
+ "not_listed": 0
+}
