@@ -1,0 +1,27 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "cable",
+ "code": "lu",
+ "networks": [
+  {"key": "LU-ettelbruckace", "name": "Ettelbruck ACE", "changed": {"dtv-scan-tables": {"date": "2013-01-09"}}, "lines": [
+   {"line": "634 MHz 6900 kS/s QAM64", "frequency": 634000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "642 MHz 6900 kS/s QAM64", "frequency": 642000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "650 MHz 6900 kS/s QAM64", "frequency": 650000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "656 MHz 3450 kS/s QAM64", "frequency": 656000, "symbol_rate": 3450000, "sources": ["dtv-scan-tables"]},
+   {"line": "660 MHz 3450 kS/s QAM64", "frequency": 660000, "symbol_rate": 3450000, "sources": ["dtv-scan-tables"]},
+   {"line": "666 MHz 6900 kS/s QAM64", "frequency": 666000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "674 MHz 6900 kS/s QAM64", "frequency": 674000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "682 MHz 6900 kS/s QAM64", "frequency": 682000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "690 MHz 6900 kS/s QAM64", "frequency": 690000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "698 MHz 6900 kS/s QAM64", "frequency": 698000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "706 MHz 6900 kS/s QAM64", "frequency": 706000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "714 MHz 6900 kS/s QAM64", "frequency": 714000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "720 MHz 3450 kS/s QAM64", "frequency": 720000, "symbol_rate": 3450000, "sources": ["dtv-scan-tables"]},
+   {"line": "724 MHz 3450 kS/s QAM64", "frequency": 724000, "symbol_rate": 3450000, "sources": ["dtv-scan-tables"]},
+   {"line": "728 MHz 3450 kS/s QAM64", "frequency": 728000, "symbol_rate": 3450000, "sources": ["dtv-scan-tables"]},
+   {"line": "732 MHz 3450 kS/s QAM64", "frequency": 732000, "symbol_rate": 3450000, "sources": ["dtv-scan-tables"]}
+  ]}
+ ]
+}
