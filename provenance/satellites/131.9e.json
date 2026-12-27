@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "131.9e",
+ "satellites": [
+  {"position": 1319, "name": "131.9E Vinasat 1/2", "changed": {"lyngsat": {"date": "2026-11-16"}}, "lines": [
+   {"line": "10968 H 28800 DVB-S2 8PSK 3/4", "frequency": 10968000, "symbol_rate": 28800000, "sources": ["lyngsat"]},
+   {"line": "11088 V 18750 DVB-S2 8PSK 5/6", "frequency": 11088000, "symbol_rate": 18750000, "sources": ["lyngsat"]},
+   {"line": "11262 V 30000 DVB-S2 8PSK 3/4", "frequency": 11262000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11589 H 15000 DVB-S2 8PSK 3/4", "frequency": 11589000, "symbol_rate": 15000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
