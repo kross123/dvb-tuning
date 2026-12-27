@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<satellites>
+	<sat name="4.8E C-band Astra 4A &amp; SES 5" flags="1" position="49">
+		<transponder frequency="3813000" symbol_rate="4800000" polarization="2" fec_inner="2" system="1" modulation="1" />
+		<transponder frequency="3821000" symbol_rate="4080000" polarization="2" fec_inner="2" system="1" modulation="1" />
+		<transponder frequency="3834000" symbol_rate="3500000" polarization="2" fec_inner="2" system="1" modulation="1" />
+		<transponder frequency="3844000" symbol_rate="2500000" polarization="3" fec_inner="3" system="1" modulation="1" />
+		<transponder frequency="3847000" symbol_rate="2480000" polarization="3" fec_inner="4" system="1" modulation="1" />
+		<transponder frequency="3851000" symbol_rate="4170000" polarization="3" fec_inner="2" system="1" modulation="1" />
+		<transponder frequency="3863000" symbol_rate="8160000" polarization="3" fec_inner="3" system="1" modulation="1" />
+		<transponder frequency="3922000" symbol_rate="1415000" polarization="2" fec_inner="2" system="1" modulation="1" />
+		<transponder frequency="3928000" symbol_rate="2083000" polarization="2" fec_inner="7" system="1" modulation="1" />
+		<transponder frequency="3930000" symbol_rate="1240000" polarization="2" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="3952000" symbol_rate="2268000" polarization="3" fec_inner="2" system="1" modulation="1" />
+		<transponder frequency="3955000" symbol_rate="1945000" polarization="3" fec_inner="7" system="1" modulation="1" />
+		<transponder frequency="3956000" symbol_rate="1250000" polarization="2" fec_inner="7" system="1" modulation="2" />
+		<transponder frequency="4010000" symbol_rate="10165000" polarization="3" fec_inner="1" system="1" modulation="1" />
+		<transponder frequency="4087000" symbol_rate="1000000" polarization="2" fec_inner="4" system="1" modulation="2" />
+		<transponder frequency="4094000" symbol_rate="1551000" polarization="2" fec_inner="7" system="1" modulation="1" />
+		<transponder frequency="4097000" symbol_rate="3365000" polarization="2" fec_inner="7" system="1" modulation="1" />
+	</sat>
+</satellites>
