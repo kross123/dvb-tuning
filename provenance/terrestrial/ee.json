@@ -1,0 +1,280 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "terrestrial",
+ "code": "ee",
+ "site_names": {
+  "EE-abjapaluoja": "AbjaPaluoja",
+  "EE-ahijarve": "Ähijärve",
+  "EE-eisma": "Eisma",
+  "EE-ellamaa": "Ellamaa",
+  "EE-haanja": "Haanja",
+  "EE-haapsaluuuemoisa": "Haapsalu Uuemõisa",
+  "EE-jarvakandi": "Järvakandi",
+  "EE-kardla": "Kärdla",
+  "EE-kihnu": "Kihnu",
+  "EE-koeru": "Koeru",
+  "EE-kohtlanomme": "Kohtla-Nõmme",
+  "EE-koljaku": "Koljaku",
+  "EE-kopu": "Kõpu",
+  "EE-lauli": "Lauli",
+  "EE-mannamaa": "Männamaa",
+  "EE-narva": "Narva",
+  "EE-orissaare": "Orissaare",
+  "EE-paldiski": "Paldiski",
+  "EE-parnu": "Pärnu",
+  "EE-pehka": "Pehka",
+  "EE-poltsamaa": "Põltsamaa",
+  "EE-ruhnu": "Ruhnu",
+  "EE-ruusmae": "Ruusmäe",
+  "EE-sauvere": "Sauvere",
+  "EE-sorve": "Sõrve",
+  "EE-tallinnkristiina": "Tallinn Kristiina",
+  "EE-tallinnteletorn": "Tallinn Teletorn",
+  "EE-tartusoinaste": "Tartu Soinaste",
+  "EE-torila": "Torila",
+  "EE-valga": "Valga",
+  "EE-valgjarve": "Valgjärve",
+  "EE-vastseliina": "Vastseliina",
+  "EE-vihasoo": "Vihasoo",
+  "EE-viljandi": "Viljandi"
+ },
+ "networks": [
+  {"key": "EE-allchannelsinuse", "name": "Estonia: channels in use (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-orissaare", "EE-sauvere"]}]},
+   {"line": "490 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-ahijarve", "EE-haanja", "EE-ruusmae", "EE-tartusoinaste", "EE-torila", "EE-valga", "EE-valgjarve", "EE-vastseliina", "EE-viljandi"]}]},
+   {"line": "498 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-abjapaluoja", "EE-jarvakandi", "EE-kardla", "EE-kihnu", "EE-mannamaa", "EE-orissaare", "EE-parnu", "EE-sauvere", "EE-sorve"]}]},
+   {"line": "506 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-haapsaluuuemoisa", "EE-tallinnkristiina", "EE-tallinnteletorn"]}]},
+   {"line": "514 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-abjapaluoja", "EE-jarvakandi", "EE-kihnu", "EE-parnu"]}]},
+   {"line": "522 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-koeru", "EE-poltsamaa"]}]},
+   {"line": "530 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-eisma", "EE-ellamaa", "EE-haapsaluuuemoisa", "EE-koljaku", "EE-lauli", "EE-paldiski", "EE-pehka", "EE-tallinnkristiina", "EE-tallinnteletorn", "EE-vihasoo"]}]},
+   {"line": "538 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-kardla", "EE-kohtlanomme", "EE-mannamaa", "EE-narva", "EE-orissaare", "EE-sauvere"]}]},
+   {"line": "546 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-haapsaluuuemoisa", "EE-tallinnkristiina", "EE-tallinnteletorn"]}]},
+   {"line": "554 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-kohtlanomme", "EE-narva"]}]},
+   {"line": "562 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-parnu"]}]},
+   {"line": "570 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-kohtlanomme", "EE-narva"]}]},
+   {"line": "578 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-kohtlanomme", "EE-narva", "EE-orissaare", "EE-parnu", "EE-sauvere"]}]},
+   {"line": "586 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-ahijarve", "EE-haanja", "EE-koeru", "EE-kohtlanomme", "EE-narva", "EE-poltsamaa", "EE-tartusoinaste", "EE-torila", "EE-valga", "EE-valgjarve", "EE-vastseliina", "EE-viljandi"]}]},
+   {"line": "594 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-parnu"]}]},
+   {"line": "610 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-kardla", "EE-kopu", "EE-mannamaa", "EE-orissaare", "EE-ruhnu", "EE-sauvere", "EE-sorve"]}]},
+   {"line": "618 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-koeru", "EE-poltsamaa"]}]},
+   {"line": "626 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-tartusoinaste", "EE-valgjarve", "EE-viljandi"]}]},
+   {"line": "642 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-eisma", "EE-ellamaa", "EE-haapsaluuuemoisa", "EE-koljaku", "EE-lauli", "EE-paldiski", "EE-pehka", "EE-tallinnkristiina", "EE-tallinnteletorn"]}]},
+   {"line": "650 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-koeru", "EE-poltsamaa", "EE-tartusoinaste", "EE-valgjarve", "EE-viljandi"]}]},
+   {"line": "658 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-koeru", "EE-poltsamaa", "EE-tartusoinaste", "EE-valgjarve", "EE-viljandi"]}]},
+   {"line": "666 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ee-levira"], "keys": ["EE-haapsaluuuemoisa", "EE-tallinnkristiina", "EE-tallinnteletorn"]}]}
+  ]},
+  {"key": "EE-allchannelsscanlist", "name": "Estonia: all possible channels (Europe DVB-T)", "lines": [
+   {"line": "177.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "184.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "191.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "198.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "205.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "212.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "219.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "226.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "474 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "482 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "490 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "498 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "506 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "514 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "522 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "530 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "538 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "546 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "554 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "562 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "570 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "578 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "586 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "594 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "602 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "610 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "618 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "626 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "634 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "642 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "650 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "658 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "666 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "674 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "682 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "690 MHz 8 MHz", "sources": ["scan-lists"]}
+  ]},
+  {"key": "EE-abjapaluoja", "name": "AbjaPaluoja (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-eisma", "name": "Eisma (Europe DVB-T)", "lines": [
+   {"line": "530 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "EE-ellamaa", "name": "Ellamaa (Europe DVB-T)", "lines": [
+   {"line": "530 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "EE-haanja", "name": "Haanja (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "EE-haapsaluuuemoisa", "name": "Haapsalu Uuemõisa (Europe DVB-T)", "lines": [
+   {"line": "506 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-jarvakandi", "name": "Järvakandi (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-kihnu", "name": "Kihnu (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-koeru", "name": "Koeru (Europe DVB-T)", "lines": [
+   {"line": "522 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-kohtlanomme", "name": "Kohtla-Nõmme (Europe DVB-T)", "lines": [
+   {"line": "538 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "EE-koljaku", "name": "Koljaku (Europe DVB-T)", "lines": [
+   {"line": "530 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "EE-kardla", "name": "Kärdla (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-kopu", "name": "Kõpu (Europe DVB-T)", "lines": [
+   {"line": "610 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-lauli", "name": "Lauli (Europe DVB-T)", "lines": [
+   {"line": "530 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "EE-mannamaa", "name": "Männamaa (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-narva", "name": "Narva (Europe DVB-T)", "lines": [
+   {"line": "538 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "EE-orissaare", "name": "Orissaare (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "498 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-paldiski", "name": "Paldiski (Europe DVB-T)", "lines": [
+   {"line": "530 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "EE-pehka", "name": "Pehka (Europe DVB-T)", "lines": [
+   {"line": "530 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "EE-parnu", "name": "Pärnu (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-poltsamaa", "name": "Põltsamaa (Europe DVB-T)", "lines": [
+   {"line": "522 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-ruhnu", "name": "Ruhnu (Europe DVB-T)", "lines": [
+   {"line": "610 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-ruusmae", "name": "Ruusmäe (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-sauvere", "name": "Sauvere (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "498 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-sorve", "name": "Sõrve (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-tallinnkristiina", "name": "Tallinn Kristiina (Europe DVB-T)", "lines": [
+   {"line": "506 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-tallinnteletorn", "name": "Tallinn Teletorn (Europe DVB-T)", "lines": [
+   {"line": "506 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-tartusoinaste", "name": "Tartu Soinaste (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-torila", "name": "Torila (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "EE-valga", "name": "Valga (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "EE-valgjarve", "name": "Valgjärve (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-vastseliina", "name": "Vastseliina (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]},
+  {"key": "EE-vihasoo", "name": "Vihasoo (Europe DVB-T)", "lines": [
+   {"line": "530 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-viljandi", "name": "Viljandi (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "EE-ahijarve", "name": "Ähijärve (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz DVB-T2", "sources": ["ee-levira"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "plp_id": []}}
+  ]}
+ ]
+}
