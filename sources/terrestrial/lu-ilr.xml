@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:14 [UTC] from the source lu-ilr only (terrestrial.xml; licence: © ILR; reproduction for non-commercial purposes when the source is named (ilr.lu/mentions-legales); only facts are taken; Source: Institut Luxembourgeois de Régulation (ILR))
+-->
+<locations>
+	<terrestrial name="Dudelange" flags="5" countrycode="LUX">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+</locations>
