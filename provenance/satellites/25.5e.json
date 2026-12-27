@@ -1,0 +1,29 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "25.5e",
+ "satellites": [
+  {"position": 255, "name": "25.5E Ku-band Es'hail 1", "changed": {"lyngsat": {"date": "2026-11-05"}}, "lines": [
+   {"line": "11046 H 27500 DVB-S2 8PSK 2/3", "frequency": 11046000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat", "settings-openpli-community"], "fields": {"pls_mode": ["lyngsat", "settings-openpli-community"], "pls_code": ["lyngsat", "settings-openpli-community"]}},
+   {"line": "11097 V 1740 DVB-S2 8PSK 5/6", "frequency": 11097000, "symbol_rate": 1740000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "11102 V 2500 DVB-S2 8PSK 3/4", "frequency": 11102000, "symbol_rate": 2500000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "11108 V 2017 DVB-S2 8PSK 5/6", "frequency": 11108000, "symbol_rate": 2017000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}, "disputed": {"symbol_rate": [{"value": 2017000, "weight": 1.5, "sources": ["lyngsat"]}, {"value": 2421000, "weight": 1.0, "sources": ["kingofsat"]}]}},
+   {"line": "11180 V 27500 DVB-S2 8PSK 3/4", "frequency": 11180000, "symbol_rate": 27500000, "sources": ["kingofsat", "settings-openpli-community"], "fields": {"pls_mode": ["settings-openpli-community"], "pls_code": ["settings-openpli-community"]}},
+   {"line": "11180 V MIS 16 27500 DVB-S2 8PSK 3/4 PLS mode 1 PLS code 253312", "frequency": 11180000, "symbol_rate": 27500000, "sources": ["lyngsat", "settings-openpli-community"], "disputed": {"pls_code": [{"value": 253312, "weight": 1.5, "sources": ["lyngsat"]}, {"value": null, "weight": 1.5, "sources": ["settings-openpli-community"]}], "pls_mode": [{"value": 1, "weight": 1.5, "sources": ["lyngsat"]}, {"value": null, "weight": 1.5, "sources": ["settings-openpli-community"]}]}, "tie_break": {"pls_code": "lyngsat", "pls_mode": "lyngsat"}},
+   {"line": "11180 V MIS 32 27500 DVB-S2 8PSK 3/4 PLS mode 1 PLS code 253312", "frequency": 11180000, "symbol_rate": 27500000, "sources": ["lyngsat", "settings-openpli-community"], "disputed": {"pls_code": [{"value": 253312, "weight": 1.5, "sources": ["lyngsat"]}, {"value": null, "weight": 1.5, "sources": ["settings-openpli-community"]}], "pls_mode": [{"value": 1, "weight": 1.5, "sources": ["lyngsat"]}, {"value": null, "weight": 1.5, "sources": ["settings-openpli-community"]}]}, "tie_break": {"pls_code": "lyngsat", "pls_mode": "lyngsat"}},
+   {"line": "11180 V MIS 48 27500 DVB-S2 8PSK 3/4 PLS mode 1 PLS code 253312", "frequency": 11180000, "symbol_rate": 27500000, "sources": ["lyngsat", "settings-openpli-community"], "disputed": {"pls_code": [{"value": 253312, "weight": 1.5, "sources": ["lyngsat"]}, {"value": null, "weight": 1.5, "sources": ["settings-openpli-community"]}], "pls_mode": [{"value": 1, "weight": 1.5, "sources": ["lyngsat"]}, {"value": null, "weight": 1.5, "sources": ["settings-openpli-community"]}]}, "tie_break": {"pls_code": "lyngsat", "pls_mode": "lyngsat"}},
+   {"line": "11180 V MIS 64 27500 DVB-S2 8PSK 3/4 PLS mode 1 PLS code 253312", "frequency": 11180000, "symbol_rate": 27500000, "sources": ["lyngsat"]},
+   {"line": "11547 V 27500 DVB-S2 8PSK 3/4", "frequency": 11547000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "11604 H 27500 DVB-S QPSK 3/4", "frequency": 11604000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat", "settings-openpli-community"], "fields": {"pls_mode": ["lyngsat", "settings-openpli-community"], "pls_code": ["lyngsat", "settings-openpli-community"]}},
+   {"line": "11623 V 27500 DVB-S2 8PSK 3/4", "frequency": 11623000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "11637 H 2142 DVB-S2 8PSK 3/4", "frequency": 11637000, "symbol_rate": 2142000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "11662 V 3330 DVB-S2 8PSK 2/3", "frequency": 11662000, "symbol_rate": 3330000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "11676 V 4830 DVB-S2 QPSK 2/3", "frequency": 11676000, "symbol_rate": 4830000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}}
+  ]},
+  {"position": 257, "name": "25.5E Ka-band Es'hail 1", "changed": {"lyngsat": {"date": "2024-01-02"}}, "lines": [
+   {"line": "21420 V 27500 DVB-S2 8PSK 2/3", "frequency": 21420000, "symbol_rate": 27500000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
