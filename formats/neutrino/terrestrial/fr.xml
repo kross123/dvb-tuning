@@ -1,0 +1,644 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	Neutrino terrestrial.xml (install as /var/tuxbox/config/terrestrial.xml), made from the enigma2 lists of this run
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+	Format and values: docs/data/formats/neutrino.md of the main branch
+-->
+<locations>
+	<terrestrial name="France: channels in use (Europe DVB-T)" flags="5">
+		<transponder frequency="474166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="474166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="482166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="482166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="490166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="498166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="498166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="530166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="546166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="562166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="562166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="586166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="586166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="602166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="602166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="610166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="618166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="626166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="626166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="634166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="634166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="642166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="642166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="650166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="658166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="658166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="666166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="666166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="674166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="674166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="682166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="682166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="690166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="France: all possible channels (Europe DVB-T)" flags="5">
+		<transponder frequency="177500" bandwidth="1" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="177500" bandwidth="1" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="184500" bandwidth="1" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="184500" bandwidth="1" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="191500" bandwidth="1" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="191500" bandwidth="1" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="198500" bandwidth="1" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="198500" bandwidth="1" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="205500" bandwidth="1" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="205500" bandwidth="1" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="212500" bandwidth="1" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="212500" bandwidth="1" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="219500" bandwidth="1" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="219500" bandwidth="1" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="226500" bandwidth="1" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="226500" bandwidth="1" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="474000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="474000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="482000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="482000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="490000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="490000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="498000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="498000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="506000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="506000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="514000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="514000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="522000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="522000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="530000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="530000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="538000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="538000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="546000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="546000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="554000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="554000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="562000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="562000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="570000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="570000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="578000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="578000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="586000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="586000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="594000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="594000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="602000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="602000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="610000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="610000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="618000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="618000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="626000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="626000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="634000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="634000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="642000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="642000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="650000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="650000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="658000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="658000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="666000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="666000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="674000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="674000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="682000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="682000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="690000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="690000" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+	</terrestrial>
+	<terrestrial name="Abbeville (Europe DVB-T)" flags="5">
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="530166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="586166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="618166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="666166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Agen (Europe DVB-T)" flags="5">
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="626166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="642166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="690166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Alençon (Europe DVB-T)" flags="5">
+		<transponder frequency="498166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="546166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="562166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="666166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="690166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Alès, Privas (Europe DVB-T)" flags="5">
+		<transponder frequency="474166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="482166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="498166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="530166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="602166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="658166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Amiens, Saint-Quentin, Creil (Europe DVB-T)" flags="5">
+		<transponder frequency="482166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="586166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="602166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="634166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="642166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="658166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="682166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Angers (Europe DVB-T)" flags="5">
+		<transponder frequency="498166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="530166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="562166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="626166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="658166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Angoulême, Niort, Saintes, Châtellerault (Europe DVB-T)" flags="5">
+		<transponder frequency="474166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="626166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="650166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="682166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+	</terrestrial>
+	<terrestrial name="Annecy (Europe DVB-T)" flags="5">
+		<transponder frequency="474166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="498166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="530166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="618166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="690166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Auxerre, Sens (Europe DVB-T)" flags="5">
+		<transponder frequency="490166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="602166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="610166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="658166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="674166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="682166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Avignon (Europe DVB-T)" flags="5">
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="618166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="642166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="666166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="682166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Besançon, Montbéliard, Belfort (Europe DVB-T)" flags="5">
+		<transponder frequency="490166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="626166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="642166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="650166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="658166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="682166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Bordeaux (Europe DVB-T)" flags="5">
+		<transponder frequency="490166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="546166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="602166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="618166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="682166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+	</terrestrial>
+	<terrestrial name="Bourges, Vierzon (Europe DVB-T)" flags="5">
+		<transponder frequency="474166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="498166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="626166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="674166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+	</terrestrial>
+	<terrestrial name="Brest, Quimper, Lannion (Europe DVB-T)" flags="5">
+		<transponder frequency="474166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="586166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="618166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="650166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="658166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="674166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Carcassonne (Europe DVB-T)" flags="5">
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="562166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="634166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="642166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="666166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="674166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Clermont-Ferrand, Bellerive-sur-Allier (Europe DVB-T)" flags="5">
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="530166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="546166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="634166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="682166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Cours-la-Ville (Europe DVB-T)" flags="5">
+		<transponder frequency="482166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="498166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="610166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="682166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Forbach (Europe DVB-T)" flags="5">
+		<transponder frequency="482166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="498166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Gap (Europe DVB-T)" flags="5">
+		<transponder frequency="474166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="498166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="634166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="658166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Gournay-en-Bray (Europe DVB-T)" flags="5">
+		<transponder frequency="474166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="618166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="666166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Grasse (Europe DVB-T)" flags="5">
+		<transponder frequency="482166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="618166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="666166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="690166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Hirson (Europe DVB-T)" flags="5">
+		<transponder frequency="482166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="562166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="586166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="618166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="690166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Laval (Europe DVB-T)" flags="5">
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="586166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="602166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="634166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Lavelanet, Bélesta (Europe DVB-T)" flags="5">
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="586166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="634166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="642166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="666166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="690166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Le Mans, Saumur (Europe DVB-T)" flags="5">
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="562166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="586166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="674166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Le Puy, Lachapelle-Graillouse (Europe DVB-T)" flags="5">
+		<transponder frequency="474166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="586166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="690166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Lesparre (Europe DVB-T)" flags="5">
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="642166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="658166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="674166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="682166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="690166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Limoges (Europe DVB-T)" flags="5">
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="642166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="658166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="682166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Lyon, Saint-Étienne, Roanne, Romans-sur-Isère (Europe DVB-T)" flags="5">
+		<transponder frequency="490166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="562166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="586166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="610166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="626166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="650166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="658166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="674166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="690166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Manosque (Europe DVB-T)" flags="5">
+		<transponder frequency="474166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="562166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="586166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="610166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Mantes (Europe DVB-T)" flags="5">
+		<transponder frequency="490166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="602166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="626166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="674166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Marseille (Europe DVB-T)" flags="5">
+		<transponder frequency="490166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="586166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="610166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Meaux, Souppes-sur-Loing (Europe DVB-T)" flags="5">
+		<transponder frequency="498166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="530166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="546166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="562166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="618166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="642166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="674166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+	</terrestrial>
+	<terrestrial name="Mende (Europe DVB-T)" flags="5">
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="586166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="674166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Millau (Europe DVB-T)" flags="5">
+		<transponder frequency="490166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="530166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="546166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="658166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="682166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Monsols (Europe DVB-T)" flags="5">
+		<transponder frequency="474166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="498166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="530166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="610166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="666166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Montpellier, Durban-Corbières (Europe DVB-T)" flags="5">
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="626166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="634166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="666166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="674166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="690166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Mézières Sury (Europe DVB-T)" flags="5">
+		<transponder frequency="490166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="602166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="626166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="658166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Nancy (Europe DVB-T)" flags="5">
+		<transponder frequency="482166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="530166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="626166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+	</terrestrial>
+	<terrestrial name="Nantes, Saint-Nazaire, La Roche-sur-Yon (Europe DVB-T)" flags="5">
+		<transponder frequency="490166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="562166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="586166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="610166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="666166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="682166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Nevers (Europe DVB-T)" flags="5">
+		<transponder frequency="586166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="618166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="642166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="666166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="674166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="690166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Orléans (Europe DVB-T)" flags="5">
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="618166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="634166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="674166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="690166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Paris (Europe DVB-T)" flags="5">
+		<transponder frequency="498166" bandwidth="0" constellation="5" transmission_mode="6" code_rate_HP="9" code_rate_LP="9" guard_interval="0" hierarchy="0" system="1" plp_id="0" />
+		<transponder frequency="506166" bandwidth="0" constellation="3" transmission_mode="1" code_rate_HP="2" code_rate_LP="9" guard_interval="0" hierarchy="0" system="0" />
+		<transponder frequency="530166" bandwidth="0" constellation="3" transmission_mode="1" code_rate_HP="2" code_rate_LP="9" guard_interval="0" hierarchy="0" system="0" />
+		<transponder frequency="546166" bandwidth="0" constellation="3" transmission_mode="1" code_rate_HP="2" code_rate_LP="9" guard_interval="0" hierarchy="0" system="0" />
+		<transponder frequency="562166" bandwidth="0" constellation="3" transmission_mode="1" code_rate_HP="2" code_rate_LP="9" guard_interval="0" hierarchy="0" system="0" />
+		<transponder frequency="586166" bandwidth="0" constellation="3" transmission_mode="1" code_rate_HP="3" code_rate_LP="9" guard_interval="2" hierarchy="0" system="0" />
+		<transponder frequency="642166" bandwidth="0" constellation="3" transmission_mode="1" code_rate_HP="3" code_rate_LP="9" guard_interval="0" hierarchy="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Pau, Aire-sur-l'Adour (Europe DVB-T)" flags="5">
+		<transponder frequency="482166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="490166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="690166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Perpignan, Prades (Europe DVB-T)" flags="5">
+		<transponder frequency="474166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="482166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="530166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="658166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+	</terrestrial>
+	<terrestrial name="Poncin (Europe DVB-T)" flags="5">
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="610166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Reims, Soissons (Europe DVB-T)" flags="5">
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="602166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="626166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="634166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="666166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="674166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Rennes, Saint-Malo, Saint-Brieuc (Europe DVB-T)" flags="5">
+		<transponder frequency="474166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="498166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="602166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="626166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="674166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Rouen, Évreux (Europe DVB-T)" flags="5">
+		<transponder frequency="490166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="602166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Saint-Chamond (Europe DVB-T)" flags="5">
+		<transponder frequency="546166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="586166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="610166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="682166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Saint-Galmier (Europe DVB-T)" flags="5">
+		<transponder frequency="498166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="602166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="618166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="666166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Saint-Paul-sur-Isère, Aigueblanche (Europe DVB-T)" flags="5">
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="546166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="642166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="690166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Strasbourg (Europe DVB-T)" flags="5">
+		<transponder frequency="482166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="554166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="650166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="690166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Toulouse (Europe DVB-T)" flags="5">
+		<transponder frequency="474166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="578166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="594166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="610166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Tours, Blois (Europe DVB-T)" flags="5">
+		<transponder frequency="490166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="498166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="562166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="602166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="642166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Troyes (Europe DVB-T)" flags="5">
+		<transponder frequency="474166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="490166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="498166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="522166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="546166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="634166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+	<terrestrial name="Valenciennes, Maubeuge (Europe DVB-T)" flags="5">
+		<transponder frequency="474166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="490166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="498166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="538166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="634166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+	</terrestrial>
+	<terrestrial name="Vannes, Lorient (Europe DVB-T)" flags="5">
+		<transponder frequency="482166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="506166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="514166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="530166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="570166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+		<transponder frequency="690166" bandwidth="0" constellation="6" transmission_mode="2" code_rate_HP="9" code_rate_LP="9" guard_interval="4" hierarchy="4" system="0" />
+	</terrestrial>
+</locations>
