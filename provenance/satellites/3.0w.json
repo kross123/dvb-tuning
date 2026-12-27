@@ -1,0 +1,28 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "3.0w",
+ "satellites": [
+  {"position": -31, "name": "3.0W C-band ABS 3A", "changed": {"lyngsat": {"date": "2026-12-15"}}, "lines": [
+   {"line": "3942 V 1666 DVB-S2 8PSK 3/4", "frequency": 3942000, "symbol_rate": 1666000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}, "disputed": {"fec_inner": [{"value": "3/4", "weight": 1.5, "sources": ["lyngsat"]}, {"value": "auto", "weight": 1.0, "sources": ["kingofsat"]}], "modulation": [{"value": "8PSK", "weight": 1.5, "sources": ["lyngsat"]}, {"value": "auto", "weight": 1.0, "sources": ["kingofsat"]}]}},
+   {"line": "3954 V 3413 DVB-S2 8PSK 2/3", "frequency": 3954000, "symbol_rate": 3413000, "sources": ["lyngsat"]},
+   {"line": "3961 V 3750 DVB-S2 8PSK 2/3", "frequency": 3961000, "symbol_rate": 3750000, "sources": ["lyngsat"]},
+   {"line": "3970 H 5000 DVB-S2 8PSK 3/4", "frequency": 3970000, "symbol_rate": 5000000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}, "disputed": {"symbol_rate": [{"value": 5000000, "weight": 1.5, "sources": ["lyngsat"]}, {"value": 4500000, "weight": 1.0, "sources": ["kingofsat"]}]}},
+   {"line": "3972 V 3750 DVB-S QPSK 3/4", "frequency": 3972000, "symbol_rate": 3750000, "sources": ["lyngsat"]},
+   {"line": "3976 H 5000 DVB-S2 8PSK 3/4", "frequency": 3976000, "symbol_rate": 5000000, "sources": ["lyngsat"]},
+   {"line": "4009 H 3350 DVB-S2 QPSK 3/4", "frequency": 4009000, "symbol_rate": 3350000, "sources": ["lyngsat"]},
+   {"line": "4014 H 4166 DVB-S2 8PSK 3/4", "frequency": 4014000, "symbol_rate": 4166000, "sources": ["lyngsat"]},
+   {"line": "4114 V 3333 DVB-S2 QPSK 3/5", "frequency": 4114000, "symbol_rate": 3333000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "4157 H 45000 DVB-S2 QPSK 4/5", "frequency": 4157000, "symbol_rate": 45000000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}}
+  ]},
+  {"position": -30, "name": "3.0W Ku-band ABS 3A", "changed": {"lyngsat": {"date": "2026-06-28"}}, "lines": [
+   {"line": "11052 H 30000 DVB-S2 QPSK 1/2", "frequency": 11052000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11132 H 30000 DVB-S2 8PSK 3/4", "frequency": 11132000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11132 V 6666 DVB-S2 QPSK 1/2", "frequency": 11132000, "symbol_rate": 6666000, "sources": ["lyngsat"]},
+   {"line": "11168 H 30000 DVB-S2 8PSK 3/4", "frequency": 11168000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11615 H 2100 DVB-S QPSK 3/4", "frequency": 11615000, "symbol_rate": 2100000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}}
+  ]}
+ ]
+}
