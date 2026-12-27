@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:14 [UTC] from the source sk-teleoff only (terrestrial.xml; licence: no licence stated; the regulator publishes the list for further processing ("určené na ďalšie spracovanie"); only facts are taken; Source: Úrad pre reguláciu elektronických komunikácií a poštových služieb (teleoff.gov.sk))
+-->
+<locations>
+	<terrestrial name="BanskaBystrica" flags="5" countrycode="SVK">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="BanskaStiavnica" flags="5" countrycode="SVK">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bardejov" flags="5" countrycode="SVK">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Borský Mikuláš" flags="5" countrycode="SVK">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bralová Skala" flags="5" countrycode="SVK">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bratislava" flags="5" countrycode="SVK">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bratislava - Vlčie Hrdlo" flags="5" countrycode="SVK">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Brezno" flags="5" countrycode="SVK">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Brezová Pod Bradlom" flags="5" countrycode="SVK">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Cadca" flags="5" countrycode="SVK">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dedinky" flags="5" countrycode="SVK">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Detva" flags="5" countrycode="SVK">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dolný Kubín" flags="5" countrycode="SVK">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dolný Kubín I." flags="5" countrycode="SVK">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hanušovce Nad Topľou" flags="5" countrycode="SVK">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hlohovec" flags="5" countrycode="SVK">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hnusta" flags="5" countrycode="SVK">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Holíč" flags="5" countrycode="SVK">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hriňová" flags="5" countrycode="SVK">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kapušany" flags="5" countrycode="SVK">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kluknava" flags="5" countrycode="SVK">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Komárno" flags="5" countrycode="SVK">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Korytnica" flags="5" countrycode="SVK">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kosice" flags="5" countrycode="SVK">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="KralovskyChlmec" flags="5" countrycode="SVK">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Krompachy" flags="5" countrycode="SVK">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Levice" flags="5" countrycode="SVK">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Liptovská Osada" flags="5" countrycode="SVK">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Liptovský Mikuláš" flags="5" countrycode="SVK">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lucenec" flags="5" countrycode="SVK">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Margecany" flags="5" countrycode="SVK">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Martin" flags="5" countrycode="SVK">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Medzev" flags="5" countrycode="SVK">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Medzilaborce" flags="5" countrycode="SVK">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Michalovce" flags="5" countrycode="SVK">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Modrý Kameň" flags="5" countrycode="SVK">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Myjava" flags="5" countrycode="SVK">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Namestovo" flags="5" countrycode="SVK">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nitra" flags="5" countrycode="SVK">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nová Baňa" flags="5" countrycode="SVK">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nové Mesto Nad Váhom" flags="5" countrycode="SVK">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nové Zámky" flags="5" countrycode="SVK">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nálepkovo" flags="5" countrycode="SVK">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Opava" flags="5" countrycode="SVK">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Poprad" flags="5" countrycode="SVK">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="PovazskaBystrica" flags="5" countrycode="SVK">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Prakovce" flags="5" countrycode="SVK">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Presov" flags="5" countrycode="SVK">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Prievidza" flags="5" countrycode="SVK">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Revuca" flags="5" countrycode="SVK">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Rimavská Sobota" flags="5" countrycode="SVK">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Roznava" flags="5" countrycode="SVK">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ruzomberok" flags="5" countrycode="SVK">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Senica" flags="5" countrycode="SVK">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Skalica" flags="5" countrycode="SVK">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Skalité" flags="5" countrycode="SVK">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Snina" flags="5" countrycode="SVK">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Spišská Nová Ves" flags="5" countrycode="SVK">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Spišská Stará Ves" flags="5" countrycode="SVK">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Spišské Podhradie" flags="5" countrycode="SVK">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="StaraLubovna" flags="5" countrycode="SVK">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Stará Bystrica" flags="5" countrycode="SVK">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Stará Ľubovňa - Mesto" flags="5" countrycode="SVK">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Stropkov" flags="5" countrycode="SVK">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sturovo" flags="5" countrycode="SVK">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Terchová" flags="5" countrycode="SVK">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Tisovec" flags="5" countrycode="SVK">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Torysa" flags="5" countrycode="SVK">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Trencin" flags="5" countrycode="SVK">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Trnava" flags="5" countrycode="SVK">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Turňa Nad Bodvou" flags="5" countrycode="SVK">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Uhrovec" flags="5" countrycode="SVK">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Utekáč" flags="5" countrycode="SVK">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Zilina" flags="5" countrycode="SVK">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Zázrivá" flags="5" countrycode="SVK">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ľubochňa" flags="5" countrycode="SVK">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Šarišské Sokolovce" flags="5" countrycode="SVK">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Žarnovica" flags="5" countrycode="SVK">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ždiar" flags="5" countrycode="SVK">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Žiar Nad Hronom" flags="5" countrycode="SVK">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Žilina - Zástranie" flags="5" countrycode="SVK">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+</locations>
