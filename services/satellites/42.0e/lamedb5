@@ -1,0 +1,352 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 42.0E, generated 2026-12-27; 34 transponders, 315 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:01a40000:c4e1:042e,s:11225000:30000000:1:3:420:2:0:1:2:0:2
+t:01a40000:78b5:002a,s:11265000:30000000:1:3:420:2:0:1:2:0:2
+t:01a40000:a929:002a,s:11305000:30000000:1:3:420:2:0:1:2:0:2
+t:01a40000:c5a8:002a,s:11345000:29750000:1:4:420:2:0
+t:01a40000:c6d6:042e,s:11425000:30000000:1:3:420:2:0:1:2:0:2
+t:01a4acf3:0001:ffff,s:11507000:6250000:1:4:420:2:0:1:2:0:2
+t:01a4acfc:0000:ff00,s:11516000:8000000:1:4:420:2:0:1:2:0:2
+t:01a40000:0001:002a,s:11522000:1800000:1:3:420:2:0
+t:01a40000:eac5:042e,s:11727000:27500000:1:3:420:2:0:1:2:0:2
+t:01a40000:a860:042e,s:11767000:15000000:1:3:420:2:0:1:2:0:2
+t:01a40000:a861:042e,s:11794000:30000000:1:3:420:2:0:1:2:0:2
+t:01a4ae31:0001:ffff,s:11825000:4444000:1:2:420:2:0:1:2:0:2
+t:01a40000:a92a:042e,s:11833000:7500000:1:2:420:2:0:1:2:0:2
+t:01a40000:a92b:042e,s:11845000:10830000:1:2:420:2:0:1:2:0:2
+t:01a40000:a92c:042e,s:11862000:16666000:1:2:420:2:0:1:2:0:2
+t:01a40000:9ca9:042e,s:11886000:10833000:1:2:420:2:0:1:2:0:2
+t:01a40000:9caa:042e,s:11901000:12500000:1:2:420:2:0:1:2:0:2
+t:01a40000:9d6d:042e,s:11958000:27500000:1:4:420:2:0
+t:01a40000:0001:0042,s:11977000:27500000:0:4:420:2:0
+t:01a40000:9e38:042e,s:11996000:27500000:1:3:420:2:0:1:2:0:2
+t:01a40000:9e99:042e,s:12015000:27500000:0:3:420:2:0:1:2:0:2
+t:01a40000:0003:0042,s:12034000:27500000:1:3:420:2:0:1:2:0:2
+t:01a40000:a02d:042e,s:12092000:27500000:0:4:420:2:0
+t:01a40000:ebf1:042e,s:12111000:27500000:1:3:420:2:0:1:2:0:2
+t:01a40000:ec55:042e,s:12149000:27500000:1:3:420:2:0
+t:01a40000:a15a:042e,s:12226000:27500000:1:3:420:2:0:1:2:0:2
+t:01a40000:a21d:042e,s:12265000:27500000:1:3:420:2:0:1:2:0:2
+t:01a40000:a3af:042e,s:12344000:30000000:1:2:420:2:0:1:2:0:2
+t:01a40000:a411:042e,s:12379000:30000000:0:3:420:2:0
+t:01a40000:a3ae:042e,s:12380000:27500000:1:3:420:2:0
+t:01a40000:a4d9:042e,s:12422000:30000000:0:3:420:2:0
+t:01a40000:a477:042e,s:12422000:27500000:1:2:420:2:0:1:2:0:2
+t:01a40000:a478:042e,s:12458000:30000000:1:2:420:2:0:1:2:0:2
+t:01a40000:7b0e:042e,s:12685000:27500000:0:2:420:2:0:1:2:0:2
+s:c60d:01a40000:c4e1:042e:25:0:0,"TV Net",p:Türksat
+s:c60e:01a40000:c4e1:042e:25:0:0,"GZT TV",p:Türksat
+s:c60f:01a40000:c4e1:042e:25:0:0,"Halk TV",p:Türksat
+s:c610:01a40000:c4e1:042e:25:0:0,"Yildiz En TV",p:Türksat
+s:c611:01a40000:c4e1:042e:22:0:0,"TV 5",p:Türksat
+s:c612:01a40000:c4e1:042e:25:0:0,"TV 100",p:Türksat
+s:c613:01a40000:c4e1:042e:25:0:0,"Meltem TV",p:Türksat
+s:c614:01a40000:c4e1:042e:25:0:0,"Ekotürk",p:Türksat
+s:c62b:01a40000:c4e1:042e:2:0:0,"TV Net Radyo",p:Türksat
+s:428b:01a40000:78b5:002a:25:0:0,"CGTN",p:Digiturk
+s:4239:01a40000:a929:002a:25:0:0,"CGTN Documentary",p:Digiturk
+s:3cbc:01a40000:c5a8:002a:25:0:0,"Yaristayiz TV",p:Digiturk
+s:c864:01a40000:c6d6:042e:25:0:0,"TYT Türk",p:Türksat
+s:c865:01a40000:c6d6:042e:25:0:0,"Tarim TV",p:Türksat
+s:c867:01a40000:c6d6:042e:25:0:0,"Bi Kanal",p:Türksat
+s:c868:01a40000:c6d6:042e:25:0:0,"Semerkand TV",p:Türksat
+s:c869:01a40000:c6d6:042e:22:0:0,"Semerkand Way",p:Türksat
+s:c86a:01a40000:c6d6:042e:22:0:0,"FB TV",p:Türksat
+s:c86b:01a40000:c6d6:042e:25:0:0,"Çay TV",p:Türksat
+s:c86c:01a40000:c6d6:042e:25:0:0,"Rehber TV",p:Türksat
+s:c86d:01a40000:c6d6:042e:25:0:0,"Cem TV",p:Türksat
+s:c86e:01a40000:c6d6:042e:25:0:0,"AS TV",p:Türksat
+s:c86f:01a40000:c6d6:042e:25:0:0,"Witness Eye",p:Türksat
+s:c870:01a40000:c6d6:042e:22:0:0,"24KZ",p:Türksat
+s:c871:01a40000:c6d6:042e:25:0:0,"TeleNews",p:Türksat
+s:c872:01a40000:c6d6:042e:25:0:0,"Sunna TV",p:Türksat
+s:c873:01a40000:c6d6:042e:25:0:0,"Quran TV",p:Türksat
+s:c874:01a40000:c6d6:042e:25:0:0,"Kablo Info",p:Türksat
+s:c883:01a40000:c6d6:042e:2:0:0,"Semerkand Radyo",p:Türksat
+s:c884:01a40000:c6d6:042e:2:0:0,"Cagri FM",p:Türksat
+s:0017:01a4acf3:0001:ffff:25:0:0,"TRT Arabi",p:TRT
+s:296d:01a4acf3:0001:ffff:25:0:0,"TRT World",p:TRT
+s:03e9:01a4acfc:0000:ff00:25:0:0,"TRT 2",p:TRT
+s:0001:01a40000:0001:002a:2:0:0,"TRT Radyo 1",p:TRT
+s:0002:01a40000:0001:002a:2:0:0,"TRT FM",p:TRT
+s:0003:01a40000:0001:002a:2:0:0,"TRT Radyo 3",p:TRT
+s:0004:01a40000:0001:002a:2:0:0,"Sada El Furat",p:TRT
+s:0005:01a40000:0001:002a:2:0:0,"TRT World",p:TRT
+s:0006:01a40000:0001:002a:2:0:0,"TRT Nagme",p:TRT
+s:0007:01a40000:0001:002a:2:0:0,"TRT Türkü",p:TRT
+s:0008:01a40000:0001:002a:2:0:0,"TRT Radyo Haber",p:TRT
+s:0009:01a40000:0001:002a:2:0:0,"Yurt FM",p:TRT
+s:000a:01a40000:0001:002a:2:0:0,"Radyo Delal",p:TRT
+s:4394:01a40000:eac5:042e:22:0:0,"RTR Planeta",p:Clan TV
+s:4395:01a40000:eac5:042e:22:0:0,"Rossiya 24",p:Clan TV
+s:4396:01a40000:eac5:042e:22:0:0,"NTV Stil",p:Clan TV
+s:4397:01a40000:eac5:042e:22:0:0,"NTV Pravo",p:Clan TV
+s:4398:01a40000:eac5:042e:22:0:0,"NTV Serial",p:Clan TV
+s:4399:01a40000:eac5:042e:22:0:0,"NTV Mir",p:Clan TV
+s:439a:01a40000:eac5:042e:22:0:0,"Domashniy International",p:Clan TV
+s:439b:01a40000:eac5:042e:22:0:0,"Izvestia TV",p:Clan TV
+s:439c:01a40000:eac5:042e:22:0:0,"REN TV International",p:Clan TV
+s:439d:01a40000:eac5:042e:22:0:0,"STS International",p:Clan TV
+s:439e:01a40000:eac5:042e:22:0:0,"Peretz International",p:Clan TV
+s:439f:01a40000:eac5:042e:22:0:0,"5 Kanal International",p:Clan TV
+s:43a0:01a40000:eac5:042e:22:0:0,"TNT International",p:Clan TV
+s:43a1:01a40000:eac5:042e:22:0:0,"Fon Music",p:Clan TV
+s:43a2:01a40000:eac5:042e:22:0:0,"Umka",p:Clan TV
+s:43a3:01a40000:eac5:042e:22:0:0,"Epic",p:Clan TV
+s:43a4:01a40000:eac5:042e:22:0:0,"Start Air",p:Clan TV
+s:43a5:01a40000:eac5:042e:22:0:0,"Start World",p:Clan TV
+s:43a7:01a40000:eac5:042e:1:0:0,"Moskva 24",p:Clan TV
+s:43a8:01a40000:eac5:042e:22:0:0,"RTVi",p:Clan TV
+s:3fac:01a40000:a860:042e:31:0:0,"TRT 4K"
+s:2968:01a40000:a861:042e:25:0:0,"TRT Çocuk",p:TRT
+s:2969:01a40000:a861:042e:25:0:0,"TRT 1",p:TRT
+s:296b:01a40000:a861:042e:25:0:0,"TRT Spor",p:TRT
+s:296c:01a40000:a861:042e:25:0:0,"TRT Belgesel",p:TRT
+s:2986:01a40000:a861:042e:25:0:0,"TRT Diyanet Çocuk",p:TRT
+s:0001:01a4ae31:0001:ffff:25:0:0,"Türkmeneli TV"
+s:28a0:01a40000:a92a:042e:25:0:0,"ATV Avrupa",p:Turkuvaz Medya Grubu
+s:28a1:01a40000:a92a:042e:25:0:0,"A Haber",p:Turkuvaz Medya Grubu
+s:28a2:01a40000:a92a:042e:25:0:0,"A News",p:Turkuvaz Medya Grubu
+s:2af8:01a40000:a92b:042e:25:0:0,"Show Turk",p:Can Medya Grubu
+s:2af9:01a40000:a92b:042e:25:0:0,"Habertürk",p:Can Medya Grubu
+s:2afa:01a40000:a92b:042e:25:0:0,"Bloomberg HT",p:Can Medya Grubu
+s:2afb:01a40000:a92b:042e:25:0:0,"HT Spor",p:Can Medya Grubu
+s:2afc:01a40000:a92b:042e:25:0:0,"Show Max",p:Can Medya Grubu
+s:2afd:01a40000:a92b:042e:25:0:0,"Kanal 1",p:Can Medya Grubu
+s:413c:01a40000:a92c:042e:25:0:0,"24 TV",p:TürkMedya
+s:413d:01a40000:a92c:042e:25:0:0,"360",p:TürkMedya
+s:413e:01a40000:a92c:042e:25:0:0,"TV 4",p:TürkMedya
+s:413f:01a40000:a92c:042e:2:0:0,"Alem FM",p:TürkMedya
+s:4140:01a40000:a92c:042e:2:0:0,"Lig Radyo",p:TürkMedya
+s:4141:01a40000:a92c:042e:2:0:0,"24 Radyo",p:TürkMedya
+s:319c:01a40000:9ca9:042e:25:0:0,"Now"
+s:3bc4:01a40000:9caa:042e:25:0:0,"TV 8",p:Acunmedya
+s:3bc5:01a40000:9caa:042e:25:0:0,"TV 8.5",p:Acunmedya
+s:2904:01a40000:9d6d:042e:1:0:0,"TRT 1",p:TRT
+s:2905:01a40000:9d6d:042e:25:0:0,"TRT Haber",p:TRT
+s:2906:01a40000:9d6d:042e:25:0:0,"TRT Avaz",p:TRT
+s:2907:01a40000:9d6d:042e:25:0:0,"TBMM TV",p:TRT
+s:290a:01a40000:9d6d:042e:25:0:0,"TRT 2",p:TRT
+s:290c:01a40000:9d6d:042e:2:0:0,"TRT Radyo 1",p:TRT
+s:290d:01a40000:9d6d:042e:2:0:0,"TRT Radyo 3",p:TRT
+s:290e:01a40000:9d6d:042e:2:0:0,"TRT GAP Diyarbakir",p:TRT
+s:290f:01a40000:9d6d:042e:2:0:0,"TRT FM",p:TRT
+s:2910:01a40000:9d6d:042e:2:0:0,"TRT Radyo Haber",p:TRT
+s:2911:01a40000:9d6d:042e:2:0:0,"TRT Radyo Kurdî",p:TRT
+s:2912:01a40000:9d6d:042e:2:0:0,"TRT VOT World",p:TRT
+s:2913:01a40000:9d6d:042e:2:0:0,"TRT TSR",p:TRT
+s:2914:01a40000:9d6d:042e:2:0:0,"Meteorolojinin Sesi Radyosu",p:TRT
+s:2915:01a40000:9d6d:042e:2:0:0,"TRT VOT West",p:TRT
+s:2917:01a40000:9d6d:042e:2:0:0,"TRT Nagme",p:TRT
+s:2918:01a40000:9d6d:042e:2:0:0,"TRT Memleketim FM",p:TRT
+s:2919:01a40000:9d6d:042e:2:0:0,"TRT Türkü",p:TRT
+s:291b:01a40000:9d6d:042e:2:0:0,"TRT VOT East",p:TRT
+s:291d:01a40000:9d6d:042e:25:0:0,"TRT Spor Yildiz",p:TRT
+s:291e:01a40000:9d6d:042e:2:0:0,"TRT Antalya",p:TRT
+s:291f:01a40000:9d6d:042e:2:0:0,"TRT Çukurova",p:TRT
+s:2920:01a40000:9d6d:042e:2:0:0,"TRT Erzurum",p:TRT
+s:2921:01a40000:9d6d:042e:2:0:0,"TRT Trabzon",p:TRT
+s:2b93:01a40000:0001:0042:2:0:0,"Show Radyo",p:D-Smart
+s:2b95:01a40000:0001:0042:2:0:0,"Radyo Viva",p:D-Smart
+s:2b97:01a40000:0001:0042:2:0:0,"Metro FM",p:D-Smart
+s:2b99:01a40000:0001:0042:2:0:0,"Süper FM",p:D-Smart
+s:2b9b:01a40000:0001:0042:2:0:0,"JoyTürk",p:D-Smart
+s:2b9d:01a40000:0001:0042:2:0:0,"Virgin Radio Türkiye",p:D-Smart
+s:2b9f:01a40000:0001:0042:2:0:0,"Joy FM",p:D-Smart
+s:ca58:01a40000:9e38:042e:25:0:0,"Beyaz TV",p:Türksat
+s:ca59:01a40000:9e38:042e:25:0:0,"Bengü Türk",p:Türksat
+s:ca5a:01a40000:9e38:042e:25:0:0,"Akit TV",p:Türksat
+s:ca5b:01a40000:9e38:042e:25:0:0,"KRT TV",p:Türksat
+s:ca5c:01a40000:9e38:042e:22:0:0,"Kon TV",p:Türksat
+s:ca5d:01a40000:9e38:042e:25:0:0,"Kanal 3",p:Türksat
+s:ca5e:01a40000:9e38:042e:25:0:0,"Altas TV",p:Türksat
+s:ca5f:01a40000:9e38:042e:22:0:0,"TV 52",p:Türksat
+s:ca60:01a40000:9e38:042e:25:0:0,"Köy TV",p:Türksat
+s:ca61:01a40000:9e38:042e:25:0:0,"TMB",p:Türksat
+s:ca62:01a40000:9e38:042e:22:0:0,"Bir TV",p:Türksat
+s:ca63:01a40000:9e38:042e:25:0:0,"Dost TV",p:Türksat
+s:ca64:01a40000:9e38:042e:22:0:0,"TV Den",p:Türksat
+s:ca65:01a40000:9e38:042e:25:0:0,"TV 264",p:Türksat
+s:ca66:01a40000:9e38:042e:22:0:0,"TV Kayseri",p:Türksat
+s:ca67:01a40000:9e38:042e:22:0:0,"TV 1",p:Türksat
+s:ca68:01a40000:9e38:042e:25:0:0,"Kanal 32",p:Türksat
+s:ca69:01a40000:9e38:042e:25:0:0,"TV 42",p:Türksat
+s:ca6a:01a40000:9e38:042e:25:0:0,"Egemax TV",p:Türksat
+s:ca6b:01a40000:9e38:042e:22:0:0,"Freedom",p:Türksat
+s:ca6c:01a40000:9e38:042e:22:0:0,"Ekin Türk",p:Türksat
+s:ca77:01a40000:9e38:042e:2:0:0,"Ribat FM",p:Türksat
+s:2774:01a40000:9e99:042e:25:0:0,"Star TV",p:Dogus Yayin Grubu
+s:2775:01a40000:9e99:042e:25:0:0,"NTV",p:Dogus Yayin Grubu
+s:277e:01a40000:9e99:042e:25:0:0,"DMAX Türkiye",p:Dogus Yayin Grubu
+s:277f:01a40000:9e99:042e:25:0:0,"TLC Türkiye",p:Dogus Yayin Grubu
+s:2780:01a40000:9e99:042e:1:0:0,"DMAX Türkiye",p:Dogus Yayin Grubu
+s:2781:01a40000:9e99:042e:1:0:0,"TLC Türkiye",p:Dogus Yayin Grubu
+s:2788:01a40000:9e99:042e:2:0:0,"NTV Radyo",p:Dogus Yayin Grubu
+s:2789:01a40000:9e99:042e:2:0:0,"Kral FM",p:Dogus Yayin Grubu
+s:278a:01a40000:9e99:042e:2:0:0,"Kral Pop Radyo",p:Dogus Yayin Grubu
+s:2c25:01a40000:0003:0042:25:0:0,"CNN Türk",p:D-Smart
+s:2c27:01a40000:0003:0042:25:0:0,"Euro D",p:D-Smart
+s:2c29:01a40000:0003:0042:25:0:0,"TV 8 International",p:D-Smart
+s:2c39:01a40000:0003:0042:22:0:0,"Rumeli TV",p:D-Smart
+s:2c3d:01a40000:0003:0042:22:0:0,"D Anadolu TV",p:D-Smart
+s:2c43:01a40000:0003:0042:25:0:0,"Haber Global",p:D-Smart
+s:2c57:01a40000:0003:0042:2:0:0,"Radyo D",p:D-Smart
+s:2c59:01a40000:0003:0042:2:0:0,"CNN Türk Radyo",p:D-Smart
+s:2c5b:01a40000:0003:0042:2:0:0,"Slow Türk",p:D-Smart
+s:2c5d:01a40000:0003:0042:2:0:0,"Radyo Mars",p:D-Smart
+s:2c5f:01a40000:0003:0042:2:0:0,"Radyo Seymen",p:D-Smart
+s:2c61:01a40000:0003:0042:2:0:0,"Radyo 45'lik",p:D-Smart
+s:2c63:01a40000:0003:0042:2:0:0,"Kalp FM",p:D-Smart
+s:2a94:01a40000:a02d:042e:1:0:0,"TRT 1",p:TRT
+s:2a95:01a40000:a02d:042e:1:0:0,"TRT Haber",p:TRT
+s:2a96:01a40000:a02d:042e:1:0:0,"TRT Türk",p:TRT
+s:2a97:01a40000:a02d:042e:25:0:0,"TRT Müzik",p:TRT
+s:2a98:01a40000:a02d:042e:1:0:0,"TRT Çocuk",p:TRT
+s:2a99:01a40000:a02d:042e:25:0:0,"TRT Avaz",p:TRT
+s:2a9a:01a40000:a02d:042e:25:0:0,"TRT Arabi",p:TRT
+s:2a9b:01a40000:a02d:042e:1:0:0,"TRT Arabi",p:TRT
+s:2a9c:01a40000:a02d:042e:1:0:0,"TRT Spor",p:TRT
+s:2a9d:01a40000:a02d:042e:1:0:0,"TRT Kurdî",p:TRT
+s:2a9e:01a40000:a02d:042e:25:0:0,"TRT Genç",p:TRT
+s:2a9f:01a40000:a02d:042e:25:0:0,"TRT Diyanet Çocuk",p:TRT
+s:2aa0:01a40000:a02d:042e:1:0:0,"TRT Belgesel",p:TRT
+s:2aa1:01a40000:a02d:042e:2:0:0,"TRT VOT East",p:TRT
+s:2aa2:01a40000:a02d:042e:2:0:0,"TRT VOT West",p:TRT
+s:2aa3:01a40000:a02d:042e:2:0:0,"TRT Dis Yay Orta Dalga Arapça",p:TRT
+s:2aa4:01a40000:a02d:042e:2:0:0,"TRT VOT 1",p:TRT
+s:2aa5:01a40000:a02d:042e:2:0:0,"TRT Radyo Kurdî",p:TRT
+s:2aa6:01a40000:a02d:042e:2:0:0,"TRT VOT World",p:TRT
+s:2aa7:01a40000:a02d:042e:2:0:0,"TRT TSR",p:TRT
+s:c576:01a40000:ebf1:042e:25:0:0,"Flash TV",p:Türksat
+s:c577:01a40000:ebf1:042e:25:0:0,"Ülke TV",p:Türksat
+s:c578:01a40000:ebf1:042e:25:0:0,"Koza TV",p:Türksat
+s:c579:01a40000:ebf1:042e:25:0:0,"Kanal 7",p:Türksat
+s:c57a:01a40000:ebf1:042e:25:0:0,"Zarok TV Kurmanji",p:Türksat
+s:c57b:01a40000:ebf1:042e:25:0:0,"Sercem TV",p:Türksat
+s:c57c:01a40000:ebf1:042e:25:0:0,"EuroStar",p:Türksat
+s:c57d:01a40000:ebf1:042e:22:0:0,"Edessa TV",p:Türksat
+s:c580:01a40000:ebf1:042e:25:0:0,"SZC",p:Türksat
+s:c581:01a40000:ebf1:042e:22:0:0,"Güneydogu TV",p:Türksat
+s:c595:01a40000:ebf1:042e:2:0:0,"Radyo 7",p:Türksat
+s:c738:01a40000:ec55:042e:25:0:0,"TGRT",p:Türksat
+s:c739:01a40000:ec55:042e:1:0:0,"TGRT Haber",p:Türksat
+s:c73a:01a40000:ec55:042e:1:0:0,"Kanal B",p:Türksat
+s:c73b:01a40000:ec55:042e:1:0:0,"TRT EBA",p:Türksat
+s:c73c:01a40000:ec55:042e:1:0:0,"BRT 3",p:Türksat
+s:c73e:01a40000:ec55:042e:1:0:0,"Quran TV",p:Türksat
+s:c73f:01a40000:ec55:042e:1:0:0,"Sunna TV",p:Türksat
+s:c740:01a40000:ec55:042e:1:0:0,"Al Hadath",p:Türksat
+s:c741:01a40000:ec55:042e:1:0:0,"Al-Zahra TV",p:Türksat
+s:c757:01a40000:ec55:042e:2:0:0,"Bayrak Radyosu",p:Türksat
+s:c758:01a40000:ec55:042e:2:0:0,"Bayrak FM",p:Türksat
+s:c759:01a40000:ec55:042e:2:0:0,"Pal Nostalji",p:Türksat
+s:c75a:01a40000:ec55:042e:2:0:0,"Pal Station",p:Türksat
+s:c75b:01a40000:ec55:042e:2:0:0,"Erkam Radyo",p:Türksat
+s:c75c:01a40000:ec55:042e:2:0:0,"Akra FM",p:Türksat
+s:2a30:01a40000:a15a:042e:25:0:0,"TRT 1",p:TRT
+s:2a31:01a40000:a15a:042e:25:0:0,"TRT Haber",p:TRT
+s:2a32:01a40000:a15a:042e:25:0:0,"TRT Spor",p:TRT
+s:2a33:01a40000:a15a:042e:25:0:0,"TRT World",p:TRT
+s:2a34:01a40000:a15a:042e:25:0:0,"TRT Belgesel",p:TRT
+s:2a35:01a40000:a15a:042e:25:0:0,"TRT Çocuk",p:TRT
+s:2a36:01a40000:a15a:042e:25:0:0,"TRT Kurdî",p:TRT
+s:2a37:01a40000:a15a:042e:25:0:0,"TRT Müzik",p:TRT
+s:2a38:01a40000:a15a:042e:25:0:0,"TRT Türk",p:TRT
+s:2a3a:01a40000:a15a:042e:2:0:0,"TRT World",p:TRT
+s:391f:01a40000:a21d:042e:2:0:0,"Power FM",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3920:01a40000:a21d:042e:2:0:0,"Power Türk FM",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3922:01a40000:a21d:042e:2:0:0,"Fenomen Türk",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3923:01a40000:a21d:042e:2:0:0,"Radyo Fenomen",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3927:01a40000:a21d:042e:2:0:0,"Seyr FM",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3937:01a40000:a21d:042e:2:0:0,"Kafa Radyo",p:Güç Telekom Medya ve Iletisim Ticaret
+s:393a:01a40000:a21d:042e:22:0:0,"Sun RTV",p:Güç Telekom Medya ve Iletisim Ticaret
+s:393b:01a40000:a21d:042e:25:0:0,"Kanal V",p:Güç Telekom Medya ve Iletisim Ticaret
+s:393d:01a40000:a21d:042e:25:0:0,"Tivi 6",p:Güç Telekom Medya ve Iletisim Ticaret
+s:393e:01a40000:a21d:042e:25:0:0,"Kanal 26",p:Güç Telekom Medya ve Iletisim Ticaret
+s:393f:01a40000:a21d:042e:22:0:0,"GRT TV",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3940:01a40000:a21d:042e:22:0:0,"Aksu TV",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3941:01a40000:a21d:042e:25:0:0,"ES TV",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3942:01a40000:a21d:042e:22:0:0,"Çiftçi TV",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3943:01a40000:a21d:042e:22:0:0,"ERTV",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3944:01a40000:a21d:042e:22:0:0,"Mercan TV",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3945:01a40000:a21d:042e:22:0:0,"Kanal Firat",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3946:01a40000:a21d:042e:22:0:0,"BRTV",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3947:01a40000:a21d:042e:22:0:0,"TV 41",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3948:01a40000:a21d:042e:22:0:0,"Mavi Karadeniz TV",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3949:01a40000:a21d:042e:22:0:0,"Can Tempo TV",p:Güç Telekom Medya ve Iletisim Ticaret
+s:394a:01a40000:a21d:042e:22:0:0,"Kanal 23",p:Güç Telekom Medya ve Iletisim Ticaret
+s:394b:01a40000:a21d:042e:22:0:0,"Kanal 15",p:Güç Telekom Medya ve Iletisim Ticaret
+s:394c:01a40000:a21d:042e:22:0:0,"Sat 7 Türk",p:Güç Telekom Medya ve Iletisim Ticaret
+s:394d:01a40000:a21d:042e:22:0:0,"Malatya Vuslat TV",p:Güç Telekom Medya ve Iletisim Ticaret
+s:394e:01a40000:a21d:042e:22:0:0,"Van 65 TV",p:Güç Telekom Medya ve Iletisim Ticaret
+s:394f:01a40000:a21d:042e:25:0:0,"Ikra TV",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3950:01a40000:a21d:042e:22:0:0,"Kanal 58",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3951:01a40000:a21d:042e:25:0:0,"TV 3",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3952:01a40000:a21d:042e:22:0:0,"Kanal 12",p:Güç Telekom Medya ve Iletisim Ticaret
+s:3953:01a40000:a21d:042e:25:0:0,"On 4",p:Güç Telekom Medya ve Iletisim Ticaret
+s:cbea:01a40000:a3af:042e:25:0:0,"Ekotürk",p:Türksat
+s:cbeb:01a40000:a3af:042e:25:0:0,"Ekol TV",p:Türksat
+s:cbec:01a40000:a3af:042e:25:0:0,"Agro TV",p:Türksat
+s:cbed:01a40000:a3af:042e:25:0:0,"Tek Rumeli TV",p:Türksat
+s:cbee:01a40000:a3af:042e:25:0:0,"Van TV",p:Türksat
+s:c8e2:01a40000:a411:042e:25:0:0,"Sifir TV",p:Digiturk
+s:c8e3:01a40000:a411:042e:25:0:0,"BeIn Sports Haber",p:Digiturk
+s:c802:01a40000:a3ae:042e:25:0:0,"TGRT Haber",p:Türksat
+s:c803:01a40000:a3ae:042e:25:0:0,"Diyanet TV",p:Türksat
+s:c804:01a40000:a3ae:042e:25:0:0,"TGRT Belgesel",p:Türksat
+s:c805:01a40000:a3ae:042e:1:0:0,"Halk TV",p:Türksat
+s:c80b:01a40000:a3ae:042e:2:0:0,"Türkiye Polis Radyosu",p:Türksat
+s:c80c:01a40000:a3ae:042e:2:0:0,"Diyanet Radyo",p:Türksat
+s:c80e:01a40000:a3ae:042e:2:0:0,"Diyanet Kur'an Radyo",p:Türksat
+s:c810:01a40000:a3ae:042e:2:0:0,"Diyanet Risalet Radyo",p:Türksat
+s:c811:01a40000:a3ae:042e:2:0:0,"Küpe FM",p:Türksat
+s:c816:01a40000:a3ae:042e:2:0:0,"Best FM",p:Türksat
+s:c817:01a40000:a3ae:042e:2:0:0,"Karadeniz FM",p:Türksat
+s:c818:01a40000:a3ae:042e:25:0:0,"Space Toon Türkiye",p:Türksat
+s:c819:01a40000:a3ae:042e:2:0:0,"Bayram FM",p:Türksat
+s:c81a:01a40000:a3ae:042e:2:0:0,"Radyo 2000",p:Türksat
+s:c81b:01a40000:a3ae:042e:2:0:0,"TGRT FM",p:Türksat
+s:c81c:01a40000:a3ae:042e:2:0:0,"Sahil Güvenlik Radyo",p:Türksat
+s:c419:01a40000:a4d9:042e:1:0:0,"Türksat promo",p:Türksat
+s:c41a:01a40000:a4d9:042e:25:0:0,"Kablo Info",p:Türksat
+s:c41c:01a40000:a4d9:042e:1:0:0,"Diyanet TV",p:Türksat
+s:c41d:01a40000:a4d9:042e:25:0:0,"TRT Avaz Rossiya",p:Türksat
+s:c41e:01a40000:a4d9:042e:25:0:0,"Ayaz TV",p:Türksat
+s:c427:01a40000:a4d9:042e:2:0:0,"Türkiye Polis Radyosu",p:Türksat
+s:c670:01a40000:a477:042e:25:0:0,"TürkHaber",p:Türksat
+s:c671:01a40000:a477:042e:22:0:0,"Kanal Urfa",p:Türksat
+s:c672:01a40000:a477:042e:22:0:0,"Güneydogu TV",p:Türksat
+s:c673:01a40000:a477:042e:22:0:0,"Kardelen TV",p:Türksat
+s:c674:01a40000:a477:042e:22:0:0,"Lâlegül TV",p:Türksat
+s:c675:01a40000:a477:042e:22:0:0,"Line TV",p:Türksat
+s:c676:01a40000:a477:042e:25:0:0,"Meltem TV",p:Türksat
+s:c677:01a40000:a477:042e:22:0:0,"HRT Akdeniz TV",p:Türksat
+s:c678:01a40000:a477:042e:1:0:0,"FM TV",p:Türksat
+s:c679:01a40000:a477:042e:22:0:0,"Ulusal Kanal",p:Türksat
+s:c67a:01a40000:a477:042e:25:0:0,"Kadirga TV",p:Türksat
+s:c67b:01a40000:a477:042e:22:0:0,"GRT",p:Türksat
+s:c68f:01a40000:a477:042e:2:0:0,"Radyo Spor",p:Türksat
+s:c690:01a40000:a477:042e:2:0:0,"Lâlegül FM",p:Türksat
+s:c990:01a40000:a478:042e:25:0:0,"HD Karadeniz",p:Türksat
+s:c991:01a40000:a478:042e:25:0:0,"BRT 1",p:Türksat
+s:c992:01a40000:a478:042e:25:0:0,"BRT 2",p:Türksat
+s:c993:01a40000:a478:042e:25:0:0,"Kibris TV",p:Türksat
+s:c994:01a40000:a478:042e:25:0:0,"Ilke TV",p:Türksat
+s:c995:01a40000:a478:042e:25:0:0,"Kibris Kanal T",p:Türksat
+s:c996:01a40000:a478:042e:22:0:0,"Number 1 Türk",p:Türksat
+s:c997:01a40000:a478:042e:25:0:0,"Kanal Avrupa",p:Türksat
+s:c998:01a40000:a478:042e:25:0:0,"TV 2020",p:Türksat
+s:c999:01a40000:a478:042e:22:0:0,"Ada TV",p:Türksat
+s:c99a:01a40000:a478:042e:22:0:0,"Kibris Genç TV",p:Türksat
+s:c99b:01a40000:a478:042e:25:0:0,"Kanal 33",p:Türksat
+s:c99c:01a40000:a478:042e:22:0:0,"Kudüs TV",p:Türksat
+s:c99e:01a40000:a478:042e:22:0:0,"Luys TV",p:Türksat
+s:c9a0:01a40000:a478:042e:25:0:0,"Türksat promo",p:Türksat
+s:c9a1:01a40000:a478:042e:22:0:0,"Pati TV",p:Türksat
+s:c9af:01a40000:a478:042e:2:0:0,"Number 1 Türk FM",p:Türksat
+s:c9b0:01a40000:a478:042e:2:0:0,"Number 1 FM",p:Türksat
+s:c9b1:01a40000:a478:042e:2:0:0,"Opet Radyo",p:Türksat
+s:c9b2:01a40000:a478:042e:2:0:0,"Kibris FM",p:Türksat
+s:c9b3:01a40000:a478:042e:2:0:0,"Radyo Diyalog",p:Türksat
+s:ca62:01a40000:7b0e:042e:22:0:0,"Freedom",p:Türksat
