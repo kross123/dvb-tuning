@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:14 [UTC] from the source lv-lvrtc only (terrestrial.xml; licence: no licence stated (© VAS Latvijas Valsts radio un televīzijas centrs); only facts are taken; Source: LVRTC (Latvijas Valsts radio un televīzijas centrs))
+-->
+<locations>
+	<terrestrial name="Alūksne" flags="5" countrycode="LVA">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Berjozovka" flags="5" countrycode="LVA">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Cesvaine" flags="5" countrycode="LVA">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Daugavpils" flags="5" countrycode="LVA">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Dundaga" flags="5" countrycode="LVA">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Embūte" flags="5" countrycode="LVA">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kuldīga" flags="5" countrycode="LVA">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lielauce" flags="5" countrycode="LVA">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Liepāja" flags="5" countrycode="LVA">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Limbaži" flags="5" countrycode="LVA">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Māļi" flags="5" countrycode="LVA">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pāvilosta" flags="5" countrycode="LVA">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Riga" flags="5" countrycode="LVA">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Rēzekne" flags="5" countrycode="LVA">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Skaista" flags="5" countrycode="LVA">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tukums" flags="5" countrycode="LVA">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Valmiera" flags="5" countrycode="LVA">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="738000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ventspils" flags="5" countrycode="LVA">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Viesīte" flags="5" countrycode="LVA">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Viļaka Aizpurve" flags="5" countrycode="LVA">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ēvarži" flags="5" countrycode="LVA">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+</locations>
