@@ -1,0 +1,22 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "84.0w",
+ "satellites": [
+  {"position": -841, "name": "84.0W C-band Star One D1", "changed": {"lyngsat": {"date": "2026-12-06"}}, "lines": [
+   {"line": "3810 H 15000 DVB-S2 8PSK 5/6", "frequency": 3810000, "symbol_rate": 15000000, "sources": ["lyngsat"]},
+   {"line": "3890 V 4166 DVB-S2 QPSK 3/4", "frequency": 3890000, "symbol_rate": 4166000, "sources": ["lyngsat"]},
+   {"line": "3908 H 8333 DVB-S2 8PSK 3/4", "frequency": 3908000, "symbol_rate": 8333000, "sources": ["lyngsat"]},
+   {"line": "3918 H 8232 DVB-S2 8PSK 3/4", "frequency": 3918000, "symbol_rate": 8232000, "sources": ["lyngsat"]},
+   {"line": "3925 H 4665 DVB-S2 8PSK 5/6", "frequency": 3925000, "symbol_rate": 4665000, "sources": ["lyngsat"]},
+   {"line": "3966 H 14235 DVB-S2 8PSK 3/4", "frequency": 3966000, "symbol_rate": 14235000, "sources": ["lyngsat"]},
+   {"line": "3984 H 5000 DVB-S2 8PSK 3/4", "frequency": 3984000, "symbol_rate": 5000000, "sources": ["lyngsat"]},
+   {"line": "4045 V 5000 DVB-S2 8PSK 3/4", "frequency": 4045000, "symbol_rate": 5000000, "sources": ["lyngsat"]},
+   {"line": "4140 V 30000 DVB-S2 8PSK 5/6", "frequency": 4140000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4170 V 5000 DVB-S2 8PSK 2/3", "frequency": 4170000, "symbol_rate": 5000000, "sources": ["lyngsat"]},
+   {"line": "4188 V 2500 DVB-S2 8PSK 3/4", "frequency": 4188000, "symbol_rate": 2500000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
