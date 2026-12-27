@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<locations>
+	<terrestrial name="Romania: channels in use (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:in-use" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="3" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="6" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Romania: Alba, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-AB" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Arad, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-AR" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Argeș, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-AG" channelplan="europe">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Bacău, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-BC" channelplan="europe">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Bihor, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-BH" channelplan="europe">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Bistrița-Năsăud, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-BN" channelplan="europe">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Botoșani, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-BT" channelplan="europe">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Brașov, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-BV" channelplan="europe">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: București, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-B" channelplan="europe">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Buzău, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-BZ" channelplan="europe">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Caraș-Severin, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-CS" channelplan="europe">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Cluj, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-CJ" channelplan="europe">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Constanța, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-CT" channelplan="europe">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Covasna, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-CV" channelplan="europe">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Călărași, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-CL" channelplan="europe">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Dolj, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-DJ" channelplan="europe">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Dâmbovița, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-DB" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Galați, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-GL" channelplan="europe">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Giurgiu, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-GR" channelplan="europe">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Gorj, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-GJ" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Harghita, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-HR" channelplan="europe">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Hunedoara, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-HD" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Ialomița, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-IL" channelplan="europe">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Iași, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-IS" channelplan="europe">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Maramureș, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-MM" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Mehedinți, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-MH" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Mureș, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-MS" channelplan="europe">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Neamț, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-NT" channelplan="europe">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Olt, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-OT" channelplan="europe">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Prahova, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-PH" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Satu Mare, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-SM" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Sibiu, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-SB" channelplan="europe">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Suceava, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-SV" channelplan="europe">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Sălaj, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-SJ" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Teleorman, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-TR" channelplan="europe">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Timiș, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-TM" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Tulcea, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-TL" channelplan="europe">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Vaslui, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-VS" channelplan="europe">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Vrancea, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-VN" channelplan="europe">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: Vâlcea, all sites (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:area:RO-VL" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Romania: all possible channels (Europe DVB-T)" flags="5" countrycode="ROU" id="ro:possible" channelplan="europe">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+</locations>
