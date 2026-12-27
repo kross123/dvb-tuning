@@ -1,0 +1,47 @@
+{"format": "dvb-tuning-services", "version": 1, "delivery": "satellite", "group": "36.0E", "generated": "2026-12-27", "summary": {"transponders": 10, "services": 34, "new": 0, "gone": 0, "kept_missing": 0, "receivers": 0},
+ "transponders": [
+  {"namespace": "0168ab61", "tsid": 1, "onid": 1, "position": 360, "frequency": 11105000, "polarization": "V", "symbol_rate": 3333000, "fec": "3/4", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "Al Rasheed TV", "provider": "", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "01680000", "tsid": 55, "onid": 1, "position": 360, "frequency": 11221000, "polarization": "H", "symbol_rate": 30000000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1001, "name": "FX CIS", "provider": "Vivacom MCPC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 1002, "name": "FX CIS", "provider": "Vivacom MCPC", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 1003, "name": "FX Life CIS", "provider": "Vivacom MCPC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 1004, "name": "FX Life CIS", "provider": "Vivacom MCPC", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 1005, "name": "National Geographic CIS", "provider": "Vivacom MCPC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 1006, "name": "National Geographic CIS", "provider": "Vivacom MCPC", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 1007, "name": "National Geographic Wild CIS", "provider": "Vivacom MCPC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 1008, "name": "National Geographic Wild CIS", "provider": "Vivacom MCPC", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 4803, "name": "1 TV", "provider": "Vivacom MCPC", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "01680000", "tsid": 245, "onid": 1, "position": 360, "frequency": 11346000, "polarization": "H", "symbol_rate": 30000000, "fec": "3/4", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 101, "name": "Baby TV Europe", "provider": "Vivacom MCPC", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 103, "name": "FX Greece", "provider": "Vivacom MCPC", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 104, "name": "FX Life Greece", "provider": "Vivacom MCPC", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 105, "name": "National Geographic Ellada", "provider": "Vivacom MCPC", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 106, "name": "Disney Jr Romania & Bulgaria", "provider": "Vivacom MCPC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 107, "name": "Disney Channel Middle East", "provider": "Vivacom MCPC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 114, "name": "Star Movies Slovenija", "provider": "Vivacom MCPC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 115, "name": "Star Channel Adria", "provider": "Vivacom MCPC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 116, "name": "Star Life Adria", "provider": "Vivacom MCPC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 117, "name": "Star Crime Adria", "provider": "Vivacom MCPC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 118, "name": "National Geographic Adria", "provider": "Vivacom MCPC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 119, "name": "24 Kitchen Adria", "provider": "Vivacom MCPC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 120, "name": "God Stands TV English", "provider": "Vivacom MCPC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "0168acc6", "tsid": 1, "onid": 1, "position": 360, "frequency": 11462000, "polarization": "V", "symbol_rate": 3220000, "fec": "5/6", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1000, "name": "Rûdaw", "provider": "", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "0168acd1", "tsid": 12, "onid": 65535, "position": 360, "frequency": 11473000, "polarization": "V", "symbol_rate": 1750000, "fec": "5/6", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "Nûçe TV", "provider": "", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "0168acf4", "tsid": 1, "onid": 65535, "position": 360, "frequency": 11508000, "polarization": "V", "symbol_rate": 2800000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "Iraq Alhadath", "provider": "", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "01680000", "tsid": 1, "onid": 1337, "position": 360, "frequency": 11541000, "polarization": "V", "symbol_rate": 6582000, "fec": "3/4", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "Karbala TV", "provider": "Karbala TV", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 2, "name": "Quran TV", "provider": "Karbala TV", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 4, "name": "Holy Rawda Al-Husseiniya Radio", "provider": "Karbala TV", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 5, "name": "Karbala Documentary", "provider": "Karbala TV", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "0168ad49", "tsid": 1, "onid": 65535, "position": 360, "frequency": 11593000, "polarization": "V", "symbol_rate": 2500000, "fec": "3/4", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "Iraq 24", "provider": "", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "01682d4f", "tsid": 1, "onid": 1, "position": 360, "frequency": 11599000, "polarization": "H", "symbol_rate": 1750000, "fec": "5/6", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "Alyaum TV", "provider": "", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "01680000", "tsid": 65503, "onid": 878, "position": 360, "frequency": 12437000, "polarization": "H", "symbol_rate": 27500000, "fec": "3/4", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 22007, "name": "K24", "provider": "DSTV Africa", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 22151, "name": "Radio Okapi", "provider": "DSTV Africa", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]}
+ ]}
