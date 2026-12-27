@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<locations>
+	<terrestrial name="Sweden: channels in use (Europe DVB-T)" flags="5" countrycode="SWE" id="se:in-use" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sweden: Blekinge län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-K" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Sweden: Dalarnas län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-W" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sweden: Gotlands län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-I" channelplan="europe">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sweden: Gävleborgs län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-X" channelplan="europe" oldnames="Sweden, Gavle (Europe DVB-T/T2)">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sweden: Hallands län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-N" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sweden: Jämtlands län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-Z" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sweden: Jönköpings län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-F" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sweden: Kalmar län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-H" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sweden: Kronobergs län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-G" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Sweden: Norrbottens län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-BD" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sweden: Skåne län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-M" channelplan="europe">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sweden: Stockholms län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-AB" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sweden: Södermanlands län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-D" channelplan="europe">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Sweden: Uppsala län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-C" channelplan="europe">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Sweden: Värmlands län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-S" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Sweden: Västerbottens län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-AC" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sweden: Västernorrlands län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-Y" channelplan="europe" oldnames="Sweden, Sundsvall S Stadsberget (Europe DVB-T/T2)">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sweden: Västmanlands län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-U" channelplan="europe">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+	</terrestrial>
+	<terrestrial name="Sweden: Västra Götalands län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-O" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sweden: Örebro län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-T" channelplan="europe" oldnames="Sweden, Orebro Lockhyttan (Europe DVB-T/T2)">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sweden: Östergötlands län, all sites (Europe DVB-T)" flags="5" countrycode="SWE" id="se:area:SE-E" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Sweden: all possible channels (Europe DVB-T)" flags="5" countrycode="SWE" id="se:possible" channelplan="europe">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+</locations>
