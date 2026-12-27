@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "cable",
+ "code": "li",
+ "networks": [
+  {"key": "LI-kabeldorfnetz", "name": "kabel Dorfnetz", "changed": {"dtv-scan-tables": {"date": "2020-08-30"}}, "lines": [
+   {"line": "346 MHz 6900 kS/s QAM256", "frequency": 346000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "354 MHz 6900 kS/s QAM256", "frequency": 354000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "362 MHz 6900 kS/s QAM256", "frequency": 362000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "370 MHz 6900 kS/s QAM256", "frequency": 370000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "378 MHz 6900 kS/s QAM256", "frequency": 378000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "386 MHz 6900 kS/s QAM256", "frequency": 386000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "394 MHz 6900 kS/s QAM256", "frequency": 394000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "402 MHz 6900 kS/s QAM256", "frequency": 402000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "442 MHz 6900 kS/s QAM256", "frequency": 442000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "450 MHz 6900 kS/s QAM256", "frequency": 450000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "458 MHz 6900 kS/s QAM256", "frequency": 458000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "466 MHz 6900 kS/s QAM256", "frequency": 466000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "506 MHz 6900 kS/s QAM256", "frequency": 506000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "514 MHz 6900 kS/s QAM256", "frequency": 514000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "522 MHz 6900 kS/s QAM256", "frequency": 522000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "530 MHz 6900 kS/s QAM256", "frequency": 530000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "538 MHz 6900 kS/s QAM256", "frequency": 538000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "554 MHz 6900 kS/s QAM256", "frequency": 554000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "562 MHz 6900 kS/s QAM256", "frequency": 562000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "570 MHz 6900 kS/s QAM256", "frequency": 570000, "symbol_rate": 6900000, "sources": ["li-dorfnetz"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "578 MHz 6900 kS/s QAM256", "frequency": 578000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "586 MHz 6900 kS/s QAM256", "frequency": 586000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "594 MHz 6900 kS/s QAM256", "frequency": 594000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "602 MHz 6900 kS/s QAM256", "frequency": 602000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "610 MHz 6900 kS/s QAM256", "frequency": 610000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "618 MHz 6900 kS/s QAM256", "frequency": 618000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "626 MHz 6900 kS/s QAM256", "frequency": 626000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "634 MHz 6900 kS/s QAM256", "frequency": 634000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "642 MHz 6900 kS/s QAM256", "frequency": 642000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "650 MHz 6900 kS/s QAM256", "frequency": 650000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}},
+   {"line": "658 MHz 6900 kS/s QAM256", "frequency": 658000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables", "li-dorfnetz"], "fields": {"fec_inner": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"]}}
+  ]}
+ ]
+}
