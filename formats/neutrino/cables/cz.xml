@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	Neutrino cables.xml (/var/tuxbox/config/cables.xml), made from the enigma2 lists of this run
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+	Format and values: docs/data/formats/neutrino.md of the main branch
+-->
+<cables>
+	<cable name="Moravianet" flags="9">
+		<transponder frequency="218000" symbol_rate="6900000" fec_inner="9" modulation="3" system="0" />
+		<transponder frequency="226000" symbol_rate="6900000" fec_inner="9" modulation="3" system="0" />
+		<transponder frequency="234000" symbol_rate="6900000" fec_inner="9" modulation="3" system="0" />
+		<transponder frequency="242000" symbol_rate="6900000" fec_inner="9" modulation="3" system="0" />
+		<transponder frequency="250000" symbol_rate="6900000" fec_inner="9" modulation="3" system="0" />
+		<transponder frequency="258000" symbol_rate="6900000" fec_inner="9" modulation="3" system="0" />
+		<transponder frequency="266000" symbol_rate="6900000" fec_inner="9" modulation="3" system="0" />
+		<transponder frequency="274000" symbol_rate="6900000" fec_inner="9" modulation="3" system="0" />
+		<transponder frequency="282000" symbol_rate="6900000" fec_inner="9" modulation="3" system="0" />
+		<transponder frequency="290000" symbol_rate="6900000" fec_inner="9" modulation="3" system="0" />
+		<transponder frequency="298000" symbol_rate="6900000" fec_inner="9" modulation="3" system="0" />
+		<transponder frequency="306000" symbol_rate="6900000" fec_inner="9" modulation="3" system="0" />
+	</cable>
+	<cable name="Vodafone" flags="9">
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="10" modulation="5" system="0" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="10" modulation="5" system="0" />
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="10" modulation="5" system="0" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="10" modulation="5" system="0" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="10" modulation="5" system="0" />
+		<transponder frequency="578000" symbol_rate="6900000" fec_inner="10" modulation="5" system="0" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="10" modulation="5" system="0" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="10" modulation="5" system="0" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="10" modulation="5" system="0" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="10" modulation="5" system="0" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="10" modulation="5" system="0" />
+		<transponder frequency="626000" symbol_rate="6900000" fec_inner="10" modulation="5" system="0" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="674000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="682000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="690000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="698000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="706000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="714000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="722000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="730000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="738000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="746000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="754000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="762000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="770000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="778000" symbol_rate="6900000" fec_inner="10" modulation="3" system="0" />
+		<transponder frequency="786000" symbol_rate="6900000" fec_inner="10" modulation="5" system="0" />
+	</cable>
+</cables>
