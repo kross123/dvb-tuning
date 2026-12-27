@@ -1,0 +1,18 @@
+{
+ "format": 1,
+ "delivery": "cable",
+ "file": "cables.xml",
+ "generated": "2026-12-27 21:33 UTC",
+ "summary": "First version: 174 providers, 10999 transponders.",
+ "first_version": true,
+ "counts": {
+  "networks": 0,
+  "new_networks": 0,
+  "removed_networks": 0,
+  "new_transponders": 0,
+  "removed_transponders": 0,
+  "changed_transponders": 0
+ },
+ "networks": [],
+ "checked": "2026-12-27 22:24 UTC"
+}
