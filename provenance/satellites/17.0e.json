@@ -1,0 +1,33 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "17.0e",
+ "satellites": [
+  {"position": 170, "name": "17.0E Ku-band Amos 17", "changed": {"lyngsat": {"date": "2026-12-18"}}, "lines": [
+   {"line": "11717 V 30000 DVB-S2 QPSK 3/4", "frequency": 11717000, "symbol_rate": 30000000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}, "disputed": {"fec_inner": [{"value": "3/4", "weight": 1.5, "sources": ["lyngsat"]}, {"value": "1/2", "weight": 1.0, "sources": ["kingofsat"]}], "system": [{"value": "DVB-S2", "weight": 1.5, "sources": ["lyngsat"]}, {"value": "DVB-S", "weight": 1.0, "sources": ["kingofsat"]}]}},
+   {"line": "11881 V 30000 DVB-S2 QPSK 2/3", "frequency": 11881000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11918 V 30000 DVB-S2 QPSK 3/4", "frequency": 11918000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11968 V 34035 DVB-S2 QPSK 5/6", "frequency": 11968000, "symbol_rate": 34035000, "sources": ["lyngsat"]},
+   {"line": "11990 V 2269 DVB-S2 QPSK 2/3", "frequency": 11990000, "symbol_rate": 2269000, "sources": ["lyngsat"]},
+   {"line": "12035 H 3432 DVB-S2 QPSK auto", "frequency": 12035000, "symbol_rate": 3432000, "sources": ["lyngsat"]},
+   {"line": "12050 V 30000 DVB-S2 8PSK auto", "frequency": 12050000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12086 V 30000 DVB-S2 8PSK auto", "frequency": 12086000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12144 V 15000 DVB-S2 QPSK auto", "frequency": 12144000, "symbol_rate": 15000000, "sources": ["lyngsat"]},
+   {"line": "12169 H 30000 DVB-S2 QPSK auto", "frequency": 12169000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12216 H 30000 DVB-S2 QPSK 2/3", "frequency": 12216000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12252 V 30000 DVB-S2 QPSK 3/4", "frequency": 12252000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12297 V 30000 DVB-S2 QPSK 2/3", "frequency": 12297000, "symbol_rate": 30000000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}, "disputed": {"fec_inner": [{"value": "2/3", "weight": 1.5, "sources": ["lyngsat"]}, {"value": "1/2", "weight": 1.0, "sources": ["kingofsat"]}]}},
+   {"line": "12552 V 4580 DVB-S2 QPSK auto", "frequency": 12552000, "symbol_rate": 4580000, "sources": ["lyngsat"]},
+   {"line": "12706 V 5834 DVB-S2 QPSK auto", "frequency": 12706000, "symbol_rate": 5834000, "sources": ["lyngsat"]}
+  ]},
+  {"position": 171, "name": "17.0E C-band Amos 17", "changed": {"lyngsat": {"date": "2026-10-24"}}, "lines": [
+   {"line": "3757 H 11645 DVB-S2 8PSK 9/10", "frequency": 3757000, "symbol_rate": 11645000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "3846 R 6730 DVB-S2 8PSK 2/3", "frequency": 3846000, "symbol_rate": 6730000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "3932 H 1000 DVB-S2 8PSK 8/9", "frequency": 3932000, "symbol_rate": 1000000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "3981 H 2620 DVB-S2 8PSK 5/6", "frequency": 3981000, "symbol_rate": 2620000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "4097 H 1100 DVB-S2 QPSK 5/6", "frequency": 4097000, "symbol_rate": 1100000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
