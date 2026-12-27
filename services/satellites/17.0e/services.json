@@ -1,0 +1,27 @@
+{"format": "dvb-tuning-services", "version": 1, "delivery": "satellite", "group": "17.0E", "generated": "2026-12-27", "summary": {"transponders": 2, "services": 22, "new": 0, "gone": 0, "kept_missing": 0, "receivers": 0},
+ "transponders": [
+  {"namespace": "00ab0000", "tsid": 2, "onid": 1, "position": 171, "frequency": 3757000, "polarization": "H", "symbol_rate": 11645000, "fec": "9/10", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "Rhythm", "provider": "Nigerian mux", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 8, "name": "Ray Power FM", "provider": "Nigerian mux", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 201, "name": "Lagos TV", "provider": "Nigerian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 202, "name": "MITV Ibadan", "provider": "Nigerian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 203, "name": "Silverbird TV", "provider": "Nigerian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 204, "name": "NTA 2 Lagos", "provider": "Nigerian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 205, "name": "Pop Central", "provider": "Nigerian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 206, "name": "Sunna TV", "provider": "Nigerian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 207, "name": "Wazobia FM Lagos", "provider": "Nigerian mux", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 208, "name": "Trybe TV", "provider": "Nigerian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 209, "name": "Spice", "provider": "Nigerian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 210, "name": "Televista", "provider": "Nigerian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 211, "name": "OnMax", "provider": "Nigerian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 212, "name": "Soundcity TV", "provider": "Nigerian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 213, "name": "Wazobia Max TV Lagos", "provider": "Nigerian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 214, "name": "Arewa 24", "provider": "Nigerian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 215, "name": "Lumen Christi Catholic TV", "provider": "Nigerian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 257, "name": "Star FM 101.5", "provider": "Nigerian mux", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00ab0f8d", "tsid": 1, "onid": 1, "position": 171, "frequency": 3981000, "polarization": "H", "symbol_rate": 2620000, "fec": "5/6", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "RTG", "provider": "RTG", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 2, "name": "Radio Guinée", "provider": "RTG", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 3, "name": "RTG 2", "provider": "RTG", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 4, "name": "RKS Guinée", "provider": "RTG", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]}
+ ]}
