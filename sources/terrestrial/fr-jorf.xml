@@ -1,0 +1,761 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:14 [UTC] from the source fr-jorf only (terrestrial.xml; licence: Licence Ouverte 2.0 (Etalab); Source: Direction de l'information légale et administrative (DILA), JORF, Licence Ouverte 2.0)
+-->
+<locations>
+	<terrestrial name="Saint-Barthélemy, Le Colombier" flags="5" countrycode="BLM">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Barthélemy, Morne Lurin" flags="5" countrycode="BLM">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Barthélemy, Morne Toiny" flags="5" countrycode="BLM">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Basse-Terre, La Citerne" flags="5" countrycode="GLP">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Bouillante, Village" flags="5" countrycode="GLP">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Capesterre-de-Marie-Galante, Le Haut du Morne" flags="5" countrycode="GLP">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Deshaies, Piton Sainte-Rose" flags="5" countrycode="GLP">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Deshaies, Pointe Ferry" flags="5" countrycode="GLP">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="La Désirade, Morne Cybèle" flags="5" countrycode="GLP">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Les Saintes, Château d'eau" flags="5" countrycode="GLP">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Morne-à-Louis" flags="5" countrycode="GLP">
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pointe-à-Pitre, Arnouville" flags="5" countrycode="GLP">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Claude, Matouba" flags="5" countrycode="GLP">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vieux-Habitants, Morne Claire Fontaine" flags="5" countrycode="GLP">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vieux-Habitants, Morne Surelle" flags="5" countrycode="GLP">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Apatou, Réservoir communal" flags="5" countrycode="GUF">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Camopi, Bourg" flags="5" countrycode="GUF">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Cayenne, Montagne du Tigre" flags="5" countrycode="GUF">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Cayenne, Îlet la Mère" flags="5" countrycode="GUF">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Grand Santi, Réservoir communal" flags="5" countrycode="GUF">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Iracoubo, Crique Moucaya" flags="5" countrycode="GUF">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kourou, Pariacabo" flags="5" countrycode="GUF">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mana, Village" flags="5" countrycode="GUF">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Maripasoula, Réservoir communal" flags="5" countrycode="GUF">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Matoury, Rochambeau" flags="5" countrycode="GUF">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ouanary, Mont de l'Observatoire" flags="5" countrycode="GUF">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Papaichton, Le Maroni" flags="5" countrycode="GUF">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Roura, Cacao" flags="5" countrycode="GUF">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Régina, Montagne de Kaw" flags="5" countrycode="GUF">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Régina, Village" flags="5" countrycode="GUF">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Georges, Réservoir" flags="5" countrycode="GUF">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Laurent-du-Maroni, Ville" flags="5" countrycode="GUF">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saül, Village" flags="5" countrycode="GUF">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sinnamary, Corossony" flags="5" countrycode="GUF">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Martin, Pic Paradis" flags="5" countrycode="MAF">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Martin, Terres Basses" flags="5" countrycode="MAF">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Bellefontaine, Fond Boucher" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Bellefontaine, Le Ventre à Terre" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Case-Pilote, Sud de l'Agglomération" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Fond-Saint-Denis, Morne des Cadets" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Fort-de-France, La Clairière" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Fort-de-France, Morne Bigot" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Grand'Rivière, Habitation Beauséjour" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="La Trinité, Morne Pavillon" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Le Carbet, Morne Lajus" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Le Morne-Vert, Morne Moulinguet" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Le Prêcheur, Coquette" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Le Vauclin, Morne Beauséjour" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Le Vauclin, Morne Carrière" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Macouba, Habitation Bellevue" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Morne-Rouge, L'Aileron" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Rivière-Pilote, Morne Aca" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Joseph, Bois du Parc" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Pierre, Morne Folie" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sainte-Marie, La Chapelle" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Schœlcher, Fond Lahaye" flags="5" countrycode="MTQ">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Bandraboua, Handréma" flags="5" countrycode="MYT">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Bandrélé, Mounyemdre" flags="5" countrycode="MYT">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Bouéni, Oungoujou" flags="5" countrycode="MYT">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Dzaoudzi, La Vigie" flags="5" countrycode="MYT">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kani-Kéli, Choungui" flags="5" countrycode="MYT">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kani-Kéli, Vatounkaridi" flags="5" countrycode="MYT">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Koungou, La Carrière" flags="5" countrycode="MYT">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="M'tsamboro, Madjabalini" flags="5" countrycode="MYT">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mamoudzou, Kaouéni" flags="5" countrycode="MYT">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mamoudzou, Lima Combani" flags="5" countrycode="MYT">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mayotte, M'tsamboro" flags="5" countrycode="MYT">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sada, Moitsioni" flags="5" countrycode="MYT">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Aoupinié, Poya" flags="5" countrycode="NCL">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Bouloupari, Nassirah" flags="5" countrycode="NCL">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Bourail, Bouémien" flags="5" countrycode="NCL">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Bourail, Nessadiou" flags="5" countrycode="NCL">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Bourail, Ville" flags="5" countrycode="NCL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Canala, Fond de Naketi" flags="5" countrycode="NCL">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Canala, Nanon" flags="5" countrycode="NCL">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Canala, Prokoméo" flags="5" countrycode="NCL">
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Canala, Pékéré" flags="5" countrycode="NCL">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Dumbéa, Route de Dzumac" flags="5" countrycode="NCL">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Farino, Patatros" flags="5" countrycode="NCL">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Farino, Village" flags="5" countrycode="NCL">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hienghène, Gauet" flags="5" countrycode="NCL">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Houaïlou, Moin Oro" flags="5" countrycode="NCL">
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Houaïlou, Mont Kanique" flags="5" countrycode="NCL">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Houaïlou, Mé-Ouessoin" flags="5" countrycode="NCL">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Houaïlou, Ouani" flags="5" countrycode="NCL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Houaïlou, Ouen Do Wo" flags="5" countrycode="NCL">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Houaïlou, Pic Ba" flags="5" countrycode="NCL">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Houaïlou, Poro" flags="5" countrycode="NCL">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kaala-Gomen, Gamai" flags="5" countrycode="NCL">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kaala-Gomen, Ouéholle" flags="5" countrycode="NCL">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kaala-Gomen, Ouémou" flags="5" countrycode="NCL">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Koné, Kaféaté" flags="5" countrycode="NCL">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kouaoua, Goa N'Doro" flags="5" countrycode="NCL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kouaoua, Mé Firo" flags="5" countrycode="NCL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Koumac, Tiébaghi" flags="5" countrycode="NCL">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="La Tontouta, Païta" flags="5" countrycode="NCL">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lifou, Crodje" flags="5" countrycode="NCL">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lifou, Inagoj" flags="5" countrycode="NCL">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lifou, Luengoni" flags="5" countrycode="NCL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lifou, Waé" flags="5" countrycode="NCL">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Maré, Patho" flags="5" countrycode="NCL">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Maré, Tadine" flags="5" countrycode="NCL">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Maré, Thogone" flags="5" countrycode="NCL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mont Do, Bouloupari" flags="5" countrycode="NCL">
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mont-Doré, Col de Plum" flags="5" countrycode="NCL">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nouméa, Ducos Tindu" flags="5" countrycode="NCL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nouméa, Dumbéa, Mont Khogi" flags="5" countrycode="NCL">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nouméa, Mont Coffyn" flags="5" countrycode="NCL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ouaco, Tsiba" flags="5" countrycode="NCL">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ouvéa, Pointe Gervaise" flags="5" countrycode="NCL">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ouégoa, Tiari" flags="5" countrycode="NCL">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Païta, Sud Ouest" flags="5" countrycode="NCL">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Poindimié, Amoa" flags="5" countrycode="NCL">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Poindimié, Napoémien" flags="5" countrycode="NCL">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ponérihouen, Gogorotou" flags="5" countrycode="NCL">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Port Boisé, Oungone" flags="5" countrycode="NCL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Poum, Point géodésique" flags="5" countrycode="NCL">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pouébo, Mandjelia" flags="5" countrycode="NCL">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Poya, Mont Faoué" flags="5" countrycode="NCL">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Poya, Nekliai" flags="5" countrycode="NCL">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Poya, Nétéa" flags="5" countrycode="NCL">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Poya, Réservoir d'eau" flags="5" countrycode="NCL">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sarraméa, Grand-Couli" flags="5" countrycode="NCL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sarraméa, Petit-Couli" flags="5" countrycode="NCL">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Thio, Baie de La Mission" flags="5" countrycode="NCL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Touho, Fond de Paola" flags="5" countrycode="NCL">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Touho, Kokengone" flags="5" countrycode="NCL">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Touho, Koé" flags="5" countrycode="NCL">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Touho, Popomeou" flags="5" countrycode="NCL">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Touho, Pouiou" flags="5" countrycode="NCL">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Touho, Touho-Village" flags="5" countrycode="NCL">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vao, Île des Pins, Pointe Ita" flags="5" countrycode="NCL">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Voh, Tiéta" flags="5" countrycode="NCL">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Voh, Témala" flags="5" countrycode="NCL">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Wala, Sainte-Thérèse" flags="5" countrycode="NCL">
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Yaté, Gouemba" flags="5" countrycode="NCL">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Yaté, Mamié" flags="5" countrycode="NCL">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Yaté, Touaourou" flags="5" countrycode="NCL">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Arue, Tefaaroa" flags="5" countrycode="PYF">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Faaa, Tataa" flags="5" countrycode="PYF">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Faanui, Popooureroa" flags="5" countrycode="PYF">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Fakarava, Rotoava" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Fatu Hiva, Hanavave" flags="5" countrycode="PYF">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Fatu Hiva, Omoa" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hao, Otepa" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hiva Oa, Crête Atuona" flags="5" countrycode="PYF">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hiva Oa, Puamau" flags="5" countrycode="PYF">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hiva Oa, Tapeata" flags="5" countrycode="PYF">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Huahine, Haapu" flags="5" countrycode="PYF">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Huahine, Maeva" flags="5" countrycode="PYF">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kaukura, Raitahiti" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mahaena, Putaiamo" flags="5" countrycode="PYF">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mahina, Pointe Venus" flags="5" countrycode="PYF">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Makemo, Pouheva" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Manihi, Turipaoa" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Maupiti, Petei Pauma" flags="5" countrycode="PYF">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mont-Marau, Pic Vert" flags="5" countrycode="PYF">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Moorea, Haapiti" flags="5" countrycode="PYF">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Moorea, Maharepa" flags="5" countrycode="PYF">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Moorea, Maiao" flags="5" countrycode="PYF">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Moorea, Paopao" flags="5" countrycode="PYF">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Moorea, Papetoai" flags="5" countrycode="PYF">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Moorea, Îlot Fareona" flags="5" countrycode="PYF">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nuku Hiva, Aakapa" flags="5" countrycode="PYF">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nuku Hiva, Hatiheu" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nuku Hiva, Mont Muake" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nuku Hiva, Nuku Ataha" flags="5" countrycode="PYF">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nuku Hiva, Taiohae" flags="5" countrycode="PYF">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nuku Hiva, Taipivai" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Paea, Manu Iti" flags="5" countrycode="PYF">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Paea, Papehue" flags="5" countrycode="PYF">
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Papara, Mahaiatea" flags="5" countrycode="PYF">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Papeete, Pic Rouge" flags="5" countrycode="PYF">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papenoo, Propriété territoriale" flags="5" countrycode="PYF">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pirae, Titioro" flags="5" countrycode="PYF">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Punaauia, Lotus" flags="5" countrycode="PYF">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Punaauia, Punarruu Fort Belleau" flags="5" countrycode="PYF">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Puohine, Col de Faaroa" flags="5" countrycode="PYF">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Puohine, Pointe Rauroro" flags="5" countrycode="PYF">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Raivavae, Rairua" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Rangiroa, Aéroport" flags="5" countrycode="PYF">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Rapa, Ahurei" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Rikitea" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Rimatara, Amaru" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Rurutu, Moerai" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Super Mahina, Centre de transmission DIRISI" flags="5" countrycode="PYF">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tahuata, Vaitahu" flags="5" countrycode="PYF">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Takaroa, Teavaroa" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Taputapuatea, Faaroa" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Taravao, Pueu" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tiarei, Haapupuni" flags="5" countrycode="PYF">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tiarei, Pahohu" flags="5" countrycode="PYF">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tubuai, Mataura" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ua Huka, Vaipaee" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ua Pou, Haakuti" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ua Pou, Hakahau" flags="5" countrycode="PYF">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ua Pou, Hakahetau" flags="5" countrycode="PYF">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Uturoa, Tapioi" flags="5" countrycode="PYF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vaitape, Pahonu" flags="5" countrycode="PYF">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Cilaos, Fleurs Jaunes" flags="5" countrycode="REU">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Entre-Deux, Saint-Louis" flags="5" countrycode="REU">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Grand Bassin, Bois Court" flags="5" countrycode="REU">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="La Plaine-des-Palmistes, Piton Textor" flags="5" countrycode="REU">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="La Possession, Dos d'Âne" flags="5" countrycode="REU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Le Port, Pointe des Galets" flags="5" countrycode="REU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Le Tévelave, Réservoir" flags="5" countrycode="REU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Les Avirons, Le Plate" flags="5" countrycode="REU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mafate, Piton Maïdo" flags="5" countrycode="REU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Petit Trou, Escalier" flags="5" countrycode="REU">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Benoît, Tour FT" flags="5" countrycode="REU">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Denis, La Montagne" flags="5" countrycode="REU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Saint-Denis, Le Barachois" flags="5" countrycode="REU">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Denis, Le Brulé" flags="5" countrycode="REU">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Denis, Montauban" flags="5" countrycode="REU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Denis, Saint-Bernard" flags="5" countrycode="REU">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Gilles-les-Bains, Théâtre" flags="5" countrycode="REU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Joseph, Grand Coude" flags="5" countrycode="REU">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Joseph, Jean Petit les Bas" flags="5" countrycode="REU">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Joseph, Manapany les Hauts" flags="5" countrycode="REU">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Joseph, Matouta" flags="5" countrycode="REU">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Joseph, Petite Île" flags="5" countrycode="REU">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Joseph, Plaine des Grègues" flags="5" countrycode="REU">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Leu, La Saline" flags="5" countrycode="REU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Louis, Le Tapage" flags="5" countrycode="REU">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Louis, Plaine des Makes" flags="5" countrycode="REU">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Philippe, Le Tremblet" flags="5" countrycode="REU">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Philippe, Vincendo" flags="5" countrycode="REU">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Pierre, Piton Hyacinthe" flags="5" countrycode="REU">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Saint-Pierre, Tour FT" flags="5" countrycode="REU">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sainte-Rose, Pointe des Cascades" flags="5" countrycode="REU">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sainte-Suzanne, Pointe de Bel Air" flags="5" countrycode="REU">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Salazie, La Découverte" flags="5" countrycode="REU">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Salazie, Plateau de Belouve" flags="5" countrycode="REU">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Étang-Salé, Gros Piton" flags="5" countrycode="REU">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Miquelon, Pointe au Cheval" flags="5" countrycode="SPM">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Pierre, Cap à l'Aigle" flags="5" countrycode="SPM">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saint-Pierre, Phare de Galantry" flags="5" countrycode="SPM">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Alo, Mont Mamati" flags="5" countrycode="WLF">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mata Utu, Aka Aka" flags="5" countrycode="WLF">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mata Utu, Mont Afala" flags="5" countrycode="WLF">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Royaume de Sigave, Apipi" flags="5" countrycode="WLF">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Royaume de Sigave, Nuku" flags="5" countrycode="WLF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sigave, Mont Utulimu" flags="5" countrycode="WLF">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sigave, Sausau" flags="5" countrycode="WLF">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Uvéa, Mont Loka" flags="5" countrycode="WLF">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Uvéa, Pointe Matalaa" flags="5" countrycode="WLF">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+</locations>
