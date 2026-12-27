@@ -1,0 +1,1734 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:14 [UTC] from the source id-komdigi only (terrestrial.xml; licence: no terms stated (a regulation of the ministry); only facts are taken; Source: Kementerian Komunikasi dan Informatika, Peraturan Menteri 6/2019 (Berita Negara Republik Indonesia 2019/840))
+-->
+<locations>
+	<terrestrial name="Aceh 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Aceh 10" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Aceh 11" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Aceh 12" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Aceh 13" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Aceh 14" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Aceh 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Aceh 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Aceh 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Aceh 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Aceh 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Aceh 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Aceh 8" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Aceh 9" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bali" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Banten 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Banten 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Banten 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bengkulu 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bengkulu 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bengkulu 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bengkulu 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bengkulu 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bengkulu 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="DI Yogyakarta" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="DKI Jakarta" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gorontalo 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gorontalo 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jambi 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jambi 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jambi 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jambi 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jambi 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Barat 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Barat 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Barat 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Barat 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Barat 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Barat 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Barat 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Barat 8" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Tengah 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Tengah 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Tengah 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Tengah 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Tengah 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Tengah 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Tengah 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Tengah 8" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Timur 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Timur 10" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Timur 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Timur 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Timur 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Timur 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Timur 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Timur 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Timur 8" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jawa Timur 9" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Barat 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Barat 10" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Barat 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Barat 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Barat 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Barat 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Barat 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Barat 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Barat 8" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Barat 9" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Selatan 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Selatan 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Selatan 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Selatan 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Selatan 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Tengah 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Tengah 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Tengah 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Tengah 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Tengah 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Tengah 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Tengah 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Timur 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Timur 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Timur 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Timur 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Timur 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Timur 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Timur 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Utara 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Utara 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalimantan Utara 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kepulauan Bangka Belitung 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kepulauan Bangka Belitung 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kepulauan Bangka Belitung 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kepulauan Bangka Belitung 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kepulauan Riau 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kepulauan Riau 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kepulauan Riau 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kepulauan Riau 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lampung 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lampung 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lampung 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lampung 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Maluku 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Maluku 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Maluku 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Maluku 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Maluku 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Maluku 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Maluku 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Maluku Utara 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Maluku Utara 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Maluku Utara 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Maluku Utara 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Maluku Utara 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Barat 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Barat 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Barat 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Barat 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Barat 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Timur 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Timur 10" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Timur 11" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Timur 12" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Timur 13" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Timur 14" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Timur 15" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Timur 16" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Timur 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Timur 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Timur 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Timur 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Timur 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Timur 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Timur 8" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nusa Tenggara Timur 9" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua 10" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua 11" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua 12" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua 13" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua 14" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua 8" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua 9" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua Barat 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua Barat 10" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua Barat 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua Barat 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua Barat 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua Barat 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua Barat 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua Barat 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua Barat 8" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Papua Barat 9" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Riau 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Riau 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Riau 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Riau 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Riau 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Riau 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Riau 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Barat 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Barat 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Barat 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Barat 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Selatan 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Selatan 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Selatan 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Selatan 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Selatan 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Selatan 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Selatan 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Selatan 8" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Selatan 9" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Tengah 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Tengah 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Tengah 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Tengah 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Tengah 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Tengah 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Tengah 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Tengah 8" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Tengah 9" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Tenggara 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Tenggara 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Tenggara 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Tenggara 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Tenggara 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Utara 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Utara 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Utara 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Utara 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Utara 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Utara 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulawesi Utara 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Barat 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Barat 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Barat 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Barat 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Barat 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Barat 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Barat 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Barat 8" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Selatan 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Selatan 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Selatan 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Selatan 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Selatan 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Selatan 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Selatan 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Utara 1" flags="5" countrycode="IDN">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Utara 2" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Utara 3" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Utara 4" flags="5" countrycode="IDN">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Utara 5" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Utara 6" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Utara 7" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Utara 8" flags="5" countrycode="IDN">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sumatera Utara 9" flags="5" countrycode="IDN">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+</locations>
