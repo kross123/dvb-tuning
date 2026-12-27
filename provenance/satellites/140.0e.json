@@ -1,0 +1,19 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "140.0e",
+ "satellites": [
+  {"position": 1400, "name": "140.0E Express AM5", "changed": {"lyngsat": {"date": "2026-12-25"}}, "lines": [
+   {"line": "10981 V 44948 DVB-S QPSK 5/6", "frequency": 10981000, "symbol_rate": 44948000, "sources": ["lyngsat"]},
+   {"line": "11124 V 4340 DVB-S2 8PSK 3/4", "frequency": 11124000, "symbol_rate": 4340000, "sources": ["lyngsat"]},
+   {"line": "11262 V 30000 DVB-S2 8PSK 3/4", "frequency": 11262000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11387 V 30000 DVB-S2 8PSK 3/4", "frequency": 11387000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11530 H 22250 DVB-S2 8PSK 2/3", "frequency": 11530000, "symbol_rate": 22250000, "sources": ["lyngsat"]},
+   {"line": "11557 H 22250 DVB-S2 8PSK 2/3", "frequency": 11557000, "symbol_rate": 22250000, "sources": ["lyngsat"]},
+   {"line": "11665 V 38400 DVB-S QPSK 5/6", "frequency": 11665000, "symbol_rate": 38400000, "sources": ["lyngsat"]},
+   {"line": "12520 V 2100 DVB-S2 QPSK 3/5", "frequency": 12520000, "symbol_rate": 2100000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
