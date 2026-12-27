@@ -1,0 +1,33 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "terrestrial",
+ "code": "tw",
+ "site_names": {
+  "TW-taiwan": "Taiwan"
+ },
+ "networks": [
+  {"key": "TW-allchannelsinuse", "name": "Taiwan: channels in use", "lines": [
+   {"line": "533 MHz 6 MHz", "sources": ["tw-moda"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tw-moda"], "keys": ["TW-taiwan"]}]},
+   {"line": "545 MHz 6 MHz", "sources": ["tw-moda"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tw-moda"], "keys": ["TW-taiwan"]}]},
+   {"line": "557 MHz 6 MHz", "sources": ["tw-moda"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tw-moda"], "keys": ["TW-taiwan"]}]},
+   {"line": "569 MHz 6 MHz", "sources": ["tw-moda"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tw-moda"], "keys": ["TW-taiwan"]}]},
+   {"line": "581 MHz 6 MHz", "sources": ["tw-moda"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tw-moda"], "keys": ["TW-taiwan"]}]},
+   {"line": "593 MHz 6 MHz", "sources": ["tw-moda"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tw-moda"], "keys": ["TW-taiwan"]}]}
+  ]},
+  {"key": "TW-allchannelsscanlist", "name": "Taiwan: all possible channels", "lines": [
+   {"line": "533 MHz 6 MHz", "sources": ["scan-lists"]},
+   {"line": "539 MHz 6 MHz", "sources": ["scan-lists"]},
+   {"line": "545 MHz 6 MHz", "sources": ["scan-lists"]},
+   {"line": "551 MHz 6 MHz", "sources": ["scan-lists"]},
+   {"line": "557 MHz 6 MHz", "sources": ["scan-lists"]},
+   {"line": "563 MHz 6 MHz", "sources": ["scan-lists"]},
+   {"line": "569 MHz 6 MHz", "sources": ["scan-lists"]},
+   {"line": "575 MHz 6 MHz", "sources": ["scan-lists"]},
+   {"line": "581 MHz 6 MHz", "sources": ["scan-lists"]},
+   {"line": "587 MHz 6 MHz", "sources": ["scan-lists"]},
+   {"line": "593 MHz 6 MHz", "sources": ["scan-lists"]}
+  ]}
+ ]
+}
