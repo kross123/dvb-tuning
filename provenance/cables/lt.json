@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "cable",
+ "code": "lt",
+ "networks": [
+  {"key": "LT-balticumtvcity", "name": "Balticum TV, city (start frequency)", "lines": [
+   {"line": "378 MHz 6875 kS/s QAM256", "frequency": 378000, "symbol_rate": 6875000, "sources": ["lt-balticum"], "fields": {"fec_inner": [], "inversion": [], "system": []}}
+  ]},
+  {"key": "LT-balticumtvoutsidethecity", "name": "Balticum TV, outside the city (start frequency)", "lines": [
+   {"line": "234 MHz 6875 kS/s QAM64", "frequency": 234000, "symbol_rate": 6875000, "sources": ["lt-balticumregion"], "fields": {"fec_inner": [], "inversion": [], "system": []}}
+  ]}
+ ]
+}
