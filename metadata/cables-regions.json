@@ -1,0 +1,1050 @@
+{
+	"format": 1,
+	"about": "The providers of cables.xml with their stable IDs (dvbgen/region_ids.py); sites: the regions folded into a country or area list.",
+	"regions": [
+		{
+			"id": "xx:cable:cablebruteforceall",
+			"key": "XX-cablebruteforceall",
+			"name": "CableBruteforce All",
+			"countrycode": ""
+		},
+		{
+			"id": "xx:cable:cablebruteforcekurz",
+			"key": "XX-cablebruteforcekurz",
+			"name": "CableBruteforce Kurz",
+			"countrycode": ""
+		},
+		{
+			"id": "xx:cable:cablebruteforcelang",
+			"key": "XX-cablebruteforcelang",
+			"name": "CableBruteforce Lang",
+			"countrycode": ""
+		},
+		{
+			"id": "xx:cable:cablebruteforcestep8mhzsr68756900qam6425",
+			"key": "XX-cablebruteforcestep8mhzsr68756900qam6425",
+			"name": "CableBruteforce step 8MHz-SR-6875-6900-QAM-64-256",
+			"countrycode": ""
+		},
+		{
+			"id": "xx:cable:cablebruteforcesymbolrate6887",
+			"key": "XX-cablebruteforcesymbolrate6887",
+			"name": "CableBruteforce Symbolrate 6887",
+			"countrycode": ""
+		},
+		{
+			"id": "xx:cable:cablebruteforcesymbolrate6900",
+			"key": "XX-cablebruteforcesymbolrate6900",
+			"name": "CableBruteforce Symbolrate 6900",
+			"countrycode": ""
+		},
+		{
+			"id": "xx:cable:cablebruteforcesymbolrate6952",
+			"key": "XX-cablebruteforcesymbolrate6952",
+			"name": "CableBruteforce Symbolrate 6952",
+			"countrycode": ""
+		},
+		{
+			"id": "ax:cable:alcom",
+			"key": "AX-alcom",
+			"name": "Alcom",
+			"countrycode": "ALA"
+		},
+		{
+			"id": "at:possible",
+			"key": "AT-allchannelsscanlist",
+			"name": "Austria: all possible channels",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:cni",
+			"key": "AT-cni",
+			"name": "CNI",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:innsbruck",
+			"key": "AT-innsbruck",
+			"name": "Innsbruck",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:kabelbraunau",
+			"key": "AT-kabelbraunau",
+			"name": "Kabel Braunau",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:kabelsignal",
+			"key": "AT-kabelsignal",
+			"name": "Kabelsignal Austria",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:karrernet",
+			"key": "AT-karrernet",
+			"name": "KarrerNet",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:kufnet",
+			"key": "AT-kufnet",
+			"name": "KufNet (start frequency)",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:liwest",
+			"key": "AT-liwest",
+			"name": "LIWEST",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:magentagraz",
+			"key": "AT-magentagraz",
+			"name": "Magenta Graz",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:magentaklagenfurtfriesach",
+			"key": "AT-magentaklagenfurtfriesach",
+			"name": "Magenta Klagenfurt, Friesach",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:magentalienz",
+			"key": "AT-magentalienz",
+			"name": "Magenta Lienz",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:magentaoberosterreichennstal",
+			"key": "AT-magentaoberosterreichennstal",
+			"name": "Magenta Oberösterreich Ennstal",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:magentaoberosterreichwest",
+			"key": "AT-magentaoberosterreichwest",
+			"name": "Magenta Oberösterreich West",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:magentatirol",
+			"key": "AT-magentatirol",
+			"name": "Magenta Tirol",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:magentavorarlberg",
+			"key": "AT-magentavorarlberg",
+			"name": "Magenta Vorarlberg",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:magentawien",
+			"key": "AT-magentawien",
+			"name": "Magenta Wien",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:magentawrneustadtbaden",
+			"key": "AT-magentawrneustadtbaden",
+			"name": "Magenta Wr. Neustadt/Baden",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:rkmmolltal",
+			"key": "AT-rkmmolltal",
+			"name": "RKM Mölltal",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:salzburgag",
+			"key": "AT-salzburgag",
+			"name": "Salzburg AG",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:vienna",
+			"key": "AT-vienna",
+			"name": "Vienna",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "at:cable:viennamagenta",
+			"key": "AT-viennamagenta",
+			"name": "Vienna Magenta",
+			"countrycode": "AUT"
+		},
+		{
+			"id": "be:possible",
+			"key": "BE-allchannelsscanlist",
+			"name": "Belgium: all possible channels",
+			"countrycode": "BEL"
+		},
+		{
+			"id": "be:cable:indiintegan",
+			"key": "BE-indiintegan",
+			"name": "IN.DI Integan",
+			"countrycode": "BEL"
+		},
+		{
+			"id": "be:cable:telenet",
+			"key": "BE-telenet",
+			"name": "Telenet (BE)",
+			"countrycode": "BEL"
+		},
+		{
+			"id": "be:cable:vlaanderentelenet",
+			"key": "BE-vlaanderentelenet",
+			"name": "Vlaanderen Telenet",
+			"countrycode": "BEL"
+		},
+		{
+			"id": "be:cable:voo",
+			"key": "BE-voo",
+			"name": "VOO-Belgium",
+			"countrycode": "BEL"
+		},
+		{
+			"id": "bg:cable:vivacom",
+			"key": "BG-vivacom",
+			"name": "Vivacom (start frequency)",
+			"countrycode": "BGR"
+		},
+		{
+			"id": "br:possible",
+			"key": "BR-allchannelsscanlist",
+			"name": "Brazil: all possible channels",
+			"countrycode": "BRA"
+		},
+		{
+			"id": "br:cable:netdigital",
+			"key": "BR-netdigital",
+			"name": "Net Digital",
+			"countrycode": "BRA"
+		},
+		{
+			"id": "ch:possible",
+			"key": "CH-allchannelsscanlist",
+			"name": "Switzerland: all possible channels",
+			"countrycode": "CHE"
+		},
+		{
+			"id": "ch:cable:bernupccablecom",
+			"key": "CH-bernupccablecom",
+			"name": "Bern upc cablecom",
+			"countrycode": "CHE"
+		},
+		{
+			"id": "ch:cable:breitband",
+			"key": "CH-breitband",
+			"name": "breitband.ch (start frequency)",
+			"countrycode": "CHE"
+		},
+		{
+			"id": "ch:cable:ggapratteln-2",
+			"key": "CH-ggapratteln",
+			"name": "GGA Pratteln (CH)",
+			"countrycode": "CHE"
+		},
+		{
+			"id": "ch:cable:intergga",
+			"key": "CH-intergga",
+			"name": "interGGA",
+			"countrycode": "CHE"
+		},
+		{
+			"id": "ch:cable:leucomeschlikon",
+			"key": "CH-leucomeschlikon",
+			"name": "Leucom, Eschlikon (start frequency)",
+			"countrycode": "CHE"
+		},
+		{
+			"id": "ch:cable:leucomstafag",
+			"key": "CH-leucomstafag",
+			"name": "Leucom, Stafag (start frequency)",
+			"countrycode": "CHE"
+		},
+		{
+			"id": "ch:cable:oberwallisewcom",
+			"key": "CH-oberwallisewcom",
+			"name": "Oberwallis ewcom",
+			"countrycode": "CHE"
+		},
+		{
+			"id": "ch:cable:quicklineewaarberg",
+			"key": "CH-quicklineewaarberg",
+			"name": "quickline ewaarberg",
+			"countrycode": "CHE"
+		},
+		{
+			"id": "ch:cable:quicklineggsnet",
+			"key": "CH-quicklineggsnet",
+			"name": "Quickline GGSNet",
+			"countrycode": "CHE"
+		},
+		{
+			"id": "ch:cable:regasense",
+			"key": "CH-regasense",
+			"name": "Rega Sense",
+			"countrycode": "CHE"
+		},
+		{
+			"id": "ch:cable:sionesr",
+			"key": "CH-sionesr",
+			"name": "Sion esr",
+			"countrycode": "CHE"
+		},
+		{
+			"id": "ch:cable:video2000",
+			"key": "CH-video2000",
+			"name": "Video2000",
+			"countrycode": "CHE"
+		},
+		{
+			"id": "ch:cable:zuerichupccablecom",
+			"key": "CH-zuerichupccablecom",
+			"name": "Zuerich upc cablecom",
+			"countrycode": "CHE"
+		},
+		{
+			"id": "cz:cable:moravianet",
+			"key": "CZ-moravianet",
+			"name": "Moravianet",
+			"countrycode": "CZE"
+		},
+		{
+			"id": "cz:cable:vodafone",
+			"key": "CZ-vodafone",
+			"name": "Vodafone",
+			"countrycode": "CZE"
+		},
+		{
+			"id": "de:possible",
+			"key": "DE-allchannelsscanlist",
+			"name": "Germany: all possible channels",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:antennengemeinschaftdittersdorf",
+			"key": "DE-antennengemeinschaftdittersdorf",
+			"name": "Antennengemeinschaft Dittersdorf",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:berlin",
+			"key": "DE-berlin",
+			"name": "Berlin",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:brandenburghavel",
+			"key": "DE-brandenburghavel",
+			"name": "Brandenburg Havel",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:dachaucitycom",
+			"key": "DE-dachaucitycom",
+			"name": "Dachau CityCom",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:hanausynvia",
+			"key": "DE-hanausynvia",
+			"name": "Hanau Synvia",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:hessenunitymedia",
+			"key": "DE-hessenunitymedia",
+			"name": "Hessen Unitymedia",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:iesy",
+			"key": "DE-iesy",
+			"name": "iesy",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:kabelbw",
+			"key": "DE-kabelbw",
+			"name": "Kabel BW",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:kabelhannover",
+			"key": "DE-kabelhannover",
+			"name": "Kabel Deutschland Hannover",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:kabelvodafonedresden",
+			"key": "DE-kabelvodafonedresden",
+			"name": "Kabel Vodafone Dresden",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:komrorosenheim",
+			"key": "DE-komrorosenheim",
+			"name": "komro Rosenheim",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:mdccmagdeburg",
+			"key": "DE-mdccmagdeburg",
+			"name": "MDCC Magdeburg",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:mdccmagdeburgoldchannelraster",
+			"key": "DE-mdccmagdeburgoldchannelraster",
+			"name": "MDCC Magdeburg (old channel raster)",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:muenchen",
+			"key": "DE-muenchen",
+			"name": "Muenchen",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:neftv",
+			"key": "DE-neftv",
+			"name": "Neftv",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:netaachen",
+			"key": "DE-netaachen",
+			"name": "NetAachen",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:netcologne",
+			"key": "DE-netcologne",
+			"name": "NetCologne",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:neusw",
+			"key": "DE-neusw",
+			"name": "neu.sw",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:nrwvodafone",
+			"key": "DE-nrwvodafone",
+			"name": "NRW Vodafone",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:oschatzerwohnstatten",
+			"key": "DE-oschatzerwohnstatten",
+			"name": "Oschatzer Wohnstätten",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:primacom",
+			"key": "DE-primacom",
+			"name": "Primacom",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:pyur",
+			"key": "DE-pyur",
+			"name": "PYUR",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:rkomdeggendorf",
+			"key": "DE-rkomdeggendorf",
+			"name": "R-KOM Deggendorf",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:rkomregensburg",
+			"key": "DE-rkomregensburg",
+			"name": "R-KOM Regensburg",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:rkomstraubing",
+			"key": "DE-rkomstraubing",
+			"name": "R-KOM Straubing",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:regensburgvodafone",
+			"key": "DE-regensburgvodafone",
+			"name": "Regensburg Vodafone",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:rftkabelbrandenburg",
+			"key": "DE-rftkabelbrandenburg",
+			"name": "RFT Kabel Brandenburg",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:stadtwerkebarmstedt",
+			"key": "DE-stadtwerkebarmstedt",
+			"name": "Stadtwerke Barmstedt",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:stadtwerkeengen",
+			"key": "DE-stadtwerkeengen",
+			"name": "Stadtwerke Engen",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:unitymedia",
+			"key": "DE-unitymedia",
+			"name": "Unitymedia",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:vodafonemuenchen",
+			"key": "DE-vodafonemuenchen",
+			"name": "Vodafone Muenchen",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "de:cable:wilhelmtel",
+			"key": "DE-wilhelmtel",
+			"name": "wilhelm.tel",
+			"countrycode": "DEU"
+		},
+		{
+			"id": "dk:cable:aarhusantenneforening",
+			"key": "DK-aarhusantenneforening",
+			"name": "Aarhus Antenneforening",
+			"countrycode": "DNK"
+		},
+		{
+			"id": "dk:cable:aura",
+			"key": "DK-aura",
+			"name": "AURA (start frequency)",
+			"countrycode": "DNK"
+		},
+		{
+			"id": "dk:cable:copenhagenafdk",
+			"key": "DK-copenhagenafdk",
+			"name": "Copenhagen AFDK",
+			"countrycode": "DNK"
+		},
+		{
+			"id": "dk:cable:glenten",
+			"key": "DK-glenten",
+			"name": "Glenten (start frequency)",
+			"countrycode": "DNK"
+		},
+		{
+			"id": "dk:cable:jordrupantenneforening",
+			"key": "DK-jordrupantenneforening",
+			"name": "Jordrup Antenneforening (start frequency)",
+			"countrycode": "DNK"
+		},
+		{
+			"id": "dk:cable:odense",
+			"key": "DK-odense",
+			"name": "Odense",
+			"countrycode": "DNK"
+		},
+		{
+			"id": "dk:cable:stofa",
+			"key": "DK-stofa",
+			"name": "Stofa",
+			"countrycode": "DNK"
+		},
+		{
+			"id": "dk:cable:yousee",
+			"key": "DK-yousee",
+			"name": "YouSee",
+			"countrycode": "DNK"
+		},
+		{
+			"id": "es:possible",
+			"key": "ES-allchannelsscanlist",
+			"name": "Spain: all possible channels",
+			"countrycode": "ESP"
+		},
+		{
+			"id": "es:cable:euskaltel",
+			"key": "ES-euskaltel",
+			"name": "Euskaltel Spain",
+			"countrycode": "ESP"
+		},
+		{
+			"id": "ee:cable:elisa",
+			"key": "EE-elisa",
+			"name": "Elisa - Estonia",
+			"countrycode": "EST"
+		},
+		{
+			"id": "ee:cable:stv",
+			"key": "EE-stv",
+			"name": "STV",
+			"countrycode": "EST"
+		},
+		{
+			"id": "fi:possible",
+			"key": "FI-allchannelsscanlist",
+			"name": "Finland: all possible channels",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:dna",
+			"key": "FI-dna",
+			"name": "dna",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:elisa",
+			"key": "FI-elisa",
+			"name": "Elisa",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:elisapks",
+			"key": "FI-elisapks",
+			"name": "Elisa PKS",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:htv",
+			"key": "FI-htv",
+			"name": "HTV",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:jkl",
+			"key": "FI-jkl",
+			"name": "jkl",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:joensuutikka",
+			"key": "FI-joensuutikka",
+			"name": "Joensuu Tikka",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:kaisa",
+			"key": "FI-kaisa",
+			"name": "Kaisa",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:kaisanet",
+			"key": "FI-kaisanet",
+			"name": "Kaisanet",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:louneaforssa",
+			"key": "FI-louneaforssa",
+			"name": "Lounea Forssa",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:louneaharjavalta",
+			"key": "FI-louneaharjavalta",
+			"name": "Lounea Harjavalta",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:louneahuittinen",
+			"key": "FI-louneahuittinen",
+			"name": "Lounea Huittinen",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:louneakaarinankeskusta",
+			"key": "FI-louneakaarinankeskusta",
+			"name": "Lounea Kaarinan keskusta",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:lounealohja",
+			"key": "FI-lounealohja",
+			"name": "Lounea Lohja",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:louneanokia",
+			"key": "FI-louneanokia",
+			"name": "Lounea Nokia",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:louneaoulainen",
+			"key": "FI-louneaoulainen",
+			"name": "Lounea Oulainen",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:louneaturenki",
+			"key": "FI-louneaturenki",
+			"name": "Lounea Turenki",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:mpy",
+			"key": "FI-mpy",
+			"name": "MPY",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:telia",
+			"key": "FI-telia",
+			"name": "Telia",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:ttv",
+			"key": "FI-ttv",
+			"name": "TTV (FI)",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:turku",
+			"key": "FI-turku",
+			"name": "Turku",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fi:cable:vaasaoncable",
+			"key": "FI-vaasaoncable",
+			"name": "vaasa oncable",
+			"countrycode": "FIN"
+		},
+		{
+			"id": "fr:possible",
+			"key": "FR-allchannelsscanlist",
+			"name": "France: all possible channels",
+			"countrycode": "FRA"
+		},
+		{
+			"id": "fr:cable:noosnumericable",
+			"key": "FR-noosnumericable",
+			"name": "noos numericable",
+			"countrycode": "FRA"
+		},
+		{
+			"id": "gb:possible",
+			"key": "GB-allchannelsscanlist",
+			"name": "United Kingdom: all possible channels",
+			"countrycode": "GBR"
+		},
+		{
+			"id": "hr:cable:a1",
+			"key": "HR-a1",
+			"name": "A1",
+			"countrycode": "HRV"
+		},
+		{
+			"id": "hu:cable:digikabel",
+			"key": "HU-digikabel",
+			"name": "Digikabel",
+			"countrycode": "HUN"
+		},
+		{
+			"id": "hu:cable:one",
+			"key": "HU-one",
+			"name": "One (start frequency)",
+			"countrycode": "HUN"
+		},
+		{
+			"id": "hu:cable:tarr",
+			"key": "HU-tarr",
+			"name": "Tarr (start frequency)",
+			"countrycode": "HUN"
+		},
+		{
+			"id": "ie:possible",
+			"key": "IE-allchannelsscanlist",
+			"name": "Ireland: all possible channels",
+			"countrycode": "IRL"
+		},
+		{
+			"id": "il:possible",
+			"key": "IL-allchannelsscanlist",
+			"name": "Israel: all possible channels",
+			"countrycode": "ISR"
+		},
+		{
+			"id": "li:cable:kabeldorfnetz",
+			"key": "LI-kabeldorfnetz",
+			"name": "kabel Dorfnetz",
+			"countrycode": "LIE"
+		},
+		{
+			"id": "lt:cable:balticumtvcity",
+			"key": "LT-balticumtvcity",
+			"name": "Balticum TV, city (start frequency)",
+			"countrycode": "LTU"
+		},
+		{
+			"id": "lt:cable:balticumtvoutsidethecity",
+			"key": "LT-balticumtvoutsidethecity",
+			"name": "Balticum TV, outside the city (start frequency)",
+			"countrycode": "LTU"
+		},
+		{
+			"id": "lu:cable:ettelbruckace",
+			"key": "LU-ettelbruckace",
+			"name": "Ettelbruck ACE",
+			"countrycode": "LUX"
+		},
+		{
+			"id": "mc:cable:monacotelecom",
+			"key": "MC-monacotelecom",
+			"name": "Monaco Telecom (start frequency)",
+			"countrycode": "MCO"
+		},
+		{
+			"id": "md:cable:idc",
+			"key": "MD-idc",
+			"name": "IDC",
+			"countrycode": "MDA"
+		},
+		{
+			"id": "mk:cable:telekabelbitola",
+			"key": "MK-telekabelbitola",
+			"name": "Telekabel Bitola",
+			"countrycode": "MKD"
+		},
+		{
+			"id": "mk:cable:telekabeldelcevo",
+			"key": "MK-telekabeldelcevo",
+			"name": "Telekabel Delcevo",
+			"countrycode": "MKD"
+		},
+		{
+			"id": "mk:cable:telekabelgevgelija",
+			"key": "MK-telekabelgevgelija",
+			"name": "Telekabel Gevgelija",
+			"countrycode": "MKD"
+		},
+		{
+			"id": "mk:cable:telekabelkavadarci",
+			"key": "MK-telekabelkavadarci",
+			"name": "Telekabel Kavadarci",
+			"countrycode": "MKD"
+		},
+		{
+			"id": "mk:cable:telekabelkocani",
+			"key": "MK-telekabelkocani",
+			"name": "Telekabel Kocani",
+			"countrycode": "MKD"
+		},
+		{
+			"id": "mk:cable:telekabelnegotino",
+			"key": "MK-telekabelnegotino",
+			"name": "Telekabel Negotino",
+			"countrycode": "MKD"
+		},
+		{
+			"id": "mk:cable:telekabelohrid",
+			"key": "MK-telekabelohrid",
+			"name": "Telekabel Ohrid",
+			"countrycode": "MKD"
+		},
+		{
+			"id": "mk:cable:telekabelprilep",
+			"key": "MK-telekabelprilep",
+			"name": "Telekabel Prilep",
+			"countrycode": "MKD"
+		},
+		{
+			"id": "mk:cable:telekabelprobistip",
+			"key": "MK-telekabelprobistip",
+			"name": "Telekabel Probistip",
+			"countrycode": "MKD"
+		},
+		{
+			"id": "mk:cable:telekabelradovis",
+			"key": "MK-telekabelradovis",
+			"name": "Telekabel Radovis",
+			"countrycode": "MKD"
+		},
+		{
+			"id": "mk:cable:telekabelresen",
+			"key": "MK-telekabelresen",
+			"name": "Telekabel Resen",
+			"countrycode": "MKD"
+		},
+		{
+			"id": "mk:cable:telekabelskopje",
+			"key": "MK-telekabelskopje",
+			"name": "Telekabel Skopje",
+			"countrycode": "MKD"
+		},
+		{
+			"id": "mk:cable:telekabelstip",
+			"key": "MK-telekabelstip",
+			"name": "Telekabel Stip",
+			"countrycode": "MKD"
+		},
+		{
+			"id": "mk:cable:telekabelstrumica",
+			"key": "MK-telekabelstrumica",
+			"name": "Telekabel Strumica",
+			"countrycode": "MKD"
+		},
+		{
+			"id": "mk:cable:telekabelsvetinikole",
+			"key": "MK-telekabelsvetinikole",
+			"name": "Telekabel Sveti Nikole",
+			"countrycode": "MKD"
+		},
+		{
+			"id": "mk:cable:telekabelvalandovo",
+			"key": "MK-telekabelvalandovo",
+			"name": "Telekabel Valandovo",
+			"countrycode": "MKD"
+		},
+		{
+			"id": "mk:cable:telekabelveles",
+			"key": "MK-telekabelveles",
+			"name": "Telekabel Veles",
+			"countrycode": "MKD"
+		},
+		{
+			"id": "nl:possible",
+			"key": "NL-allchannelsscanlist",
+			"name": "Netherlands: all possible channels",
+			"countrycode": "NLD"
+		},
+		{
+			"id": "nl:cable:delta",
+			"key": "NL-delta",
+			"name": "DELTA",
+			"countrycode": "NLD"
+		},
+		{
+			"id": "nl:cable:rekamcaiwgouda",
+			"key": "NL-rekamcaiwgouda",
+			"name": "REKAM CAIW Gouda",
+			"countrycode": "NLD"
+		},
+		{
+			"id": "nl:cable:ziggo",
+			"key": "NL-ziggo",
+			"name": "Ziggo",
+			"countrycode": "NLD"
+		},
+		{
+			"id": "no:cable:oslocanaldigital",
+			"key": "NO-oslocanaldigital",
+			"name": "Oslo CanalDigital",
+			"countrycode": "NOR"
+		},
+		{
+			"id": "no:cable:osloget",
+			"key": "NO-osloget",
+			"name": "Oslo Get",
+			"countrycode": "NOR"
+		},
+		{
+			"id": "pl:possible",
+			"key": "PL-allchannelsscanlist",
+			"name": "Poland: all possible channels",
+			"countrycode": "POL"
+		},
+		{
+			"id": "pl:cable:toya",
+			"key": "PL-toya",
+			"name": "Toya (start frequency)",
+			"countrycode": "POL"
+		},
+		{
+			"id": "pl:cable:zwmedia",
+			"key": "PL-zwmedia",
+			"name": "ZW Media",
+			"countrycode": "POL"
+		},
+		{
+			"id": "pt:possible",
+			"key": "PT-allchannelsscanlist",
+			"name": "Portugal: all possible channels",
+			"countrycode": "PRT"
+		},
+		{
+			"id": "pt:cable:nos",
+			"key": "PT-nos",
+			"name": "NOS",
+			"countrycode": "PRT"
+		},
+		{
+			"id": "ro:possible",
+			"key": "RO-allchannelsscanlist",
+			"name": "Romania: all possible channels",
+			"countrycode": "ROU"
+		},
+		{
+			"id": "ro:cable:devadigitv",
+			"key": "RO-devadigitv",
+			"name": "Deva DigiTV",
+			"countrycode": "ROU"
+		},
+		{
+			"id": "ro:cable:digitv",
+			"key": "RO-digitv",
+			"name": "DigiTV",
+			"countrycode": "ROU"
+		},
+		{
+			"id": "ro:cable:timisoaradigitv",
+			"key": "RO-timisoaradigitv",
+			"name": "Timisoara DigiTV",
+			"countrycode": "ROU"
+		},
+		{
+			"id": "sk:cable:upc",
+			"key": "SK-upc",
+			"name": "UPC",
+			"countrycode": "SVK"
+		},
+		{
+			"id": "si:cable:telemach",
+			"key": "SI-telemach",
+			"name": "Telemach (start frequency)",
+			"countrycode": "SVN"
+		},
+		{
+			"id": "se:cable:comhem",
+			"key": "SE-comhem",
+			"name": "Com Hem (SWE)",
+			"countrycode": "SWE"
+		},
+		{
+			"id": "se:cable:gothnet",
+			"key": "SE-gothnet",
+			"name": "Gothnet",
+			"countrycode": "SWE"
+		},
+		{
+			"id": "se:cable:kopingskabeltv",
+			"key": "SE-kopingskabeltv",
+			"name": "Köpings Kabel-TV (start frequency)",
+			"countrycode": "SWE"
+		},
+		{
+			"id": "ua:cable:maxnet",
+			"key": "UA-maxnet",
+			"name": "Maxnet",
+			"countrycode": "UKR"
+		},
+		{
+			"id": "vn:cable:buonmathuotdvbcsctv",
+			"key": "VN-buonmathuotdvbcsctv",
+			"name": "BuonMaThuot DVBC SCTV",
+			"countrycode": "VNM"
+		}
+	]
+}
