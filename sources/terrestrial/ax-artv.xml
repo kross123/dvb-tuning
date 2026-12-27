@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:13 [UTC] from the source ax-artv only (terrestrial.xml; licence: © Ålands Radio & TV Ab; no licence stated; only facts are taken; Source: Ålands Radio och TV)
+-->
+<locations>
+	<terrestrial name="Smedsbole" flags="5" countrycode="ALA">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+</locations>
