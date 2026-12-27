@@ -1,0 +1,26 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "103.0e",
+ "satellites": [
+  {"position": 1030, "name": "103.0E Ku-band Express AMU3", "changed": {"lyngsat": {"date": "2026-05-02"}}, "lines": [
+   {"line": "11495 V 12620 DVB-S2 QPSK 3/5", "frequency": 11495000, "symbol_rate": 12620000, "sources": ["lyngsat"]}
+  ]},
+  {"position": 1031, "name": "103.0E C-band Express AMU3", "changed": {"lyngsat": {"date": "2026-01-11"}}, "lines": [
+   {"line": "3675 R PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 3675000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "3688 R PLP 0 15284 DVB-S2 8PSK 3/4", "frequency": 3688000, "symbol_rate": 15284000, "sources": ["lyngsat"]},
+   {"line": "3688 R PLP 1 15284 DVB-S2 8PSK 3/4", "frequency": 3688000, "symbol_rate": 15284000, "sources": ["lyngsat"]},
+   {"line": "3705 R PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 3705000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "3712 R 5120 DVB-S2 8PSK 3/4", "frequency": 3712000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "3712 R PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 3712000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "3725 R PLP 0 15285 DVB-S2 8PSK 3/4", "frequency": 3725000, "symbol_rate": 15285000, "sources": ["lyngsat"]},
+   {"line": "3765 R PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 3765000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "3772 R PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 3772000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "3785 R PLP 0 15284 DVB-S2 8PSK 3/4", "frequency": 3785000, "symbol_rate": 15284000, "sources": ["lyngsat"]},
+   {"line": "3785 R PLP 1 15284 DVB-S2 8PSK 3/4", "frequency": 3785000, "symbol_rate": 15284000, "sources": ["lyngsat"]},
+   {"line": "3925 R 35390 DVB-S2 8PSK 3/5", "frequency": 3925000, "symbol_rate": 35390000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
