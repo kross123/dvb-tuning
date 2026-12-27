@@ -1,0 +1,78 @@
+{
+ "measured": "2026-12-27 22:25 UTC",
+ "errors": [
+  "silent_sources: KeyError"
+ ],
+ "pull_requests_24h": 0,
+ "runs_24h": 10,
+ "queue_median_minutes": 0.2,
+ "queue_max_minutes": 0.3,
+ "failed_merges_24h": 0,
+ "api_remaining": 4994,
+ "api_limit": 5000,
+ "api_remaining_share": 1.0,
+ "repo_size_mb": 12.3,
+ "results_run_minutes": 10.2,
+ "results_folders": {
+  "formats/dvbv5": {
+   "files": 1831,
+   "bytes": 8023082
+  },
+  "formats/dvbviewer": {
+   "files": 3,
+   "bytes": 29299
+  },
+  "formats/enigma2": {
+   "files": 337,
+   "bytes": 6203944
+  },
+  "formats/kaffeine": {
+   "files": 3,
+   "bytes": 81329
+  },
+  "formats/neutrino": {
+   "files": 124,
+   "bytes": 7029008
+  },
+  "formats/satlink": {
+   "files": 5,
+   "bytes": 101085
+  },
+  "formats/satlook": {
+   "files": 8,
+   "bytes": 108816
+  },
+  "formats/vdr": {
+   "files": 1831,
+   "bytes": 3680698
+  },
+  "metadata": {
+   "files": 20,
+   "bytes": 4535035
+  },
+  "provenance": {
+   "files": 274,
+   "bytes": 8101231
+  },
+  "reports": {
+   "files": 313,
+   "bytes": 2618830
+  },
+  "services": {
+   "files": 212,
+   "bytes": 4221803
+  },
+  "sources": {
+   "files": 121,
+   "bytes": 7366082
+  },
+  "state": {
+   "files": 6,
+   "bytes": 21892
+  },
+  "top level": {
+   "files": 6,
+   "bytes": 125339
+  }
+ }
+}
