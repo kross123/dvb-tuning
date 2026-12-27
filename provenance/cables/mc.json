@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "cable",
+ "code": "mc",
+ "networks": [
+  {"key": "MC-monacotelecom", "name": "Monaco Telecom (start frequency)", "lines": [
+   {"line": "345 MHz 6875 kS/s QAM64", "frequency": 345125, "symbol_rate": 6875000, "sources": ["mc-monacotelecom"], "fields": {"fec_inner": [], "inversion": [], "system": []}}
+  ]}
+ ]
+}
