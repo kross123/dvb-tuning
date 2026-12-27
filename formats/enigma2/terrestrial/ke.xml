@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<locations>
+	<terrestrial name="Nairobi" flags="5" countrycode="KEN" id="ke:nairobi">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="0" code_rate_hp="1" guard_interval="3" transmission_mode="1" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="0" code_rate_hp="0" guard_interval="0" transmission_mode="0" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="0" code_rate_hp="0" guard_interval="0" transmission_mode="0" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="0" code_rate_hp="0" guard_interval="0" transmission_mode="0" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="0" code_rate_hp="0" guard_interval="0" transmission_mode="0" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" guard_interval="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" guard_interval="1" transmission_mode="6" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="0" code_rate_hp="0" guard_interval="0" transmission_mode="0" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="0" code_rate_hp="0" guard_interval="0" transmission_mode="0" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="0" code_rate_hp="0" guard_interval="0" transmission_mode="0" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="0" code_rate_hp="0" guard_interval="0" transmission_mode="0" hierarchy_information="0" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="0" code_rate_hp="0" guard_interval="0" transmission_mode="0" hierarchy_information="0" system="1" />
+	</terrestrial>
+</locations>
