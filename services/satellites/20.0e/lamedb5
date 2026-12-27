@@ -1,0 +1,34 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 20.0E, generated 2026-12-27; 5 transponders, 26 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:00c90000:0067:0067,s:3725000:4270000:2:3:201:2:0
+t:00c90000:026d:0001,s:3884000:27500000:3:4:201:2:0
+t:00c98fe5:0001:ffff,s:4069000:3800000:3:1:201:2:0:1:1:0:2
+t:00c90fed:0001:0001,s:4077000:1000000:2:3:201:2:0:1:1:0:2
+t:00c91061:0001:0000,s:4193000:1262000:2:2:201:2:0:1:2:0:2
+s:0067:00c90000:0067:0067:22:0:0,"Ebru TV",p:DalSat Global
+s:0068:00c90000:0067:0067:22:0:0,"Shabelle TV",p:DalSat Global
+s:0069:00c90000:0067:0067:1:0:0,"Banaadir TV",p:DalSat Global
+s:0001:00c90000:026d:0001:25:0:0,"SSBC TV",p:Arabsat
+s:0002:00c90000:026d:0001:2:0:0,"Dimtsi Hafash",p:Arabsat
+s:0003:00c90000:026d:0001:2:0:0,"Radio Zara FM",p:Arabsat
+s:0006:00c90000:026d:0001:2:0:0,"Dimtsi Hafash",p:Arabsat
+s:0007:00c90000:026d:0001:2:0:0,"Radio Zara FM",p:Arabsat
+s:000a:00c90000:026d:0001:1:0:0,"Zad TV",p:Arabsat
+s:089d:00c90000:026d:0001:1:0:0,"Nile TV International",p:Arabsat
+s:13c8:00c90000:026d:0001:1:0:0,"Ekhbariya TV",p:Arabsat
+s:13c9:00c90000:026d:0001:1:0:0,"Thikrayat TV",p:Arabsat
+s:13cc:00c90000:026d:0001:2:0:0,"Radio Coran",p:Arabsat
+s:13d3:00c90000:026d:0001:1:0:0,"Elmouritaniya",p:Arabsat
+s:13d5:00c90000:026d:0001:2:0:0,"Radio Mauritanie",p:Arabsat
+s:13d8:00c90000:026d:0001:1:0:0,"Canal Algérie 2",p:Arabsat
+s:160e:00c90000:026d:0001:2:0:0,"Ifrikya FM",p:Arabsat
+s:0001:00c98fe5:0001:ffff:25:0:0,"SSBC TV"
+s:03e8:00c90fed:0001:0001:2:0:0,"Hit Radio Côte d'Ivoire",p:Hit Radio
+s:0bb8:00c90fed:0001:0001:2:0:0,"Hit Radio Congo",p:Hit Radio
+s:0fa0:00c90fed:0001:0001:2:0:0,"Hit Radio Gabon",p:Hit Radio
+s:1388:00c90fed:0001:0001:2:0:0,"Hit Radio Togo",p:Hit Radio
+s:1f40:00c90fed:0001:0001:2:0:0,"Radio Azawan",p:Hit Radio
+s:2710:00c90fed:0001:0001:2:0:0,"Hit Radio",p:Hit Radio
+s:2ee0:00c90fed:0001:0001:2:0:0,"Hit Radio Niger",p:Hit Radio
+s:0001:00c91061:0001:0000:25:0:0,"Vision 4"
