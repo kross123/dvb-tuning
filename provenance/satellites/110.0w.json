@@ -1,0 +1,25 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "110.0w",
+ "satellites": [
+  {"position": -1100, "name": "110.0W EchoStar 11", "changed": {"lyngsat": {"date": "2025-10-27"}}, "lines": [
+   {"line": "12224 R 21500 DVB-S2 8PSK 2/3", "frequency": 12224000, "symbol_rate": 21500000, "sources": ["lyngsat"]},
+   {"line": "12239 L 21500 DVB-S2 8PSK 2/3", "frequency": 12239000, "symbol_rate": 21500000, "sources": ["lyngsat"]},
+   {"line": "12253 R 21500 DVB-S2 8PSK 2/3", "frequency": 12253000, "symbol_rate": 21500000, "sources": ["lyngsat"]},
+   {"line": "12282 R 21500 DVB-S2 8PSK 2/3", "frequency": 12282000, "symbol_rate": 21500000, "sources": ["lyngsat"]},
+   {"line": "12297 L 21500 DVB-S2 8PSK 2/3", "frequency": 12297000, "symbol_rate": 21500000, "sources": ["lyngsat"]},
+   {"line": "12326 L 21500 DVB-S2 8PSK 2/3", "frequency": 12326000, "symbol_rate": 21500000, "sources": ["lyngsat"]},
+   {"line": "12341 R 21500 DVB-S2 8PSK 2/3", "frequency": 12341000, "symbol_rate": 21500000, "sources": ["lyngsat"]},
+   {"line": "12355 L 21500 DVB-S2 8PSK 2/3", "frequency": 12355000, "symbol_rate": 21500000, "sources": ["lyngsat"]},
+   {"line": "12370 R 21500 DVB-S2 8PSK 2/3", "frequency": 12370000, "symbol_rate": 21500000, "sources": ["lyngsat"]},
+   {"line": "12414 L 21500 DVB-S2 8PSK 2/3", "frequency": 12414000, "symbol_rate": 21500000, "sources": ["lyngsat"]},
+   {"line": "12428 R 21500 DVB-S2 8PSK 2/3", "frequency": 12428000, "symbol_rate": 21500000, "sources": ["lyngsat"]},
+   {"line": "12443 L 21500 DVB-S2 8PSK 2/3", "frequency": 12443000, "symbol_rate": 21500000, "sources": ["lyngsat"]},
+   {"line": "12516 R 21500 DVB-S2 8PSK 2/3", "frequency": 12516000, "symbol_rate": 21500000, "sources": ["lyngsat"]},
+   {"line": "12559 L 21500 DVB-S2 8PSK 2/3", "frequency": 12559000, "symbol_rate": 21500000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
