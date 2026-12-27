@@ -1,0 +1,5 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 75.0E, generated 2026-12-27; 1 transponders, 1 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:02ee0000:1000:2000,s:12315000:2500000:0:5:750:2:0
+s:0001:02ee0000:1000:2000:25:0:0,"Kirkuk TV"
