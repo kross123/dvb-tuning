@@ -1,0 +1,14 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 25.5E, generated 2026-12-27; 2 transponders, 9 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:00ff0000:03f2:00e0,s:11046000:27500000:0:2:255:2:0:1:2:0:2
+t:00ff0000:041a:00e0,s:11604000:27500000:0:3:255:2:0
+s:2775:00ff0000:03f2:00e0:25:0:0,"Aljazeera Channel",p:Aljazeera
+s:2776:00ff0000:03f2:00e0:25:0:0,"Aljazeera Now",p:Aljazeera
+s:2777:00ff0000:03f2:00e0:25:0:0,"Aljazeera Mubasher",p:Aljazeera
+s:2778:00ff0000:03f2:00e0:25:0:0,"Aljazeera English",p:Aljazeera
+s:2779:00ff0000:03f2:00e0:25:0:0,"Aljazeera Documentary",p:Aljazeera
+s:2906:00ff0000:041a:00e0:1:0:0,"Aljazeera Now",p:Aljazeera
+s:2907:00ff0000:041a:00e0:1:0:0,"Aljazeera Mubasher",p:Aljazeera
+s:2908:00ff0000:041a:00e0:1:0:0,"Aljazeera English",p:Aljazeera
+s:2909:00ff0000:041a:00e0:1:0:0,"Aljazeera Documentary",p:Aljazeera
