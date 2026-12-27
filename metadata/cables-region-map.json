@@ -1,0 +1,150 @@
+{
+	"about": "Old provider names -> the provider of cables.xml by stable ID (dvbgen/region_map.py): kind 1:1, n:1 (merged), 1:n (split; likely = the best), dropped (-> the country list). sources: the lists that have the old name (own: a former name of this project).",
+	"format": 1,
+	"source": "oe-alliance",
+	"countries": {
+		"AT": [
+			{"old": "AiNet Telekommunikations-Netzwerk", "key": "AT-ainettelekommunikationsnetzwerk", "kind": "dropped", "new": ["at:possible"], "likely": "at:possible", "names": ["Austria: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Cablecom Vorarlberg", "key": "AT-cablecomvorarlberg", "kind": "dropped", "new": ["at:possible"], "likely": "at:possible", "names": ["Austria: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "HiWay", "key": "AT-hiway", "kind": "dropped", "new": ["at:possible"], "likely": "at:possible", "names": ["Austria: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "InnLine", "key": "AT-innline", "kind": "dropped", "new": ["at:possible"], "likely": "at:possible", "names": ["Austria: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Kabel Vienna", "key": "AT-kabelvienna", "kind": "dropped", "new": ["at:possible"], "likely": "at:possible", "names": ["Austria: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Kabelsignal Austria", "key": "AT-kabelsignal", "kind": "1:1", "new": ["at:cable:kabelsignal"], "likely": "at:cable:kabelsignal", "names": ["Kabelsignal Austria"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "KTV-Krems", "key": "AT-ktvkrems", "kind": "dropped", "new": ["at:possible"], "likely": "at:possible", "names": ["Austria: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "LIWEST", "key": "AT-liwest", "kind": "1:1", "new": ["at:cable:liwest"], "likely": "at:cable:liwest", "names": ["LIWEST"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Pircher", "key": "AT-pircher", "kind": "dropped", "new": ["at:possible"], "likely": "at:possible", "names": ["Austria: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Salzburg AG", "key": "AT-salzburgag", "kind": "1:1", "new": ["at:cable:salzburgag"], "likely": "at:cable:salzburgag", "names": ["Salzburg AG"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Stadtwerke Judenburg", "key": "AT-stadtwerkejudenburg", "kind": "dropped", "new": ["at:possible"], "likely": "at:possible", "names": ["Austria: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Stadtwerke Kapfenberg HiWay", "key": "AT-stadtwerkekapfenberghiway", "kind": "dropped", "new": ["at:possible"], "likely": "at:possible", "names": ["Austria: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Telesystem Tirol", "key": "AT-telesystemtirol", "kind": "dropped", "new": ["at:possible"], "likely": "at:possible", "names": ["Austria: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "TV NOPP", "key": "AT-tvnopp", "kind": "dropped", "new": ["at:possible"], "likely": "at:possible", "names": ["Austria: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "UPC Kabel Wien", "key": "AT-upckabelwien", "kind": "dropped", "new": ["at:possible"], "likely": "at:possible", "names": ["Austria: all possible channels"], "sources": ["oe-alliance", "openpli"]}
+		],
+		"BE": [
+			{"old": "Numericable-Belgium", "key": "BE-numericable", "kind": "dropped", "new": ["be:possible"], "likely": "be:possible", "names": ["Belgium: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Telenet (BE)", "key": "BE-telenet", "kind": "1:1", "new": ["be:cable:telenet"], "likely": "be:cable:telenet", "names": ["Telenet (BE)"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "VOO-Belgium", "key": "BE-voo", "kind": "1:1", "new": ["be:cable:voo"], "likely": "be:cable:voo", "names": ["VOO-Belgium"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "VOO-Belgium-VOD", "key": "BE-voovod", "kind": "dropped", "new": ["be:possible"], "likely": "be:possible", "names": ["Belgium: all possible channels"], "sources": ["oe-alliance", "openpli"]}
+		],
+		"BR": [
+			{"old": "NET Brasil", "key": "BR-netbrasil", "kind": "dropped", "new": ["br:possible"], "likely": "br:possible", "names": ["Brazil: all possible channels"], "sources": ["oe-alliance", "openpli"]}
+		],
+		"CH": [
+			{"old": "Cablecom Schweiz", "key": "CH-cablecom", "kind": "dropped", "new": ["ch:possible"], "likely": "ch:possible", "names": ["Switzerland: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "GGA Pratteln", "key": "AT-ggapratteln", "kind": "dropped", "new": ["ch:possible"], "likely": "ch:possible", "names": ["Switzerland: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Quickline GGSNet", "key": "CH-quicklineggsnet", "kind": "1:1", "new": ["ch:cable:quicklineggsnet"], "likely": "ch:cable:quicklineggsnet", "names": ["Quickline GGSNet"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "WWZ-ZUG", "key": "DE-wwzzug", "kind": "dropped", "new": ["ch:possible"], "likely": "ch:possible", "names": ["Switzerland: all possible channels"], "sources": ["oe-alliance", "openpli"]}
+		],
+		"DE": [
+			{"old": "AG Grossschoenau e.V.", "key": "DE-aggrossschoenauev", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Antennengemeinschaft Marbach", "key": "DE-antennengemeinschaftmarbach", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Antennentechnik Weser-Ems", "key": "DE-antennentechnikweserems", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Bosch Hamburg", "key": "DE-boschhamburg", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "EWT Breitbandnetz", "key": "DE-ewtbreitbandnetz", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "FAKS", "key": "DE-faks", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "JSK Dresden", "key": "DE-jskdresden", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Kabel Berlin", "key": "DE-kabelberlin", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Kabelcom Rheinhessen", "key": "DE-kabelcomrheinhessen", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Kabelnetz Guben", "key": "DE-kabelnetzguben", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "KEVAG Telekom GmbH Neuwied/Koblenz", "key": "DE-kevagtelekomgmbhneuwiedkoblenz", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "KEVAG Telekom GmbH Westerwaldkreis", "key": "DE-kevagtelekomgmbhwesterwaldkreis", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "KKS Moeckl Mittweida", "key": "DE-kksmoecklmittweida", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "KMS-Muenchen", "key": "DE-kmsmuenchen", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Lehrbaum Kabel-TV", "key": "DE-lehrbaumkabeltv", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Marienfeld-MM Duisburg", "key": "DE-marienfeldmmduisburg", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Martens TV Hamburg", "key": "DE-martenstvhamburg", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Neftv", "key": "DE-neftv", "kind": "1:1", "new": ["de:cable:neftv"], "likely": "de:cable:neftv", "names": ["Neftv"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "NetCologne", "key": "DE-netcologne", "kind": "1:1", "new": ["de:cable:netcologne"], "likely": "de:cable:netcologne", "names": ["NetCologne"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Netzwerksuche", "key": "DE-netzwerksuche", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "neu.sw Medianet", "key": "DE-neuswmedianet", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Primacom", "key": "DE-primacom", "kind": "1:1", "new": ["de:cable:primacom"], "likely": "de:cable:primacom", "names": ["Primacom"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "PYUR", "key": "DE-pyur", "kind": "1:1", "new": ["de:cable:pyur"], "likely": "de:cable:pyur", "names": ["PYUR"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "RFT Kabel Brandenburg", "key": "DE-rftkabelbrandenburg", "kind": "1:1", "new": ["de:cable:rftkabelbrandenburg"], "likely": "de:cable:rftkabelbrandenburg", "names": ["RFT Kabel Brandenburg"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "RKS Berlin", "key": "DE-rksberlin", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "TeleColumbus Berlin", "key": "DE-telecolumbusberlin", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "TeleColumbus Plauen", "key": "DE-telecolumbusplauen", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Vodafone (KD)", "key": "DE-vodafonekd", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Vodafone (old)", "key": "DE-vodafoneold", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "WTC Berlin", "key": "DE-wtcberlin", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "WTNET", "key": "DE-wtnet", "kind": "dropped", "new": ["de:possible"], "likely": "de:possible", "names": ["Germany: all possible channels"], "sources": ["oe-alliance", "openpli"]}
+		],
+		"EE": [
+			{"old": "Elisa - Estonia", "key": "EE-elisa", "kind": "1:1", "new": ["ee:cable:elisa"], "likely": "ee:cable:elisa", "names": ["Elisa - Estonia"], "sources": ["oe-alliance", "openpli"]}
+		],
+		"ES": [
+			{"old": "Euskaltel Spain", "key": "ES-euskaltel", "kind": "1:1", "new": ["es:cable:euskaltel"], "likely": "es:cable:euskaltel", "names": ["Euskaltel Spain"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "ONO Spain", "key": "ES-ono", "kind": "dropped", "new": ["es:possible"], "likely": "es:possible", "names": ["Spain: all possible channels"], "sources": ["oe-alliance", "openpli"]}
+		],
+		"FI": [
+			{"old": "DNA Welho", "key": "FI-dnawelho", "kind": "dropped", "new": ["fi:possible"], "likely": "fi:possible", "names": ["Finland: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Elisa", "key": "FI-elisa", "kind": "1:1", "new": ["fi:cable:elisa"], "likely": "fi:cable:elisa", "names": ["Elisa"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Elmonet", "key": "FI-elmonet", "kind": "dropped", "new": ["fi:possible"], "likely": "fi:possible", "names": ["Finland: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Kaisanet", "key": "FI-kaisanet", "kind": "1:1", "new": ["fi:cable:kaisanet"], "likely": "fi:cable:kaisanet", "names": ["Kaisanet"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Telia", "key": "FI-telia", "kind": "1:1", "new": ["fi:cable:telia"], "likely": "fi:cable:telia", "names": ["Telia"], "sources": ["oe-alliance", "openpli"]}
+		],
+		"FR": [
+			{"old": "Numericable-France-ref.freq.-xxx000", "key": "FR-numericablereffreqxxx000", "kind": "dropped", "new": ["fr:possible"], "likely": "fr:possible", "names": ["France: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Numericable-France-ref.freq.-xxx000-alternative", "key": "FR-numericablereffreqxxx000alternative", "kind": "dropped", "new": ["fr:possible"], "likely": "fr:possible", "names": ["France: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Numericable-France-ref.freq.-xxx125", "key": "FR-numericablereffreqxxx125", "kind": "dropped", "new": ["fr:possible"], "likely": "fr:possible", "names": ["France: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Numericable-France-ref.freq.-xxx250", "key": "FR-numericablereffreqxxx250", "kind": "dropped", "new": ["fr:possible"], "likely": "fr:possible", "names": ["France: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Numericable-France-ref.freq.-xxx375", "key": "FR-numericablereffreqxxx375", "kind": "dropped", "new": ["fr:possible"], "likely": "fr:possible", "names": ["France: all possible channels"], "sources": ["oe-alliance", "openpli"]}
+		],
+		"GB": [
+			{"old": "Virgin Media UK (All systems)", "key": "GB-virginmediaallsystems", "kind": "dropped", "new": ["gb:possible"], "likely": "gb:possible", "names": ["United Kingdom: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Virgin Media UK (ex CW)", "key": "GB-virginmediaexcw", "kind": "dropped", "new": ["gb:possible"], "likely": "gb:possible", "names": ["United Kingdom: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Virgin Media UK (Pure)", "key": "GB-virginmediapure", "kind": "dropped", "new": ["gb:possible"], "likely": "gb:possible", "names": ["United Kingdom: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Virgin Media UK (Telewest)", "key": "GB-virginmediatelewest", "kind": "dropped", "new": ["gb:possible"], "likely": "gb:possible", "names": ["United Kingdom: all possible channels"], "sources": ["oe-alliance", "openpli"]}
+		],
+		"IE": [
+			{"old": "Cablesurf, Dungarvan, (ie)", "key": "IE-cablesurfdungarvan", "kind": "dropped", "new": ["ie:possible"], "likely": "ie:possible", "names": ["Ireland: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Virgin Media Ireland", "key": "IE-virginmedia", "kind": "dropped", "new": ["ie:possible"], "likely": "ie:possible", "names": ["Ireland: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Virgin Media Ireland Bruteforce", "key": "IE-virginmediabruteforce", "kind": "dropped", "new": ["ie:possible"], "likely": "ie:possible", "names": ["Ireland: all possible channels"], "sources": ["oe-alliance", "openpli"]}
+		],
+		"IL": [
+			{"old": "HOT", "key": "IL-hot", "kind": "dropped", "new": ["il:possible"], "likely": "il:possible", "names": ["Israel: all possible channels"], "sources": ["oe-alliance", "openpli"]}
+		],
+		"NL": [
+			{"old": "Caiway 2000 Hendrik-Ido Ambacht en Albrandswaard", "key": "NL-caiway2000hendrikidoambachtenalbrandswaa", "kind": "dropped", "new": ["nl:possible"], "likely": "nl:possible", "names": ["Netherlands: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Caiway 2222 Krimpen a/d Ijssel", "key": "NL-caiway2222krimpenadijssel", "kind": "dropped", "new": ["nl:possible"], "likely": "nl:possible", "names": ["Netherlands: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Caiway 2249/2257/2273/3667/6536/7244", "key": "NL-caiway224922572273366765367244", "kind": "dropped", "new": ["nl:possible"], "likely": "nl:possible", "names": ["Netherlands: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Caiway 4458 Hilvarenbeek", "key": "NL-caiway4458hilvarenbeek", "kind": "dropped", "new": ["nl:possible"], "likely": "nl:possible", "names": ["Netherlands: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Caiway 4683 Midden-Holland/Gouda", "key": "NL-caiway4683middengouda", "kind": "dropped", "new": ["nl:possible"], "likely": "nl:possible", "names": ["Netherlands: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Caiway 5636 Loenen", "key": "NL-caiway5636loenen", "kind": "dropped", "new": ["nl:possible"], "likely": "nl:possible", "names": ["Netherlands: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Caiway 6227/6228 Maassluis", "key": "NL-caiway62276228maassluis", "kind": "dropped", "new": ["nl:possible"], "likely": "nl:possible", "names": ["Netherlands: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Caiway 7224 IJsselstein", "key": "NL-caiway7224ijsselstein", "kind": "dropped", "new": ["nl:possible"], "likely": "nl:possible", "names": ["Netherlands: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Caiway 7524 St. Kabeltelevisie Brabant Gelderland", "key": "NL-caiway7524stkabeltelevisiebrabantgelderl", "kind": "dropped", "new": ["nl:possible"], "likely": "nl:possible", "names": ["Netherlands: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Caiway 8387 Test", "key": "NL-caiway8387test", "kind": "dropped", "new": ["nl:possible"], "likely": "nl:possible", "names": ["Netherlands: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Cogas", "key": "NL-cogas", "kind": "dropped", "new": ["nl:possible"], "likely": "nl:possible", "names": ["Netherlands: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "DELTA", "key": "NL-delta", "kind": "1:1", "new": ["nl:cable:delta"], "likely": "nl:cable:delta", "names": ["DELTA"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "DELTA - doorlopend kanaalraster", "key": "NL-deltadoorlopendkanaalraster", "kind": "dropped", "new": ["nl:possible"], "likely": "nl:possible", "names": ["Netherlands: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "kabelnoord", "key": "NL-kabelnoord", "kind": "dropped", "new": ["nl:possible"], "likely": "nl:possible", "names": ["Netherlands: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Kabeltex", "key": "NL-kabeltex", "kind": "dropped", "new": ["nl:possible"], "likely": "nl:possible", "names": ["Netherlands: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "KPN-ITNS (Telfort en ev. overige IPTV-providers via KPN)", "key": "NL-kpnitnstelfortenevoverigeiptvprovidersvi", "kind": "dropped", "new": ["nl:possible"], "likely": "nl:possible", "names": ["Netherlands: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "SKV", "key": "NL-skv", "kind": "dropped", "new": ["nl:possible"], "likely": "nl:possible", "names": ["Netherlands: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Ziggo", "key": "NL-ziggo", "kind": "1:1", "new": ["nl:cable:ziggo"], "likely": "nl:cable:ziggo", "names": ["Ziggo"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "Ziggo - doorlopend kanaalraster", "key": "NL-ziggodoorlopendkanaalraster", "kind": "dropped", "new": ["nl:possible"], "likely": "nl:possible", "names": ["Netherlands: all possible channels"], "sources": ["oe-alliance", "openpli"]}
+		],
+		"PL": [
+			{"old": "TTV", "key": "PL-ttv", "kind": "dropped", "new": ["pl:possible"], "likely": "pl:possible", "names": ["Poland: all possible channels"], "sources": ["oe-alliance", "openpli"]}
+		],
+		"PT": [
+			{"old": "NOS - Lisbon", "key": "PT-noslisbon", "kind": "dropped", "new": ["pt:possible"], "likely": "pt:possible", "names": ["Portugal: all possible channels"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "NOWO", "key": "PT-nowo", "kind": "dropped", "new": ["pt:possible"], "likely": "pt:possible", "names": ["Portugal: all possible channels"], "sources": ["oe-alliance", "openpli"]}
+		],
+		"RO": [
+			{"old": "DIGI Bucharest", "key": "RO-digibucharest", "kind": "dropped", "new": ["ro:possible"], "likely": "ro:possible", "names": ["Romania: all possible channels"], "sources": ["oe-alliance", "openpli"]}
+		],
+		"SE": [
+			{"old": "Com Hem (SWE)", "key": "SE-comhem", "kind": "1:1", "new": ["se:cable:comhem"], "likely": "se:cable:comhem", "names": ["Com Hem (SWE)"], "sources": ["oe-alliance", "openpli"]}
+		],
+		"XX": [
+			{"old": "CableBruteforce All", "key": "XX-cablebruteforceall", "kind": "1:1", "new": ["xx:cable:cablebruteforceall"], "likely": "xx:cable:cablebruteforceall", "names": ["CableBruteforce All"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "CableBruteforce Kurz", "key": "XX-cablebruteforcekurz", "kind": "1:1", "new": ["xx:cable:cablebruteforcekurz"], "likely": "xx:cable:cablebruteforcekurz", "names": ["CableBruteforce Kurz"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "CableBruteforce Lang", "key": "XX-cablebruteforcelang", "kind": "1:1", "new": ["xx:cable:cablebruteforcelang"], "likely": "xx:cable:cablebruteforcelang", "names": ["CableBruteforce Lang"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "CableBruteforce step 8MHz-SR-6875-6900-QAM-64-256", "key": "XX-cablebruteforcestep8mhzsr68756900qam6425", "kind": "1:1", "new": ["xx:cable:cablebruteforcestep8mhzsr68756900qam6425"], "likely": "xx:cable:cablebruteforcestep8mhzsr68756900qam6425", "names": ["CableBruteforce step 8MHz-SR-6875-6900-QAM-64-256"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "CableBruteforce Symbolrate 6887", "key": "XX-cablebruteforcesymbolrate6887", "kind": "1:1", "new": ["xx:cable:cablebruteforcesymbolrate6887"], "likely": "xx:cable:cablebruteforcesymbolrate6887", "names": ["CableBruteforce Symbolrate 6887"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "CableBruteforce Symbolrate 6900", "key": "XX-cablebruteforcesymbolrate6900", "kind": "1:1", "new": ["xx:cable:cablebruteforcesymbolrate6900"], "likely": "xx:cable:cablebruteforcesymbolrate6900", "names": ["CableBruteforce Symbolrate 6900"], "sources": ["oe-alliance", "openpli"]},
+			{"old": "CableBruteforce Symbolrate 6952", "key": "XX-cablebruteforcesymbolrate6952", "kind": "1:1", "new": ["xx:cable:cablebruteforcesymbolrate6952"], "likely": "xx:cable:cablebruteforcesymbolrate6952", "names": ["CableBruteforce Symbolrate 6952"], "sources": ["oe-alliance", "openpli"]}
+		]
+	}
+}
