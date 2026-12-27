@@ -1,0 +1,31 @@
+{"format": "dvb-tuning-services", "version": 1, "delivery": "satellite", "group": "14.0W", "generated": "2026-12-27", "summary": {"transponders": 5, "services": 23, "new": 0, "gone": 0, "kept_missing": 0, "receivers": 0},
+ "transponders": [
+  {"namespace": "0d830000", "tsid": 9, "onid": 1, "position": -141, "frequency": 3630000, "polarization": "R", "symbol_rate": 22535000, "fec": "auto", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "RT News", "provider": "RSCC", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 2, "name": "RT Español", "provider": "RSCC", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 3, "name": "Perviy kanal Europa", "provider": "RSCC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "0d830000", "tsid": 90, "onid": 4371, "position": -141, "frequency": 3675000, "polarization": "R", "symbol_rate": 35393000, "fec": "3/5", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "RT News", "provider": "RSCC", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 2, "name": "RT Documentary", "provider": "RSCC", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 3, "name": "RT Doc", "provider": "RSCC", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 4, "name": "Perviy kanal Europa", "provider": "RSCC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 5, "name": "RTR Planeta", "provider": "RSCC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6, "name": "Rossiya 24", "provider": "RSCC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7, "name": "NTV Mir", "provider": "RSCC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 8, "name": "TNT", "provider": "RSCC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 9, "name": "STS", "provider": "RSCC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 10, "name": "Telekanal Zvezda", "provider": "RSCC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 11, "name": "Muz TV", "provider": "RSCC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 12, "name": "Karusel", "provider": "RSCC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 13, "name": "Pobeda", "provider": "RSCC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 14, "name": "Dom Kino", "provider": "RSCC", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "0d840000", "tsid": 17, "onid": 1, "position": -140, "frequency": 11484000, "polarization": "H", "symbol_rate": 3535000, "fec": "3/5", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "RTR Planeta", "provider": "", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "0d840000", "tsid": 102, "onid": 1, "position": -140, "frequency": 11541000, "polarization": "H", "symbol_rate": 9986000, "fec": "3/4", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "RT Arabic", "provider": "RT", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 2, "name": "RT News", "provider": "RT", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 5, "name": "RT France", "provider": "RT", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "0d840000", "tsid": 6, "onid": 7, "position": -140, "frequency": 11580000, "polarization": "V", "symbol_rate": 2894000, "fec": "3/4", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 3, "name": "Belarus 24", "provider": "", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 4, "name": "Radio Belarus", "provider": "", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]}
+ ]}
