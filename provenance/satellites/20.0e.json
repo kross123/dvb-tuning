@@ -1,0 +1,18 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "20.0e",
+ "satellites": [
+  {"position": 201, "name": "20.0E C-band Arabsat 5C", "changed": {"lyngsat": {"date": "2026-07-28"}}, "lines": [
+   {"line": "3725 L 4270 DVB-S QPSK 3/4", "frequency": 3725000, "symbol_rate": 4270000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "3884 R 27500 DVB-S QPSK 5/6", "frequency": 3884000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "3894 L 27500 DVB-S QPSK 7/8", "frequency": 3894000, "symbol_rate": 27500000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "4069 R 3800 DVB-S2 QPSK 1/2", "frequency": 4069000, "symbol_rate": 3800000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "4077 L 1000 DVB-S2 QPSK 3/4", "frequency": 4077000, "symbol_rate": 1000000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "4193 L 1262 DVB-S2 8PSK 2/3", "frequency": 4193000, "symbol_rate": 1262000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "4194 L 400 DVB-S QPSK 3/4", "frequency": 4194000, "symbol_rate": 400000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}}
+  ]}
+ ]
+}
