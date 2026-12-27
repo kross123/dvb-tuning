@@ -1,0 +1,21 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "125.0w",
+ "satellites": [
+  {"position": -1251, "name": "125.0W C-band Galaxy 30", "changed": {"lyngsat": {"date": "2026-10-01"}}, "lines": [
+   {"line": "4009 H 15000 DVB-S2 8PSK 5/6", "frequency": 4009000, "symbol_rate": 15000000, "sources": ["lyngsat"]},
+   {"line": "4029 V 16300 DVB-S2 8PSK 8/9", "frequency": 4029000, "symbol_rate": 16300000, "sources": ["lyngsat"]},
+   {"line": "4040 H 34286 DVB-S2 16APSK auto", "frequency": 4040000, "symbol_rate": 34286000, "sources": ["lyngsat"]},
+   {"line": "4060 V 32700 DVB-S2 8PSK 5/6", "frequency": 4060000, "symbol_rate": 32700000, "sources": ["lyngsat"]},
+   {"line": "4080 H 30000 DVB-S2 8PSK 5/6", "frequency": 4080000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4100 V 34284 DVB-S2 16APSK 2/3", "frequency": 4100000, "symbol_rate": 34284000, "sources": ["lyngsat"]},
+   {"line": "4120 H 34284 DVB-S2 16APSK 2/3", "frequency": 4120000, "symbol_rate": 34284000, "sources": ["lyngsat"]},
+   {"line": "4140 V 34286 DVB-S2 16APSK auto", "frequency": 4140000, "symbol_rate": 34286000, "sources": ["lyngsat"]},
+   {"line": "4160 H 30000 DVB-S2 8PSK 5/6", "frequency": 4160000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4180 V 30000 DVB-S2 8PSK 5/6", "frequency": 4180000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
