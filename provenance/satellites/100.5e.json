@@ -1,0 +1,24 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "100.5e",
+ "satellites": [
+  {"position": 1005, "name": "100.5E Ku-band AsiaSat 5", "changed": {"lyngsat": {"date": "2026-11-12"}}, "lines": [
+   {"line": "12258 V 6660 DVB-S2 8PSK 2/3", "frequency": 12258000, "symbol_rate": 6660000, "sources": ["lyngsat"]},
+   {"line": "12301 V 2916 DVB-S2 QPSK 3/4", "frequency": 12301000, "symbol_rate": 2916000, "sources": ["lyngsat"]},
+   {"line": "12638 V 1250 DVB-S2 8PSK 3/4", "frequency": 12638000, "symbol_rate": 1250000, "sources": ["lyngsat"]},
+   {"line": "12656 V 4000 DVB-S2 8PSK 5/6", "frequency": 12656000, "symbol_rate": 4000000, "sources": ["lyngsat"]}
+  ]},
+  {"position": 1006, "name": "100.5E C-band AsiaSat 5", "changed": {"lyngsat": {"date": "2026-11-12"}}, "lines": [
+   {"line": "3643 V 2915 DVB-S2 8PSK 3/4", "frequency": 3643000, "symbol_rate": 2915000, "sources": ["lyngsat"]},
+   {"line": "3816 H 4166 DVB-S2 8PSK 3/4", "frequency": 3816000, "symbol_rate": 4166000, "sources": ["lyngsat"]},
+   {"line": "3860 V 30000 DVB-S2 8PSK 3/4", "frequency": 3860000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "3992 H 15833 DVB-S2 8PSK 2/3", "frequency": 3992000, "symbol_rate": 15833000, "sources": ["lyngsat"]},
+   {"line": "4015 H 4900 DVB-S2 QPSK 2/3", "frequency": 4015000, "symbol_rate": 4900000, "sources": ["lyngsat"]},
+   {"line": "4040 H 29720 DVB-S2 8PSK 5/6", "frequency": 4040000, "symbol_rate": 29720000, "sources": ["lyngsat"]},
+   {"line": "4080 H 30000 DVB-S2 8PSK 5/6", "frequency": 4080000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
