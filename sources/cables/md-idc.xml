@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:02 [UTC] from the source md-idc only (cables.xml; licence: no terms for the content found (© IDC, all rights reserved); only facts are taken; Source: IDC (idc.md))
+-->
+<cables>
+	<cable name="IDC" flags="9" countrycode="MDA">
+		<transponder frequency="320500" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="328500" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="336500" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="344500" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="352500" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="360500" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="368500" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="376500" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="384500" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="392500" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="400500" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="408500" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="416500" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="578000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="626000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+</cables>
