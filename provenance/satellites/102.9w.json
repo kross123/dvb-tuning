@@ -1,0 +1,37 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "102.9w",
+ "satellites": [
+  {"position": -1031, "name": "102.9W Ka-band T12 & SES 18", "changed": {"lyngsat": {"date": "2007-10-17"}}, "lines": [
+   {"line": "18327 L 30000 DVB-S2 QPSK 2/3", "frequency": 18327000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "18327 R 30000 DVB-S2 QPSK 2/3", "frequency": 18327000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "18367 L 30000 DVB-S2 QPSK 2/3", "frequency": 18367000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "18367 R 30000 DVB-S2 QPSK 2/3", "frequency": 18367000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "18407 L 30000 DVB-S2 QPSK 2/3", "frequency": 18407000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "18407 R 30000 DVB-S2 QPSK 2/3", "frequency": 18407000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "18447 L 30000 DVB-S2 QPSK 2/3", "frequency": 18447000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "18447 R 30000 DVB-S2 QPSK 2/3", "frequency": 18447000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "18487 L 30000 DVB-S2 QPSK 2/3", "frequency": 18487000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "18487 R 30000 DVB-S2 QPSK 2/3", "frequency": 18487000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "18527 L 30000 DVB-S2 QPSK 2/3", "frequency": 18527000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "18527 R 30000 DVB-S2 QPSK 2/3", "frequency": 18527000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "18567 L 30000 DVB-S2 QPSK 2/3", "frequency": 18567000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "18567 R 30000 DVB-S2 QPSK 2/3", "frequency": 18567000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "18607 L 30000 DVB-S2 QPSK 2/3", "frequency": 18607000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "18607 R 30000 DVB-S2 QPSK 2/3", "frequency": 18607000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "18648 R 30000 DVB-S2 QPSK 2/3", "frequency": 18648000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]},
+  {"position": -1030, "name": "102.9W C-band T12 & SES 18", "changed": {"lyngsat": {"date": "2026-10-13"}}, "lines": [
+   {"line": "3930 V 15000 DVB-S2 8PSK 3/4", "frequency": 3930000, "symbol_rate": 15000000, "sources": ["lyngsat"]},
+   {"line": "4040 H 30000 DVB-S2 8PSK 2/3", "frequency": 4040000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4060 V 30000 DVB-S2 8PSK 5/6", "frequency": 4060000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4080 H 30000 DVB-S2 8PSK 5/6", "frequency": 4080000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4120 H 30000 DVB-S2 8PSK 2/3", "frequency": 4120000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4140 V 30000 DVB-S2 8PSK 5/6", "frequency": 4140000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4180 V 30000 DVB-S2 8PSK 5/6", "frequency": 4180000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
