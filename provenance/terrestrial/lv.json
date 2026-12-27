@@ -1,0 +1,217 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "terrestrial",
+ "code": "lv",
+ "site_names": {
+  "LV-aluksne": "Alūksne",
+  "LV-berjozovka": "Berjozovka",
+  "LV-cesvaine": "Cesvaine",
+  "LV-daugavpils": "Daugavpils",
+  "LV-dundaga": "Dundaga",
+  "LV-embute": "Embūte",
+  "LV-evarzi": "Ēvarži",
+  "LV-kuldiga": "Kuldīga",
+  "LV-lielauce": "Lielauce",
+  "LV-liepaja": "Liepāja",
+  "LV-limbazi": "Limbaži",
+  "LV-mali": "Māļi",
+  "LV-pavilosta": "Pāvilosta",
+  "LV-rezekne": "Rēzekne",
+  "LV-riga": "Riga",
+  "LV-skaista": "Skaista",
+  "LV-tukums": "Tukums",
+  "LV-valmiera": "Valmiera",
+  "LV-ventspils": "Ventspils",
+  "LV-viesite": "Viesīte",
+  "LV-vilakaaizpurve": "Viļaka Aizpurve"
+ },
+ "networks": [
+  {"key": "LV-allchannelsinuse", "name": "Latvia: channels in use (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2008-07-22"}}, "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-embute", "LV-evarzi", "LV-lielauce", "LV-liepaja", "LV-limbazi", "LV-pavilosta", "LV-valmiera"]}]},
+   {"line": "482 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-aluksne", "LV-cesvaine", "LV-mali", "LV-vilakaaizpurve"]}]},
+   {"line": "490 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-liepaja", "LV-viesite"]}]},
+   {"line": "498 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-aluksne", "LV-cesvaine"]}]},
+   {"line": "506 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-kuldiga", "LV-ventspils"]}]},
+   {"line": "514 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-liepaja", "LV-viesite"]}]},
+   {"line": "522 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-berjozovka", "LV-daugavpils", "LV-rezekne", "LV-skaista"]}]},
+   {"line": "530 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-riga", "LV-tukums"]}]},
+   {"line": "546 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-aluksne", "LV-cesvaine", "LV-dundaga", "LV-kuldiga", "LV-ventspils"]}]},
+   {"line": "554 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-riga"]}]},
+   {"line": "570 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-liepaja", "LV-valmiera"]}]},
+   {"line": "586 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-kuldiga", "LV-liepaja", "LV-ventspils"]}]},
+   {"line": "602 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-valmiera"]}]},
+   {"line": "610 MHz 8 MHz", "sources": ["dtv-scan-tables", "lv-lvrtc"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["dtv-scan-tables"], "keys": ["LV-riga"]}, {"sources": ["lv-lvrtc"], "keys": ["LV-viesite"]}]},
+   {"line": "618 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-daugavpils", "LV-liepaja", "LV-rezekne"]}]},
+   {"line": "626 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-daugavpils", "LV-kuldiga", "LV-rezekne", "LV-ventspils"]}]},
+   {"line": "634 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-aluksne", "LV-cesvaine"]}]},
+   {"line": "650 MHz 8 MHz", "sources": ["dtv-scan-tables", "lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": ["dtv-scan-tables"], "system": [], "plp_id": []}, "sites": [{"sources": ["dtv-scan-tables", "lv-lvrtc"], "keys": ["LV-riga"]}]},
+   {"line": "658 MHz 8 MHz", "sources": ["dtv-scan-tables", "lv-lvrtc"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-rezekne"]}, {"sources": ["dtv-scan-tables", "lv-lvrtc"], "keys": ["LV-riga"]}]},
+   {"line": "666 MHz 8 MHz", "sources": ["dtv-scan-tables", "lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": ["dtv-scan-tables"], "system": [], "plp_id": []}, "sites": [{"sources": ["dtv-scan-tables", "lv-lvrtc"], "keys": ["LV-riga"]}]},
+   {"line": "674 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-aluksne", "LV-cesvaine", "LV-viesite"]}]},
+   {"line": "682 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-daugavpils", "LV-kuldiga", "LV-rezekne", "LV-ventspils"]}]},
+   {"line": "690 MHz 8 MHz", "sources": ["dtv-scan-tables", "lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": ["dtv-scan-tables"], "system": [], "plp_id": []}, "sites": [{"sources": ["dtv-scan-tables", "lv-lvrtc"], "keys": ["LV-riga"]}]},
+   {"line": "706 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-rezekne", "LV-valmiera"]}]},
+   {"line": "714 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-daugavpils", "LV-valmiera"]}]},
+   {"line": "722 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-kuldiga", "LV-ventspils"]}]},
+   {"line": "730 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-viesite"]}]},
+   {"line": "738 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-valmiera"]}]},
+   {"line": "754 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-daugavpils"]}]},
+   {"line": "770 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-aluksne", "LV-cesvaine"]}]},
+   {"line": "786 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["lv-lvrtc"], "keys": ["LV-viesite"]}]}
+  ]},
+  {"key": "LV-allchannelsscanlist", "name": "Latvia: all possible channels (Europe DVB-T)", "lines": [
+   {"line": "177.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "184.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "191.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "198.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "205.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "212.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "219.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "226.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "474 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "482 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "490 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "498 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "506 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "514 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "522 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "530 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "538 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "546 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "554 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "562 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "570 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "578 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "586 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "594 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "602 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "610 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "618 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "626 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "634 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "642 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "650 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "658 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "666 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "674 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "682 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "690 MHz 8 MHz", "sources": ["scan-lists"]}
+  ]},
+  {"key": "LV-aluksne", "name": "Alūksne (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "498 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "770 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-berjozovka", "name": "Berjozovka (Europe DVB-T)", "lines": [
+   {"line": "522 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-cesvaine", "name": "Cesvaine (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "498 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "770 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-daugavpils", "name": "Daugavpils (Europe DVB-T)", "lines": [
+   {"line": "522 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "714 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "754 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-dundaga", "name": "Dundaga (Europe DVB-T)", "lines": [
+   {"line": "546 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-embute", "name": "Embūte (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-kuldiga", "name": "Kuldīga (Europe DVB-T)", "lines": [
+   {"line": "506 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "722 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-lielauce", "name": "Lielauce (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-liepaja", "name": "Liepāja (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "490 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-limbazi", "name": "Limbaži (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-mali", "name": "Māļi (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-pavilosta", "name": "Pāvilosta (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-rezekne", "name": "Rēzekne (Europe DVB-T)", "lines": [
+   {"line": "522 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "706 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-riga", "name": "Rīga (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2008-07-22"}}, "lines": [
+   {"line": "530 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/8 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables"], "fields": {"plp_id": []}},
+   {"line": "650 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/16 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "lv-lvrtc"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}},
+   {"line": "658 MHz 8 MHz DVB-T QPSK code rate HP 1/2 guard interval 1/4 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "lv-lvrtc"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}},
+   {"line": "666 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/16 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "lv-lvrtc"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}},
+   {"line": "690 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/16 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "lv-lvrtc"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}}
+  ]},
+  {"key": "LV-skaista", "name": "Skaista (Europe DVB-T)", "lines": [
+   {"line": "522 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-tukums", "name": "Tukums (Europe DVB-T)", "lines": [
+   {"line": "530 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-valmiera", "name": "Valmiera (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "706 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "714 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "738 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-ventspils", "name": "Ventspils (Europe DVB-T)", "lines": [
+   {"line": "506 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "722 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-viesite", "name": "Viesīte (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "730 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "786 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-vilakaaizpurve", "name": "Viļaka Aizpurve (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "LV-evarzi", "name": "Ēvarži (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["lv-lvrtc"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]}
+ ]
+}
