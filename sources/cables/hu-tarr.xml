@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:02 [UTC] from the source hu-tarr only (cables.xml; licence: no licence stated (© TARR Kft.); only facts are taken; Source: Tarr)
+-->
+<cables>
+	<cable name="Tarr (start frequency)" flags="9" countrycode="HUN">
+		<transponder frequency="370000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+	</cable>
+</cables>
