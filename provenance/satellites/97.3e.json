@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "97.3e",
+ "satellites": [
+  {"position": 973, "name": "97.3E G-Sat 9", "changed": {"lyngsat": {"date": "2026-12-16"}}, "lines": [
+   {"line": "11293 V 9000 DVB-S2 QPSK 3/4", "frequency": 11293000, "symbol_rate": 9000000, "sources": ["lyngsat"]},
+   {"line": "11300 H 29500 DVB-S2 8PSK 3/4", "frequency": 11300000, "symbol_rate": 29500000, "sources": ["lyngsat"]},
+   {"line": "11340 H 29500 DVB-S2 8PSK 3/4", "frequency": 11340000, "symbol_rate": 29500000, "sources": ["lyngsat"]},
+   {"line": "11432 V 7100 DVB-S2 8PSK 5/6", "frequency": 11432000, "symbol_rate": 7100000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
