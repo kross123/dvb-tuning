@@ -1,0 +1,19 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 18.0W, generated 2026-12-27; 2 transponders, 14 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:0d5b0000:0003:0001,s:3990000:9036000:3:4:-181:2:0:1:2:0:2
+t:0d5b0000:0006:0001,s:4000000:7636000:3:4:-181:2:0:1:2:0:2
+s:012d:0d5b0000:0003:0001:22:0:0,"Ghana TV",p:Ghanian mux
+s:0130:0d5b0000:0003:0001:22:0:0,"TV 3",p:Ghanian mux
+s:0131:0d5b0000:0003:0001:22:0:0,"Metro TV",p:Ghanian mux
+s:0133:0d5b0000:0003:0001:22:0:0,"Pent TV",p:Ghanian mux
+s:0134:0d5b0000:0003:0001:22:0:0,"Kessben TV",p:Ghanian mux
+s:0140:0d5b0000:0003:0001:22:0:0,"United TV",p:Ghanian mux
+s:0259:0d5b0000:0006:0001:22:0:0,"Strong Live",p:Mozambican mux
+s:025a:0d5b0000:0006:0001:22:0:0,"Media Mais TV",p:Mozambican mux
+s:025b:0d5b0000:0006:0001:22:0:0,"Gloom Channel",p:Mozambican mux
+s:025c:0d5b0000:0006:0001:22:0:0,"Mega TV",p:Mozambican mux
+s:025d:0d5b0000:0006:0001:22:0:0,"Top TV",p:Mozambican mux
+s:025e:0d5b0000:0006:0001:22:0:0,"TV Miramar",p:Mozambican mux
+s:025f:0d5b0000:0006:0001:22:0:0,"Soico TV",p:Mozambican mux
+s:0260:0d5b0000:0006:0001:22:0:0,"TV Sucesso",p:Mozambican mux
