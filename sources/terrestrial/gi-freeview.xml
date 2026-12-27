@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:14 [UTC] from the source gi-freeview only (terrestrial.xml; licence: © Gibraltar Chronicle; only facts are taken; Source: Gibraltar Freeview, in the Gibraltar Chronicle of 24 September 2020)
+-->
+<locations>
+	<terrestrial name="Gibraltar" flags="5" countrycode="GIB">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+</locations>
