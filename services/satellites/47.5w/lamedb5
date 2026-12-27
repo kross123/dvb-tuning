@@ -1,0 +1,18 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 47.5W, generated 2026-12-27; 2 transponders, 13 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:0c348efa:0001:0001,s:3834000:15000000:3:2:-476:2:0:1:2:0:2
+t:0c340000:0006:0001,s:4095000:30000000:2:2:-476:2:0:1:2:0:2
+s:0001:0c348efa:0001:0001:25:0:0,"Garage TV",p:Sersat
+s:0002:0c348efa:0001:0001:25:0:0,"Chacra TV",p:Sersat
+s:0003:0c348efa:0001:0001:25:0:0,"Argentinísima Satelital",p:Sersat
+s:0005:0c348efa:0001:0001:25:0:0,"Canal 26",p:Sersat
+s:000f:0c340000:0006:0001:25:0:0,"Arirang World",p:SES
+s:1b5a:0c340000:0006:0001:25:0:0,"Rai Italia Sud America",p:SES
+s:1b67:0c340000:0006:0001:25:0:0,"CNN Brasil",p:SES
+s:1b76:0c340000:0006:0001:25:0:0,"France 24 English",p:SES
+s:1b77:0c340000:0006:0001:25:0:0,"France 24 Español",p:SES
+s:1b78:0c340000:0006:0001:1:0:0,"France 24 Français",p:SES
+s:1b7b:0c340000:0006:0001:2:0:0,"RFI Latine",p:SES
+s:1b7c:0c340000:0006:0001:2:0:0,"RFI Français",p:SES
+s:1b7d:0c340000:0006:0001:2:0:0,"RFI Langues",p:SES
