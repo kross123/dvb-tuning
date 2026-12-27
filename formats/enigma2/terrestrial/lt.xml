@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<locations>
+	<terrestrial name="Lithuania: channels in use (Europe DVB-T)" flags="5" countrycode="LTU" id="lt:in-use" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lithuania: Alytaus apskritis, all sites (Europe DVB-T)" flags="5" countrycode="LTU" id="lt:area:LT-AL" channelplan="europe">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lithuania: Kauno apskritis, all sites (Europe DVB-T)" flags="5" countrycode="LTU" id="lt:area:LT-KU" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lithuania: Klaipėdos apskritis, all sites (Europe DVB-T)" flags="5" countrycode="LTU" id="lt:area:LT-KL" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lithuania: Marijampolės apskritis, all sites (Europe DVB-T)" flags="5" countrycode="LTU" id="lt:area:LT-MR" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lithuania: Panevėžio apskritis, all sites (Europe DVB-T)" flags="5" countrycode="LTU" id="lt:area:LT-PN" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lithuania: Tauragės apskritis, all sites (Europe DVB-T)" flags="5" countrycode="LTU" id="lt:area:LT-TA" channelplan="europe">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lithuania: Telšių apskritis, all sites (Europe DVB-T)" flags="5" countrycode="LTU" id="lt:area:LT-TE" channelplan="europe">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lithuania: Utenos apskritis, all sites (Europe DVB-T)" flags="5" countrycode="LTU" id="lt:area:LT-UT" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lithuania: Vilniaus apskritis, all sites (Europe DVB-T)" flags="5" countrycode="LTU" id="lt:area:LT-VL" channelplan="europe">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lithuania: Šiaulių apskritis, all sites (Europe DVB-T)" flags="5" countrycode="LTU" id="lt:area:LT-SA" channelplan="europe">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lithuania: all possible channels (Europe DVB-T)" flags="5" countrycode="LTU" id="lt:possible" channelplan="europe">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+</locations>
