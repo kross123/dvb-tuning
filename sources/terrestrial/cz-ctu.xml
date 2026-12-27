@@ -1,0 +1,1037 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:13 [UTC] from the source cz-ctu only (terrestrial.xml; licence: © ČTÚ; ČTÚ open data terms: share, use and cite, also commercially, with the source named; Source: ČTÚ (Český telekomunikační úřad))
+-->
+<locations>
+	<terrestrial name="Adamov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Albrechtice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Albrechtice Desna" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="As" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Benesov Kozmice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Beroun" flags="5" countrycode="CZE">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Beroun Lhotka" flags="5" countrycode="CZE">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Beroun Vodojem" flags="5" countrycode="CZE">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Blansko" flags="5" countrycode="CZE">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Blansko Veselice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Boskovice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Boskovice Ns" flags="5" countrycode="CZE">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Brno" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Brno Barvicova" flags="5" countrycode="CZE">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Brno Hady" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Brno Hady 2" flags="5" countrycode="CZE">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Brno Jihlavska" flags="5" countrycode="CZE">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Brno Malomerice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Brno Mesto" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Broumov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Broumov Ruprechtice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Brtnice Rokstejn" flags="5" countrycode="CZE">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Brumov Bylnice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Brumov Bylnice Cetin" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Bruntal Cas" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Buchov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Bystrice Nad Pernstejnem" flags="5" countrycode="CZE">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ceska Lipa Spicak" flags="5" countrycode="CZE">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ceska Trebova Vysina" flags="5" countrycode="CZE">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ceske Budejovice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ceske Budejovice Komin" flags="5" countrycode="CZE">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ceske Budejovice Vcelna 2" flags="5" countrycode="CZE">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Cesky Krumlov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Cesky Krumlov Plesivec" flags="5" countrycode="CZE">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Cesky Krumlov Vodojem" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Cheb" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Chocerady" flags="5" countrycode="CZE">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Chomutov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Chotebor" flags="5" countrycode="CZE">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Dacice Cerveny Vrch" flags="5" countrycode="CZE">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Dacice Urbanecky Vrch" flags="5" countrycode="CZE">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Decin" flags="5" countrycode="CZE">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Decin Chlum" flags="5" countrycode="CZE">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Decin Sokoli Vrch" flags="5" countrycode="CZE">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Dolni Cerekev" flags="5" countrycode="CZE">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Dolni Dobrouc Ns" flags="5" countrycode="CZE">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Domazlice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Domazlice Cerchov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Domazlice Vesela Hora" flags="5" countrycode="CZE">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Frenstat Pod Radhostem" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Frydek" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Frydek Lysa Hora" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Frydlant V Cechach" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Halenkov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hanusovice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hanusovice Skola" flags="5" countrycode="CZE">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Havlickuv Brod" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Havlickuv Brod Komin" flags="5" countrycode="CZE">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hejnice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hlubocky Ns" flags="5" countrycode="CZE">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hodonin Kapansko" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Holoubkov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Horni Lipova" flags="5" countrycode="CZE">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hradec Kralove" flags="5" countrycode="CZE">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hradec Kralove Chlum" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hradec Kralove Hodesovice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hradec Nad Moravici" flags="5" countrycode="CZE">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hranice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hronov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Humpolec Komin" flags="5" countrycode="CZE">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Husinec" flags="5" countrycode="CZE">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Huslenky" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Hutisko Solanec" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jablonec Nad Jizerou" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jablonec Nad Nisou Ces" flags="5" countrycode="CZE">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jablonec Nn" flags="5" countrycode="CZE">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jablonne Nad Orlici" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jablunka" flags="5" countrycode="CZE">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jablunkov Bezrucova" flags="5" countrycode="CZE">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jachymov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jachymov Klinovec" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jemnice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jesenik" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jesenik Studnicni Vrch" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jesenik Zlaty Chlum" flags="5" countrycode="CZE">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jihlava" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jihlava Hosov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jihlava Jenikov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jihlava Rudny" flags="5" countrycode="CZE">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jince" flags="5" countrycode="CZE">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jindrichovice Pod Smrkem" flags="5" countrycode="CZE">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jindrichuv Hradec Polikno" flags="5" countrycode="CZE">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jindrichuv Hradec Polikno 2" flags="5" countrycode="CZE">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jiretin Pod Jedlovou" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kamenice Nad Lipou" flags="5" countrycode="CZE">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kamyk Nad Vltavou" flags="5" countrycode="CZE">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kaplice Omlenice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Karlovy Vary" flags="5" countrycode="CZE">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Karlovy Vary Bohatice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kdyne" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kladno" flags="5" countrycode="CZE">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Klatovy Doubrava" flags="5" countrycode="CZE">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Klatovy Hurka" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Klatovy Sobetice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Komarov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Koprivna" flags="5" countrycode="CZE">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kraliky" flags="5" countrycode="CZE">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kraliky S24" flags="5" countrycode="CZE">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kraslice Snezna" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kutna Hora Rozhledna" flags="5" countrycode="CZE">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Labska" flags="5" countrycode="CZE">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ledec Nad Sazavou" flags="5" countrycode="CZE">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Letohrad" flags="5" countrycode="CZE">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Letovice Zamek" flags="5" countrycode="CZE">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Liberec" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Liberec Jested Cd" flags="5" countrycode="CZE">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Liberec Mesto" flags="5" countrycode="CZE">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Liberec Nachodska" flags="5" countrycode="CZE">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Litomerice Michalovice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Litomysl" flags="5" countrycode="CZE">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Loket" flags="5" countrycode="CZE">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Loucovice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Luhacovice Branka" flags="5" countrycode="CZE">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Marianske Lazne" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Marianske Lazne Dylen" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mikulov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Milicin" flags="5" countrycode="CZE">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Modra" flags="5" countrycode="CZE">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Moravske Budejovice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Most" flags="5" countrycode="CZE">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Most Hnevin" flags="5" countrycode="CZE">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mosty U Jablunkova" flags="5" countrycode="CZE">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mosty U Jablunkova Cetin" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nachod" flags="5" countrycode="CZE">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nachod 2" flags="5" countrycode="CZE">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nachod Dobrosov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nachod Kladska" flags="5" countrycode="CZE">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Namest Nad Oslavou" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nemanice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nove Mesto Na Morave" flags="5" countrycode="CZE">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Novy Hrozenkov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nyrsko" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Okrouhlice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Olomouc" flags="5" countrycode="CZE">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Olomouc Slavonin" flags="5" countrycode="CZE">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Olomouc Tabulovy Vrch" flags="5" countrycode="CZE">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Opava Hlubocec Hurka" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ostrava" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ostrava Lanova" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ostrava Muglinov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ostrava Slezska Ostrava" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pacov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pardubice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pardubice Slatinany" flags="5" countrycode="CZE">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pardubice Tkb" flags="5" countrycode="CZE">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pardubice Visnovka" flags="5" countrycode="CZE">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pelechov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pelhrimov Hodejovicka Vod" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pelhrimov Polni Dvur" flags="5" countrycode="CZE">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pisek" flags="5" countrycode="CZE">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pisek Komin" flags="5" countrycode="CZE">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Plzen" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Plzen Mesto" flags="5" countrycode="CZE">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Plzen Sytna" flags="5" countrycode="CZE">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Plzen Vodarna" flags="5" countrycode="CZE">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Polna" flags="5" countrycode="CZE">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Prachatice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Prachatice Kreplice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Prachatice Vodarna" flags="5" countrycode="CZE">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Praha" flags="5" countrycode="CZE">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Praha Butovice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Praha City Tower" flags="5" countrycode="CZE">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Praha Devin" flags="5" countrycode="CZE">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Praha Ladvi" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Praha Malesicka" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Praha Mesto" flags="5" countrycode="CZE">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Praha Novodvorska" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Praha Zlicin" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Prerov Cekyne" flags="5" countrycode="CZE">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Prerov Vinary" flags="5" countrycode="CZE">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pribram" flags="5" countrycode="CZE">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pribram Brezove Hory" flags="5" countrycode="CZE">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pribram Cechovska" flags="5" countrycode="CZE">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pribram Hvezdarna" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pribyslav" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Prostejov Drzovice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Rakovnik" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Rakovnik Loustin" flags="5" countrycode="CZE">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Raspenava" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Rokycany" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Rokycany Arbesova" flags="5" countrycode="CZE">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Rosice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Rotava" flags="5" countrycode="CZE">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Rozmital Pod Tremsinem" flags="5" countrycode="CZE">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sazava" flags="5" countrycode="CZE">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Slavicin" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sluknov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sluknov Maly Senov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Strakonice Mirova" flags="5" countrycode="CZE">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Strakonice Vodojem" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Strani" flags="5" countrycode="CZE">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Strasice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sumperk Haj" flags="5" countrycode="CZE">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Susice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Susice Hradek" flags="5" countrycode="CZE">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Susice Svatobor" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Susice Svatobor Ii" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Svetla Nad Sazavou" flags="5" countrycode="CZE">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Svitavy" flags="5" countrycode="CZE">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Svitavy Hrebecov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Svitavy Ricni" flags="5" countrycode="CZE">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tabor Celkovice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tabor Cihelna" flags="5" countrycode="CZE">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tabor Palcat" flags="5" countrycode="CZE">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tachov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tachov Jana Ziky" flags="5" countrycode="CZE">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Telc" flags="5" countrycode="CZE">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Teplice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Teplice Nova Ves" flags="5" countrycode="CZE">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Teplice Vodarna" flags="5" countrycode="CZE">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Teplice Vodojem" flags="5" countrycode="CZE">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Trebic" flags="5" countrycode="CZE">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Trebic Mesto" flags="5" countrycode="CZE">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Trebic Vartemberk" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Trebon Seifertova" flags="5" countrycode="CZE">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Trest" flags="5" countrycode="CZE">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Trinec Lidicka" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Trinec Vrch" flags="5" countrycode="CZE">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Trutnov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Trutnov Lanovka" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Trutnov Porici" flags="5" countrycode="CZE">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Trutnov Rozhledna" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Trutnov Sibenicni Vrch" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Trutnov Tm" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tyn Nad Vltavou" flags="5" countrycode="CZE">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Uherske Hradiste Rovnina" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Usti Nad Labem" flags="5" countrycode="CZE">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Usti Nad Labem Klise" flags="5" countrycode="CZE">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Usti Nad Labem Krusnohorska" flags="5" countrycode="CZE">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Usti Nad Labem Kukla" flags="5" countrycode="CZE">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Usti Nad Labem Ns" flags="5" countrycode="CZE">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Usti Nad Labem Vanov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Usti Nad Labem Vodojem" flags="5" countrycode="CZE">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Usti Nad Orlici" flags="5" countrycode="CZE">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Usti Nad Orlici S4" flags="5" countrycode="CZE">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Valasska Bystrice Ns" flags="5" countrycode="CZE">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Valasske Klobouky" flags="5" countrycode="CZE">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Valasske Mezirici" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Varnsdorf Mesto" flags="5" countrycode="CZE">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vejprty" flags="5" countrycode="CZE">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Velemin Milesovka" flags="5" countrycode="CZE">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Velka Bites Mesto" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Velke Karlovice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Velke Mezirici" flags="5" countrycode="CZE">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Velke Mezirici Oc" flags="5" countrycode="CZE">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Velky Senov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vimperk" flags="5" countrycode="CZE">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vimperk Vodafone" flags="5" countrycode="CZE">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Volary" flags="5" countrycode="CZE">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Volary Cetin" flags="5" countrycode="CZE">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Votice" flags="5" countrycode="CZE">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vrbno Pod Pradedem" flags="5" countrycode="CZE">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vrchlabi" flags="5" countrycode="CZE">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vsetin" flags="5" countrycode="CZE">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vsetin Lysa Hora" flags="5" countrycode="CZE">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vyskov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Zajecov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Zaly" flags="5" countrycode="CZE">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Zamberk" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Zbiroh" flags="5" countrycode="CZE">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Zdar Nad Sazavou" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Zdar Nad Sazavou Vodojem" flags="5" countrycode="CZE">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Zdikov" flags="5" countrycode="CZE">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Zelezna Ruda Rozvodi" flags="5" countrycode="CZE">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Zlate Hory" flags="5" countrycode="CZE">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Zlin" flags="5" countrycode="CZE">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Zlin Segment" flags="5" countrycode="CZE">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Zlin Teplarna" flags="5" countrycode="CZE">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Znojmo Deblinek" flags="5" countrycode="CZE">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Zulova Ns" flags="5" countrycode="CZE">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+</locations>
