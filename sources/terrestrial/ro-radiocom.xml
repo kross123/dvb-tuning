@@ -1,0 +1,690 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:14 [UTC] from the source ro-radiocom only (terrestrial.xml; licence: re-use not mentioned in the terms of the site (© Societatea Națională de Radiocomunicații S.A.); only facts are taken; Source: Radiocom (Societatea Națională de Radiocomunicații S.A.))
+-->
+<locations>
+	<terrestrial name="Abrud" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Adunații Copăceni" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Aiud" flags="5" countrycode="ROU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Alexandria" flags="5" countrycode="ROU">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Arad Șiria" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Arionești" flags="5" countrycode="ROU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Asău" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Avram Iancu" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bacău" flags="5" countrycode="ROU">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Balota" flags="5" countrycode="ROU">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Baraolt" flags="5" countrycode="ROU">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Beceni" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bicaz" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bicaz Ardelean" flags="5" countrycode="ROU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bihor" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bistrița Heniu" flags="5" countrycode="ROU">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Blaj" flags="5" countrycode="ROU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bocșa" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Borca" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Boroșneu Mare" flags="5" countrycode="ROU">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Borsa" flags="5" countrycode="ROU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Botoșani Săveni" flags="5" countrycode="ROU">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bozovici" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Brad" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Brașov Tâmpa" flags="5" countrycode="ROU">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Breazu" flags="5" countrycode="ROU">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bucegi Coștila" flags="5" countrycode="ROU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Buzău Istrița" flags="5" countrycode="ROU">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bârlad" flags="5" countrycode="ROU">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bârlad Trestiana" flags="5" countrycode="ROU">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bălan" flags="5" countrycode="ROU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Băleni" flags="5" countrycode="ROU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Băneasa" flags="5" countrycode="ROU">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Carașova" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ceahlău" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Cehu Silvaniei" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Cerbu Novaci" flags="5" countrycode="ROU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Cernavodă" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Cernătești" flags="5" countrycode="ROU">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Certeju de Sus" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Cicău" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ciumani" flags="5" countrycode="ROU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Cluj Feleac" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="CNCR" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Coada Smeurei" flags="5" countrycode="ROU">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Comarnic" flags="5" countrycode="ROU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Comănești" flags="5" countrycode="ROU">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Corabia" flags="5" countrycode="ROU">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Corbeni" flags="5" countrycode="ROU">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Cotârgași" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Covasna" flags="5" countrycode="ROU">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Cozia" flags="5" countrycode="ROU">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Craiova Șimnic" flags="5" countrycode="ROU">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Cristolt" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Crucea" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Curtea de Argeș" flags="5" countrycode="ROU">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Câmpeni" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Câmpulung la Tisa" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Câmpulung Moldovenesc" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Câmpulung Muscel" flags="5" countrycode="ROU">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Călărași" flags="5" countrycode="ROU">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Călăreți" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Căpâlnaș" flags="5" countrycode="ROU">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Deag" flags="5" countrycode="ROU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dealu" flags="5" countrycode="ROU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dealu cu Pini" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dealul Ciuhei" flags="5" countrycode="ROU">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dej" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Domașnea" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dragoș Vodă" flags="5" countrycode="ROU">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dăbuleni" flags="5" countrycode="ROU">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Faraoani" flags="5" countrycode="ROU">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Farcașa" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ferneziu" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Fundu Moldovei" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Făget Coșevița" flags="5" countrycode="ROU">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Galați Văcăreni" flags="5" countrycode="ROU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ghelari" flags="5" countrycode="ROU">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Giurgiu" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gohor" flags="5" countrycode="ROU">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gura Humorului" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gârbou" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Harghita" flags="5" countrycode="ROU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hațeg" flags="5" countrycode="ROU">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Herculane" flags="5" countrycode="ROU">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Herăstrău" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hida" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hotarele" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Huedin" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hunedoara" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Huși" flags="5" countrycode="ROU">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hârșova" flags="5" countrycode="ROU">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Iara" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Iași Pietrăria" flags="5" countrycode="ROU">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Izbăsești" flags="5" countrycode="ROU">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lipova" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lisa" flags="5" countrycode="ROU">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Liteni" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Litoral" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lița" flags="5" countrycode="ROU">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lopătari" flags="5" countrycode="ROU">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lupșa Mușca" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Maciova" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mahmudia" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Malu cu Flori" flags="5" countrycode="ROU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mangalia" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Medgidia" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mediaș" flags="5" countrycode="ROU">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mehadia" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mehadica" flags="5" countrycode="ROU">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mircea Vodă" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mogoșa Baia Mare" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Moisei" flags="5" countrycode="ROU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Moldova Nouă" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Moldovița" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Moneasa" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Morărești" flags="5" countrycode="ROU">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Movila Miresii" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Măgura Boiu Deva" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Măgura Odobești" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mărgineni" flags="5" countrycode="ROU">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mărgău" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Naruja" flags="5" countrycode="ROU">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Negrești Oaș" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Negrești Vaslui" flags="5" countrycode="ROU">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nehoiu" flags="5" countrycode="ROU">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nereju" flags="5" countrycode="ROU">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Niculițel" flags="5" countrycode="ROU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nucșoara" flags="5" countrycode="ROU">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Năsăud" flags="5" countrycode="ROU">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ocoliș" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Oradea" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Oravița" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Orșova" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Pardoși" flags="5" countrycode="ROU">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Parâng" flags="5" countrycode="ROU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Pașcani" flags="5" countrycode="ROU">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Pechea" flags="5" countrycode="ROU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Perișani" flags="5" countrycode="ROU">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Piatra Neamț" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Pipirig" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Piscul Câinelui" flags="5" countrycode="ROU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Pitești" flags="5" countrycode="ROU">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Plaiul Măgurii" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Plenița Calafat" flags="5" countrycode="ROU">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Poiana Mare" flags="5" countrycode="ROU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Poiana Teiului" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Poieni" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Poienile de sub Munte" flags="5" countrycode="ROU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Pojejena" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Port" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Posaga" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Posești" flags="5" countrycode="ROU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Praid" flags="5" countrycode="ROU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Priseaca" flags="5" countrycode="ROU">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Probota" flags="5" countrycode="ROU">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Putna" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Pângărați" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Pârjol" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Pătârlagele" flags="5" countrycode="ROU">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Rarău" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Reghin" flags="5" countrycode="ROU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Reșița" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Rodna" flags="5" countrycode="ROU">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Râmnicu Sărat" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Râu Sadului" flags="5" countrycode="ROU">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Râșca" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Răcari" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Rădăuți Prut" flags="5" countrycode="ROU">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sacoșu Mare" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sadova Veche" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sasca Montană" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sascut" flags="5" countrycode="ROU">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Satu Mare" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Scărișoara" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Segarcea" flags="5" countrycode="ROU">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Semenic" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sfântu Gheorghe" flags="5" countrycode="ROU">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sibiu Păltiniș" flags="5" countrycode="ROU">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sighet" flags="5" countrycode="ROU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sighișoara" flags="5" countrycode="ROU">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Silivașu de Câmpie" flags="5" countrycode="ROU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Siret" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Slobozia" flags="5" countrycode="ROU">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Soci" flags="5" countrycode="ROU">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sovata" flags="5" countrycode="ROU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Straja" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Strehaia" flags="5" countrycode="ROU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Stulpicani" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Suceava" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sulina" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sângeorz Băi" flags="5" countrycode="ROU">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Săbed" flags="5" countrycode="ROU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sălciua" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sărata Monteoru" flags="5" countrycode="ROU">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sărățeni" flags="5" countrycode="ROU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Tansa" flags="5" countrycode="ROU">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Tarcău" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Teioasa Darabani" flags="5" countrycode="ROU">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Timișoara Urseni" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Topleț" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Toplița Borsec" flags="5" countrycode="ROU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Topolog" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Tulcea" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Turnu Măgurele" flags="5" countrycode="ROU">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Târgoviște" flags="5" countrycode="ROU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Târgu Mureș" flags="5" countrycode="ROU">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Târgu Neamț" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Târgu Ocna" flags="5" countrycode="ROU">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Târgu Secuiesc" flags="5" countrycode="ROU">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ulma" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Vadu Moților" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Valea Ierii" flags="5" countrycode="ROU">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Vaslui" flags="5" countrycode="ROU">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Vatra Dornei" flags="5" countrycode="ROU">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Vidra" flags="5" countrycode="ROU">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Vișeu" flags="5" countrycode="ROU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Voineasa" flags="5" countrycode="ROU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Vorța" flags="5" countrycode="ROU">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Vârful Stânii" flags="5" countrycode="ROU">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Vălenii de Munte" flags="5" countrycode="ROU">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Văratec" flags="5" countrycode="ROU">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Zalău" flags="5" countrycode="ROU">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Zam" flags="5" countrycode="ROU">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Zemeș" flags="5" countrycode="ROU">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Zimnicea" flags="5" countrycode="ROU">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Șanț" flags="5" countrycode="ROU">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Șinteu" flags="5" countrycode="ROU">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+</locations>
