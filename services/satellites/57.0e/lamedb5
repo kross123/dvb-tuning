@@ -1,0 +1,47 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 57.0E, generated 2026-12-27; 4 transponders, 40 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:023b0000:1000:2000,s:3833000:2400000:2:3:571:2:0:1:1:0:2
+t:023b0f65:0001:ffff,s:3941000:3585000:2:2:571:2:0:1:1:0:2
+t:023b0000:0065:0012,s:4095000:11000000:2:1:571:2:0:1:1:0:2
+t:023b0000:0002:0001,s:4095000:30000000:3:3:571:2:0:1:1:0:2
+s:0001:023b0000:1000:2000:25:0:0,"Harari TV"
+s:0001:023b0f65:0001:ffff:25:0:0,"Fana TV"
+s:012e:023b0000:0065:0012:22:0:0,"AFN Prime Atlantic",p:American Forces Network
+s:012f:023b0000:0065:0012:22:0:0,"AFN News",p:American Forces Network
+s:0130:023b0000:0065:0012:22:0:0,"AFN Sports",p:American Forces Network
+s:0131:023b0000:0065:0012:22:0:0,"AFN Sports 2",p:American Forces Network
+s:0140:023b0000:0065:0012:2:0:0,"AFN The Eagle Atlantic",p:American Forces Network
+s:0065:023b0000:0002:0001:22:0:0,"MTN Special Events",p:Anuvu
+s:0066:023b0000:0002:0001:22:0:0,"MS Now International",p:Anuvu
+s:0067:023b0000:0002:0001:22:0:0,"Fox News Channel",p:Anuvu
+s:0068:023b0000:0002:0001:22:0:0,"Bloomberg TV US",p:Anuvu
+s:006a:023b0000:0002:0001:22:0:0,"BBC News",p:Anuvu
+s:006b:023b0000:0002:0001:22:0:0,"Prime Journey",p:Anuvu
+s:006d:023b0000:0002:0001:25:0:0,"Sport 24",p:Anuvu
+s:006e:023b0000:0002:0001:22:0:0,"Prime One",p:Anuvu
+s:006f:023b0000:0002:0001:22:0:0,"Sport 24 Extra",p:Anuvu
+s:0070:023b0000:0002:0001:22:0:0,"RTL Deutschland",p:Anuvu
+s:0071:023b0000:0002:0001:22:0:0,"Australia Channel",p:Anuvu
+s:0072:023b0000:0002:0001:22:0:0,"Colors",p:Anuvu
+s:0073:023b0000:0002:0001:22:0:0,"TFC Middle East",p:Anuvu
+s:0074:023b0000:0002:0001:22:0:0,"Prime Favorites",p:Anuvu
+s:0075:023b0000:0002:0001:25:0:0,"BBC HD",p:Anuvu
+s:0076:023b0000:0002:0001:22:0:0,"TVE Internacional Europa",p:Anuvu
+s:0077:023b0000:0002:0001:22:0:0,"Canal 24 Horas",p:Anuvu
+s:0078:023b0000:0002:0001:22:0:0,"Australian Comedy & Drama Channel",p:Anuvu
+s:0079:023b0000:0002:0001:22:0:0,"ABC News",p:Anuvu
+s:007b:023b0000:0002:0001:22:0:0,"CNN International South Asia",p:Anuvu
+s:007c:023b0000:0002:0001:22:0:0,"Food Network East",p:Anuvu
+s:007d:023b0000:0002:0001:22:0:0,"HGTV East",p:Anuvu
+s:007e:023b0000:0002:0001:22:0:0,"Travel Channel East",p:Anuvu
+s:007f:023b0000:0002:0001:22:0:0,"BBC Earth Middle East",p:Anuvu
+s:0080:023b0000:0002:0001:22:0:0,"BritBox",p:Anuvu
+s:0081:023b0000:0002:0001:22:0:0,"BBC Lifestyle Asia",p:Anuvu
+s:0083:023b0000:0002:0001:22:0:0,"France 24 Français",p:Anuvu
+s:0084:023b0000:0002:0001:22:0:0,"Mediaset Italia",p:Anuvu
+s:0090:023b0000:0002:0001:22:0:0,"CCTV Entertainment",p:Anuvu
+s:0091:023b0000:0002:0001:22:0:0,"CCTV 4 America",p:Anuvu
+s:0092:023b0000:0002:0001:22:0:0,"Metro TV",p:Anuvu
+s:00a1:023b0000:0002:0001:22:0:0,"National Geographic UK",p:Anuvu
+s:00c8:023b0000:0002:0001:22:0:0,"MTN Special Events 2",p:Anuvu
