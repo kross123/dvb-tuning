@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<cables>
+	<cable name="Ettelbruck ACE" flags="9" countrycode="LUX" id="lu:cable:ettelbruckace">
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="656000" symbol_rate="3450000" fec_inner="0" modulation="3" />
+		<transponder frequency="660000" symbol_rate="3450000" fec_inner="0" modulation="3" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="674000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="682000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="690000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="698000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="706000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="714000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="720000" symbol_rate="3450000" fec_inner="0" modulation="3" />
+		<transponder frequency="724000" symbol_rate="3450000" fec_inner="0" modulation="3" />
+		<transponder frequency="728000" symbol_rate="3450000" fec_inner="0" modulation="3" />
+		<transponder frequency="732000" symbol_rate="3450000" fec_inner="0" modulation="3" />
+	</cable>
+</cables>
