@@ -1,0 +1,448 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "terrestrial",
+ "code": "na",
+ "site_names": {
+  "NA-aminius": "Aminius",
+  "NA-aranos": "Aranos",
+  "NA-arendsnes": "Arendsnes",
+  "NA-aus": "Aus",
+  "NA-aussenkehr": "Aussenkehr",
+  "NA-bethanien": "Bethanien",
+  "NA-brukaros": "Brukaros",
+  "NA-buitepos": "Buitepos",
+  "NA-corridor": "Corridor",
+  "NA-divundu": "Divundu",
+  "NA-eenhana": "Eenhana",
+  "NA-eholongo": "Eholongo",
+  "NA-eiseb1": "Eiseb-1",
+  "NA-elandsfontein": "Elandsfontein",
+  "NA-epukiro": "Epukiro",
+  "NA-epupa": "Epupa",
+  "NA-erongo": "Erongo",
+  "NA-gam": "Gam",
+  "NA-gibeon": "Gibeon",
+  "NA-gobabis": "Gobabis",
+  "NA-gochas": "Gochas",
+  "NA-grosshertzog": "Gross Hertzog",
+  "NA-impalila": "Impalila",
+  "NA-jericho": "Jericho (NA)",
+  "NA-kalkrand": "Kalkrand",
+  "NA-kamanjab": "Kamanjab",
+  "NA-katimamulilo": "Katima Mulilo",
+  "NA-keetmanshoop": "Keetmanshoop",
+  "NA-khorixas": "Khorixas",
+  "NA-kleinwaterberg": "Klein Waterberg",
+  "NA-kleinwindhoek": "Klein Windhoek",
+  "NA-koes": "Koes",
+  "NA-kongola": "Kongola",
+  "NA-krantzberg": "Krantzberg",
+  "NA-leonardville": "Leonardville",
+  "NA-luderitz": "Luderitz",
+  "NA-maltahohe": "Maltahohe",
+  "NA-mariental": "Mariental",
+  "NA-nkurenkuru": "Nkurenkuru",
+  "NA-noordoewer": "Noordoewer",
+  "NA-okongo": "Okongo",
+  "NA-omuthiya": "Omuthiya",
+  "NA-onesi": "Onesi",
+  "NA-opuwo": "Opuwo",
+  "NA-oranjemund": "Oranjemund",
+  "NA-oshakati": "Oshakati",
+  "NA-otjimbingwe": "Otjimbingwe",
+  "NA-otjinene": "Otjinene",
+  "NA-ovitoto": "Ovitoto",
+  "NA-paresis": "Paresis",
+  "NA-rietfontein": "Rietfontein",
+  "NA-ronesterkop": "Ronesterkop",
+  "NA-rooidag": "Rooidag",
+  "NA-roshpinah": "Rosh Pinah",
+  "NA-rossing": "Rossing",
+  "NA-sesfontein": "Sesfontein",
+  "NA-shamvura": "Shamvura",
+  "NA-signalberg": "Signalberg",
+  "NA-stampriet": "Stampriet",
+  "NA-steinhausen": "Steinhausen",
+  "NA-swakopmund": "Swakopmund",
+  "NA-terracebay": "Terrace Bay",
+  "NA-tsumeb": "Tsumeb",
+  "NA-tsumkwe": "Tsumkwe",
+  "NA-tsumkwebay": "Tsumkwe Bay",
+  "NA-uis": "Uis",
+  "NA-ur": "Ur",
+  "NA-walvisbay": "Walvis Bay"
+ },
+ "networks": [
+  {"key": "NA-allchannelsinuse", "name": "Namibia: channels in use", "lines": [
+   {"line": "178 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-epukiro", "NA-erongo", "NA-kamanjab", "NA-katimamulilo", "NA-keetmanshoop", "NA-kleinwindhoek", "NA-krantzberg", "NA-okongo", "NA-opuwo", "NA-paresis", "NA-terracebay", "NA-walvisbay"]}]},
+   {"line": "186 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-brukaros", "NA-kleinwaterberg", "NA-maltahohe", "NA-paresis", "NA-stampriet", "NA-tsumkwe"]}]},
+   {"line": "194 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-oshakati", "NA-otjimbingwe", "NA-rossing", "NA-signalberg", "NA-ur"]}]},
+   {"line": "202 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-arendsnes", "NA-bethanien", "NA-gobabis", "NA-mariental", "NA-ronesterkop"]}]},
+   {"line": "210 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-aminius", "NA-keetmanshoop", "NA-maltahohe", "NA-swakopmund", "NA-tsumkwe"]}]},
+   {"line": "474 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-arendsnes", "NA-corridor", "NA-epukiro", "NA-kalkrand", "NA-khorixas", "NA-koes", "NA-kongola", "NA-luderitz", "NA-noordoewer", "NA-onesi", "NA-rossing"]}]},
+   {"line": "482 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-arendsnes", "NA-aussenkehr", "NA-eiseb1", "NA-elandsfontein", "NA-gochas", "NA-grosshertzog", "NA-kamanjab", "NA-krantzberg", "NA-oshakati"]}]},
+   {"line": "490 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-bethanien", "NA-corridor", "NA-divundu", "NA-gam", "NA-impalila", "NA-katimamulilo", "NA-koes", "NA-oshakati", "NA-ovitoto", "NA-steinhausen", "NA-uis"]}]},
+   {"line": "498 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-arendsnes", "NA-buitepos", "NA-gochas", "NA-grosshertzog", "NA-krantzberg", "NA-maltahohe", "NA-noordoewer", "NA-omuthiya", "NA-otjinene", "NA-paresis", "NA-sesfontein"]}]},
+   {"line": "506 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-eholongo", "NA-epukiro", "NA-gibeon", "NA-keetmanshoop", "NA-leonardville", "NA-shamvura", "NA-uis"]}]},
+   {"line": "514 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-aranos", "NA-epupa", "NA-erongo", "NA-gam", "NA-gibeon", "NA-kamanjab", "NA-krantzberg", "NA-okongo", "NA-omuthiya", "NA-onesi", "NA-oranjemund", "NA-ovitoto", "NA-roshpinah"]}]},
+   {"line": "522 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-bethanien", "NA-corridor", "NA-divundu", "NA-eholongo", "NA-kalkrand", "NA-katimamulilo", "NA-steinhausen"]}]},
+   {"line": "530 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-arendsnes", "NA-aus", "NA-aussenkehr", "NA-buitepos", "NA-eenhana", "NA-kleinwaterberg", "NA-kleinwindhoek", "NA-otjinene", "NA-sesfontein", "NA-stampriet", "NA-uis"]}]},
+   {"line": "538 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-aminius", "NA-eholongo", "NA-epukiro", "NA-epupa", "NA-gibeon", "NA-jericho", "NA-keetmanshoop", "NA-khorixas", "NA-kongola", "NA-shamvura", "NA-tsumeb"]}]},
+   {"line": "546 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-brukaros", "NA-eenhana", "NA-gam", "NA-gochas", "NA-grosshertzog", "NA-kamanjab", "NA-leonardville", "NA-luderitz", "NA-paresis", "NA-ur"]}]},
+   {"line": "554 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-bethanien", "NA-corridor", "NA-divundu", "NA-eiseb1", "NA-kongola", "NA-leonardville", "NA-omuthiya", "NA-ovitoto", "NA-rooidag"]}]},
+   {"line": "562 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-brukaros", "NA-eiseb1", "NA-elandsfontein", "NA-epupa", "NA-grosshertzog", "NA-impalila", "NA-luderitz", "NA-maltahohe", "NA-otjinene", "NA-sesfontein", "NA-stampriet", "NA-tsumkwebay"]}]},
+   {"line": "570 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-aranos", "NA-eholongo", "NA-gibeon", "NA-jericho", "NA-khorixas", "NA-nkurenkuru", "NA-noordoewer", "NA-shamvura"]}]},
+   {"line": "578 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-eenhana", "NA-eiseb1", "NA-gochas", "NA-koes", "NA-otjimbingwe", "NA-rooidag"]}]},
+   {"line": "586 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-katimamulilo", "NA-leonardville", "NA-okongo", "NA-steinhausen"]}]},
+   {"line": "594 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["na-cran"], "keys": ["NA-eenhana", "NA-luderitz", "NA-rietfontein", "NA-rossing", "NA-signalberg", "NA-stampriet", "NA-uis", "NA-ur"]}]}
+  ]},
+  {"key": "NA-allchannelsscanlist", "name": "Namibia: all possible channels", "lines": [
+   {"line": "178 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "186 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "194 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "202 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "210 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "474 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "482 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "490 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "498 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "506 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "514 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "522 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "530 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "538 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "546 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "554 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "562 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "570 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "578 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "586 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "594 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "602 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "610 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "618 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "626 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "634 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "642 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "650 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "658 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "666 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "674 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "682 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "690 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "698 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "706 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "714 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "722 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "730 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "738 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "746 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "754 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "762 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "770 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "778 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "786 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "794 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "802 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "810 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "818 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "826 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "834 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "842 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "850 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "858 MHz 8 MHz", "sources": ["scan-lists"]}
+  ]},
+  {"key": "NA-aminius", "name": "Aminius", "lines": [
+   {"line": "210 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-aranos", "name": "Aranos", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-arendsnes", "name": "Arendsnes", "lines": [
+   {"line": "202 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "474 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "482 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "498 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-aussenkehr", "name": "Aussenkehr", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-bethanien", "name": "Bethanien", "lines": [
+   {"line": "202 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "490 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-brukaros", "name": "Brukaros", "lines": [
+   {"line": "186 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-buitepos", "name": "Buitepos", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-corridor", "name": "Corridor", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "490 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-divundu", "name": "Divundu", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-eenhana", "name": "Eenhana", "lines": [
+   {"line": "530 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-eholongo", "name": "Eholongo", "lines": [
+   {"line": "506 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-eiseb1", "name": "Eiseb-1", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-elandsfontein", "name": "Elandsfontein", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-epukiro", "name": "Epukiro", "lines": [
+   {"line": "178 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "474 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "506 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-epupa", "name": "Epupa", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-erongo", "name": "Erongo", "lines": [
+   {"line": "178 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-gam", "name": "Gam", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-gibeon", "name": "Gibeon", "lines": [
+   {"line": "506 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-gobabis", "name": "Gobabis", "lines": [
+   {"line": "202 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-gochas", "name": "Gochas", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "498 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-grosshertzog", "name": "Gross Hertzog", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "498 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-impalila", "name": "Impalila", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-jericho", "name": "Jericho", "lines": [
+   {"line": "538 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-kalkrand", "name": "Kalkrand", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-kamanjab", "name": "Kamanjab", "lines": [
+   {"line": "178 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "482 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-katimamulilo", "name": "Katima Mulilo", "lines": [
+   {"line": "178 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "490 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-keetmanshoop", "name": "Keetmanshoop", "lines": [
+   {"line": "178 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "210 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "506 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-khorixas", "name": "Khorixas", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-kleinwaterberg", "name": "Klein Waterberg", "lines": [
+   {"line": "186 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-kleinwindhoek", "name": "Klein Windhoek", "lines": [
+   {"line": "178 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-koes", "name": "Koes", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "490 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-kongola", "name": "Kongola", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-krantzberg", "name": "Krantzberg", "lines": [
+   {"line": "178 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "482 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "498 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-leonardville", "name": "Leonardville", "lines": [
+   {"line": "506 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-luderitz", "name": "Luderitz", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-maltahohe", "name": "Maltahohe", "lines": [
+   {"line": "186 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "210 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "498 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-mariental", "name": "Mariental", "lines": [
+   {"line": "202 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-noordoewer", "name": "Noordoewer", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "498 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-okongo", "name": "Okongo", "lines": [
+   {"line": "178 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-omuthiya", "name": "Omuthiya", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-onesi", "name": "Onesi", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-opuwo", "name": "Opuwo", "lines": [
+   {"line": "178 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-oshakati", "name": "Oshakati", "lines": [
+   {"line": "194 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "482 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "490 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-otjimbingwe", "name": "Otjimbingwe", "lines": [
+   {"line": "194 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-otjinene", "name": "Otjinene", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-ovitoto", "name": "Ovitoto", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-paresis", "name": "Paresis", "lines": [
+   {"line": "178 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "186 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "498 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-rooidag", "name": "Rooidag", "lines": [
+   {"line": "554 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-rossing", "name": "Rossing", "lines": [
+   {"line": "194 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "474 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-sesfontein", "name": "Sesfontein", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-shamvura", "name": "Shamvura", "lines": [
+   {"line": "506 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-signalberg", "name": "Signalberg", "lines": [
+   {"line": "194 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-stampriet", "name": "Stampriet", "lines": [
+   {"line": "186 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-steinhausen", "name": "Steinhausen", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-swakopmund", "name": "Swakopmund", "lines": [
+   {"line": "210 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-tsumkwe", "name": "Tsumkwe", "lines": [
+   {"line": "186 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "210 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-uis", "name": "Uis", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "506 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-ur", "name": "Ur", "lines": [
+   {"line": "194 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "NA-walvisbay", "name": "Walvis Bay", "lines": [
+   {"line": "178 MHz 8 MHz", "sources": ["na-cran"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]}
+ ]
+}
