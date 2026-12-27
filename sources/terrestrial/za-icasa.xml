@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:14 [UTC] from the source za-icasa only (terrestrial.xml; licence: © GCIS; use for non-commercial informational or reference purposes (gov.za/terms-and-conditions-use); only facts are taken; Source: Independent Communications Authority of South Africa (ICASA), Government Gazette 43341 of 22 May 2020)
+-->
+<locations>
+	<terrestrial name="Eastern Cape" flags="5" countrycode="ZAF">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Free State" flags="5" countrycode="ZAF">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gauteng" flags="5" countrycode="ZAF">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="KwaZulu-Natal" flags="5" countrycode="ZAF">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Limpopo" flags="5" countrycode="ZAF">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mpumalanga" flags="5" countrycode="ZAF">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="North West" flags="5" countrycode="ZAF">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Northern Cape" flags="5" countrycode="ZAF">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Western Cape" flags="5" countrycode="ZAF">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+</locations>
