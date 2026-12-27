@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<locations>
+	<terrestrial name="Zimbabwe: all possible channels (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:possible" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="738000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="746000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="794000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="802000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="810000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="818000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="826000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="834000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="842000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="850000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="858000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Beitbridge (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:beitbridge" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bikita (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:bikita" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bindura (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:bindura" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Binga (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:binga" channelplan="europe-uhf-only">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Buhera (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:buhera" channelplan="europe-uhf-only">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bulawayo (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:bulawayo" channelplan="europe-uhf-only">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Chikombedzi (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:chikombedzi" channelplan="europe-uhf-only">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Chinhoyi (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:chinhoyi" channelplan="europe-uhf-only">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Chiredzi (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:chiredzi" channelplan="europe-uhf-only">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Chivhu (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:chivhu" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gokwe (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:gokwe" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gokwe Sengwa (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:gokwesengwa" channelplan="europe-uhf-only">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gutu (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:gutu" channelplan="europe-uhf-only">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gwanda (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:gwanda" channelplan="europe-uhf-only">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gwendingwe (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:gwendingwe" channelplan="europe-uhf-only">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gweru (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:gweru" channelplan="europe-uhf-only">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Harare (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:harare" channelplan="europe-uhf-only">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Honde Valley (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:hondevalley" channelplan="europe-uhf-only">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hwange (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:hwange" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Insiza (Filabusi) (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:insizafilabusi" channelplan="europe-uhf-only">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Insiza Junction (Shangani) (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:insizajunctionshangani" channelplan="europe-uhf-only">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kadoma (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:kadoma" channelplan="europe-uhf-only">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kamativi (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:kamativi" channelplan="europe-uhf-only">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kariba (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:kariba" channelplan="europe-uhf-only">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Karoi (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:karoi" channelplan="europe-uhf-only">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kenmaur (Lupane) (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:kenmaurlupane" channelplan="europe-uhf-only">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kotwa (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:kotwa" channelplan="europe-uhf-only">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kwekwe (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:kwekwe" channelplan="europe-uhf-only">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mapengola (Siakobvu) (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:mapengolasiakobvu" channelplan="europe-uhf-only">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Maphisa (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:maphisa" channelplan="europe-uhf-only">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Marondera (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:marondera" channelplan="europe-uhf-only">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mashava (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:mashava" channelplan="europe-uhf-only">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Masvingo (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:masvingo" channelplan="europe-uhf-only">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mberengwa (Buchwa Mine) (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:mberengwabuchwamine" channelplan="europe-uhf-only">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mt Darwin (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:mtdarwin" channelplan="europe-uhf-only">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Murehwa (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:murehwa" channelplan="europe-uhf-only">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mutare (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:mutare" channelplan="europe-uhf-only">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mutorashanga (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:mutorashanga" channelplan="europe-uhf-only">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nkayi (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:nkayi" channelplan="europe-uhf-only">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Plumtree (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:plumtree" channelplan="europe-uhf-only">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Rukotso (Nyanga) (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:rukotsonyanga" channelplan="europe-uhf-only">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Rusape (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:rusape" channelplan="europe-uhf-only">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Rutenga (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:rutenga" channelplan="europe-uhf-only">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="St Alberts Mission (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:stalbertsmission" channelplan="europe-uhf-only">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Susamoya (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:susamoya" channelplan="europe-uhf-only">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Victoria Falls (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:victoriafalls" channelplan="europe-uhf-only">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wedza (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:wedza" channelplan="europe-uhf-only">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Zvishavane (Europe DVB-T)" flags="5" countrycode="ZWE" id="zw:baz:zvishavane" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+</locations>
