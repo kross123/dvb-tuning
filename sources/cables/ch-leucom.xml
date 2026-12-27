@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:02 [UTC] from the source ch-leucom only (cables.xml; licence: © Leucom; only facts are taken; Source: Leucom)
+-->
+<cables>
+	<cable name="Leucom, Eschlikon (start frequency)" flags="9" countrycode="CHE">
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="Leucom, Stafag (start frequency)" flags="9" countrycode="CHE">
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+</cables>
