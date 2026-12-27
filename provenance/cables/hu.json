@@ -1,0 +1,37 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "cable",
+ "code": "hu",
+ "networks": [
+  {"key": "HU-digikabel", "name": "Digikabel", "changed": {"dtv-scan-tables": {"date": "2022-11-25"}}, "lines": [
+   {"line": "114 MHz 6000 kS/s QAM256", "frequency": 114500, "symbol_rate": 6000000, "sources": ["dtv-scan-tables"]},
+   {"line": "121 MHz 6900 kS/s QAM256", "frequency": 121000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "121 MHz 6000 kS/s QAM256", "frequency": 121500, "symbol_rate": 6000000, "sources": ["dtv-scan-tables"]},
+   {"line": "128 MHz 6000 kS/s QAM256", "frequency": 128500, "symbol_rate": 6000000, "sources": ["dtv-scan-tables"]},
+   {"line": "354 MHz 6900 kS/s QAM256", "frequency": 354000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "362 MHz 6900 kS/s QAM256", "frequency": 362000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "370 MHz 6900 kS/s QAM256", "frequency": 370000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "378 MHz 6900 kS/s QAM256", "frequency": 378000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "386 MHz 6900 kS/s QAM256", "frequency": 386000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "394 MHz 6900 kS/s QAM256", "frequency": 394000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "402 MHz 6900 kS/s QAM256", "frequency": 402000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "410 MHz 6900 kS/s QAM256", "frequency": 410000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "746 MHz 6900 kS/s QAM256", "frequency": 746000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "754 MHz 6900 kS/s QAM256", "frequency": 754000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "762 MHz 6900 kS/s QAM256", "frequency": 762000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "770 MHz 6900 kS/s QAM256", "frequency": 770000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "778 MHz 6900 kS/s QAM256", "frequency": 778000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "786 MHz 6900 kS/s QAM256", "frequency": 786000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "794 MHz 6900 kS/s QAM256", "frequency": 794000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]},
+   {"line": "850 MHz 6900 kS/s QAM256", "frequency": 850000, "symbol_rate": 6900000, "sources": ["dtv-scan-tables"]}
+  ]},
+  {"key": "HU-one", "name": "One (start frequency)", "lines": [
+   {"line": "346 MHz 6900 kS/s QAM64", "frequency": 346000, "symbol_rate": 6900000, "sources": ["hu-one"], "fields": {"fec_inner": [], "inversion": [], "system": []}}
+  ]},
+  {"key": "HU-tarr", "name": "Tarr (start frequency)", "lines": [
+   {"line": "370 MHz 6875 kS/s QAM256", "frequency": 370000, "symbol_rate": 6875000, "sources": ["hu-tarr"], "fields": {"fec_inner": [], "inversion": [], "system": []}}
+  ]}
+ ]
+}
