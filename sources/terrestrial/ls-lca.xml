@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:14 [UTC] from the source ls-lca only (terrestrial.xml; licence: © LCA; no licence stated; only facts are taken; Source: Lesotho Communications Authority (LCA))
+-->
+<locations>
+	<terrestrial name="Berea Plateau" flags="5" countrycode="LSO">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lebelonyane" flags="5" countrycode="LSO">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Leribe (Chafo)" flags="5" countrycode="LSO">
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mafeteng" flags="5" countrycode="LSO">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mokhotlong" flags="5" countrycode="LSO">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Qacha's Nek" flags="5" countrycode="LSO">
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Quthing (Sheep Stud)" flags="5" countrycode="LSO">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Teyateyaneng" flags="5" countrycode="LSO">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Thaba Tseka" flags="5" countrycode="LSO">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Thaba Tseka Town" flags="5" countrycode="LSO">
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+</locations>
