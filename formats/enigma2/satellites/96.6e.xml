@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<satellites>
+	<sat name="96.5E C-band Express 103" flags="1" position="966">
+		<transponder frequency="3707000" symbol_rate="4975000" polarization="3" fec_inner="3" system="1" modulation="1" />
+		<transponder frequency="3756000" symbol_rate="1075000" polarization="3" fec_inner="3" system="1" modulation="2" />
+		<transponder frequency="3890000" symbol_rate="13232000" polarization="3" fec_inner="2" system="1" modulation="1" />
+	</sat>
+</satellites>
