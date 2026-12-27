@@ -1,0 +1,21 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "123.0w",
+ "satellites": [
+  {"position": -1231, "name": "123.0W C-band Galaxy 18", "changed": {"lyngsat": {"date": "2026-12-12"}}, "lines": [
+   {"line": "4040 V 30000 DVB-S2 8PSK 3/4", "frequency": 4040000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4060 H 29270 DVB-S QPSK 3/4", "frequency": 4060000, "symbol_rate": 29270000, "sources": ["lyngsat"]},
+   {"line": "4100 H 30000 DVB-S2 8PSK 5/6", "frequency": 4100000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4120 V 30000 DVB-S2 8PSK 5/6", "frequency": 4120000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4160 V 34286 DVB-S2 16APSK auto", "frequency": 4160000, "symbol_rate": 34286000, "sources": ["lyngsat"]}
+  ]},
+  {"position": -1230, "name": "123.0W Ku-band Galaxy 18", "changed": {"lyngsat": {"date": "2024-03-07"}}, "lines": [
+   {"line": "11731 V 5500 DVB-S QPSK 3/4", "frequency": 11731000, "symbol_rate": 5500000, "sources": ["lyngsat"]},
+   {"line": "12008 H 12660 DVB-S QPSK 3/4", "frequency": 12008000, "symbol_rate": 12660000, "sources": ["lyngsat"]},
+   {"line": "12078 V 3680 DVB-S QPSK 3/4", "frequency": 12078000, "symbol_rate": 3680000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
