@@ -1,0 +1,408 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "terrestrial",
+ "code": "ie",
+ "site_names": {
+  "IE-cairnhill": "CairnHill",
+  "IE-clareennistimon": "Clare Ennistimon",
+  "IE-clermontcarn": "ClermontCarn",
+  "IE-corkbandon": "Cork Bandon",
+  "IE-corkbantry": "Cork Bantry",
+  "IE-corkcastletownbere": "Cork Castletownbere",
+  "IE-corkclonakilty": "Cork Clonakilty",
+  "IE-corkcollinsbarracks": "Cork Collins Barracks",
+  "IE-corkcrosshaven": "Cork Crosshaven",
+  "IE-corkdrimoleague": "Cork Drimoleague",
+  "IE-corkfermoy": "Cork Fermoy",
+  "IE-corkglanmire": "Cork Glanmire",
+  "IE-corkkinsale": "Cork Kinsale",
+  "IE-corkleap": "Cork Leap",
+  "IE-corkmitchelstown": "Cork Mitchelstown",
+  "IE-corkmtgabriel": "Cork Mt. Gabriel",
+  "IE-corkrosscarbery": "Cork Rosscarbery",
+  "IE-corktimoleague": "Cork Timoleague",
+  "IE-donegalaranmore": "Donegal Aranmore",
+  "IE-donegalballybofey": "Donegal Ballybofey",
+  "IE-donegalclonmany": "Donegal Clonmany",
+  "IE-donegalfanad": "Donegal Fanad",
+  "IE-donegalglencolumcille": "Donegal Glencolumcille",
+  "IE-donegalglenties": "Donegal Glenties",
+  "IE-donegalletterkenny": "Donegal Letterkenny",
+  "IE-donegalmagheraroarty": "Donegal Magheraroarty",
+  "IE-donegalmalin": "Donegal Malin",
+  "IE-donegalmoville": "Donegal Moville",
+  "IE-dungarvan": "Dungarvan",
+  "IE-galwaycasla": "Galway Casla",
+  "IE-galwayclifden": "Galway Clifden",
+  "IE-galwaytonabrocky": "Galway Tonabrocky",
+  "IE-holywellhill": "HolywellHill",
+  "IE-kerrycnocanoir": "Kerry Cnoc an Óir",
+  "IE-kerrydingle": "Kerry Dingle",
+  "IE-kerrykilkeaveragh": "Kerry Kilkeaveragh",
+  "IE-kerryknockmoyle": "Kerry Knockmoyle",
+  "IE-kerrymaamclassach": "Kerry Maamclassach",
+  "IE-kilkennysuirvalley": "Kilkenny Suir Valley",
+  "IE-kippure": "Kippure",
+  "IE-louthdrogheda": "Louth Drogheda",
+  "IE-louthgreenore": "Louth Greenore",
+  "IE-maghera": "Maghera",
+  "IE-mayoachill": "Mayo Achill",
+  "IE-mayocastlebar": "Mayo Castlebar",
+  "IE-mayodooncarton": "Mayo Dooncarton",
+  "IE-monaghanmonaghan": "Monaghan Monaghan",
+  "IE-mountleinster": "MountLeinster",
+  "IE-mullaghanish": "Mullaghanish",
+  "IE-spurhill": "SpurHill",
+  "IE-threerock": "ThreeRock",
+  "IE-tipperaryballina": "Tipperary Ballina",
+  "IE-tipperarycahir": "Tipperary Cahir",
+  "IE-tipperaryclonmel": "Tipperary Clonmel",
+  "IE-tipperarykilduff": "Tipperary Kilduff",
+  "IE-truskmore": "Truskmore",
+  "IE-waterfordferrypoint": "Waterford Ferrypoint",
+  "IE-waterfordgallowshill": "Waterford Gallows Hill",
+  "IE-waterfordkilmacthomas": "Waterford Kilmacthomas",
+  "IE-wexfordforthmountain": "Wexford Forth Mountain",
+  "IE-wexfordgorey": "Wexford Gorey",
+  "IE-wicklowarklow": "Wicklow Arklow",
+  "IE-wicklowgreystones": "Wicklow Greystones",
+  "IE-wicklowlaragh": "Wicklow Laragh",
+  "IE-wicklowwicklow": "Wicklow Wicklow",
+  "IE-woodcockhill": "WoodcockHill"
+ },
+ "networks": [
+  {"key": "IE-allchannelsinuse", "name": "Ireland: channels in use (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2020-08-30"}}, "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["dtv-scan-tables", "ie-2rn"], "keys": ["IE-mullaghanish"]}, {"sources": ["ie-2rn"], "keys": ["IE-wicklowarklow"]}]},
+   {"line": "482 MHz 8 MHz", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-donegalmagheraroarty", "IE-louthdrogheda", "IE-mayocastlebar", "IE-waterfordgallowshill", "IE-wicklowwicklow"]}, {"sources": ["dtv-scan-tables", "ie-2rn"], "keys": ["IE-holywellhill"]}]},
+   {"line": "490 MHz 8 MHz", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-galwayclifden", "IE-galwaytonabrocky", "IE-tipperaryballina"]}, {"sources": ["dtv-scan-tables", "ie-2rn"], "keys": ["IE-mountleinster"]}]},
+   {"line": "498 MHz 8 MHz", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["dtv-scan-tables", "ie-2rn"], "keys": ["IE-mullaghanish"]}, {"sources": ["ie-2rn"], "keys": ["IE-wicklowarklow"]}]},
+   {"line": "506 MHz 8 MHz", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["dtv-scan-tables", "ie-2rn"], "keys": ["IE-holywellhill"]}, {"sources": ["ie-2rn"], "keys": ["IE-louthdrogheda", "IE-mayocastlebar", "IE-tipperarycahir", "IE-waterfordgallowshill", "IE-wicklowwicklow"]}]},
+   {"line": "514 MHz 8 MHz", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-corkkinsale", "IE-corktimoleague", "IE-donegalmalin", "IE-galwayclifden", "IE-galwaytonabrocky", "IE-kerrydingle", "IE-tipperaryballina"]}, {"sources": ["dtv-scan-tables", "ie-2rn"], "keys": ["IE-mountleinster"]}]},
+   {"line": "522 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-donegalmagheraroarty", "IE-mayodooncarton"]}]},
+   {"line": "530 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-donegalmalin", "IE-tipperarycahir"]}]},
+   {"line": "538 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-corktimoleague"]}]},
+   {"line": "546 MHz 8 MHz", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-corkkinsale", "IE-kerrydingle"]}, {"sources": ["dtv-scan-tables", "ie-2rn"], "keys": ["IE-threerock"]}]},
+   {"line": "554 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-corkmtgabriel", "IE-tipperarykilduff"]}]},
+   {"line": "562 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-corkcollinsbarracks", "IE-corkrosscarbery", "IE-donegalglenties", "IE-donegalmoville", "IE-dungarvan", "IE-mayodooncarton"]}]},
+   {"line": "570 MHz 8 MHz", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-clareennistimon", "IE-corkbantry", "IE-corkfermoy", "IE-donegalglencolumcille", "IE-kerryknockmoyle", "IE-kilkennysuirvalley", "IE-wexfordforthmountain"]}, {"sources": ["dtv-scan-tables", "ie-2rn"], "keys": ["IE-threerock"]}]},
+   {"line": "578 MHz 8 MHz", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-corkcollinsbarracks", "IE-corkrosscarbery", "IE-donegalglenties", "IE-donegalmoville", "IE-dungarvan"]}, {"sources": ["dtv-scan-tables", "ie-2rn"], "keys": ["IE-kippure"]}]},
+   {"line": "586 MHz 8 MHz", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": ["dtv-scan-tables"], "system": [], "plp_id": []}, "sites": [{"sources": ["dtv-scan-tables", "ie-2rn"], "keys": ["IE-kippure"]}]},
+   {"line": "594 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-clareennistimon", "IE-corkbantry", "IE-corkfermoy", "IE-donegalglencolumcille", "IE-kerryknockmoyle", "IE-kilkennysuirvalley", "IE-wexfordforthmountain"]}]},
+   {"line": "602 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-corkmtgabriel", "IE-tipperarykilduff"]}]},
+   {"line": "618 MHz 8 MHz", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-corkdrimoleague", "IE-donegalclonmany", "IE-donegalletterkenny"]}, {"sources": ["dtv-scan-tables", "ie-2rn"], "keys": ["IE-spurhill"]}]},
+   {"line": "626 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-corkcastletownbere", "IE-corkmitchelstown", "IE-monaghanmonaghan", "IE-waterfordferrypoint"]}]},
+   {"line": "634 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-corkcrosshaven", "IE-galwaycasla", "IE-louthgreenore", "IE-wexfordgorey"]}]},
+   {"line": "642 MHz 8 MHz", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["dtv-scan-tables", "ie-2rn"], "keys": ["IE-clermontcarn", "IE-truskmore"]}, {"sources": ["ie-2rn"], "keys": ["IE-corkdrimoleague", "IE-donegalclonmany", "IE-donegalletterkenny", "IE-tipperaryclonmel", "IE-wicklowgreystones"]}]},
+   {"line": "650 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-corkcastletownbere", "IE-corkmitchelstown", "IE-donegalfanad", "IE-kerrymaamclassach", "IE-monaghanmonaghan", "IE-waterfordferrypoint", "IE-waterfordkilmacthomas"]}]},
+   {"line": "658 MHz 8 MHz", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["dtv-scan-tables", "ie-2rn"], "keys": ["IE-cairnhill", "IE-woodcockhill"]}, {"sources": ["ie-2rn"], "keys": ["IE-corkbandon", "IE-corkglanmire", "IE-donegalaranmore", "IE-donegalballybofey", "IE-kerrycnocanoir", "IE-kerrykilkeaveragh", "IE-louthgreenore", "IE-mayoachill", "IE-wexfordgorey", "IE-wicklowlaragh"]}]},
+   {"line": "666 MHz 8 MHz", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["dtv-scan-tables", "ie-2rn"], "keys": ["IE-clermontcarn", "IE-spurhill", "IE-truskmore"]}, {"sources": ["ie-2rn"], "keys": ["IE-galwaycasla", "IE-wicklowgreystones"]}]},
+   {"line": "674 MHz 8 MHz", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-corkclonakilty", "IE-corkcrosshaven", "IE-corkleap", "IE-donegalfanad", "IE-kerrymaamclassach", "IE-tipperaryclonmel", "IE-waterfordkilmacthomas"]}, {"sources": ["dtv-scan-tables", "ie-2rn"], "keys": ["IE-maghera"]}]},
+   {"line": "682 MHz 8 MHz", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["dtv-scan-tables", "ie-2rn"], "keys": ["IE-cairnhill", "IE-woodcockhill"]}, {"sources": ["ie-2rn"], "keys": ["IE-corkbandon", "IE-corkglanmire", "IE-donegalaranmore", "IE-donegalballybofey", "IE-kerrycnocanoir", "IE-kerrykilkeaveragh", "IE-mayoachill", "IE-wicklowlaragh"]}]},
+   {"line": "690 MHz 8 MHz", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ie-2rn"], "keys": ["IE-corkclonakilty", "IE-corkleap"]}, {"sources": ["dtv-scan-tables", "ie-2rn"], "keys": ["IE-maghera"]}]}
+  ]},
+  {"key": "IE-allchannelsscanlist", "name": "Ireland: all possible channels (Europe DVB-T)", "lines": [
+   {"line": "177.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "184.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "191.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "198.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "205.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "212.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "219.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "226.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "474 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "482 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "490 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "498 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "506 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "514 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "522 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "530 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "538 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "546 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "554 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "562 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "570 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "578 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "586 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "594 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "602 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "610 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "618 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "626 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "634 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "642 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "650 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "658 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "666 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "674 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "682 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "690 MHz 8 MHz", "sources": ["scan-lists"]}
+  ]},
+  {"key": "IE-cairnhill", "name": "Cairn Hill (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2013-01-10"}}, "lines": [
+   {"line": "658 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/32 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}},
+   {"line": "682 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/32 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}}
+  ]},
+  {"key": "IE-clareennistimon", "name": "Clare Ennistimon (Europe DVB-T)", "lines": [
+   {"line": "570 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-clermontcarn", "name": "Clermont Carn (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2020-08-30"}}, "lines": [
+   {"line": "642 MHz 8 MHz DVB-T QAM16 code rate HP 3/4 guard interval 1/32 transmission mode 2k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}},
+   {"line": "666 MHz 8 MHz DVB-T QAM16 code rate HP 3/4 guard interval 1/32 transmission mode 2k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}}
+  ]},
+  {"key": "IE-corkbandon", "name": "Cork Bandon (Europe DVB-T)", "lines": [
+   {"line": "658 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-corkbantry", "name": "Cork Bantry (Europe DVB-T)", "lines": [
+   {"line": "570 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-corkcastletownbere", "name": "Cork Castletownbere (Europe DVB-T)", "lines": [
+   {"line": "626 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-corkclonakilty", "name": "Cork Clonakilty (Europe DVB-T)", "lines": [
+   {"line": "674 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-corkcollinsbarracks", "name": "Cork Collins Barracks (Europe DVB-T)", "lines": [
+   {"line": "562 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-corkcrosshaven", "name": "Cork Crosshaven (Europe DVB-T)", "lines": [
+   {"line": "634 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-corkdrimoleague", "name": "Cork Drimoleague (Europe DVB-T)", "lines": [
+   {"line": "618 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-corkfermoy", "name": "Cork Fermoy (Europe DVB-T)", "lines": [
+   {"line": "570 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-corkglanmire", "name": "Cork Glanmire (Europe DVB-T)", "lines": [
+   {"line": "658 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-corkkinsale", "name": "Cork Kinsale (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-corkleap", "name": "Cork Leap (Europe DVB-T)", "lines": [
+   {"line": "674 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-corkmitchelstown", "name": "Cork Mitchelstown (Europe DVB-T)", "lines": [
+   {"line": "626 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-corkmtgabriel", "name": "Cork Mt. Gabriel (Europe DVB-T)", "lines": [
+   {"line": "554 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-corkrosscarbery", "name": "Cork Rosscarbery (Europe DVB-T)", "lines": [
+   {"line": "562 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-corktimoleague", "name": "Cork Timoleague (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-donegalaranmore", "name": "Donegal Aranmore (Europe DVB-T)", "lines": [
+   {"line": "658 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-donegalballybofey", "name": "Donegal Ballybofey (Europe DVB-T)", "lines": [
+   {"line": "658 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-donegalclonmany", "name": "Donegal Clonmany (Europe DVB-T)", "lines": [
+   {"line": "618 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-donegalfanad", "name": "Donegal Fanad (Europe DVB-T)", "lines": [
+   {"line": "650 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-donegalglencolumcille", "name": "Donegal Glencolumcille (Europe DVB-T)", "lines": [
+   {"line": "570 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-donegalglenties", "name": "Donegal Glenties (Europe DVB-T)", "lines": [
+   {"line": "562 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-donegalletterkenny", "name": "Donegal Letterkenny (Europe DVB-T)", "lines": [
+   {"line": "618 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-donegalmagheraroarty", "name": "Donegal Magheraroarty (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-donegalmalin", "name": "Donegal Malin (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-donegalmoville", "name": "Donegal Moville (Europe DVB-T)", "lines": [
+   {"line": "562 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-dungarvan", "name": "Dungarvan (Europe DVB-T)", "lines": [
+   {"line": "562 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-galwaycasla", "name": "Galway Casla (Europe DVB-T)", "lines": [
+   {"line": "634 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-galwayclifden", "name": "Galway Clifden (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-galwaytonabrocky", "name": "Galway Tonabrocky (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-holywellhill", "name": "Holywell Hill (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2020-08-30"}}, "lines": [
+   {"line": "482 MHz 8 MHz DVB-T QAM16 code rate HP 3/4 guard interval 1/32 transmission mode 2k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}},
+   {"line": "506 MHz 8 MHz DVB-T QAM16 code rate HP 3/4 guard interval 1/32 transmission mode 2k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}}
+  ]},
+  {"key": "IE-kerrycnocanoir", "name": "Kerry Cnoc an Óir (Europe DVB-T)", "lines": [
+   {"line": "658 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-kerrydingle", "name": "Kerry Dingle (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-kerrykilkeaveragh", "name": "Kerry Kilkeaveragh (Europe DVB-T)", "lines": [
+   {"line": "658 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-kerryknockmoyle", "name": "Kerry Knockmoyle (Europe DVB-T)", "lines": [
+   {"line": "570 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-kerrymaamclassach", "name": "Kerry Maamclassach (Europe DVB-T)", "lines": [
+   {"line": "650 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-kilkennysuirvalley", "name": "Kilkenny Suir Valley (Europe DVB-T)", "lines": [
+   {"line": "570 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-kippure", "name": "Kippure (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2020-08-30"}}, "lines": [
+   {"line": "578 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/32 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}},
+   {"line": "586 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/32 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}}
+  ]},
+  {"key": "IE-louthdrogheda", "name": "Louth Drogheda (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "506 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-louthgreenore", "name": "Louth Greenore (Europe DVB-T)", "lines": [
+   {"line": "634 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-maghera", "name": "Maghera (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2020-08-30"}}, "lines": [
+   {"line": "674 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/32 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}},
+   {"line": "690 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/32 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}}
+  ]},
+  {"key": "IE-mayoachill", "name": "Mayo Achill (Europe DVB-T)", "lines": [
+   {"line": "658 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-mayocastlebar", "name": "Mayo Castlebar (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "506 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-mayodooncarton", "name": "Mayo Dooncarton (Europe DVB-T)", "lines": [
+   {"line": "522 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-monaghanmonaghan", "name": "Monaghan Monaghan (Europe DVB-T)", "lines": [
+   {"line": "626 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-mountleinster", "name": "Mount Leinster (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2013-01-10"}}, "lines": [
+   {"line": "490 MHz 8 MHz DVB-T QAM16 code rate HP 3/4 guard interval 1/32 transmission mode 2k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}},
+   {"line": "514 MHz 8 MHz DVB-T QAM16 code rate HP 3/4 guard interval 1/32 transmission mode 2k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}}
+  ]},
+  {"key": "IE-mullaghanish", "name": "Mullaghanish (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2013-01-10"}}, "lines": [
+   {"line": "474 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/32 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}},
+   {"line": "498 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/32 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}}
+  ]},
+  {"key": "IE-spurhill", "name": "Spur Hill (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2020-08-30"}}, "lines": [
+   {"line": "618 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/32 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}},
+   {"line": "666 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/32 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}}
+  ]},
+  {"key": "IE-threerock", "name": "Three Rock (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2013-01-10"}}, "lines": [
+   {"line": "546 MHz 8 MHz DVB-T QAM16 code rate HP 3/4 guard interval 1/32 transmission mode 2k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}},
+   {"line": "570 MHz 8 MHz DVB-T QAM16 code rate HP 3/4 guard interval 1/32 transmission mode 2k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}}
+  ]},
+  {"key": "IE-tipperaryballina", "name": "Tipperary Ballina (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-tipperarycahir", "name": "Tipperary Cahir (Europe DVB-T)", "lines": [
+   {"line": "506 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-tipperaryclonmel", "name": "Tipperary Clonmel (Europe DVB-T)", "lines": [
+   {"line": "642 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-tipperarykilduff", "name": "Tipperary Kilduff (Europe DVB-T)", "lines": [
+   {"line": "554 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-truskmore", "name": "Truskmore (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2020-08-30"}}, "lines": [
+   {"line": "642 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/32 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}},
+   {"line": "666 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/32 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}}
+  ]},
+  {"key": "IE-waterfordferrypoint", "name": "Waterford Ferrypoint (Europe DVB-T)", "lines": [
+   {"line": "626 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-waterfordgallowshill", "name": "Waterford Gallows Hill (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "506 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-waterfordkilmacthomas", "name": "Waterford Kilmacthomas (Europe DVB-T)", "lines": [
+   {"line": "650 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-wexfordforthmountain", "name": "Wexford Forth Mountain (Europe DVB-T)", "lines": [
+   {"line": "570 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-wexfordgorey", "name": "Wexford Gorey (Europe DVB-T)", "lines": [
+   {"line": "634 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-wicklowarklow", "name": "Wicklow Arklow (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "498 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-wicklowgreystones", "name": "Wicklow Greystones (Europe DVB-T)", "lines": [
+   {"line": "642 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-wicklowlaragh", "name": "Wicklow Laragh (Europe DVB-T)", "lines": [
+   {"line": "658 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-wicklowwicklow", "name": "Wicklow Wicklow (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "506 MHz 8 MHz", "sources": ["ie-2rn"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IE-woodcockhill", "name": "Woodcock Hill (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2013-01-10"}}, "lines": [
+   {"line": "658 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/32 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}},
+   {"line": "682 MHz 8 MHz DVB-T QAM64 code rate HP 3/4 guard interval 1/32 transmission mode 8k hierarchy none", "sources": ["dtv-scan-tables", "ie-2rn"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}}
+  ]}
+ ]
+}
