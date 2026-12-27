@@ -1,0 +1,30 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "160.0e",
+ "satellites": [
+  {"position": 1600, "name": "160.0E Measat 3a & Koreasat 6", "changed": {"lyngsat": {"date": "2026-10-09"}}, "lines": [
+   {"line": "12290 H 30000 DVB-S2 QPSK 3/5", "frequency": 12290000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12316 H MIS 122 30500 DVB-S2 QPSK 4/5", "frequency": 12316000, "symbol_rate": 30500000, "sources": ["lyngsat"]},
+   {"line": "12316 H MIS 133 30500 DVB-S2 QPSK 4/5", "frequency": 12316000, "symbol_rate": 30500000, "sources": ["lyngsat"]},
+   {"line": "12330 H 30000 DVB-S2 QPSK 3/5", "frequency": 12330000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12356 H MIS 121 30500 DVB-S2 8PSK 4/5", "frequency": 12356000, "symbol_rate": 30500000, "sources": ["lyngsat"]},
+   {"line": "12356 H MIS 134 30500 DVB-S2 8PSK 4/5", "frequency": 12356000, "symbol_rate": 30500000, "sources": ["lyngsat"]},
+   {"line": "12370 H 30000 DVB-S2 QPSK 3/5", "frequency": 12370000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12410 H 30000 DVB-S2 QPSK 3/5", "frequency": 12410000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12436 H MIS 125 30500 DVB-S2 8PSK 5/6", "frequency": 12436000, "symbol_rate": 30500000, "sources": ["lyngsat"]},
+   {"line": "12436 H MIS 131 30500 DVB-S2 8PSK 5/6", "frequency": 12436000, "symbol_rate": 30500000, "sources": ["lyngsat"]},
+   {"line": "12436 H MIS 136 30500 DVB-S2 8PSK 5/6", "frequency": 12436000, "symbol_rate": 30500000, "sources": ["lyngsat"]},
+   {"line": "12455 H 22500 DVB-S2 QPSK 4/5", "frequency": 12455000, "symbol_rate": 22500000, "sources": ["lyngsat"]},
+   {"line": "12485 H 22500 DVB-S2 QPSK 4/5", "frequency": 12485000, "symbol_rate": 22500000, "sources": ["lyngsat"]},
+   {"line": "12530 H 30000 DVB-S2 QPSK 3/5", "frequency": 12530000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12570 H 30000 DVB-S2 QPSK 3/5", "frequency": 12570000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12610 H 30000 DVB-S2 QPSK 3/5", "frequency": 12610000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12650 H 30000 DVB-S2 QPSK 3/5", "frequency": 12650000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12690 H 30000 DVB-S2 QPSK 3/5", "frequency": 12690000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12730 H 30000 DVB-S2 QPSK 3/5", "frequency": 12730000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
