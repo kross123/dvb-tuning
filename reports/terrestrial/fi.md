@@ -1,0 +1,45 @@
+# Terrestrial, Finland (FI)
+
+Made 2026-12-27 22:24 UTC from main [c08162d3](https://github.com/kevinrossnl/dvb-tuning/commit/c08162d3e11eed556eeca48489ac97d74afa70f2), run [52180319783](https://github.com/kevinrossnl/dvb-tuning/actions/runs/52180319783).
+
+20 regions: 318 lines.
+
+For every region of this country: where the sources disagree, which lines are not in the list and why, and which leave soon. A part that is not here has nothing to report.
+
+[the list](../../formats/enigma2/terrestrial/fi.xml) · [the origin of every value](../../provenance/terrestrial/fi.json) · [all countries and positions](../README.md)
+
+## Regions (20)
+
+| Region | Lines | Last changed | Places | Waiting to be removed |
+|---|---|---|---|---|
+| Finland: channels in use (FI-allchannelsinuse) | 28 | 2026-07-01 (dtv-scan-tables) | every place of the lists per area; Anjalankoski Ruotila; Enontekio Ahovaara; Fiskars; Hameenlinna Painokangas; Honkajoki Teollisuustie; Inari Saarineitamovaara; Jalasjarvi; Jamsankoski; Joensuu Vestinkallio; Joroinen Puukkola; Joutsa Lankia; Joutseno; Kaavi Sivakkavaara; Kajaani Pollyvaara; Kangaslampi; Kangasniemi Turkinmaki; Kankaanpaa Tapala; Karigasniemi; Kaunispaa; Kerimaki; Keuruu Hantamaki; Kiihtelysvaara; Kilpisjarvi; Koli; Korpilahti Vaarunvuori; Korppoo; Kuhmo Niva; Kurikka Santavuori; Kustavi Viherlahti; Kuusamo Hamppulampi; Kyyjarvi Noposenaho; Lahti; Lavia; Luopioinen; Mantta; Muonio Olostunturi; Nilsia; Nilsia Keski Siikajarvi; Nilsia Pisa; Nokia Siuro; Nummi Pusula Hoynola; Nuorgam Njallavaara; Nuorgam Raja; Nurmes Kortevaara; Parkano Sopukallio; Pello Ratasvaara; Pernaja; Porvoo Suomenkyla; Pudasjarvi Kangasvaara; Pyhatunturi; Pyhavuori; Pylkonmaki Karankajarvi; Ranua Haasiomaa; Rovaniemi Karhuvaara; Rovaniemi Rantalaki; Rovaniemi Sorvijarvi; Ruka; Ruovesi Storminiemi; Salla Sallatunturi; Salo Isokyla; Simo Viantie; Sipoo Norrkulla; Soini Keisala; Sulkava Vaatalanmaki; Taivalkoski Taivalvaara; Tammisaari; Turku; Utsjoki Outakoski; Utsjoki Polvarniemi; Utsjoki Rovisuvanto; Utsjoki Tenola; Uusikaupunki Orivo; Vaasa; Valtimo; Vammala Jyranvuori; Vammala Roismala; Vammala Savi; Varpaisjarvi Honkamaki; Virrat Lappavuori; Vuokatti; Yllas; Yllasjarvi | 0 |
+| Finland: Etelä-Karjala, all sites (FI-etelakarjalaallsites) | 8 | 2026-07-01 (dtv-scan-tables) | Lappeenranta Joutseno; Parikkala; Rautjärvi Simpele | 0 |
+| Finland: Etelä-Pohjanmaa, all sites (FI-etelapohjanmaaallsites) | 16 | 2026-07-01 (dtv-scan-tables) | Alajärvi; Ilmajoki Santavuori; Kurikka Jalasjärvi; Kurikka Kesti; Lapua; Soini; Ähtäri | 0 |
+| Finland: Etelä-Savo, all sites (FI-etelasavoallsites) | 16 | 2026-07-01 (dtv-scan-tables) | Juva; Kangasniemi; Mikkeli; Mäntyharju; Pieksämäki Halkokumpu; Savonlinna Kerimäki; Sulkava | 0 |
+| Finland: Kainuu, all sites (FI-kainuuallsites) | 20 | 2026-07-01 (dtv-scan-tables) | Hyrynsalmi; Hyrynsalmi Kypärävaara; Hyrynsalmi Paljakka; Kajaani; Kuhmo Haukela; Kuhmo Iivantiira; Kuhmo Lentiira; Paltamo Kivesjärvi; Puolanka; Ristijärvi; Sotkamo Vuokatti; Suomussalmi Ala-Vuokki; Suomussalmi Juntusranta; Suomussalmi Myllylahti; Suomussalmi Ämmänsaari | 0 |
+| Finland: Kanta-Häme, all sites (FI-kantahameallsites) | 4 | 2026-07-01 (dtv-scan-tables) | Forssa Langaton Yhteisantenni; Hämeenlinna; Tammela | 0 |
+| Finland: Keski-Pohjanmaa, all sites (FI-keskipohjanmaaallsites) | 7 | 2026-07-01 (dtv-scan-tables) | Kaustinen Snåre Kaustinen; Kokkola Snåre Kåtölandet; Lestijärvi; Perho | 0 |
+| Finland: Keski-Suomi, all sites (FI-keskisuomiallsites) | 23 | 2026-07-01 (dtv-scan-tables) | Joutsa; Jyväskylä; Jyväskylä Vaajakoski; Jyväskylä Vaarunvuori; Jämsä Halli; Jämsä Jämsänkoski; Jämsä Kaipola; Jämsä Matkosvuori; Jämsä Ouninpohja; Karstula; Keuruu; Keuruu Haapamäki; Kyyjärvi Möttönen; Laukaa; Laukaa Vihtavuori; Luhanka; Pihtipudas; Saarijärvi; Saarijärvi Kalmari; Saarijärvi Mahlu; Saarijärvi Pylkönmäki; Uurainen Kyynämöinen; Äänekoski; Äänekoski Konginkangas; Äänekoski Langaton Yhteisantenni; Äänekoski Lintulahti | 0 |
+| Finland: Kymenlaakso, all sites (FI-kymenlaaksoallsites) | 3 | not known | Kouvola Anjalankoski | 0 |
+| Finland: Lappi, all sites (FI-lappiallsites) | 22 | 2026-07-01 (dtv-scan-tables) | Enontekiö Hetta; Enontekiö Kilpisjärvi; Enontekiö Kuttanen; Enontekiö Raattama; Inari; Inari Ivalo; Inari Jänispää; Inari Kaunispää; Inari Näätämö; Inari Rajajooseppi; Kemi; Kemijärvi Suomutunturi; Kittilä Sirkka; Kolari Kaltio; Kolari Vuolittaja; Kolari Ylläs; Kolari Ylläsjärvi; Muonio; Pelkosenniemi Pyhätunturi; Pello; Pello Ratasjärvi; Posio; Ranua; Ranua Leppiaho; Rovaniemi; Rovaniemi Ala-Nampa; Rovaniemi Kaihuanvaara; Rovaniemi Marasenkallio; Rovaniemi Marrasjärvi; Rovaniemi Meltaus; Rovaniemi Sonka; Salla; Salla Hirvasvaara; Salla Ihistysjänkä; Salla Naruska; Salla Sarivaara; Savukoski Martti; Savukoski Tanhua; Simo; Sodankylä Pittiövaara; Sodankylä Vuotso; Tervola; Utsjoki; Utsjoki Karigasniemi; Utsjoki Nuorgam; Utsjoki Nuorgam-Raja; Utsjoki Nuvvus; Ylitornio Ainiovaara; Ylitornio Raanujärvi | 0 |
+| Finland: Pirkanmaa, all sites (FI-pirkanmaaallsites) | 20 | 2026-07-01 (dtv-scan-tables) | Hämeenkyrö Kyröskoski; Ikaalinen; Ikaalinen Riitiala; Juupajoki Kopsamo; Kihniö; Kuhmoinen; Kuhmoinen Harjunsalmi; Kuhmoinen Puukkoinen; Mänttä-Vilppula Mänttä; Nokia; Nokia Linnavuori; Orivesi Talviainen; Parkano; Pälkäne Luopioinen; Ruovesi; Sastamala Jyränvuori; Sastamala Sävi; Sastamala Vammala; Tampere; Tampere Pyynikki; Virrat | 0 |
+| Finland: Pohjanmaa, all sites (FI-pohjanmaaallsites) | 7 | 2026-07-01 (dtv-scan-tables) | Kaskinen Blomträsket Kaskinen; Kristiinankaupunki Blomträsket Blomträsket; Kristiinankaupunki Pyhävuori; Kruunupyy; Kruunupyy Snåre Norrby; Kruunupyy Snåre Snåre; Maalahti Museigatan Maalahti; Mustasaari Museigatan Museigatan; Mustasaari Vaasa; Närpiö Blomträsket Norrnäs; Närpiö Blomträsket Pirttikylä; Närpiö Blomträsket Töjby; Närpiö Blomträsket Varberget; Närpiö Blomträsket Ylimarkku; Pedersöre Snåre Forsby; Pedersöre Snåre Lillby; Pietarsaari Snåre Hult; Uusikaarlepyy Snåre Ekola; Uusikaarlepyy Snåre Juutas 1; Uusikaarlepyy Snåre Juutas 2; Vaasa Museigatan Vähäkyrö; Vöyri Museigatan Kimo; Vöyri Museigatan Oravainen; Vöyri Museigatan Särkimo 1; Vöyri Museigatan Särkimo 2; Vöyri Museigatan Vöyri | 0 |
+| Finland: Pohjois-Karjala, all sites (FI-pohjoiskarjalaallsites) | 14 | 2026-07-01 (dtv-scan-tables) | Heinävesi; Joensuu; Joensuu Kiihtelysvaara; Lieksa Koli; Nurmes; Nurmes Konnanvaara; Nurmes Valtimo | 0 |
+| Finland: Pohjois-Pohjanmaa, all sites (FI-pohjoispohjanmaaallsites) | 19 | 2026-07-01 (dtv-scan-tables) | Haapavesi; Ii Raiskio; Kalajoki; Kuusamo; Kuusamo Hossa; Kuusamo Ruka; Oulu; Pudasjärvi; Pudasjärvi Hirvaskoski; Pudasjärvi Iso-Syöte; Pudasjärvi Pauvankangas; Raahe Mestauskallio; Raahe Piehinki; Taivalkoski; Taivalkoski Taivalkoski-Kk; Vaala | 0 |
+| Finland: Pohjois-Savo, all sites (FI-pohjoissavoallsites) | 17 | 2026-07-01 (dtv-scan-tables) | Iisalmi; Joroinen Huutokoski; Kaavi Luikonlahti; Kuopio; Kuopio Keski-Siikajärvi; Kuopio Nilsiä; Kuopio Pisa; Lapinlahti Varpaisjärvi; Rautavaara Angervikko; Siilinjärvi; Varkaus Kangaslampi | 0 |
+| Finland: Päijät-Häme, all sites (FI-paijathameallsites) | 16 | 2026-07-01 (dtv-scan-tables) | Hartola; Heinola; Hollola Lahti; Padasjoki; Padasjoki Arrakoski; Sysmä Liikola | 0 |
+| Finland: Satakunta, all sites (FI-satakuntaallsites) | 12 | 2026-07-01 (dtv-scan-tables) | Eurajoki; Kankaanpää; Kankaanpää Honkajoki; Karvia; Pori; Pori Lavia | 0 |
+| Finland: Uusimaa, all sites (FI-uusimaaallsites) | 15 | 2026-07-01 (dtv-scan-tables) | Espoo; Hanko; Helsinki Langaton Yhteisantenni; Hyvinkää; Karkkila; Lohja; Lohja Pusula; Loviisa Pernaja; Porvoo; Raasepori Fiskars; Raasepori Kopparö; Raasepori Tammisaari; Sipoo; Vantaa Hakunila | 0 |
+| Finland: Varsinais-Suomi, all sites (FI-varsinaissuomiallsites) | 15 | 2026-07-01 (dtv-scan-tables) | Kaarina Turku; Kustavi; Loimaa; Oripää; Parainen Houtskari; Parainen Korppoo; Salo; Salo Langaton Yhteisantenni; Salo Vilniemi; Uusikaupunki; Vehmaa | 0 |
+| Finland: all possible channels (FI-allchannelsscanlist) | 36 | worked out | - | 0 |
+
+## Check these lines (6)
+
+| Region | Line | Check | Found |
+|---|---|---|---|
+| Finland: channels in use (FI-allchannelsinuse) | 470 MHz | off the 8 MHz channel raster of UHF (European plan) | 4000 kHz off the 8 MHz raster of UHF |
+| Finland: Kanta-Häme, all sites (FI-kantahameallsites) | 470 MHz | off the 8 MHz channel raster of UHF (European plan) | 4000 kHz off the 8 MHz raster of UHF |
+| Finland: Keski-Suomi, all sites (FI-keskisuomiallsites) | 470 MHz | off the 8 MHz channel raster of UHF (European plan) | 4000 kHz off the 8 MHz raster of UHF |
+| Finland: Uusimaa, all sites (FI-uusimaaallsites) | 470 MHz | off the 8 MHz channel raster of UHF (European plan) | 4000 kHz off the 8 MHz raster of UHF |
+| Finland: Varsinais-Suomi, all sites (FI-varsinaissuomiallsites) | 470 MHz | off the 8 MHz channel raster of UHF (European plan) | 4000 kHz off the 8 MHz raster of UHF |
+| the whole country | channels 5, 6, 7, 8, 9, 10, 11, 12, 21 | compared with Traficom | at no site of the official list |
