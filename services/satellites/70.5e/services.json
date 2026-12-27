@@ -1,0 +1,9 @@
+{"format": "dvb-tuning-services", "version": 1, "delivery": "satellite", "group": "70.5E", "generated": "2026-12-27", "summary": {"transponders": 3, "services": 3, "new": 0, "gone": 0, "kept_missing": 0, "receivers": 0},
+ "transponders": [
+  {"namespace": "02c1b0ec", "tsid": 0, "onid": 0, "position": 705, "frequency": 12524000, "polarization": "V", "symbol_rate": 1600000, "fec": "5/6", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "Alanwar TV 2", "provider": "", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "02c1b11f", "tsid": 1, "onid": 65535, "position": 705, "frequency": 12575000, "polarization": "V", "symbol_rate": 1500000, "fec": "3/4", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 203, "name": "Thaqalayn TV", "provider": "", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "02c1b18a", "tsid": 1, "onid": 1, "position": 705, "frequency": 12682000, "polarization": "V", "symbol_rate": 16046000, "fec": "1/2", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "MTA 7 Asia", "provider": "M-Three satcom", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]}
+ ]}
