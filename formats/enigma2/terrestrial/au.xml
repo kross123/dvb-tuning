@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<locations>
+	<terrestrial name="Australia: channels in use (Australia DVB-T)" flags="5" countrycode="AUS" id="au:in-use" channelplan="australia" oldnames="All regions, Australia, (DVB-T)">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="198525000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="198625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="205625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="529500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="536500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="536625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="543500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="543625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="550500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="550625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="557500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="557625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="564500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="564625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="571500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="571625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="578500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="578625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="585498000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="585500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="585625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="592500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="592625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="599500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="606500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="613498000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="613500000" bandwidth="3" constellation="3" />
+		<transponder centre_frequency="620500000" bandwidth="3" constellation="3" />
+		<transponder centre_frequency="627498000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="627500000" bandwidth="3" constellation="3" />
+		<transponder centre_frequency="627625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="634500000" bandwidth="3" constellation="3" />
+		<transponder centre_frequency="641500000" bandwidth="3" constellation="3" />
+		<transponder centre_frequency="648500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="648625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="655500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="662500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="662625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="669500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="669625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="676500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="683500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="683625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="690500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Australia: ACT, all sites (Australia DVB-T)" flags="5" countrycode="AUS" id="au:area:AU-ACT" channelplan="australia" oldnames="Canberra (Australia DVB-T)">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="2" code_rate_hp="2" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="543500000" bandwidth="1" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="578500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="585500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="592500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="599500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="606500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="620500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="627500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="634500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="641500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="648500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Australia: EXT, all sites (Australia DVB-T)" flags="5" countrycode="AUS" id="au:area:ext" channelplan="australia">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="529500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="571500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="578500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="585500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="592500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="599500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="613500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="620500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="627500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="634500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="641500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="655500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="669500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Australia: NSW, all sites (Australia DVB-T)" flags="5" countrycode="AUS" id="au:area:AU-NSW" channelplan="australia" oldnames="Newcastle (Australia DVB-T)|Sydney (Australia DVB-T)|Wollongong (Australia DVB-T)">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191625000" bandwidth="1" constellation="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="198625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226625000" bandwidth="1" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="529500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="536500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="536625000" bandwidth="1" constellation="0" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="543500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="550500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="550625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="557500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="557625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="564500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="571500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="578500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="585500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="592500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="599500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="606500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="613500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="620500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="627500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="634500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="641500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="648500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="655500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="662500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="669500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="676500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="683500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="690500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Australia: NT, all sites (Australia DVB-T)" flags="5" countrycode="AUS" id="au:area:AU-NT" channelplan="australia" oldnames="Darwin (Australia DVB-T)">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="205625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="529500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="536625000" bandwidth="1" constellation="2" code_rate_hp="1" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="543500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="543625000" bandwidth="1" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="550625000" bandwidth="1" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="557500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="557625000" bandwidth="1" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="564625000" bandwidth="1" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="571500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="578500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="585500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="592500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="599500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="606500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="613500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="620500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="627500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="634500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="641500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="648500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="655500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="662500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="669500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="676500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="683500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="690500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Australia: QLD, all sites (Australia DVB-T)" flags="5" countrycode="AUS" id="au:area:AU-QLD" channelplan="australia" oldnames="Brisbane (Australia DVB-T)|Cairns (Australia DVB-T)|Gold Coast (Australia DVB-T)|Sunshine Coast (Australia DVB-T)|Toowoomba (Australia DVB-T)|Townsville (Australia DVB-T)">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191625000" bandwidth="1" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="198625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="205625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="529500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="536500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="543500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="550500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="557500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="564500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="571500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="578500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="585500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="592500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="599500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="606500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="613500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="620500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="627500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="634500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="641500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="648500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="655500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="662500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="669500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="669625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="676500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="683500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="683625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="690500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Australia: SA, all sites (Australia DVB-T)" flags="5" countrycode="AUS" id="au:area:AU-SA" channelplan="australia" oldnames="Adelaide (Australia DVB-T)">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="2" code_rate_hp="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="529500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="536500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="543500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="550500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="557500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="564500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="571500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="571625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="578500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="578625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="585500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="585625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="592500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="592625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="599500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="606500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="613500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="620500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="627500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="634500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="641500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="648500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="655500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="662500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="669500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="676500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="683500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="690500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Australia: TAS, all sites (Australia DVB-T)" flags="5" countrycode="AUS" id="au:area:AU-TAS" channelplan="australia" oldnames="Hobart (Australia DVB-T)">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184625000" bandwidth="1" constellation="2" code_rate_hp="2" guard_interval="2" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="529500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="536500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="543500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="550500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="557500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="564500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="571500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="578500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="585500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="592500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="599500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="606500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="613500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="620500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="627500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="627625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="634500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="641500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="648500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="648625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="655500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="662500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="669500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="676500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="683500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="690500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Australia: VIC, all sites (Australia DVB-T)" flags="5" countrycode="AUS" id="au:area:AU-VIC" channelplan="australia" oldnames="Geelong (Australia DVB-T)|Melbourne (Australia DVB-T)">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191625000" bandwidth="1" constellation="2" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="212500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="529500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="536500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="543500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="550500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="557500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="557625000" bandwidth="1" constellation="0" guard_interval="1" transmission_mode="1" hierarchy_information="0" system="0" />
+		<transponder centre_frequency="564500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="571500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="578500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="585500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="592500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="599500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="606500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="613500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="620500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="627500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="634500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="641500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="648500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="655500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="662500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="669500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="676500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="683500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="690500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Australia: WA, all sites (Australia DVB-T)" flags="5" countrycode="AUS" id="au:area:AU-WA" channelplan="australia" oldnames="Perth (Australia DVB-T)">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="198625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="205625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="529500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="536500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="543500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="550500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="557500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="557625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="564500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="571500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="571625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="578500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="585500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="592500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="599500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="606500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="613500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="620500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="627500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="634500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="641500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="648500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="655500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="662500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="662625000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="669500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="676500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="683500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="690500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Australia: all possible channels (Australia DVB-T)" flags="5" countrycode="AUS" id="au:possible" channelplan="australia">
+		<transponder centre_frequency="177500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="212500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="219500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="529500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="536500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="543500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="550500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="557500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="564500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="571500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="578500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="585500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="592500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="599500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="606500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="613500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="620500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="627500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="634500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="641500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="648500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="655500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="662500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="669500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="676500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="683500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="690500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+</locations>
