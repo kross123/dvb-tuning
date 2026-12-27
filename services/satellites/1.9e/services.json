@@ -1,0 +1,61 @@
+{"format": "dvb-tuning-services", "version": 1, "delivery": "satellite", "group": "1.9E", "generated": "2026-12-27", "summary": {"transponders": 11, "services": 47, "new": 0, "gone": 0, "kept_missing": 0, "receivers": 0},
+ "transponders": [
+  {"namespace": "00130000", "tsid": 26, "onid": 3, "position": 19, "frequency": 12073000, "polarization": "H", "symbol_rate": 30000000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 603, "name": "VNT", "provider": "Neosat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 606, "name": "Ambience TV", "provider": "Neosat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 618, "name": "Radio N-Joy", "provider": "Neosat", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 619, "name": "Radio Z-Rock", "provider": "Neosat", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 620, "name": "Radio Veselina", "provider": "Neosat", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00130000", "tsid": 25, "onid": 3, "position": 19, "frequency": 12092000, "polarization": "V", "symbol_rate": 30000000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 597, "name": "Radio Veronika", "provider": "Neosat", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 598, "name": "The Voice Bulgaria", "provider": "Neosat", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 599, "name": "Magic FM", "provider": "Neosat", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00130000", "tsid": 12, "onid": 3, "position": 19, "frequency": 12111000, "polarization": "H", "symbol_rate": 30000000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 79, "name": "EuroNews English", "provider": "Neosat", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00130000", "tsid": 24, "onid": 3, "position": 19, "frequency": 12169000, "polarization": "V", "symbol_rate": 30000000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 540, "name": "TVR International", "provider": "Neosat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 554, "name": "Kanal 0", "provider": "Neosat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 566, "name": "Radio 1", "provider": "Neosat", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 567, "name": "BG Radio", "provider": "Neosat", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 568, "name": "Eparkhiiski Glas", "provider": "Neosat", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 569, "name": "BNR Horizont", "provider": "Neosat", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 570, "name": "Darik Radio", "provider": "Neosat", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00130000", "tsid": 21, "onid": 3, "position": 19, "frequency": 12207000, "polarization": "V", "symbol_rate": 30000000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 260, "name": "Evrokom", "provider": "Neosat", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 261, "name": "Sky News International", "provider": "Neosat", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 263, "name": "Fen Folk", "provider": "Neosat", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 269, "name": "BNT 4", "provider": "Neosat", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00130000", "tsid": 16, "onid": 3, "position": 19, "frequency": 12303000, "polarization": "H", "symbol_rate": 30000000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 164, "name": "TV 1", "provider": "Neosat", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 167, "name": "Bulgaria 24", "provider": "Neosat", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 170, "name": "Rodina", "provider": "Neosat", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00130000", "tsid": 19, "onid": 3, "position": 19, "frequency": 12322000, "polarization": "V", "symbol_rate": 30000000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 227, "name": "CNBC Europe", "provider": "Neosat", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 230, "name": "VTK", "provider": "Neosat", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 231, "name": "Planeta Folk", "provider": "Neosat", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00130000", "tsid": 15, "onid": 3, "position": 19, "frequency": 12341000, "polarization": "H", "symbol_rate": 30000000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 145, "name": "Balkanika Music TV", "provider": "Neosat", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00130000", "tsid": 14, "onid": 3, "position": 19, "frequency": 12360000, "polarization": "V", "symbol_rate": 30000000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 104, "name": "France 24 English", "provider": "Neosat", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 109, "name": "CNN International Europe", "provider": "Neosat", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 111, "name": "France 24 Français", "provider": "Neosat", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 115, "name": "Nastoyashcheye Vremya", "provider": "Neosat", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 128, "name": "TV5Monde Europe", "provider": "Neosat", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00130000", "tsid": 23, "onid": 3, "position": 19, "frequency": 12380000, "polarization": "H", "symbol_rate": 30000000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 504, "name": "TV Shumen", "provider": "Neosat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 507, "name": "NHK World Japan", "provider": "Neosat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 514, "name": "Arirang World", "provider": "Neosat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 522, "name": "ERT Cosmos", "provider": "Neosat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 523, "name": "RIK Sat", "provider": "Neosat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 530, "name": "TRT World", "provider": "Neosat", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 533, "name": "Freedom", "provider": "Neosat", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 534, "name": "Kanal 3", "provider": "Neosat", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 538, "name": "Radio Vega+", "provider": "Neosat", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 539, "name": "Radio Ultra", "provider": "Neosat", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00130000", "tsid": 10, "onid": 2, "position": 19, "frequency": 12456000, "polarization": "H", "symbol_rate": 30000000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 207, "name": "DW English", "provider": "Neosat", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 426, "name": "Espreso TV", "provider": "Neosat", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 434, "name": "DM Sat", "provider": "Neosat", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 437, "name": "TVE Internacional Europa", "provider": "Neosat", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 440, "name": "RTP Mundo", "provider": "Neosat", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]}
+ ]}
