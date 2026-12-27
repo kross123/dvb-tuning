@@ -1,0 +1,43 @@
+{"format": "dvb-tuning-services", "version": 1, "delivery": "satellite", "group": "21.5E", "generated": "2026-12-27", "summary": {"transponders": 10, "services": 30, "new": 0, "gone": 0, "kept_missing": 1, "receivers": 0},
+ "transponders": [
+  {"namespace": "00d7aaa7", "tsid": 2, "onid": 0, "position": 215, "frequency": 10919000, "polarization": "V", "symbol_rate": 30000000, "fec": "1/2", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 51, "name": "CCTV 1", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 52, "name": "CCTV 2", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 53, "name": "CCTV 3", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 54, "name": "CCTV 4 Asia", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 55, "name": "CCTV 5", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 56, "name": "CHC Fan Movies", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 57, "name": "CCTV 5+", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 58, "name": "CCTV 8", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 59, "name": "CCTV 7", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 60, "name": "CCTV 13", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 61, "name": "CCTV 6", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 62, "name": "CCTV 9", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 64, "name": "Dragon TV International", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 65, "name": "Hunan TV International", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 66, "name": "Jiangsu Satellite TV", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 67, "name": "Zhejiang Satellite TV International", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 68, "name": "Anhui Satellite TV", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 70, "name": "Phoenix InfoNews Channel", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 1114, "name": "Dragon TV International", "provider": "Chinese mux", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27", "missing_days": ["2026-12-27"]}]},
+  {"namespace": "00d72cf4", "tsid": 1, "onid": 1, "position": 215, "frequency": 11508000, "polarization": "H", "symbol_rate": 2900000, "fec": "3/4", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 7907, "name": "Iran Press", "provider": "", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00d7acf5", "tsid": 12, "onid": 65535, "position": 215, "frequency": 11509000, "polarization": "V", "symbol_rate": 2963000, "fec": "5/6", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "Ronahî TV", "provider": "", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00d72d00", "tsid": 1, "onid": 65535, "position": 215, "frequency": 11520000, "polarization": "H", "symbol_rate": 2857000, "fec": "5/6", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "Libya Alrasmia Channel", "provider": "", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00d70000", "tsid": 69, "onid": 2048, "position": 215, "frequency": 11559000, "polarization": "V", "symbol_rate": 5000000, "fec": "5/6", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "MBC Masr", "provider": "MBC Masr", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 2, "name": "MBC Masr 2", "provider": "MBC Masr", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00d70000", "tsid": 65, "onid": 2048, "position": 215, "frequency": 11564000, "polarization": "V", "symbol_rate": 3333000, "fec": "5/6", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "MBC Masr", "provider": "", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00d72d39", "tsid": 1, "onid": 1, "position": 215, "frequency": 11577000, "polarization": "H", "symbol_rate": 512000, "fec": "2/3", "system": "DVB-S", "modulation": "QPSK", "services": [
+   {"sid": 1000, "name": "Medi 1 Radio", "provider": "Medi 1 Radio", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 2000, "name": "Medi 1 Afrique", "provider": "Medi 1 Radio", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00d7ad3f", "tsid": 1, "onid": 1, "position": 215, "frequency": 11583000, "polarization": "V", "symbol_rate": 2850000, "fec": "7/8", "system": "DVB-S", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "MBC", "provider": "", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00d7ad97", "tsid": 1, "onid": 65535, "position": 215, "frequency": 11671000, "polarization": "V", "symbol_rate": 2917000, "fec": "3/4", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "Libya Sport TV 2", "provider": "", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00d70000", "tsid": 5, "onid": 1, "position": 215, "frequency": 11678000, "polarization": "V", "symbol_rate": 2850000, "fec": "7/8", "system": "DVB-S", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "Al Hadath", "provider": "", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]}
+ ]}
