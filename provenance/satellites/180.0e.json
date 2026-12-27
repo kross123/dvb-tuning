@@ -1,0 +1,22 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "180.0e",
+ "satellites": [
+  {"position": 1800, "name": "180.0E Ku-band Intelsat 18", "changed": {"lyngsat": {"date": "2026-09-30"}}, "lines": [
+   {"line": "10986 H 45000 DVB-S2 QPSK 8/9", "frequency": 10986000, "symbol_rate": 45000000, "sources": ["lyngsat"]},
+   {"line": "11066 H 45000 DVB-S2 QPSK 8/9", "frequency": 11066000, "symbol_rate": 45000000, "sources": ["lyngsat"]},
+   {"line": "11075 V 45000 DVB-S2 8PSK 2/3", "frequency": 11075000, "symbol_rate": 45000000, "sources": ["lyngsat"]},
+   {"line": "11102 H 15000 DVB-S2 QPSK 3/4", "frequency": 11102000, "symbol_rate": 15000000, "sources": ["lyngsat"]},
+   {"line": "11155 H 30000 DVB-S2 8PSK 5/6", "frequency": 11155000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11155 V 30000 DVB-S2 8PSK 5/6", "frequency": 11155000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11513 H 3750 DVB-S2 QPSK 3/5", "frequency": 11513000, "symbol_rate": 3750000, "sources": ["lyngsat"]}
+  ]},
+  {"position": 1801, "name": "180.0E C-band Intelsat 18", "changed": {"lyngsat": {"date": "2026-12-17"}}, "lines": [
+   {"line": "4055 L 30000 DVB-S2 8PSK 2/3", "frequency": 4055000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4095 R 30000 DVB-S2 QPSK 3/4", "frequency": 4095000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
