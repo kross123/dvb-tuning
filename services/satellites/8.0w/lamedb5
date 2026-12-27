@@ -1,0 +1,288 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 8.0W, generated 2026-12-27; 25 transponders, 260 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:0dbf0000:1f5f:077e,s:3826000:13830000:3:8:-81:2:0:1:1:0:2
+t:0dbf0ef8:0001:0001,s:3832000:7585000:2:2:-81:2:0:1:2:0:2
+t:0dbf0000:0008:0088,s:3852000:14167000:3:3:-81:2:0:1:2:0:2
+t:0dbf0000:0001:22d4,s:3896000:3500000:2:4:-81:2:0:1:1:0:2
+t:0dbf0000:1fbd:0001,s:3925000:30000000:3:4:-81:2:0:1:1:0:2
+t:0dbf0000:1f87:077e,s:3964000:4166000:3:1:-81:2:0:1:1:0:2
+t:0dbf8f89:0001:ffff,s:3977000:3410000:3:2:-81:2:0:1:2:0:2
+t:0dc00000:01f4:5000,s:10727000:27500000:0:5:-80:2:0
+t:0dc00000:0320:5000,s:10971000:27500000:0:5:-80:2:0
+t:0dc00000:4ee8:077e,s:10971000:27500000:1:3:-80:2:0
+t:0dc00000:0208:02be,s:11013000:27500000:1:4:-80:2:0
+t:0dc00000:00c8:077e,s:11054000:27500000:0:2:-80:2:0:1:2:0:2
+t:0dc00000:7594:077e,s:11054000:27500000:1:2:-80:2:0:1:2:0:2
+t:0dc02b58:0008:ffff,s:11096000:27500000:0:5:-80:2:0
+t:0dc00000:0001:002a,s:11137000:27500000:0:4:-80:2:0:1:2:0:2
+t:0dc00000:0049:0800,s:11137000:27500000:1:3:-80:2:0:1:2:0:2
+t:0dc00000:004a:0800,s:11179000:27500000:1:4:-80:2:0
+t:0dc00000:0190:5000,s:11564000:27500000:0:4:-80:2:0:1:2:0:2
+t:0dc00000:eac4:077e,s:12521000:27500000:0:2:-80:2:0:1:2:0:2
+t:0dc00000:0048:0001,s:12563000:27500000:0:4:-80:2:0
+t:0dc00000:01bc:0001,s:12620000:890000:1:1:-80:2:0
+t:0dc0b14d:0001:0001,s:12621000:468000:1:3:-80:2:0:1:1:0:2
+t:0dc00000:0384:5000,s:12646000:27500000:0:5:-80:2:0
+t:0dc00000:ffdc:0001,s:12687000:27500000:0:5:-80:2:0
+t:0dc00000:004b:0800,s:12729000:27500000:0:4:-80:2:0
+s:0169:0dbf0000:1f5f:077e:22:0:0,"Télé Congo"
+s:016a:0dbf0000:1f5f:077e:2:0:0,"Radio Congo"
+s:016c:0dbf0000:1f5f:077e:22:0:0,"Equidia Pro 1"
+s:016d:0dbf0000:1f5f:077e:25:0:0,"Equi Africa"
+s:0001:0dbf0ef8:0001:0001:22:0:0,"CRTV",p:CRTV
+s:0002:0dbf0ef8:0001:0001:25:0:0,"CRTV News",p:CRTV
+s:0003:0dbf0ef8:0001:0001:25:0:0,"CRTV Sports and Entertainment",p:CRTV
+s:0001:0dbf0000:0008:0088:25:0:0,"ZNBC TV 3",p:TopStar
+s:0003:0dbf0000:0008:0088:22:0:0,"Mozo TV",p:TopStar
+s:0005:0dbf0000:0008:0088:22:0:0,"Parliament TV",p:TopStar
+s:0006:0dbf0000:0008:0088:31:0:0,"Zanis TV",p:TopStar
+s:0009:0dbf0000:0008:0088:22:0:0,"ZNBC TV 4",p:TopStar
+s:0058:0dbf0000:0008:0088:22:0:0,"Revelation TV",p:TopStar
+s:0059:0dbf0000:0008:0088:22:0:0,"Crown TV",p:TopStar
+s:005b:0dbf0000:0008:0088:22:0:0,"Sun FM TV",p:TopStar
+s:005c:0dbf0000:0008:0088:22:0:0,"Beats TV",p:TopStar
+s:005d:0dbf0000:0008:0088:31:0:0,"Musanza TV",p:TopStar
+s:005e:0dbf0000:0008:0088:31:0:0,"Sun Sports TV",p:TopStar
+s:0062:0dbf0000:0008:0088:22:0:0,"Q TV",p:TopStar
+s:0065:0dbf0000:0008:0088:22:0:0,"ZNBC TV 1",p:TopStar
+s:0066:0dbf0000:0008:0088:22:0:0,"ZNBC TV 2",p:TopStar
+s:0067:0dbf0000:0008:0088:22:0:0,"ZNBC TV 3",p:TopStar
+s:006b:0dbf0000:0008:0088:22:0:0,"ABN TV",p:TopStar
+s:0070:0dbf0000:0008:0088:22:0:0,"Promise TV",p:TopStar
+s:0079:0dbf0000:0008:0088:22:0:0,"Light TV",p:TopStar
+s:0080:0dbf0000:0008:0088:22:0:0,"NAC 28 TV",p:TopStar
+s:0096:0dbf0000:0008:0088:22:0:0,"KBN TV",p:TopStar
+s:00ab:0dbf0000:0008:0088:22:0:0,"Mafken TV",p:TopStar
+s:012d:0dbf0000:0008:0088:22:0:0,"Prime TV",p:TopStar
+s:01c2:0dbf0000:0008:0088:31:0:0,"Hope Channel Zambia",p:TopStar
+s:0200:0dbf0000:0008:0088:31:0:0,"Lumen TV",p:TopStar
+s:0dfc:0dbf0000:0001:22d4:25:0:0,"TVE Internacional Europa"
+s:0dfd:0dbf0000:0001:22d4:2:0:0,"RNE Radio Nacional"
+s:0e01:0dbf0000:0001:22d4:2:0:0,"Radio Exterior"
+s:00c9:0dbf0000:1fbd:0001:22:0:0,"ESPN Africa",p:Vivacom MCPC
+s:00ca:0dbf0000:1fbd:0001:22:0:0,"ESPN 2 Africa",p:Vivacom MCPC
+s:00cb:0dbf0000:1fbd:0001:22:0:0,"National Geographic South Africa",p:Vivacom MCPC
+s:00cc:0dbf0000:1fbd:0001:22:0:0,"National Geographic Wild South Africa",p:Vivacom MCPC
+s:00d6:0dbf0000:1fbd:0001:22:0:0,"FashionTV Africa",p:Vivacom MCPC
+s:00d7:0dbf0000:1fbd:0001:22:0:0,"Nina Novelas English",p:Vivacom MCPC
+s:00d8:0dbf0000:1fbd:0001:22:0:0,"Nina Novelas Français",p:Vivacom MCPC
+s:0321:0dbf0000:1fbd:0001:2:0:0,"Monte Carlo Doualiya",p:Vivacom MCPC
+s:0322:0dbf0000:1fbd:0001:2:0:0,"RFI Français",p:Vivacom MCPC
+s:0341:0dbf0000:1fbd:0001:2:0:0,"RFI Langues 1",p:Vivacom MCPC
+s:0342:0dbf0000:1fbd:0001:2:0:0,"RFI Langues 2",p:Vivacom MCPC
+s:0343:0dbf0000:1fbd:0001:2:0:0,"RFI Musique",p:Vivacom MCPC
+s:0344:0dbf0000:1fbd:0001:2:0:0,"RFI Diverse 1",p:Vivacom MCPC
+s:0345:0dbf0000:1fbd:0001:2:0:0,"RFI Diverse 2",p:Vivacom MCPC
+s:0346:0dbf0000:1fbd:0001:2:0:0,"RFI Diverse 3",p:Vivacom MCPC
+s:06f4:0dbf0000:1f87:077e:2:0:0,"Radio Notre Dame International"
+s:006c:0dbf8f89:0001:ffff:25:0:0,"Télé Congo"
+s:127a:0dc00000:01f4:5000:1:0:0,"Asil TV",p:Gulfsat
+s:1284:0dc00000:01f4:5000:25:0:0,"Waar TV",p:Gulfsat
+s:128e:0dc00000:01f4:5000:1:0:0,"UTV",p:Gulfsat
+s:12c0:0dc00000:01f4:5000:25:0:0,"Alnajaf Alashraf",p:Gulfsat
+s:12de:0dc00000:01f4:5000:25:0:0,"Libya Alyoum Channel",p:Gulfsat
+s:1324:0dc00000:01f4:5000:25:0:0,"Saout Al-Aqila TV",p:Gulfsat
+s:1338:0dc00000:01f4:5000:25:0:0,"Quran TV",p:Gulfsat
+s:1342:0dc00000:01f4:5000:25:0:0,"Karbala TV",p:Gulfsat
+s:1356:0dc00000:01f4:5000:25:0:0,"Karbala Documentary",p:Gulfsat
+s:1720:0dc00000:01f4:5000:1:0:0,"The Kingdom Sat",p:Gulfsat
+s:173e:0dc00000:01f4:5000:25:0:0,"Al-Waqie TV",p:Gulfsat
+s:175c:0dc00000:01f4:5000:2:0:0,"Holy Rawda Al-Husseiniya Radio",p:Gulfsat
+s:1932:0dc00000:01f4:5000:25:0:0,"Al Awhad TV",p:Gulfsat
+s:1446:0dc00000:0320:5000:1:0:0,"Alaraby TV",p:My TV
+s:1450:0dc00000:0320:5000:25:0:0,"Al Hiwar TV",p:My TV
+s:145a:0dc00000:0320:5000:22:0:0,"Al Baraka",p:My TV
+s:1464:0dc00000:0320:5000:25:0:0,"Al-Mahdi Satellite Channel",p:My TV
+s:146e:0dc00000:0320:5000:25:0:0,"Altaleaa TV",p:My TV
+s:1482:0dc00000:0320:5000:25:0:0,"Marjaeyat TV Arabic",p:My TV
+s:1496:0dc00000:0320:5000:25:0:0,"1TV",p:My TV
+s:14c8:0dc00000:0320:5000:25:0:0,"Aljamahiriya TV",p:My TV
+s:14d2:0dc00000:0320:5000:25:0:0,"Al-Mawqef TV",p:My TV
+s:1586:0dc00000:0320:5000:1:0:0,"Massaya",p:My TV
+s:1626:0dc00000:0320:5000:2:0:0,"Wattan FM",p:My TV
+s:1630:0dc00000:0320:5000:1:0:0,"Falastini TV",p:My TV
+s:164e:0dc00000:0320:5000:22:0:0,"Marina TV",p:My TV
+s:166c:0dc00000:0320:5000:25:0:0,"Imam Ali TV",p:My TV
+s:1676:0dc00000:0320:5000:25:0:0,"Alanwar TV",p:My TV
+s:1680:0dc00000:0320:5000:25:0:0,"Hala Arabia",p:My TV
+s:1694:0dc00000:0320:5000:25:0:0,"Alshaaer TV",p:My TV
+s:169e:0dc00000:0320:5000:25:0:0,"Albaghdadia",p:My TV
+s:0191:0dc00000:4ee8:077e:1:0:0,"Aljazeera Channel",p:Aljazeera
+s:0192:0dc00000:4ee8:077e:1:0:0,"Aljazeera Now",p:Aljazeera
+s:0193:0dc00000:4ee8:077e:1:0:0,"Aljazeera Mubasher",p:Aljazeera
+s:0194:0dc00000:4ee8:077e:1:0:0,"Aljazeera English",p:Aljazeera
+s:0195:0dc00000:4ee8:077e:1:0:0,"Aljazeera Documentary",p:Aljazeera
+s:019b:0dc00000:4ee8:077e:2:0:0,"Al Rayyan Radio",p:Aljazeera
+s:019c:0dc00000:4ee8:077e:2:0:0,"Sout Al Islam",p:Aljazeera
+s:0001:0dc00000:0208:02be:25:0:0,"Sharjah TV",p:Sharjah Broadcasting Authority
+s:0002:0dc00000:0208:02be:1:0:0,"Sharjah TV",p:Sharjah Broadcasting Authority
+s:0003:0dc00000:0208:02be:25:0:0,"Sharqiya TV",p:Sharjah Broadcasting Authority
+s:0005:0dc00000:0208:02be:25:0:0,"Al Wousta TV",p:Sharjah Broadcasting Authority
+s:0006:0dc00000:0208:02be:25:0:0,"Sharjah Sports",p:Sharjah Broadcasting Authority
+s:0008:0dc00000:0208:02be:25:0:0,"Sharjah Quran TV",p:Sharjah Broadcasting Authority
+s:0009:0dc00000:0208:02be:2:0:0,"Sharjah Radio",p:Sharjah Broadcasting Authority
+s:000a:0dc00000:0208:02be:2:0:0,"Sharjah Quran",p:Sharjah Broadcasting Authority
+s:000b:0dc00000:0208:02be:2:0:0,"Pulse 95",p:Sharjah Broadcasting Authority
+s:000c:0dc00000:0208:02be:2:0:0,"Watar FM",p:Sharjah Broadcasting Authority
+s:000d:0dc00000:0208:02be:25:0:0,"Sharjah Sports 2",p:Sharjah Broadcasting Authority
+s:083a:0dc00000:00c8:077e:25:0:0,"BeIn Sports",p:BeIn
+s:000b:0dc00000:7594:077e:2:0:0,"Kuwait Radio One",p:Kuwait TV
+s:000c:0dc00000:7594:077e:2:0:0,"Kuwait Radio Two",p:Kuwait TV
+s:000d:0dc00000:7594:077e:2:0:0,"AlQuran Alkarem",p:Kuwait TV
+s:000e:0dc00000:7594:077e:2:0:0,"Easy 92.5",p:Kuwait TV
+s:000f:0dc00000:7594:077e:2:0:0,"Kuwait FM",p:Kuwait TV
+s:0010:0dc00000:7594:077e:2:0:0,"Super Station",p:Kuwait TV
+s:0011:0dc00000:7594:077e:2:0:0,"Old Arabic Singing",p:Kuwait TV
+s:0012:0dc00000:7594:077e:2:0:0,"Dar Al-Ethaa",p:Kuwait TV
+s:0013:0dc00000:7594:077e:2:0:0,"Al-Danah",p:Kuwait TV
+s:0014:0dc00000:7594:077e:2:0:0,"Al-Thikr Al-Hakeem",p:Kuwait TV
+s:044d:0dc00000:7594:077e:25:0:0,"KTV 1",p:Kuwait TV
+s:044e:0dc00000:7594:077e:25:0:0,"KTV Al-Akhbar",p:Kuwait TV
+s:044f:0dc00000:7594:077e:25:0:0,"KTV 2",p:Kuwait TV
+s:0450:0dc00000:7594:077e:25:0:0,"KTV Sport",p:Kuwait TV
+s:0451:0dc00000:7594:077e:25:0:0,"KTV Sport 2",p:Kuwait TV
+s:0001:0dc02b58:0008:ffff:1:0:0,"LoveWorld Arabic",p:ViewMedia
+s:0002:0dc02b58:0008:ffff:1:0:0,"Alkarma TV Middle East",p:ViewMedia
+s:0003:0dc02b58:0008:ffff:1:0:0,"Salvation TV MENA",p:ViewMedia
+s:0004:0dc02b58:0008:ffff:1:0:0,"Al-Sahat TV",p:ViewMedia
+s:0005:0dc02b58:0008:ffff:1:0:0,"Mahdi has appeared TV",p:ViewMedia
+s:0006:0dc02b58:0008:ffff:1:0:0,"Alhawyah",p:ViewMedia
+s:0007:0dc02b58:0008:ffff:25:0:0,"Yemen TV",p:ViewMedia
+s:000a:0dc02b58:0008:ffff:1:0:0,"North Africa TV",p:ViewMedia
+s:000f:0dc02b58:0008:ffff:1:0:0,"Al Horreya TV",p:ViewMedia
+s:0010:0dc02b58:0008:ffff:1:0:0,"Almasirah Mubasher",p:ViewMedia
+s:0011:0dc02b58:0008:ffff:1:0:0,"Alanwar TV 2",p:ViewMedia
+s:0012:0dc02b58:0008:ffff:1:0:0,"Misr AlBalad",p:ViewMedia
+s:0015:0dc02b58:0008:ffff:1:0:0,"Allahdhah TV",p:ViewMedia
+s:0017:0dc02b58:0008:ffff:1:0:0,"Logos TV",p:ViewMedia
+s:001a:0dc02b58:0008:ffff:1:0:0,"Koogi TV",p:ViewMedia
+s:001c:0dc02b58:0008:ffff:25:0:0,"Wasat TV",p:ViewMedia
+s:0020:0dc02b58:0008:ffff:1:0:0,"Almasirah TV",p:ViewMedia
+s:0023:0dc02b58:0008:ffff:1:0:0,"Iraq Future TV",p:ViewMedia
+s:0028:0dc02b58:0008:ffff:22:0:0,"Classic Drama",p:ViewMedia
+s:002c:0dc02b58:0008:ffff:1:0:0,"Télé Lumière",p:ViewMedia
+s:002d:0dc02b58:0008:ffff:1:0:0,"Nour Al Koddass",p:ViewMedia
+s:0031:0dc02b58:0008:ffff:2:0:0,"Sawt Al Shaab FM",p:ViewMedia
+s:0032:0dc02b58:0008:ffff:2:0:0,"Radio Sana'a",p:ViewMedia
+s:0a98:0dc00000:0001:002a:25:0:0,"DW Arabia"
+s:0a99:0dc00000:0001:002a:2:0:0,"DW-Radio A2"
+s:0a9a:0dc00000:0001:002a:2:0:0,"DW-Radio 5"
+s:0a9c:0dc00000:0001:002a:25:0:0,"Sat TV promo"
+s:0aee:0dc00000:0001:002a:25:0:0,"Eutelsat promo"
+s:1c85:0dc00000:0049:0800:25:0:0,"Al Mawsleya TV"
+s:1c86:0dc00000:0049:0800:25:0:0,"Al Basra TV"
+s:1c87:0dc00000:0049:0800:25:0:0,"Libya Almustaqbal"
+s:1c88:0dc00000:0049:0800:25:0:0,"Libya Al-Mukhtar TV"
+s:1c89:0dc00000:0049:0800:1:0:0,"Bin Othaimeen"
+s:1c8a:0dc00000:0049:0800:22:0:0,"ERI TV 1"
+s:1c8c:0dc00000:0049:0800:25:0:0,"El Mehwar TV"
+s:1c8d:0dc00000:0049:0800:22:0:0,"Tanasuh TV"
+s:1c8e:0dc00000:0049:0800:1:0:0,"Alerth Alnabawi Channel"
+s:1c8f:0dc00000:0049:0800:22:0:0,"Dar Al Ifta TV"
+s:1c90:0dc00000:0049:0800:22:0:0,"Tanasuh Education TV"
+s:1c93:0dc00000:0049:0800:25:0:0,"FR"
+s:1c94:0dc00000:0049:0800:25:0:0,"Alforat TV"
+s:1c95:0dc00000:0049:0800:25:0:0,"CNBC Arabiya"
+s:1c96:0dc00000:0049:0800:25:0:0,"Sudan TV"
+s:1c98:0dc00000:0049:0800:22:0:0,"CNN International Europe"
+s:1c9b:0dc00000:0049:0800:22:0:0,"Cartoon Network Arabic"
+s:1ca2:0dc00000:0049:0800:2:0:0,"Radio Zara FM"
+s:1ca3:0dc00000:0049:0800:2:0:0,"Dimtsi Hafash"
+s:1ca4:0dc00000:0049:0800:2:0:0,"Radio Zara FM"
+s:1ca5:0dc00000:0049:0800:2:0:0,"Dimtsi Hafash"
+s:1ca6:0dc00000:0049:0800:2:0:0,"Tanasuh FM"
+s:1ca7:0dc00000:0049:0800:2:0:0,"Dar Al Ifta FM"
+s:1ce9:0dc00000:004a:0800:1:0:0,"Qanaat 3 Alqahira"
+s:1cea:0dc00000:004a:0800:1:0:0,"Qanaat 4 Alqanal"
+s:1ceb:0dc00000:004a:0800:1:0:0,"Qanaat 5 Al-Iiskandaria"
+s:1cec:0dc00000:004a:0800:1:0:0,"Qanaat 6 Aldilta"
+s:1ced:0dc00000:004a:0800:1:0:0,"Qanaat 7 Alsaeid"
+s:1cee:0dc00000:004a:0800:1:0:0,"Qanaat 8 Tayiba"
+s:1cef:0dc00000:004a:0800:1:0:0,"Egyptian TV 2"
+s:1cf0:0dc00000:004a:0800:25:0:0,"Diwan TV"
+s:1cf1:0dc00000:004a:0800:1:0:0,"Madrasetna 2"
+s:1cf2:0dc00000:004a:0800:1:0:0,"Nile Education Channel"
+s:1cf4:0dc00000:004a:0800:1:0:0,"Sudan Learning passport 1"
+s:1cf5:0dc00000:004a:0800:1:0:0,"Sudan Learning passport 2"
+s:177a:0dc00000:0190:5000:25:0:0,"Gali Kurdistan Channel",p:My TV
+s:1784:0dc00000:0190:5000:25:0:0,"Kirkuk TV",p:My TV
+s:17c0:0dc00000:0190:5000:25:0:0,"Bahrain TV",p:My TV
+s:17ca:0dc00000:0190:5000:25:0:0,"Bahrain International",p:My TV
+s:17de:0dc00000:0190:5000:2:0:0,"WAL Radio",p:My TV
+s:182e:0dc00000:0190:5000:25:0:0,"Tripoli TV promo",p:My TV
+s:187e:0dc00000:0190:5000:25:0:0,"TRT World",p:My TV
+s:1888:0dc00000:0190:5000:22:0:0,"Huda TV",p:My TV
+s:18a6:0dc00000:0190:5000:25:0:0,"Palestine TV",p:My TV
+s:18b0:0dc00000:0190:5000:25:0:0,"Musawa",p:My TV
+s:18ba:0dc00000:0190:5000:25:0:0,"Palestine Mobasher",p:My TV
+s:18c4:0dc00000:0190:5000:25:0:0,"Palestine TV",p:My TV
+s:18ce:0dc00000:0190:5000:25:0:0,"Palestine Edu",p:My TV
+s:18d8:0dc00000:0190:5000:25:0:0,"Awdeh",p:My TV
+s:18e2:0dc00000:0190:5000:25:0:0,"Voice of Palestine TV",p:My TV
+s:01f5:0dc00000:eac4:077e:25:0:0,"Aljazeera Channel",p:Aljazeera
+s:01f6:0dc00000:eac4:077e:25:0:0,"Aljazeera Now",p:Aljazeera
+s:01f7:0dc00000:eac4:077e:25:0:0,"Aljazeera Mubasher",p:Aljazeera
+s:01f8:0dc00000:eac4:077e:25:0:0,"Aljazeera English",p:Aljazeera
+s:01f9:0dc00000:eac4:077e:25:0:0,"Aljazeera Documentary",p:Aljazeera
+s:01fe:0dc00000:eac4:077e:25:0:0,"Al Rayyan",p:Aljazeera
+s:01ff:0dc00000:eac4:077e:25:0:0,"Al Rayyan Al Qadeem",p:Aljazeera
+s:1c21:0dc00000:0048:0001:25:0:0,"Iraqia News",p:Iraqi Media Network
+s:1c25:0dc00000:0048:0001:1:0:0,"Iraqia Türkmen",p:Iraqi Media Network
+s:1c26:0dc00000:0048:0001:1:0:0,"Iraqia Kurdish",p:Iraqi Media Network
+s:1c27:0dc00000:0048:0001:25:0:0,"Iraqia Sport",p:Iraqi Media Network
+s:1c29:0dc00000:0048:0001:25:0:0,"Iraqia General",p:Iraqi Media Network
+s:1c2a:0dc00000:0048:0001:2:0:0,"Radio Iraqia",p:Iraqi Media Network
+s:1c2b:0dc00000:0048:0001:2:0:0,"Forqan Radio",p:Iraqi Media Network
+s:1c2c:0dc00000:0048:0001:2:0:0,"Radio Baghdad",p:Iraqi Media Network
+s:1c34:0dc00000:0048:0001:25:0:0,"Iraqia Syriac",p:Iraqi Media Network
+s:1c3b:0dc00000:0048:0001:2:0:0,"Ministry of Interior Radio",p:Iraqi Media Network
+s:0190:0dc00000:01bc:0001:2:0:0,"Radio Contact",p:Belgian mux
+s:0191:0dc00000:01bc:0001:2:0:0,"Maximum",p:Belgian mux
+s:0192:0dc00000:01bc:0001:2:0:0,"Bel RTL",p:Belgian mux
+s:03e8:0dc0b14d:0001:0001:2:0:0,"Hit West",p:French mux
+s:07d0:0dc0b14d:0001:0001:2:0:0,"Océane",p:French mux
+s:0ba4:0dc00000:0384:5000:1:0:0,"Musawa",p:Palsat
+s:0bae:0dc00000:0384:5000:1:0:0,"Palestine TV",p:Palsat
+s:0d02:0dc00000:0384:5000:1:0:0,"Palestine Mobasher",p:Palsat
+s:0d16:0dc00000:0384:5000:1:0:0,"Palestine TV",p:Palsat
+s:0d2a:0dc00000:0384:5000:1:0:0,"Awdeh",p:Palsat
+s:0d66:0dc00000:0384:5000:25:0:0,"Palestine Sport",p:Palsat
+s:0d70:0dc00000:0384:5000:1:0:0,"Falestinona Channel",p:Palsat
+s:0ed8:0dc00000:0384:5000:25:0:0,"Alaraby TV",p:Palsat
+s:0ee2:0dc00000:0384:5000:22:0:0,"Majestic Cinema",p:Palsat
+s:0eec:0dc00000:0384:5000:22:0:0,"Moga Cinema",p:Palsat
+s:0ef6:0dc00000:0384:5000:22:0:0,"Moga Drama",p:Palsat
+s:0f00:0dc00000:0384:5000:25:0:0,"El Fadjer TV",p:Palsat
+s:0f0a:0dc00000:0384:5000:1:0:0,"Alkeraza TV",p:Palsat
+s:0f1e:0dc00000:0384:5000:22:0:0,"Moga Comedy",p:Palsat
+s:0f28:0dc00000:0384:5000:22:0:0,"Moga Today",p:Palsat
+s:0f3c:0dc00000:0384:5000:22:0:0,"Fox Drama",p:Palsat
+s:0f46:0dc00000:0384:5000:22:0:0,"7Besha Aflam",p:Palsat
+s:0f50:0dc00000:0384:5000:22:0:0,"7Besha Drama",p:Palsat
+s:0f5a:0dc00000:0384:5000:22:0:0,"West Elbalad Drama",p:Palsat
+s:0f64:0dc00000:0384:5000:22:0:0,"7Besha Alyaoum",p:Palsat
+s:0f6e:0dc00000:0384:5000:22:0:0,"Majestic Drama",p:Palsat
+s:0f78:0dc00000:0384:5000:22:0:0,"Majestic Classic",p:Palsat
+s:0f82:0dc00000:0384:5000:22:0:0,"Majestic Aflam",p:Palsat
+s:0f8c:0dc00000:0384:5000:22:0:0,"Majestic Mosalsalat",p:Palsat
+s:1389:0dc00000:0384:5000:2:0:0,"Voice of Palestine",p:Palsat
+s:138b:0dc00000:0384:5000:2:0:0,"Quran Radio",p:Palsat
+s:138d:0dc00000:0384:5000:2:0:0,"Radio Nablus",p:Palsat
+s:0596:0dc00000:ffdc:0001:1:0:0,"Elsharq TV",p:Menasat
+s:05a0:0dc00000:ffdc:0001:1:0:0,"NHK World Japan",p:Menasat
+s:05aa:0dc00000:ffdc:0001:1:0:0,"Mekameleen TV",p:Menasat
+s:05b4:0dc00000:ffdc:0001:1:0:0,"Yemen Educational Channel",p:Menasat
+s:05be:0dc00000:ffdc:0001:25:0:0,"Shams TV",p:Menasat
+s:05c8:0dc00000:ffdc:0001:25:0:0,"Alyaum TV",p:Menasat
+s:05d2:0dc00000:ffdc:0001:22:0:0,"France 24 English",p:Menasat
+s:05e6:0dc00000:ffdc:0001:25:0:0,"Nûçe TV",p:Menasat
+s:0604:0dc00000:ffdc:0001:1:0:0,"Watan TV",p:Menasat
+s:062c:0dc00000:ffdc:0001:22:0:0,"Parole di Vita",p:Menasat
+s:0640:0dc00000:ffdc:0001:25:0:0,"AnewZ",p:Menasat
+s:065e:0dc00000:ffdc:0001:2:0:0,"Radio 21 September",p:Menasat
+s:0668:0dc00000:ffdc:0001:1:0:0,"Al Qanat 9",p:Menasat
+s:0672:0dc00000:ffdc:0001:1:0:0,"Coptic TV Egypt",p:Menasat
+s:067c:0dc00000:ffdc:0001:1:0:0,"Rûdaw",p:Menasat
+s:0690:0dc00000:ffdc:0001:2:0:0,"Rojava FM",p:Menasat
+s:1d4d:0dc00000:004b:0800:25:0:0,"Nilesat promo",p:Nilesat
