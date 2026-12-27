@@ -1,0 +1,14 @@
+{"format": "dvb-tuning-services", "version": 1, "delivery": "satellite", "group": "25.5E", "generated": "2026-12-27", "summary": {"transponders": 2, "services": 9, "new": 0, "gone": 0, "kept_missing": 0, "receivers": 0},
+ "transponders": [
+  {"namespace": "00ff0000", "tsid": 1010, "onid": 224, "position": 255, "frequency": 11046000, "polarization": "H", "symbol_rate": 27500000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 10101, "name": "Aljazeera Channel", "provider": "Aljazeera", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 10102, "name": "Aljazeera Now", "provider": "Aljazeera", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 10103, "name": "Aljazeera Mubasher", "provider": "Aljazeera", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 10104, "name": "Aljazeera English", "provider": "Aljazeera", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 10105, "name": "Aljazeera Documentary", "provider": "Aljazeera", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "00ff0000", "tsid": 1050, "onid": 224, "position": 255, "frequency": 11604000, "polarization": "H", "symbol_rate": 27500000, "fec": "3/4", "system": "DVB-S", "modulation": "QPSK", "services": [
+   {"sid": 10502, "name": "Aljazeera Now", "provider": "Aljazeera", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 10503, "name": "Aljazeera Mubasher", "provider": "Aljazeera", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 10504, "name": "Aljazeera English", "provider": "Aljazeera", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 10505, "name": "Aljazeera Documentary", "provider": "Aljazeera", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]}
+ ]}
