@@ -1,0 +1,23 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "145.0e",
+ "satellites": [
+  {"position": 1451, "name": "145.0E C-band Express AMU7", "changed": {"lyngsat": {"date": "2024-10-06"}}, "lines": [
+   {"line": "3662 R PLP 0 15285 DVB-S2 8PSK 3/4", "frequency": 3662000, "symbol_rate": 15285000, "sources": ["lyngsat"]},
+   {"line": "3662 R PLP 1 15285 DVB-S2 8PSK 3/4", "frequency": 3662000, "symbol_rate": 15285000, "sources": ["lyngsat"]},
+   {"line": "3677 R PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 3677000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "3688 R PLP 1 5130 DVB-S2 8PSK 3/4", "frequency": 3688000, "symbol_rate": 5130000, "sources": ["lyngsat"]},
+   {"line": "3693 R PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 3693000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "3714 R PLP 0 15285 DVB-S2 8PSK 3/4", "frequency": 3714000, "symbol_rate": 15285000, "sources": ["lyngsat"]},
+   {"line": "3714 R PLP 1 15285 DVB-S2 8PSK 3/4", "frequency": 3714000, "symbol_rate": 15285000, "sources": ["lyngsat"]},
+   {"line": "3728 R 5210 DVB-S2 8PSK 3/4", "frequency": 3728000, "symbol_rate": 5210000, "sources": ["lyngsat"]},
+   {"line": "3728 R PLP 1 5210 DVB-S2 8PSK 3/4", "frequency": 3728000, "symbol_rate": 5210000, "sources": ["lyngsat"]},
+   {"line": "3737 R PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 3737000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "3745 R 3150 DVB-S QPSK 3/4", "frequency": 3745000, "symbol_rate": 3150000, "sources": ["lyngsat"]},
+   {"line": "3766 R PLP 0 15285 DVB-S2 8PSK 3/4", "frequency": 3766000, "symbol_rate": 15285000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
