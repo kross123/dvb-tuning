@@ -1,0 +1,49 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "65.1w",
+ "satellites": [
+  {"position": -652, "name": "65.1W C-band Eutelsat 65 West A", "changed": {"lyngsat": {"date": "2026-12-03"}}, "lines": [
+   {"line": "4510 V 2083 DVB-S2 8PSK 2/3", "frequency": 4510000, "symbol_rate": 2083000, "sources": ["lyngsat"]},
+   {"line": "4511 H 3750 DVB-S2 8PSK 3/4", "frequency": 4511000, "symbol_rate": 3750000, "sources": ["lyngsat"]},
+   {"line": "4516 H 3750 DVB-S2 8PSK 3/4", "frequency": 4516000, "symbol_rate": 3750000, "sources": ["lyngsat"]},
+   {"line": "4520 H 3730 DVB-S2 8PSK 3/4", "frequency": 4520000, "symbol_rate": 3730000, "sources": ["lyngsat"]},
+   {"line": "4525 H 4800 DVB-S2 QPSK 2/3", "frequency": 4525000, "symbol_rate": 4800000, "sources": ["lyngsat"]},
+   {"line": "4531 H 3750 DVB-S2 8PSK 3/4", "frequency": 4531000, "symbol_rate": 3750000, "sources": ["lyngsat"]},
+   {"line": "4535 H 3847 DVB-S2 8PSK 3/4", "frequency": 4535000, "symbol_rate": 3847000, "sources": ["lyngsat"]},
+   {"line": "4549 H 3750 DVB-S2 8PSK 3/4", "frequency": 4549000, "symbol_rate": 3750000, "sources": ["lyngsat"]},
+   {"line": "4554 H 4780 DVB-S2 8PSK 3/4", "frequency": 4554000, "symbol_rate": 4780000, "sources": ["lyngsat"]},
+   {"line": "4566 H 5083 DVB-S2 8PSK 3/4", "frequency": 4566000, "symbol_rate": 5083000, "sources": ["lyngsat"]},
+   {"line": "4573 H 4780 DVB-S2 8PSK 3/4", "frequency": 4573000, "symbol_rate": 4780000, "sources": ["lyngsat"]},
+   {"line": "4577 H 3750 DVB-S2 8PSK 4/5", "frequency": 4577000, "symbol_rate": 3750000, "sources": ["lyngsat"]},
+   {"line": "4583 H 4800 DVB-S2 QPSK 2/3", "frequency": 4583000, "symbol_rate": 4800000, "sources": ["lyngsat"]},
+   {"line": "4589 H 4780 DVB-S2 8PSK 3/4", "frequency": 4589000, "symbol_rate": 4780000, "sources": ["lyngsat"]},
+   {"line": "4595 H 4780 DVB-S2 8PSK 3/4", "frequency": 4595000, "symbol_rate": 4780000, "sources": ["lyngsat"]},
+   {"line": "4601 H 4780 DVB-S2 8PSK 3/4", "frequency": 4601000, "symbol_rate": 4780000, "sources": ["lyngsat"]},
+   {"line": "4601 V 5000 DVB-S2 8PSK 2/3", "frequency": 4601000, "symbol_rate": 5000000, "sources": ["lyngsat"]},
+   {"line": "4607 H 4780 DVB-S2 8PSK 3/4", "frequency": 4607000, "symbol_rate": 4780000, "sources": ["lyngsat"]},
+   {"line": "4607 V 3750 DVB-S2 8PSK 2/3", "frequency": 4607000, "symbol_rate": 3750000, "sources": ["lyngsat"]},
+   {"line": "4612 H 3750 DVB-S2 8PSK 2/3", "frequency": 4612000, "symbol_rate": 3750000, "sources": ["lyngsat"]},
+   {"line": "4613 V 6670 DVB-S2 8PSK 2/3", "frequency": 4613000, "symbol_rate": 6670000, "sources": ["lyngsat"]},
+   {"line": "4688 H 3750 DVB-S2 8PSK 2/3", "frequency": 4688000, "symbol_rate": 3750000, "sources": ["lyngsat"]},
+   {"line": "4688 V 7072 DVB-S2 8PSK 3/4", "frequency": 4688000, "symbol_rate": 7072000, "sources": ["lyngsat"]},
+   {"line": "4692 H 3720 DVB-S2 8PSK 3/4", "frequency": 4692000, "symbol_rate": 3720000, "sources": ["lyngsat"]},
+   {"line": "4696 V 7072 DVB-S2 8PSK 3/4", "frequency": 4696000, "symbol_rate": 7072000, "sources": ["lyngsat"]},
+   {"line": "4698 H 6668 DVB-S2 8PSK 3/4", "frequency": 4698000, "symbol_rate": 6668000, "sources": ["lyngsat"]},
+   {"line": "4704 H 2500 DVB-S2 8PSK 2/3", "frequency": 4704000, "symbol_rate": 2500000, "sources": ["lyngsat"]},
+   {"line": "4706 V 7072 DVB-S2 8PSK 3/4", "frequency": 4706000, "symbol_rate": 7072000, "sources": ["lyngsat"]},
+   {"line": "4720 H 10000 DVB-S2 8PSK 3/4", "frequency": 4720000, "symbol_rate": 10000000, "sources": ["lyngsat"]},
+   {"line": "4732 H 9165 DVB-S2 8PSK 3/4", "frequency": 4732000, "symbol_rate": 9165000, "sources": ["lyngsat"]},
+   {"line": "4750 H 3730 DVB-S2 8PSK 3/4", "frequency": 4750000, "symbol_rate": 3730000, "sources": ["lyngsat"]}
+  ]},
+  {"position": -651, "name": "65.1W Ku-band Eutelsat 65 West A", "changed": {"lyngsat": {"date": "2026-05-10"}}, "lines": [
+   {"line": "11304 H 34000 DVB-S2 8PSK 3/5", "frequency": 11304000, "symbol_rate": 34000000, "sources": ["lyngsat"]},
+   {"line": "11346 H 34000 DVB-S2 8PSK 3/5", "frequency": 11346000, "symbol_rate": 34000000, "sources": ["lyngsat"]},
+   {"line": "11387 H 34000 DVB-S2 8PSK 3/5", "frequency": 11387000, "symbol_rate": 34000000, "sources": ["lyngsat"]},
+   {"line": "11436 V 2500 DVB-S2 8PSK 2/3", "frequency": 11436000, "symbol_rate": 2500000, "sources": ["lyngsat"]},
+   {"line": "11441 V 5000 DVB-S2 8PSK 2/3", "frequency": 11441000, "symbol_rate": 5000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
