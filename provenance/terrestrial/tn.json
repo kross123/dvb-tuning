@@ -1,0 +1,220 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "terrestrial",
+ "code": "tn",
+ "site_names": {
+  "TN-ariana": "Ariana",
+  "TN-beja": "Beja",
+  "TN-benarous": "Ben Arous",
+  "TN-bizerte": "Bizerte",
+  "TN-gabes": "Gabes",
+  "TN-gafsa": "Gafsa",
+  "TN-jendouba": "Jendouba",
+  "TN-kairouan": "Kairouan",
+  "TN-kasserine": "Kasserine",
+  "TN-kef": "Kef",
+  "TN-mahdia": "Mahdia",
+  "TN-manouba": "Manouba",
+  "TN-monastir": "Monastir",
+  "TN-nabeul": "Nabeul",
+  "TN-sfax": "Sfax",
+  "TN-sidibouzid": "Sidi Bouzid",
+  "TN-siliana": "Siliana",
+  "TN-sousse": "Sousse",
+  "TN-tunis": "Tunis",
+  "TN-zaghouan": "Zaghouan"
+ },
+ "networks": [
+  {"key": "TN-allchannelsinuse", "name": "Tunisia: channels in use (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-kairouan", "TN-sidibouzid"]}]},
+   {"line": "490 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-bizerte", "TN-kairouan", "TN-kasserine", "TN-kef", "TN-nabeul", "TN-siliana"]}]},
+   {"line": "506 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-kef", "TN-sfax"]}]},
+   {"line": "522 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-bizerte", "TN-kairouan", "TN-sousse", "TN-zaghouan"]}]},
+   {"line": "530 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-bizerte", "TN-jendouba", "TN-nabeul"]}]},
+   {"line": "538 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-kasserine"]}]},
+   {"line": "546 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-nabeul"]}]},
+   {"line": "562 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-kairouan", "TN-kasserine", "TN-siliana"]}]},
+   {"line": "570 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-gabes", "TN-sfax"]}]},
+   {"line": "578 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-beja", "TN-bizerte", "TN-gafsa", "TN-manouba"]}]},
+   {"line": "594 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-zaghouan"]}]},
+   {"line": "602 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-bizerte", "TN-gafsa", "TN-kef", "TN-sidibouzid"]}]},
+   {"line": "610 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-beja", "TN-mahdia", "TN-monastir", "TN-sousse"]}]},
+   {"line": "618 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-gabes", "TN-jendouba", "TN-kairouan"]}]},
+   {"line": "626 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-beja", "TN-jendouba"]}]},
+   {"line": "634 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-bizerte", "TN-kef", "TN-mahdia", "TN-sfax"]}]},
+   {"line": "642 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-kairouan", "TN-sidibouzid"]}]},
+   {"line": "650 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-beja", "TN-bizerte", "TN-jendouba", "TN-kasserine", "TN-kef", "TN-nabeul", "TN-sfax", "TN-siliana"]}]},
+   {"line": "658 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-kef", "TN-siliana"]}]},
+   {"line": "666 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-ariana", "TN-beja", "TN-benarous", "TN-manouba", "TN-nabeul", "TN-tunis"]}]},
+   {"line": "674 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-sousse", "TN-zaghouan"]}]},
+   {"line": "682 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-sfax", "TN-sidibouzid"]}]},
+   {"line": "690 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["tn-ont"], "keys": ["TN-bizerte", "TN-gafsa", "TN-kairouan", "TN-siliana", "TN-zaghouan"]}]}
+  ]},
+  {"key": "TN-allchannelsscanlist", "name": "Tunisia: all possible channels (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "482 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "490 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "498 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "506 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "514 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "522 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "530 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "538 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "546 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "554 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "562 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "570 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "578 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "586 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "594 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "602 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "610 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "618 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "626 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "634 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "642 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "650 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "658 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "666 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "674 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "682 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "690 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "698 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "706 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "714 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "722 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "730 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "738 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "746 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "754 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "762 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "770 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "778 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "786 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "794 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "802 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "810 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "818 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "826 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "834 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "842 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "850 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "858 MHz 8 MHz", "sources": ["scan-lists"]}
+  ]},
+  {"key": "TN-ariana", "name": "Ariana (Europe DVB-T)", "lines": [
+   {"line": "666 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-beja", "name": "Beja (Europe DVB-T)", "lines": [
+   {"line": "578 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-benarous", "name": "Ben Arous (Europe DVB-T)", "lines": [
+   {"line": "666 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-bizerte", "name": "Bizerte (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-gabes", "name": "Gabes (Europe DVB-T)", "lines": [
+   {"line": "570 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-gafsa", "name": "Gafsa (Europe DVB-T)", "lines": [
+   {"line": "578 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-jendouba", "name": "Jendouba (Europe DVB-T)", "lines": [
+   {"line": "530 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-kairouan", "name": "Kairouan (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "490 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-kasserine", "name": "Kasserine (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-kef", "name": "Kef (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "506 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-mahdia", "name": "Mahdia (Europe DVB-T)", "lines": [
+   {"line": "610 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-manouba", "name": "Manouba (Europe DVB-T)", "lines": [
+   {"line": "578 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-monastir", "name": "Monastir (Europe DVB-T)", "lines": [
+   {"line": "610 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-nabeul", "name": "Nabeul (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-sfax", "name": "Sfax (Europe DVB-T)", "lines": [
+   {"line": "506 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-sidibouzid", "name": "Sidi Bouzid (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-siliana", "name": "Siliana (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-sousse", "name": "Sousse (Europe DVB-T)", "lines": [
+   {"line": "522 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-tunis", "name": "Tunis (Europe DVB-T)", "lines": [
+   {"line": "666 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "TN-zaghouan", "name": "Zaghouan (Europe DVB-T)", "lines": [
+   {"line": "522 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["tn-ont"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]}
+ ]
+}
