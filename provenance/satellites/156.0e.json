@@ -1,0 +1,33 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "156.0e",
+ "satellites": [
+  {"position": 1560, "name": "156.0E Optus 10", "changed": {"lyngsat": {"date": "2026-11-24"}}, "lines": [
+   {"line": "11762 V MIS 122 30500 DVB-S2 QPSK auto", "frequency": 11762000, "symbol_rate": 30500000, "sources": ["lyngsat"]},
+   {"line": "11804 V 30000 DVB-S2 QPSK 1/2", "frequency": 11804000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11886 V 30000 DVB-S2 QPSK 1/2", "frequency": 11886000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12278 H 29455 DVB-S2 8PSK 3/5", "frequency": 12278000, "symbol_rate": 29455000, "sources": ["lyngsat"]},
+   {"line": "12318 H 29455 DVB-S2 8PSK 3/5", "frequency": 12318000, "symbol_rate": 29455000, "sources": ["lyngsat"]},
+   {"line": "12358 H 27800 DVB-S QPSK 3/4", "frequency": 12358000, "symbol_rate": 27800000, "sources": ["lyngsat"]},
+   {"line": "12367 V 30000 DVB-S2 8PSK 2/3", "frequency": 12367000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12398 H 29455 DVB-S2 8PSK 3/5", "frequency": 12398000, "symbol_rate": 29455000, "sources": ["lyngsat"]},
+   {"line": "12407 V 29455 DVB-S2 8PSK 3/5", "frequency": 12407000, "symbol_rate": 29455000, "sources": ["lyngsat"]},
+   {"line": "12438 H 27800 DVB-S QPSK 3/4", "frequency": 12438000, "symbol_rate": 27800000, "sources": ["lyngsat"]},
+   {"line": "12478 H 29455 DVB-S2 8PSK 3/5", "frequency": 12478000, "symbol_rate": 29455000, "sources": ["lyngsat"]},
+   {"line": "12487 V 30000 DVB-S2 8PSK 2/3", "frequency": 12487000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12518 H 30000 DVB-S2 8PSK 3/5", "frequency": 12518000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12558 H 29455 DVB-S2 8PSK 3/5", "frequency": 12558000, "symbol_rate": 29455000, "sources": ["lyngsat"]},
+   {"line": "12567 V 30000 DVB-S2 8PSK 2/3", "frequency": 12567000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12598 H 29455 DVB-S2 8PSK 3/5", "frequency": 12598000, "symbol_rate": 29455000, "sources": ["lyngsat"]},
+   {"line": "12638 H 29455 DVB-S2 8PSK 3/5", "frequency": 12638000, "symbol_rate": 29455000, "sources": ["lyngsat"]},
+   {"line": "12647 V 30000 DVB-S2 8PSK 2/3", "frequency": 12647000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12678 H 29455 DVB-S2 8PSK 3/5", "frequency": 12678000, "symbol_rate": 29455000, "sources": ["lyngsat"]},
+   {"line": "12687 V 29455 DVB-S2 QPSK 3/4", "frequency": 12687000, "symbol_rate": 29455000, "sources": ["lyngsat"]},
+   {"line": "12718 H 29455 DVB-S2 8PSK 3/5", "frequency": 12718000, "symbol_rate": 29455000, "sources": ["lyngsat"]},
+   {"line": "12727 V 30000 DVB-S2 8PSK 2/3", "frequency": 12727000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
