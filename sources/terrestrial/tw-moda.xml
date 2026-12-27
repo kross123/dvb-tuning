@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:14 [UTC] from the source tw-moda only (terrestrial.xml; licence: a regulation of the ministry, no terms in the document; only facts are taken; Source: Ministry of Digital Affairs (MODA), Taiwan)
+-->
+<locations>
+	<terrestrial name="Taiwan" flags="5" countrycode="TWN">
+		<transponder centre_frequency="533000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="545000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="557000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="569000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="581000000" bandwidth="2" constellation="3" />
+		<transponder centre_frequency="593000000" bandwidth="2" constellation="3" />
+	</terrestrial>
+</locations>
