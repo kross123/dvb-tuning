@@ -1,0 +1,26 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "42.5e",
+ "satellites": [
+  {"position": 425, "name": "42.5E Ku-band NigComSat 1R", "changed": {"lyngsat": {"date": "2026-07-18"}}, "lines": [
+   {"line": "12518 H 29500 DVB-S2 8PSK 2/3", "frequency": 12518000, "symbol_rate": 29500000, "sources": ["lyngsat"]},
+   {"line": "12545 H 8330 DVB-S2 8PSK 3/4", "frequency": 12545000, "symbol_rate": 8330000, "sources": ["lyngsat"]},
+   {"line": "12578 V 4800 DVB-S2 8PSK 3/4", "frequency": 12578000, "symbol_rate": 4800000, "sources": [], "kept_days": 1},
+   {"line": "12589 H 26250 DVB-S2 QPSK 3/4", "frequency": 12589000, "symbol_rate": 26250000, "sources": ["lyngsat"]},
+   {"line": "12625 H 27500 DVB-S2 8PSK 3/4", "frequency": 12625000, "symbol_rate": 27500000, "sources": ["lyngsat"]},
+   {"line": "12646 V 1600 DVB-S2 QPSK 3/4", "frequency": 12646000, "symbol_rate": 1600000, "sources": ["lyngsat"]},
+   {"line": "12648 V 1600 DVB-S2 QPSK 3/4", "frequency": 12648000, "symbol_rate": 1600000, "sources": ["lyngsat"]},
+   {"line": "12651 V 1750 DVB-S2 QPSK 3/4", "frequency": 12651000, "symbol_rate": 1750000, "sources": ["lyngsat"]},
+   {"line": "12654 V 1700 DVB-S2 QPSK 3/4", "frequency": 12654000, "symbol_rate": 1700000, "sources": ["lyngsat"]},
+   {"line": "12670 H 8332 DVB-S2 QPSK 3/4", "frequency": 12670000, "symbol_rate": 8332000, "sources": ["lyngsat"]},
+   {"line": "12730 H 26249 DVB-S2 8PSK 3/4", "frequency": 12730000, "symbol_rate": 26249000, "sources": ["lyngsat"]},
+   {"line": "12733 V 3500 DVB-S2 8PSK 3/4", "frequency": 12733000, "symbol_rate": 3500000, "sources": ["lyngsat"]}
+  ]},
+  {"position": 426, "name": "42.5E C-band NigComSat 1R", "changed": {"lyngsat": {"date": "2024-06-22"}}, "lines": [
+   {"line": "3672 L 1055 DVB-S2 8PSK 3/4", "frequency": 3672000, "symbol_rate": 1055000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
