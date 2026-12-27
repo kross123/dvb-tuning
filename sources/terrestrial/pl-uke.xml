@@ -1,0 +1,1032 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:14 [UTC] from the source pl-uke only (terrestrial.xml; licence: UKE re-use terms (bip.uke.gov.pl, Ponowne wykorzystanie informacji): re-use allowed with the source, the date the information was made and the date it was fetched; processed (only facts are taken); Source: UKE (Urząd Komunikacji Elektronicznej), processed)
+-->
+<locations>
+	<terrestrial name="Baligród" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bardo Śląskie" flags="5" countrycode="POL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Białogard" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Białystok" flags="5" countrycode="POL">
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bieszczady" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Bircza" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bogatynia" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bolewice" flags="5" countrycode="POL">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Brenna" flags="5" countrycode="POL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Busko Zdrój" flags="5" countrycode="POL">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Bydgoszcz" flags="5" countrycode="POL">
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Cegielnia" flags="5" countrycode="POL">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Celiny Szlacheckie" flags="5" countrycode="POL">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Choczewo" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Chodzież" flags="5" countrycode="POL">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Chruszczewka" flags="5" countrycode="POL">
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ciechanów" flags="5" countrycode="POL">
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Cieszanów" flags="5" countrycode="POL">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Cieszyn" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Cisna" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Czarna" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Czeremcha-Wieś" flags="5" countrycode="POL">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Czestochowa" flags="5" countrycode="POL">
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Czyże" flags="5" countrycode="POL">
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Człuchów" flags="5" countrycode="POL">
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dobiegniew" flags="5" countrycode="POL">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dobra" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dobromierz" flags="5" countrycode="POL">
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dobryń Duży" flags="5" countrycode="POL">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Drołtowice" flags="5" countrycode="POL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dubica Dolna" flags="5" countrycode="POL">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dukla" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Duszniki Zdrój" flags="5" countrycode="POL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dynów" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Działoszyn" flags="5" countrycode="POL">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Dęblin" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Elbląg" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gdansk" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gdynia" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Giżycko" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gniezno" flags="5" countrycode="POL">
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gorlice" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gorzów Wielkopolski" flags="5" countrycode="POL">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gromnik" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Grudziądz" flags="5" countrycode="POL">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Grybów" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gryfice" flags="5" countrycode="POL">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Grzywacz" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Gubin" flags="5" countrycode="POL">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Głobikowa" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Głogów" flags="5" countrycode="POL">
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Głuszyca" flags="5" countrycode="POL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hoczew" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Hrubieszów" flags="5" countrycode="POL">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Istebna" flags="5" countrycode="POL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Iwonicz Zdrój" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Iława" flags="5" countrycode="POL">
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jabłonka" flags="5" countrycode="POL">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jakubów" flags="5" countrycode="POL">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Jastrzębiec" flags="5" countrycode="POL">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jedlina Zdrój" flags="5" countrycode="POL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jelenia Góra" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jeleśnia" flags="5" countrycode="POL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Jędrzejów" flags="5" countrycode="POL">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalisz" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kalnica" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kamienna Góra" flags="5" countrycode="POL">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kamieńsk" flags="5" countrycode="POL">
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kamionka" flags="5" countrycode="POL">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kamionka Wlk." flags="5" countrycode="POL">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Karpacz Górny" flags="5" countrycode="POL">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Katowice" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kazimierz Dolny" flags="5" countrycode="POL">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kielce" flags="5" countrycode="POL">
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kobyla Góra" flags="5" countrycode="POL">
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Komańcza" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Koniaków" flags="5" countrycode="POL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Konin" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Koszalin" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Koszarawa" flags="5" countrycode="POL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kowary" flags="5" countrycode="POL">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Krakow" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kraśnik" flags="5" countrycode="POL">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Krościenko" flags="5" countrycode="POL">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Krynica" flags="5" countrycode="POL">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Krynica Zdrój" flags="5" countrycode="POL">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Krzemienna" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kudowa" flags="5" countrycode="POL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kulin" flags="5" countrycode="POL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kętrzyn" flags="5" countrycode="POL">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Kłodzko" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Legnica" flags="5" countrycode="POL">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Leśna" flags="5" countrycode="POL">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Leżajsk" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Limanowa" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lipsk" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lipsko" flags="5" countrycode="POL">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lubawka" flags="5" countrycode="POL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lubań" flags="5" countrycode="POL">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lubin" flags="5" countrycode="POL">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Lublin" flags="5" countrycode="POL">
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lutowiska" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lądek Zdrój" flags="5" countrycode="POL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Lębork" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Majdan" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Makarki" flags="5" countrycode="POL">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mielnik" flags="5" countrycode="POL">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mieroszów" flags="5" countrycode="POL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Międzybrodzie" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Mrągowo" flags="5" countrycode="POL">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Muszyna" flags="5" countrycode="POL">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Męcina" flags="5" countrycode="POL">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Niedzica" flags="5" countrycode="POL">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nowa Ruda" flags="5" countrycode="POL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nowe Miasto" flags="5" countrycode="POL">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Nowy Sącz" flags="5" countrycode="POL">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Oborniki Wielkopolskie" flags="5" countrycode="POL">
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ochotnica Dolna" flags="5" countrycode="POL">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ochotnica Górna" flags="5" countrycode="POL">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ogrodzieniec" flags="5" countrycode="POL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Olesno" flags="5" countrycode="POL">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Olszanica" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Olsztyn" flags="5" countrycode="POL">
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Opole" flags="5" countrycode="POL">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ornontowice" flags="5" countrycode="POL">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ostrołęka" flags="5" countrycode="POL">
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ostrów Mazowiecka" flags="5" countrycode="POL">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Piechowice" flags="5" countrycode="POL">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Piwniczna" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Piła" flags="5" countrycode="POL">
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Plechów" flags="5" countrycode="POL">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Polana" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Poręba Wielka" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Posada" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Poznań" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Pruchnik" flags="5" countrycode="POL">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Przedbórz" flags="5" countrycode="POL">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Przemyśl" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Przysucha" flags="5" countrycode="POL">
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Płock" flags="5" countrycode="POL">
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Rabka" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Racibórz" flags="5" countrycode="POL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Racławice Wieś" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Radków" flags="5" countrycode="POL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Radom" flags="5" countrycode="POL">
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Rajcza" flags="5" countrycode="POL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Rybnik" flags="5" countrycode="POL">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Rymanów Zdrój" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Rytro" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Rzepedź" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Rzeszów" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Różan" flags="5" countrycode="POL">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sandomierz" flags="5" countrycode="POL">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sanok" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sieciechów" flags="5" countrycode="POL">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Siedlce" flags="5" countrycode="POL">
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Skierniewice" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sokołowsko" flags="5" countrycode="POL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Solina" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Starachowice" flags="5" countrycode="POL">
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Stronie Śląskie" flags="5" countrycode="POL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Stryszawa" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Stryszów" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Strzeżów" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Strzyżów" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Stuposiany" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Sucha Beskidzka" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Suwałki" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Szczawnica" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Szczecin" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Szczuczyn" flags="5" countrycode="POL">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Szczyrk" flags="5" countrycode="POL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Szczytna" flags="5" countrycode="POL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Szymbark" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Szyndzielnia" flags="5" countrycode="POL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Słupiec" flags="5" countrycode="POL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Słupsk" flags="5" countrycode="POL">
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Tarnawa" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Tarnobrzeg" flags="5" countrycode="POL">
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Tarnów" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Tomaszów Mazowiecki" flags="5" countrycode="POL">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Toruń" flags="5" countrycode="POL">
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Trzebiatów" flags="5" countrycode="POL">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Trzebnica" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Trzęsacz" flags="5" countrycode="POL">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Trójca" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Tyble" flags="5" countrycode="POL">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Tylawa" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Tylicz" flags="5" countrycode="POL">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Tylmanowa" flags="5" countrycode="POL">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Tymbark" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ujsoły" flags="5" countrycode="POL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ustroń" flags="5" countrycode="POL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ustrzyki" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Walim" flags="5" countrycode="POL">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Warszawa" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wałbrzych" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Winiary" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wisła" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wleń" flags="5" countrycode="POL">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wojcieszów" flags="5" countrycode="POL">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wolbrom" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wołkowyja" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wroclaw" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wysoka" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wysoka Wieś" flags="5" countrycode="POL">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Wągrowiec" flags="5" countrycode="POL">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Węgierska Górka" flags="5" countrycode="POL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Włocławek" flags="5" countrycode="POL">
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Włodawa" flags="5" countrycode="POL">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Zabrze" flags="5" countrycode="POL">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Zahoczewie" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Zakopane" flags="5" countrycode="POL">
+		<transponder centre_frequency="191500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Zamość" flags="5" countrycode="POL">
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Zaskrodzie" flags="5" countrycode="POL">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Zatwarnica" flags="5" countrycode="POL">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Zawoja" flags="5" countrycode="POL">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Zduny" flags="5" countrycode="POL">
+		<transponder centre_frequency="184500000" bandwidth="1" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Zgorzelec" flags="5" countrycode="POL">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Zielona Góra" flags="5" countrycode="POL">
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Łapsze Wyżne" flags="5" countrycode="POL">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Łobez" flags="5" countrycode="POL">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Łomża" flags="5" countrycode="POL">
+		<transponder centre_frequency="226500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Łysa Góra" flags="5" countrycode="POL">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Łódź" flags="5" countrycode="POL">
+		<transponder centre_frequency="205500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Łącko" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Ścięgny" flags="5" countrycode="POL">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Świdnica" flags="5" countrycode="POL">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Świeradów Zdrój" flags="5" countrycode="POL">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Świerczów" flags="5" countrycode="POL">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Świerzawa" flags="5" countrycode="POL">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Świnoujście" flags="5" countrycode="POL">
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Żagań" flags="5" countrycode="POL">
+		<transponder centre_frequency="198500000" bandwidth="1" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Żegiestów Wieś" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Żegiestów Zdrój" flags="5" countrycode="POL">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Żywiec" flags="5" countrycode="POL">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+</locations>
