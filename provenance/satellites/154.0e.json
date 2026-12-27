@@ -1,0 +1,16 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "154.0e",
+ "satellites": [
+  {"position": 1540, "name": "154.0E JCSAT 2B", "changed": {"lyngsat": {"date": "2025-11-26"}}, "lines": [
+   {"line": "12355 V 3761 DVB-S2 QPSK auto", "frequency": 12355000, "symbol_rate": 3761000, "sources": ["lyngsat"]},
+   {"line": "12564 H 3096 DVB-S QPSK 3/4", "frequency": 12564000, "symbol_rate": 3096000, "sources": ["lyngsat"]}
+  ]},
+  {"position": 1541, "name": "154.0E C-band JCSAT 2B", "changed": {"lyngsat": {"date": "2026-12-26"}}, "lines": [
+   {"line": "4144 H 2577 DVB-S2 8PSK 2/3", "frequency": 4144000, "symbol_rate": 2577000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
