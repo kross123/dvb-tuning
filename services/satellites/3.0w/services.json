@@ -1,0 +1,22 @@
+{"format": "dvb-tuning-services", "version": 1, "delivery": "satellite", "group": "3.0W", "generated": "2026-12-27", "summary": {"transponders": 2, "services": 17, "new": 0, "gone": 0, "kept_missing": 0, "receivers": 0},
+ "transponders": [
+  {"namespace": "0df10000", "tsid": 176, "onid": 8192, "position": -31, "frequency": 4114000, "polarization": "V", "symbol_rate": 3333000, "fec": "3/5", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "Rede Mundial Africa", "provider": "", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "0df10000", "tsid": 7, "onid": 1, "position": -31, "frequency": 4157000, "polarization": "H", "symbol_rate": 45000000, "fec": "4/5", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 9200, "name": "ESPN 2 US", "provider": "CruiseSat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 9201, "name": "ESPNU", "provider": "CruiseSat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 9302, "name": "CruiseSat promo", "provider": "CruiseSat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 9303, "name": "Rai 1", "provider": "CruiseSat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 9351, "name": "National Geographic East", "provider": "CruiseSat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 9352, "name": "National Geographic Wild", "provider": "CruiseSat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 9420, "name": "MS Now", "provider": "CruiseSat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 9421, "name": "CNBC promo", "provider": "CruiseSat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 11012, "name": "CBS News", "provider": "CruiseSat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 11017, "name": "Nickelodeon East", "provider": "CruiseSat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 11018, "name": "Sky News International", "provider": "CruiseSat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 11019, "name": "Sky Sports News", "provider": "CruiseSat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 11024, "name": "SEC Network", "provider": "CruiseSat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 11301, "name": "RTL Deutschland", "provider": "CruiseSat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 11350, "name": "TVE Internacional América", "provider": "CruiseSat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 19991, "name": "GMA Pinoy TV USA & Canada", "provider": "CruiseSat", "type": 31, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]}
+ ]}
