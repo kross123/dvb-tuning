@@ -1,0 +1,105 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 39.0E, generated 2026-12-27; 13 transponders, 89 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:01860000:000a:000a,s:10730000:30000000:0:3:390:2:0:1:2:0:2
+t:01860000:03f2:039e,s:10890000:30000000:0:4:390:2:0:1:2:0:2
+t:01860000:0007:0001,s:12156000:30000000:0:4:390:2:0:1:2:0:2
+t:01860000:0002:0001,s:12194000:30000000:0:4:390:2:0:1:2:0:2
+t:01860000:0002:212c,s:12224000:13381000:0:3:390:2:0:1:1:0:2
+t:01860000:0001:212c,s:12242000:13381000:0:3:390:2:0:1:1:0:2
+t:01860000:146c:00a7,s:12251000:30000000:1:3:390:2:0:1:2:0:2
+t:01860000:0065:212c,s:12338000:11568000:0:2:390:2:0:1:2:0:2
+t:01860000:0067:212c,s:12352000:11568000:0:2:390:2:0:1:2:0:2
+t:01860000:0069:212c,s:12414000:11568000:0:2:390:2:0:1:2:0:2
+t:01860000:000d:001c,s:12524000:30000000:1:5:390:2:0
+t:01860000:145c:0005,s:12599000:19366000:1:2:390:2:0:1:2:0:2
+t:01860000:0006:0539,s:12724000:6250000:0:2:390:2:0:1:2:0:2
+s:0001:01860000:000a:000a:1:0:0,"RIK Sat"
+s:0002:01860000:000a:000a:2:0:0,"RIK 1 Proto"
+s:0003:01860000:000a:000a:2:0:0,"RIK 2 Deftero"
+s:0004:01860000:000a:000a:2:0:0,"RIK 3 Trito"
+s:0005:01860000:000a:000a:2:0:0,"RIK 4 Classic"
+s:0007:01860000:000a:000a:2:0:0,"Ellada FM"
+s:000b:01860000:000a:000a:31:0:0,"Eurobet Canale Arancione"
+s:000c:01860000:000a:000a:31:0:0,"Eurobet Canale Nero"
+s:000d:01860000:000a:000a:31:0:0,"Eurobet mosaic"
+s:000e:01860000:000a:000a:31:0:0,"Eurobet Canale Verde"
+s:000f:01860000:000a:000a:31:0:0,"Eurobet Canale Azzurro"
+s:0020:01860000:000a:000a:2:0:0,"I Foni tis Elladas"
+s:0024:01860000:000a:000a:2:0:0,"Kanali 6"
+s:0065:01860000:000a:000a:31:0:0,"Pame Stoichima Virtual Sports 1"
+s:0066:01860000:000a:000a:31:0:0,"Pame Stoichima Virtual Sports 2"
+s:0068:01860000:000a:000a:31:0:0,"Pame Stoichima Racing"
+s:0069:01860000:000a:000a:31:0:0,"Pame Stoichima Lepto Pros Lepto"
+s:006a:01860000:000a:000a:31:0:0,"Pame Stoichima Virtual Sports Mpasket"
+s:0161:01860000:000a:000a:25:0:0,"ERT Cosmos"
+s:03f4:01860000:000a:000a:22:0:0,"4E"
+s:064a:01860000:03f2:039e:22:0:0,"Kanali 7",p:Tring
+s:1b64:01860000:03f2:039e:2:0:0,"NRG",p:Tring
+s:02cf:01860000:0007:0001:22:0:0,"TV Spravedliva Bulgariya",p:Bulsatcom
+s:0032:01860000:0002:0001:2:0:0,"Radio 1 Rock",p:Bulsatcom
+s:0033:01860000:0002:0001:2:0:0,"NRJ Bulgaria",p:Bulsatcom
+s:0034:01860000:0002:0001:2:0:0,"BG Radio",p:Bulsatcom
+s:0035:01860000:0002:0001:2:0:0,"Darik Radio",p:Bulsatcom
+s:0036:01860000:0002:0001:2:0:0,"Tangra Mega Rock",p:Bulsatcom
+s:0037:01860000:0002:0001:2:0:0,"Radio Payner",p:Bulsatcom
+s:00e3:01860000:0002:0001:22:0:0,"Fen TV",p:Bulsatcom
+s:00e4:01860000:0002:0001:22:0:0,"Balkanika Music TV",p:Bulsatcom
+s:00e7:01860000:0002:0001:22:0:0,"Fen Folk",p:Bulsatcom
+s:00e8:01860000:0002:0001:22:0:0,"Magic TV",p:Bulsatcom
+s:00ed:01860000:0002:0001:2:0:0,"Radio Vitosha East",p:Bulsatcom
+s:00ee:01860000:0002:0001:2:0:0,"Radio Vitosha West",p:Bulsatcom
+s:00ef:01860000:0002:0001:2:0:0,"Radio Veselina East",p:Bulsatcom
+s:00f0:01860000:0002:0001:2:0:0,"Radio Veselina West",p:Bulsatcom
+s:00f1:01860000:0002:0001:2:0:0,"Magic FM",p:Bulsatcom
+s:00f2:01860000:0002:0001:2:0:0,"The Voice Bulgaria",p:Bulsatcom
+s:00f3:01860000:0002:0001:2:0:0,"Radio Veselina North",p:Bulsatcom
+s:00f4:01860000:0002:0001:2:0:0,"Radio Veselina South",p:Bulsatcom
+s:0145:01860000:0002:0001:22:0:0,"Bulgarska Khristiyanska TV",p:Bulsatcom
+s:0009:01860000:0002:212c:22:0:0,"Vouli TV",p:ERT
+s:000a:01860000:0002:212c:22:0:0,"ERT 1",p:ERT
+s:000b:01860000:0002:212c:2:0:0,"ERT News Radio",p:ERT
+s:000c:01860000:0002:212c:2:0:0,"Kosmos",p:ERT
+s:000d:01860000:0002:212c:2:0:0,"Trito Maestro",p:ERT
+s:000e:01860000:0002:212c:2:0:0,"Deftero Paradosiaka",p:ERT
+s:0014:01860000:0002:212c:22:0:0,"ERT 2 Spor",p:ERT
+s:0015:01860000:0002:212c:2:0:0,"Trito Programma",p:ERT
+s:0016:01860000:0002:212c:2:0:0,"Deftero Programma",p:ERT
+s:0017:01860000:0002:212c:2:0:0,"Deftero Laika",p:ERT
+s:001f:01860000:0002:212c:2:0:0,"ERA Spor",p:ERT
+s:0020:01860000:0002:212c:2:0:0,"I Foni tis Elladas",p:ERT
+s:0021:01860000:0002:212c:2:0:0,"Zeppelin 106.7",p:ERT
+s:0022:01860000:0002:212c:2:0:0,"Kosmos Jazz",p:ERT
+s:0023:01860000:0002:212c:22:0:0,"ERT 3",p:ERT
+s:0028:01860000:0002:212c:25:0:0,"ERT 1",p:ERT
+s:0029:01860000:0002:212c:25:0:0,"ERT News",p:ERT
+s:0001:01860000:0001:212c:25:0:0,"ERT 2 Spor"
+s:0002:01860000:0001:212c:25:0:0,"ERT 3"
+s:0003:01860000:0001:212c:22:0:0,"ERT 1"
+s:0004:01860000:0001:212c:22:0:0,"RIK Sat"
+s:0005:01860000:0001:212c:22:0:0,"TV5Monde Europe"
+s:0006:01860000:0001:212c:22:0:0,"ERT Cosmos"
+s:0007:01860000:0001:212c:22:0:0,"ERT News"
+s:02bf:01860000:146c:00a7:25:0:0,"B1",p:Orange România
+s:044c:01860000:0065:212c:25:0:0,"Alpha TV",p:Digea
+s:04b0:01860000:0065:212c:25:0:0,"SKAÏ",p:Digea
+s:0514:01860000:0065:212c:25:0:0,"Ant1",p:Digea
+s:0578:01860000:0065:212c:25:0:0,"Open Beyond TV",p:Digea
+s:05dc:01860000:0067:212c:25:0:0,"Star Channel",p:Digea
+s:0640:01860000:0067:212c:25:0:0,"Mega TV",p:Digea
+s:06a4:01860000:0067:212c:25:0:0,"Makedonia TV",p:Digea
+s:0c1c:01860000:0069:212c:22:0:0,"Alpha TV",p:Digea
+s:0c80:01860000:0069:212c:22:0:0,"SKAÏ",p:Digea
+s:0ce4:01860000:0069:212c:22:0:0,"Ant1",p:Digea
+s:0d48:01860000:0069:212c:22:0:0,"Open Beyond TV",p:Digea
+s:0dac:01860000:0069:212c:22:0:0,"Star Channel",p:Digea
+s:0e10:01860000:0069:212c:22:0:0,"Mega TV",p:Digea
+s:0e74:01860000:0069:212c:22:0:0,"Makedonia TV",p:Digea
+s:01f4:01860000:000d:001c:2:0:0,"Itsy Bitsy FM",p:Orange România
+s:1db1:01860000:145c:0005:22:0:0,"Pro TV",p:Pro TV
+s:1db2:01860000:145c:0005:22:0:0,"Acasa",p:Pro TV
+s:1db3:01860000:145c:0005:22:0:0,"Pro TV International",p:Pro TV
+s:1db4:01860000:145c:0005:22:0:0,"Pro Cinema",p:Pro TV
+s:1db5:01860000:145c:0005:22:0:0,"Pro Arena",p:Pro TV
+s:1db7:01860000:145c:0005:22:0:0,"Acasa Gold",p:Pro TV
+s:0001:01860000:0006:0539:25:0:0,"Kanal D Romania"
