@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<cables>
+	<cable name="Oslo CanalDigital" flags="9" countrycode="NOR" id="no:cable:oslocanaldigital">
+		<transponder frequency="354000" symbol_rate="6950000" fec_inner="0" modulation="3" />
+		<transponder frequency="362000" symbol_rate="6950000" fec_inner="0" modulation="3" />
+		<transponder frequency="370000" symbol_rate="6950000" fec_inner="0" modulation="3" />
+		<transponder frequency="378000" symbol_rate="6950000" fec_inner="0" modulation="3" />
+		<transponder frequency="386000" symbol_rate="6950000" fec_inner="0" modulation="3" />
+		<transponder frequency="394000" symbol_rate="6950000" fec_inner="0" modulation="3" />
+		<transponder frequency="402000" symbol_rate="6950000" fec_inner="0" modulation="3" />
+		<transponder frequency="410000" symbol_rate="6950000" fec_inner="0" modulation="3" />
+		<transponder frequency="418000" symbol_rate="6950000" fec_inner="0" modulation="3" />
+		<transponder frequency="426000" symbol_rate="6950000" fec_inner="0" modulation="3" />
+		<transponder frequency="450000" symbol_rate="6950000" fec_inner="0" modulation="3" />
+		<transponder frequency="474000" symbol_rate="6950000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="Oslo Get" flags="9" countrycode="NOR" id="no:cable:osloget">
+		<transponder frequency="241000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="272000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="280000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="290000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="298000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="306000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="322000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="330000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="338000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="362000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="370000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="442000" symbol_rate="6952000" fec_inner="0" modulation="5" />
+		<transponder frequency="482000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="498000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+</cables>
