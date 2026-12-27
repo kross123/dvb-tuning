@@ -1,0 +1,95 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 66.0E, generated 2026-12-27; 11 transponders, 81 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:0294ab1d:0001:0001,s:11037000:1000000:1:7:660:2:0:1:1:0:2
+t:029430f9:0001:0001,s:12537000:2000000:0:1:660:2:0:1:1:0:2
+t:02950000:000c:0033,s:3845000:28800000:1:4:661:2:0:1:2:0:2
+t:02950000:0063:0063,s:3876000:14300000:0:3:661:2:0:1:2:0:2
+t:02950000:0009:0009,s:3894000:13840000:0:4:661:2:0:1:2:0:2
+t:02950f4a:0001:0001,s:3914000:11200000:0:3:661:2:0:1:2:0:2
+t:02950000:0004:001c,s:3932000:18330000:0:2:661:2:0:1:2:0:2
+t:02950000:000e:0033,s:3966000:14400000:0:2:661:2:0:1:2:0:2
+t:02950000:0046:0011,s:3984000:15000000:0:2:661:2:0:1:2:0:2
+t:02950000:0003:0001,s:4006000:14400000:0:3:661:2:0:1:2:0:2
+t:02950000:000e:00a4,s:4024000:14400000:0:2:661:2:0:1:2:0:2
+s:0001:0294ab1d:0001:0001:2:0:0,"Alghad FM",p:Alghad FM
+s:0003:0294ab1d:0001:0001:2:0:0,"Alghad FM",p:Alghad FM
+s:0045:029430f9:0001:0001:2:0:0,"Militseyskaya Volna",p:Connecto TV
+s:019f:029430f9:0001:0001:2:0:0,"Radio Gordost",p:Connecto TV
+s:0001:02950000:000c:0033:22:0:0,"Kalaignar TV",p:Tata Communications
+s:0002:02950000:000c:0033:22:0:0,"Kalaignar Seithigal",p:Tata Communications
+s:0003:02950000:000c:0033:22:0:0,"Isai Aruvi",p:Tata Communications
+s:0004:02950000:000c:0033:22:0:0,"Sirippoli",p:Tata Communications
+s:0005:02950000:000c:0033:22:0:0,"Chithiram TV",p:Tata Communications
+s:0006:02950000:000c:0033:22:0:0,"Kalaignar Murasu TV",p:Tata Communications
+s:000b:02950000:000c:0033:22:0:0,"Vendhar TV",p:Tata Communications
+s:000d:02950000:000c:0033:22:0:0,"News 7 Tamil",p:Tata Communications
+s:0012:02950000:000c:0033:22:0:0,"Hindu Dharmam",p:Tata Communications
+s:0014:02950000:000c:0033:22:0:0,"TV 5 Kannada",p:Tata Communications
+s:0015:02950000:000c:0033:22:0:0,"Malai Murasu TV",p:Tata Communications
+s:0018:02950000:000c:0033:22:0:0,"News J",p:Tata Communications
+s:001f:02950000:000c:0033:22:0:0,"Sairam TV",p:Tata Communications
+s:0021:02950000:000c:0033:22:0:0,"Ayush TV",p:Tata Communications
+s:0022:02950000:000c:0033:22:0:0,"NKR TV",p:Tata Communications
+s:0023:02950000:000c:0033:22:0:0,"MK Six",p:Tata Communications
+s:0001:02950000:0063:0063:22:0:0,"CVR English",p:Indiasign
+s:0002:02950000:0063:0063:22:0:0,"CVR OM Spiritual",p:Indiasign
+s:0003:02950000:0063:0063:22:0:0,"Pear TV",p:Indiasign
+s:0004:02950000:0063:0063:22:0:0,"Unique TV",p:Indiasign
+s:0005:02950000:0063:0063:22:0:0,"Mahaa News",p:Indiasign
+s:0006:02950000:0063:0063:22:0:0,"Mahaa Max",p:Indiasign
+s:0007:02950000:0063:0063:22:0:0,"Nireekshana TV",p:Indiasign
+s:0008:02950000:0063:0063:22:0:0,"Mahaa Bhakti",p:Indiasign
+s:0009:02950000:0063:0063:22:0:0,"Pasand TV",p:Indiasign
+s:000b:02950000:0063:0063:22:0:0,"DA News Plus",p:Indiasign
+s:000c:02950000:0063:0063:22:0:0,"Hornbill TV",p:Indiasign
+s:000e:02950000:0063:0063:22:0:0,"Madhimugam TV",p:Indiasign
+s:0012:02950000:0063:0063:22:0:0,"TV 45",p:Indiasign
+s:0001:02950000:0009:0009:22:0:0,"HMTV",p:Indiasign
+s:0003:02950000:0009:0009:22:0:0,"Aradana TV",p:Indiasign
+s:0005:02950000:0009:0009:22:0:0,"T News",p:Indiasign
+s:0007:02950000:0009:0009:22:0:0,"MBC TV",p:Indiasign
+s:0008:02950000:0009:0009:22:0:0,"Calvary TV",p:Indiasign
+s:000b:02950000:0009:0009:22:0:0,"ABN",p:Indiasign
+s:000c:02950000:0009:0009:22:0:0,"Mojo TV",p:Indiasign
+s:000d:02950000:0009:0009:22:0:0,"V6 News",p:Indiasign
+s:000e:02950000:0009:0009:22:0:0,"CVR News",p:Indiasign
+s:0011:02950000:0009:0009:22:0:0,"CVR Health",p:Indiasign
+s:0012:02950000:0009:0009:22:0:0,"INews",p:Indiasign
+s:0013:02950000:0009:0009:22:0:0,"10 TV",p:Indiasign
+s:0001:02950f4a:0001:0001:22:0:0,"NDTV",p:New Delhi TV
+s:0002:02950f4a:0001:0001:22:0:0,"NDTV India",p:New Delhi TV
+s:0003:02950f4a:0001:0001:22:0:0,"NDTV Profit",p:New Delhi TV
+s:0004:02950f4a:0001:0001:22:0:0,"NDTV Good Times",p:New Delhi TV
+s:0005:02950f4a:0001:0001:22:0:0,"NDTV Madhya Pradesh & Chhattisgarh",p:New Delhi TV
+s:0006:02950f4a:0001:0001:22:0:0,"NDTV Rajasthan",p:New Delhi TV
+s:0007:02950f4a:0001:0001:22:0:0,"NDTV Marathi",p:New Delhi TV
+s:0578:02950000:0004:001c:22:0:0,"Peppers TV",p:Indo Teleports
+s:057b:02950000:0004:001c:22:0:0,"Total TV",p:Indo Teleports
+s:057f:02950000:0004:001c:22:0:0,"BRK News",p:Indo Teleports
+s:0580:02950000:0004:001c:22:0:0,"Chardikla Time TV",p:Indo Teleports
+s:0002:02950000:000e:0033:22:0:0,"Thanthi TV",p:Tata Communications
+s:000c:02950000:000e:0033:22:0:0,"News Tamil 24x7",p:Tata Communications
+s:000d:02950000:000e:0033:22:0:0,"Thanthi One",p:Tata Communications
+s:07d0:02950000:0046:0011:25:0:0,"SES Demo"
+s:0005:02950000:0003:0001:22:0:0,"Shalom TV India",p:Planetcast
+s:0006:02950000:0003:0001:22:0:0,"Jeevan TV",p:Planetcast
+s:0007:02950000:0003:0001:22:0:0,"Media One",p:Planetcast
+s:0008:02950000:0003:0001:22:0:0,"Kaumudy TV",p:Planetcast
+s:000a:02950000:0003:0001:22:0:0,"Powervision TV",p:Planetcast
+s:000b:02950000:0003:0001:22:0:0,"Sathiyam TV",p:Planetcast
+s:000f:02950000:0003:0001:22:0:0,"Harvest TV 24x7",p:Planetcast
+s:0013:02950000:0003:0001:22:0:0,"Safari",p:Planetcast
+s:0018:02950000:0003:0001:22:0:0,"Republic Kannada",p:Planetcast
+s:001a:02950000:0003:0001:22:0:0,"Velicham TV",p:Planetcast
+s:001d:02950000:0003:0001:22:0:0,"Studio One Plus",p:Planetcast
+s:0027:02950000:0003:0001:22:0:0,"Vertent Samachar Plus 24x7",p:Planetcast
+s:0028:02950000:0003:0001:22:0:0,"Reporter",p:Planetcast
+s:0029:02950000:0003:0001:22:0:0,"God TV Asia",p:Planetcast
+s:0785:02950000:000e:00a4:22:0:0,"Asianet News",p:Planetcast
+s:0786:02950000:000e:00a4:22:0:0,"Asianet Middle East",p:Planetcast
+s:0787:02950000:000e:00a4:22:0:0,"Suvarna News",p:Planetcast
+s:0788:02950000:000e:00a4:22:0:0,"Amrita TV",p:Planetcast
+s:078b:02950000:000e:00a4:22:0:0,"Goodness TV",p:Planetcast
+s:078c:02950000:000e:00a4:22:0:0,"Jaihind TV",p:Planetcast
+s:0790:02950000:000e:00a4:22:0:0,"Mazhavil Manorama International",p:Planetcast
