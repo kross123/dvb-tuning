@@ -1,0 +1,47 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 36.0E, generated 2026-12-27; 10 transponders, 34 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:0168ab61:0001:0001,s:11105000:3333000:1:3:360:2:0:1:2:0:2
+t:01680000:0037:0001,s:11221000:30000000:0:2:360:2:0:1:2:0:2
+t:01680000:00f5:0001,s:11346000:30000000:0:3:360:2:0:1:2:0:2
+t:0168acc6:0001:0001,s:11462000:3220000:1:4:360:2:0:1:2:0:2
+t:0168acd1:000c:ffff,s:11473000:1750000:1:4:360:2:0:1:2:0:2
+t:0168acf4:0001:ffff,s:11508000:2800000:1:2:360:2:0:1:2:0:2
+t:01680000:0001:0539,s:11541000:6582000:1:3:360:2:0:1:2:0:2
+t:0168ad49:0001:ffff,s:11593000:2500000:1:3:360:2:0:1:2:0:2
+t:01682d4f:0001:0001,s:11599000:1750000:0:4:360:2:0:1:2:0:2
+t:01680000:ffdf:036e,s:12437000:27500000:0:3:360:2:0:1:1:0:2
+s:0001:0168ab61:0001:0001:25:0:0,"Al Rasheed TV"
+s:03e9:01680000:0037:0001:22:0:0,"FX CIS",p:Vivacom MCPC
+s:03ea:01680000:0037:0001:25:0:0,"FX CIS",p:Vivacom MCPC
+s:03eb:01680000:0037:0001:22:0:0,"FX Life CIS",p:Vivacom MCPC
+s:03ec:01680000:0037:0001:25:0:0,"FX Life CIS",p:Vivacom MCPC
+s:03ed:01680000:0037:0001:22:0:0,"National Geographic CIS",p:Vivacom MCPC
+s:03ee:01680000:0037:0001:25:0:0,"National Geographic CIS",p:Vivacom MCPC
+s:03ef:01680000:0037:0001:22:0:0,"National Geographic Wild CIS",p:Vivacom MCPC
+s:03f0:01680000:0037:0001:25:0:0,"National Geographic Wild CIS",p:Vivacom MCPC
+s:12c3:01680000:0037:0001:25:0:0,"1 TV",p:Vivacom MCPC
+s:0065:01680000:00f5:0001:25:0:0,"Baby TV Europe",p:Vivacom MCPC
+s:0067:01680000:00f5:0001:25:0:0,"FX Greece",p:Vivacom MCPC
+s:0068:01680000:00f5:0001:25:0:0,"FX Life Greece",p:Vivacom MCPC
+s:0069:01680000:00f5:0001:25:0:0,"National Geographic Ellada",p:Vivacom MCPC
+s:006a:01680000:00f5:0001:22:0:0,"Disney Jr Romania & Bulgaria",p:Vivacom MCPC
+s:006b:01680000:00f5:0001:22:0:0,"Disney Channel Middle East",p:Vivacom MCPC
+s:0072:01680000:00f5:0001:22:0:0,"Star Movies Slovenija",p:Vivacom MCPC
+s:0073:01680000:00f5:0001:22:0:0,"Star Channel Adria",p:Vivacom MCPC
+s:0074:01680000:00f5:0001:22:0:0,"Star Life Adria",p:Vivacom MCPC
+s:0075:01680000:00f5:0001:22:0:0,"Star Crime Adria",p:Vivacom MCPC
+s:0076:01680000:00f5:0001:22:0:0,"National Geographic Adria",p:Vivacom MCPC
+s:0077:01680000:00f5:0001:22:0:0,"24 Kitchen Adria",p:Vivacom MCPC
+s:0078:01680000:00f5:0001:22:0:0,"God Stands TV English",p:Vivacom MCPC
+s:03e8:0168acc6:0001:0001:25:0:0,"Rûdaw"
+s:0001:0168acd1:000c:ffff:25:0:0,"Nûçe TV"
+s:0001:0168acf4:0001:ffff:25:0:0,"Iraq Alhadath"
+s:0001:01680000:0001:0539:25:0:0,"Karbala TV",p:Karbala TV
+s:0002:01680000:0001:0539:25:0:0,"Quran TV",p:Karbala TV
+s:0004:01680000:0001:0539:2:0:0,"Holy Rawda Al-Husseiniya Radio",p:Karbala TV
+s:0005:01680000:0001:0539:25:0:0,"Karbala Documentary",p:Karbala TV
+s:0001:0168ad49:0001:ffff:25:0:0,"Iraq 24"
+s:0001:01682d4f:0001:0001:25:0:0,"Alyaum TV"
+s:55f7:01680000:ffdf:036e:22:0:0,"K24",p:DSTV Africa
+s:5687:01680000:ffdf:036e:2:0:0,"Radio Okapi",p:DSTV Africa
