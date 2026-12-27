@@ -1,0 +1,10 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 51.5E, generated 2026-12-27; 3 transponders, 4 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:02032c56:0003:ff00,s:11350000:45000000:0:3:515:2:0:1:2:0:2
+t:02040000:03ea:03e9,s:3634000:4808000:3:4:516:2:0
+t:02048e3d:0001:ffff,s:3645000:4915000:3:4:516:2:0
+s:0c27:02032c56:0003:ff00:25:0:0,"Belarus 24",p:Tuta TV
+s:0c29:02032c56:0003:ff00:25:0:0,"Belintersat tests",p:Tuta TV
+s:0001:02040000:03ea:03e9:25:0:0,"OBN"
+s:0001:02048e3d:0001:ffff:1:0:0,"Debub TV"
