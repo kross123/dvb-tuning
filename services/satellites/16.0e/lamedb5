@@ -1,0 +1,305 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 16.0E, generated 2026-12-27; 28 transponders, 274 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:00a00000:4f4c:016e,s:10762000:30000000:0:7:160:2:0:1:2:0:2
+t:00a00000:5014:016e,s:10804000:29950000:0:2:160:2:0:1:2:0:2
+t:00a00000:526c:016e,s:10928000:30000000:0:7:160:2:0:1:2:0:2
+t:00a00000:76c0:016e,s:11055000:27500000:1:8:160:2:0:1:1:0:2
+t:00a00000:cb2c:016e,s:11139000:27500000:1:7:160:2:0:1:2:0:2
+t:00a00000:cb2b:016e,s:11178000:27500000:1:7:160:2:0:1:2:0:2
+t:00a02bd0:0067:ff23,s:11216000:22500000:0:3:160:2:0:1:1:0:2
+t:00a00000:9d08:016e,s:11231000:42000000:1:4:160:2:0:1:1:0:2
+t:00a00000:0001:016e,s:11262000:30000000:0:2:160:2:0:1:2:0:2
+t:00a00000:9dd0:016e,s:11283000:30000000:1:2:160:2:0:1:2:0:2
+t:00a00000:c3b4:016e,s:11471000:30000000:0:3:160:2:0:1:2:0:2
+t:00a00000:c418:016e,s:11471000:30000000:1:4:160:2:0:1:2:0:2
+t:00a00000:0001:0040,s:11512000:30000000:0:3:160:2:0:1:2:0:2
+t:00a00000:00c8:0001,s:11512000:29950000:1:2:160:2:0:1:2:0:2
+t:00a00000:0002:0040,s:11595000:30000000:0:3:160:2:0:1:2:0:2
+t:00a00000:75fb:016e,s:11595000:30000000:1:3:160:2:0:1:2:0:2
+t:00a00000:c6d4:016e,s:11637000:30000000:0:4:160:2:0:1:2:0:2
+t:00a00000:c738:016e,s:11637000:30000000:1:2:160:2:0:1:2:0:2
+t:00a00000:0003:0040,s:11678000:30000000:0:3:160:2:0:1:2:0:2
+t:00a0b0ea:0001:016e,s:12522000:10833000:1:7:160:2:0:1:2:0:2
+t:00a00000:427e:016e,s:12568000:16667000:1:7:160:2:0:1:2:0:2
+t:00a00000:0a78:0001,s:12593000:2500000:1:2:160:2:0
+t:00a0318a:0000:0001,s:12682000:7425000:0:2:160:2:0:1:2:0:2
+t:00a00000:53a3:53a3,s:12688100:405000:0:7:160:2:0:1:1:0:2
+t:00a03192:0001:0001,s:12690000:2963000:0:3:160:2:0
+t:00a03195:0001:0001,s:12693000:2222000:0:8:160:2:0:1:1:0:2
+t:00a00000:0065:0001,s:12700000:9880000:0:2:160:2:0
+t:00a031b4:0065:ffff,s:12724000:4100000:0:3:160:2:0:1:1:0:2
+s:03e8:00a00000:4f4c:016e:22:0:0,"RTK 1 Sat",p:DigitAlb
+s:05f0:00a00000:4f4c:016e:25:0:0,"Top News",p:DigitAlb
+s:0708:00a00000:4f4c:016e:2:0:0,"Top Albania Radio",p:DigitAlb
+s:071c:00a00000:4f4c:016e:2:0:0,"Top Gold Radio",p:DigitAlb
+s:0726:00a00000:4f4c:016e:2:0:0,"My Music Radio",p:DigitAlb
+s:07d0:00a00000:5014:016e:25:0:0,"EuroNews Albania",p:DigitAlb
+s:0450:00a00000:526c:016e:25:0:0,"Viasat Kino Balkan"
+s:0451:00a00000:526c:016e:1:0:0,"TV 1000 Russkoe Kino"
+s:0452:00a00000:526c:016e:25:0:0,"Viasat History East"
+s:0453:00a00000:526c:016e:25:0:0,"Viasat Epic Drama"
+s:0454:00a00000:526c:016e:25:0:0,"Viasat Explore East"
+s:0455:00a00000:526c:016e:25:0:0,"Viasat True Crime"
+s:045a:00a00000:526c:016e:25:0:0,"Viasat Nature East"
+s:0482:00a00000:76c0:016e:31:0:0,"CT 24",p:Antik Sat
+s:0040:00a00000:cb2c:016e:22:0:0,"Pink Folk 1",p:Eon Sat
+s:0003:00a00000:cb2b:016e:2:0:0,"Pink Radio",p:Eon Sat
+s:000d:00a00000:cb2b:016e:2:0:0,"Welcome To Fun Radio",p:Eon Sat
+s:0001:00a02bd0:0067:ff23:25:0:0,"Tippmix élo 1",p:Tippmix
+s:0002:00a02bd0:0067:ff23:25:0:0,"Tippmix élo 2",p:Tippmix
+s:0003:00a02bd0:0067:ff23:25:0:0,"Tippmix élo 3",p:Tippmix
+s:0004:00a02bd0:0067:ff23:25:0:0,"Tippmix élo 4",p:Tippmix
+s:0005:00a02bd0:0067:ff23:25:0:0,"Tippmix élo 5",p:Tippmix
+s:0006:00a02bd0:0067:ff23:25:0:0,"Tippmix élo 6",p:Tippmix
+s:0007:00a02bd0:0067:ff23:25:0:0,"Tippmix élo 7",p:Tippmix
+s:0305:00a00000:9d08:016e:2:0:0,"Play",p:Eon Sat
+s:030f:00a00000:9d08:016e:2:0:0,"Radio BN",p:Eon Sat
+s:0008:00a00000:0001:016e:2:0:0,"Radio Stari Grad",p:Team:Media
+s:000b:00a00000:0001:016e:2:0:0,"Radio Bir",p:Team:Media
+s:000e:00a00000:0001:016e:2:0:0,"Radio Mix",p:Team:Media
+s:0013:00a00000:0001:016e:2:0:0,"Radio Mir Medjugorje",p:Team:Media
+s:0016:00a00000:0001:016e:2:0:0,"Bobar Radio",p:Team:Media
+s:0033:00a00000:0001:016e:22:0:0,"Alternativna TV",p:Team:Media
+s:0034:00a00000:0001:016e:22:0:0,"BN 2",p:Team:Media
+s:0035:00a00000:0001:016e:22:0:0,"Face TV",p:Team:Media
+s:0036:00a00000:0001:016e:22:0:0,"Federalna TV",p:Team:Media
+s:0037:00a00000:0001:016e:22:0:0,"Hayat 2",p:Team:Media
+s:0038:00a00000:0001:016e:22:0:0,"Hayat Folk Box",p:Team:Media
+s:0039:00a00000:0001:016e:22:0:0,"Hayat Music Box",p:Team:Media
+s:003a:00a00000:0001:016e:25:0:0,"Hayat",p:Team:Media
+s:003b:00a00000:0001:016e:22:0:0,"V5",p:Team:Media
+s:003c:00a00000:0001:016e:22:0:0,"Zona HD Plus",p:Team:Media
+s:003d:00a00000:0001:016e:22:0:0,"TV Most",p:Team:Media
+s:003e:00a00000:0001:016e:22:0:0,"TV Galaksija 32",p:Team:Media
+s:003f:00a00000:0001:016e:22:0:0,"TV 5 Uzice",p:Team:Media
+s:0040:00a00000:0001:016e:22:0:0,"Telemark",p:Team:Media
+s:0041:00a00000:0001:016e:22:0:0,"TV Novi Pazar",p:Team:Media
+s:0042:00a00000:0001:016e:22:0:0,"Ona TV",p:Team:Media
+s:0043:00a00000:0001:016e:22:0:0,"TV K3",p:Team:Media
+s:0044:00a00000:0001:016e:22:0:0,"Hayatovci",p:Team:Media
+s:0045:00a00000:0001:016e:22:0:0,"OBN",p:Team:Media
+s:0067:00a00000:0001:016e:22:0:0,"Minimax Serbia",p:Team:Media
+s:0076:00a00000:0001:016e:22:0:0,"AMC Balkan",p:Team:Media
+s:0084:00a00000:0001:016e:2:0:0,"Mária Rádió",p:Team:Media
+s:0a8d:00a00000:9dd0:016e:25:0:0,"FilmBox+ Hits Adria",p:A1 Telekom Austria
+s:0a8e:00a00000:9dd0:016e:25:0:0,"Dizi",p:A1 Telekom Austria
+s:0a92:00a00000:9dd0:016e:25:0:0,"FightBox HD",p:A1 Telekom Austria
+s:0a94:00a00000:9dd0:016e:22:0:0,"FilmBox+ Festival Worldwide",p:A1 Telekom Austria
+s:0a95:00a00000:9dd0:016e:22:0:0,"FilmBox+ Love & Crime Adria",p:A1 Telekom Austria
+s:0a96:00a00000:9dd0:016e:25:0:0,"FilmBox+ Emotion Adria",p:A1 Telekom Austria
+s:0a97:00a00000:9dd0:016e:25:0:0,"DocuBox HD",p:A1 Telekom Austria
+s:0a98:00a00000:9dd0:016e:25:0:0,"Fast & FunBox HD",p:A1 Telekom Austria
+s:0a9a:00a00000:9dd0:016e:25:0:0,"Eroxxx HD",p:A1 Telekom Austria
+s:0a9b:00a00000:9dd0:016e:22:0:0,"Erox HD",p:A1 Telekom Austria
+s:0aa0:00a00000:9dd0:016e:22:0:0,"360 Tune Box",p:A1 Telekom Austria
+s:0aa1:00a00000:9dd0:016e:22:0:0,"FashionBox HD",p:A1 Telekom Austria
+s:0aa3:00a00000:9dd0:016e:22:0:0,"FilmBox+ One Baltic",p:A1 Telekom Austria
+s:0aa9:00a00000:9dd0:016e:25:0:0,"Gametoon",p:A1 Telekom Austria
+s:036d:00a00000:c3b4:016e:25:0:0,"TV Slovenija 1",p:Eon Sat
+s:036e:00a00000:c3b4:016e:25:0:0,"TV Slovenija 2",p:Eon Sat
+s:036f:00a00000:c3b4:016e:25:0:0,"TV Slovenija 3",p:Eon Sat
+s:0370:00a00000:c3b4:016e:2:0:0,"Prvi",p:Eon Sat
+s:0371:00a00000:c3b4:016e:2:0:0,"Val 202",p:Eon Sat
+s:0372:00a00000:c3b4:016e:2:0:0,"Ars",p:Eon Sat
+s:0373:00a00000:c3b4:016e:2:0:0,"Radio Si",p:Eon Sat
+s:0259:00a00000:c418:016e:22:0:0,"Kanal 1 Xtra",p:A1 Croatia
+s:025a:00a00000:c418:016e:25:0:0,"Kanal 1",p:A1 Croatia
+s:025b:00a00000:c418:016e:25:0:0,"Investigation Discovery Europe",p:A1 Croatia
+s:025c:00a00000:c418:016e:25:0:0,"National Geographic Wild Europe",p:A1 Croatia
+s:025d:00a00000:c418:016e:25:0:0,"Slágr Premium",p:A1 Croatia
+s:025e:00a00000:c418:016e:25:0:0,"Eurosport 1",p:A1 Croatia
+s:0260:00a00000:c418:016e:25:0:0,"Kanal 1 Sport",p:A1 Croatia
+s:0261:00a00000:c418:016e:25:0:0,"Rik",p:A1 Croatia
+s:0262:00a00000:c418:016e:31:0:0,"FunBox UHD",p:A1 Croatia
+s:0263:00a00000:c418:016e:25:0:0,"Love Nature",p:A1 Croatia
+s:0264:00a00000:c418:016e:25:0:0,"BBC First Polska",p:A1 Croatia
+s:0265:00a00000:c418:016e:25:0:0,"Suryoyo Sat",p:A1 Croatia
+s:0267:00a00000:c418:016e:2:0:0,"Radio Osttirol",p:A1 Croatia
+s:0268:00a00000:c418:016e:25:0:0,"Joj Sport 2",p:A1 Croatia
+s:0269:00a00000:c418:016e:22:0:0,"Ócko",p:A1 Croatia
+s:026d:00a00000:c418:016e:22:0:0,"Baby TV Europe",p:A1 Croatia
+s:026f:00a00000:c418:016e:22:0:0,"Duck TV SD",p:A1 Croatia
+s:0288:00a00000:c418:016e:22:0:0,"Star Movies Hrvatska",p:A1 Croatia
+s:028a:00a00000:c418:016e:22:0:0,"Cartoonito Central & Eastern Europe",p:A1 Croatia
+s:0352:00a00000:0001:0040:22:0:0,"Aurora TV+",p:Max TV
+s:0003:00a00000:00c8:0001:22:0:0,"TVR 3",p:TV Româna
+s:0004:00a00000:00c8:0001:22:0:0,"TVR Moldova",p:TV Româna
+s:0006:00a00000:00c8:0001:22:0:0,"TVR International",p:TV Româna
+s:0007:00a00000:00c8:0001:22:0:0,"TVR Cluj",p:TV Româna
+s:0008:00a00000:00c8:0001:22:0:0,"TVR Craiova",p:TV Româna
+s:0009:00a00000:00c8:0001:22:0:0,"TVR Iasi",p:TV Româna
+s:000a:00a00000:00c8:0001:22:0:0,"TVR Timisoara",p:TV Româna
+s:000b:00a00000:00c8:0001:22:0:0,"TVR Targu-Mures",p:TV Româna
+s:000d:00a00000:00c8:0001:25:0:0,"TVR Sport",p:TV Româna
+s:000f:00a00000:00c8:0001:25:0:0,"TVR 1",p:TV Româna
+s:0011:00a00000:00c8:0001:25:0:0,"TVR 2",p:TV Româna
+s:0012:00a00000:00c8:0001:25:0:0,"TVR Info",p:TV Româna
+s:0013:00a00000:00c8:0001:25:0:0,"TVR Cultural",p:TV Româna
+s:0015:00a00000:00c8:0001:2:0:0,"Radio România Actualitati",p:TV Româna
+s:0016:00a00000:00c8:0001:2:0:0,"Radio România Cultural",p:TV Româna
+s:0017:00a00000:00c8:0001:2:0:0,"Radio România Muzical",p:TV Româna
+s:0018:00a00000:00c8:0001:2:0:0,"Radio România Antena Satelor",p:TV Româna
+s:0019:00a00000:00c8:0001:2:0:0,"Radio România International 1",p:TV Româna
+s:001a:00a00000:00c8:0001:2:0:0,"Radio România International 2",p:TV Româna
+s:001b:00a00000:00c8:0001:2:0:0,"Radio România International 3",p:TV Româna
+s:0082:00a00000:0002:0040:22:0:0,"CGTN",p:Max TV
+s:0083:00a00000:0002:0040:22:0:0,"CGTN Documentary",p:Max TV
+s:009b:00a00000:0002:0040:25:0:0,"TVCG MNE",p:Max TV
+s:009c:00a00000:0002:0040:2:0:0,"Radio Crne Gore",p:Max TV
+s:00c9:00a00000:0002:0040:2:0:0,"Otvoreni Radio",p:Max TV
+s:00ca:00a00000:0002:0040:2:0:0,"Bravo!",p:Max TV
+s:00cb:00a00000:0002:0040:2:0:0,"Antena Zagreb",p:Max TV
+s:00d3:00a00000:0002:0040:2:0:0,"Radio Marija Hrvatska",p:Max TV
+s:00d4:00a00000:0002:0040:2:0:0,"Happy FM",p:Max TV
+s:00da:00a00000:0002:0040:2:0:0,"Media Servis",p:Max TV
+s:00db:00a00000:0002:0040:2:0:0,"Enter Zagreb",p:Max TV
+s:00df:00a00000:0002:0040:2:0:0,"Rovinj FM",p:Max TV
+s:0547:00a00000:75fb:016e:25:0:0,"K CN 1",p:Eon Sat
+s:0559:00a00000:75fb:016e:22:0:0,"K CN 2",p:Eon Sat
+s:055a:00a00000:75fb:016e:22:0:0,"K CN 3",p:Eon Sat
+s:055e:00a00000:75fb:016e:2:0:0,"Kanal 77",p:Eon Sat
+s:076d:00a00000:c6d4:016e:25:0:0,"E! Europe",p:A1 Telekom Austria
+s:076e:00a00000:c6d4:016e:25:0:0,"History Europe",p:A1 Telekom Austria
+s:0770:00a00000:c6d4:016e:25:0:0,"RiC International",p:A1 Telekom Austria
+s:0771:00a00000:c6d4:016e:25:0:0,"24 Kitchen Hrvatska",p:A1 Telekom Austria
+s:0772:00a00000:c6d4:016e:25:0:0,"Travelxp HD Europe",p:A1 Telekom Austria
+s:0778:00a00000:c6d4:016e:25:0:0,"Arena Sport 10 Hrvatska",p:A1 Telekom Austria
+s:077a:00a00000:c6d4:016e:22:0:0,"AXN Spin Romania",p:A1 Telekom Austria
+s:077b:00a00000:c6d4:016e:22:0:0,"AXN Adria",p:A1 Telekom Austria
+s:077d:00a00000:c6d4:016e:22:0:0,"Barely Legal TV",p:A1 Telekom Austria
+s:077f:00a00000:c6d4:016e:25:0:0,"Da Vinci",p:A1 Telekom Austria
+s:0781:00a00000:c6d4:016e:22:0:0,"Gold",p:A1 Telekom Austria
+s:0782:00a00000:c6d4:016e:22:0:0,"Babes TV",p:A1 Telekom Austria
+s:0783:00a00000:c6d4:016e:22:0:0,"Reality Kings TV",p:A1 Telekom Austria
+s:0784:00a00000:c6d4:016e:25:0:0,"HBO Adria",p:A1 Telekom Austria
+s:0785:00a00000:c6d4:016e:25:0:0,"HBO 2 Central Europe",p:A1 Telekom Austria
+s:0786:00a00000:c6d4:016e:25:0:0,"Cinemax Central Europe",p:A1 Telekom Austria
+s:0787:00a00000:c6d4:016e:25:0:0,"Cinemax 2 Central Europe",p:A1 Telekom Austria
+s:0796:00a00000:c6d4:016e:25:0:0,"HBO 3 Central Europe",p:A1 Telekom Austria
+s:0d49:00a00000:c738:016e:25:0:0,"HRT 1",p:OIV
+s:0d4a:00a00000:c738:016e:25:0:0,"HRT 2",p:OIV
+s:0d4b:00a00000:c738:016e:25:0:0,"HRT 3",p:OIV
+s:0d4c:00a00000:c738:016e:25:0:0,"HRT 4",p:OIV
+s:0d4e:00a00000:c738:016e:25:0:0,"HRT International",p:OIV
+s:0d53:00a00000:c738:016e:2:0:0,"HR Prvi program",p:OIV
+s:0d54:00a00000:c738:016e:2:0:0,"HR Drugi program",p:OIV
+s:0d55:00a00000:c738:016e:2:0:0,"HR Treci program",p:OIV
+s:0d58:00a00000:c738:016e:2:0:0,"Hrvatski Katolicki Radio",p:OIV
+s:0045:00a00000:0003:0040:2:0:0,"Radio Capodistria",p:Max TV
+s:0057:00a00000:0003:0040:22:0:0,"Nova 24 TV",p:Max TV
+s:0084:00a00000:0003:0040:25:0:0,"Adria Music TV",p:Max TV
+s:00c6:00a00000:0003:0040:22:0:0,"Hype TV",p:Max TV
+s:00d7:00a00000:0003:0040:22:0:0,"Laudato TV",p:Max TV
+s:07e5:00a00000:0003:0040:22:0:0,"María+Visión Medjugorje",p:Max TV
+s:006e:00a0b0ea:0001:016e:25:0:0,"RTSH Satelit",p:RTSH
+s:008c:00a0b0ea:0001:016e:25:0:0,"RTSH 24",p:RTSH
+s:0096:00a0b0ea:0001:016e:22:0:0,"RTSH Shqip",p:RTSH
+s:00a0:00a0b0ea:0001:016e:22:0:0,"RTSH Muzikë",p:RTSH
+s:00aa:00a0b0ea:0001:016e:2:0:0,"Radio Tirana 1",p:RTSH
+s:00b4:00a0b0ea:0001:016e:2:0:0,"Radio Tirana 2",p:RTSH
+s:00be:00a0b0ea:0001:016e:2:0:0,"Radio Tirana Internacional",p:RTSH
+s:00c8:00a0b0ea:0001:016e:2:0:0,"Radio Tirana Klasik",p:RTSH
+s:00d2:00a0b0ea:0001:016e:2:0:0,"Radio Kukësi",p:RTSH
+s:00dc:00a0b0ea:0001:016e:2:0:0,"Radio Tirana Jazz",p:RTSH
+s:00e6:00a0b0ea:0001:016e:2:0:0,"Radio Tirana 3",p:RTSH
+s:00fa:00a0b0ea:0001:016e:2:0:0,"Radio Korça",p:RTSH
+s:0104:00a0b0ea:0001:016e:2:0:0,"Radio Gjirokastra",p:RTSH
+s:010e:00a0b0ea:0001:016e:2:0:0,"Radio Shkodra",p:RTSH
+s:0118:00a0b0ea:0001:016e:2:0:0,"Radio Tirana Fëmijë",p:RTSH
+s:0a36:00a00000:427e:016e:2:0:0,"Radio Trinitas",p:TV Româna
+s:0a37:00a00000:427e:016e:25:0:0,"Credo TV",p:TV Româna
+s:0a38:00a00000:427e:016e:25:0:0,"Alfa Omega TV",p:TV Româna
+s:0001:00a00000:0a78:0001:1:0:0,"DM Sat"
+s:0244:00a0318a:0000:0001:2:0:0,"Radio Fama Slupsk",p:Grupa ZPR Media
+s:024e:00a0318a:0000:0001:2:0:0,"Radio Fama Tomaszów Mazowiecki",p:Grupa ZPR Media
+s:0258:00a0318a:0000:0001:2:0:0,"Radio Fama Zyrardów",p:Grupa ZPR Media
+s:0262:00a0318a:0000:0001:2:0:0,"Radio Fama Wolomin",p:Grupa ZPR Media
+s:041a:00a0318a:0000:0001:2:0:0,"Eska 2 Kielce",p:Grupa ZPR Media
+s:042e:00a0318a:0000:0001:2:0:0,"Eska 2 Kraków",p:Grupa ZPR Media
+s:044c:00a0318a:0000:0001:2:0:0,"Eska 2 Lódz",p:Grupa ZPR Media
+s:0460:00a0318a:0000:0001:2:0:0,"Eska 2 Opole",p:Grupa ZPR Media
+s:047e:00a0318a:0000:0001:2:0:0,"Eska 2 Torun",p:Grupa ZPR Media
+s:0492:00a0318a:0000:0001:2:0:0,"Eska 2 Trójmiasto",p:Grupa ZPR Media
+s:049c:00a0318a:0000:0001:2:0:0,"Eska 2 Wroclaw",p:Grupa ZPR Media
+s:04d8:00a0318a:0000:0001:2:0:0,"Eska 2 Rzeszów",p:Grupa ZPR Media
+s:04ec:00a0318a:0000:0001:2:0:0,"Eska 2 Szczecin",p:Grupa ZPR Media
+s:050a:00a0318a:0000:0001:2:0:0,"Eska 2 Nowy Sacz",p:Grupa ZPR Media
+s:055a:00a0318a:0000:0001:2:0:0,"Eska 2 Stalowa Wola",p:Grupa ZPR Media
+s:0564:00a0318a:0000:0001:2:0:0,"Eska 2 Warszawa",p:Grupa ZPR Media
+s:056e:00a0318a:0000:0001:2:0:0,"Eska 2 Biala-Podlaska",p:Grupa ZPR Media
+s:05c8:00a0318a:0000:0001:2:0:0,"Eska 2 Jelenia Góra",p:Grupa ZPR Media
+s:05e6:00a0318a:0000:0001:2:0:0,"Eska 2 Trzebnica",p:Grupa ZPR Media
+s:05fa:00a0318a:0000:0001:2:0:0,"Eska 2 Paprotnia",p:Grupa ZPR Media
+s:07da:00a0318a:0000:0001:2:0:0,"Radio Eska Belchatów",p:Grupa ZPR Media
+s:07e4:00a0318a:0000:0001:2:0:0,"Radio Eska Bialystok",p:Grupa ZPR Media
+s:07ee:00a0318a:0000:0001:2:0:0,"Radio Eska Bydgoszcz",p:Grupa ZPR Media
+s:07f8:00a0318a:0000:0001:2:0:0,"Radio Eska Gorzów",p:Grupa ZPR Media
+s:0802:00a0318a:0000:0001:2:0:0,"Radio Eska Kielce",p:Grupa ZPR Media
+s:080c:00a0318a:0000:0001:2:0:0,"Radio Eska Siedlce",p:Grupa ZPR Media
+s:0816:00a0318a:0000:0001:2:0:0,"Radio Eska Kraków",p:Grupa ZPR Media
+s:0820:00a0318a:0000:0001:2:0:0,"Radio Eska Leszno",p:Grupa ZPR Media
+s:082a:00a0318a:0000:0001:2:0:0,"Radio Eska Pila",p:Grupa ZPR Media
+s:0834:00a0318a:0000:0001:2:0:0,"Radio Eska Lódz",p:Grupa ZPR Media
+s:083e:00a0318a:0000:0001:2:0:0,"Radio Eska Olsztyn",p:Grupa ZPR Media
+s:0848:00a0318a:0000:0001:2:0:0,"Radio Eska Opole",p:Grupa ZPR Media
+s:0852:00a0318a:0000:0001:2:0:0,"Radio Eska Lublin",p:Grupa ZPR Media
+s:085c:00a0318a:0000:0001:2:0:0,"Radio Eska Poznan",p:Grupa ZPR Media
+s:0866:00a0318a:0000:0001:2:0:0,"Radio Eska Torun",p:Grupa ZPR Media
+s:0870:00a0318a:0000:0001:2:0:0,"Radio Eska Tarnów",p:Grupa ZPR Media
+s:087a:00a0318a:0000:0001:2:0:0,"Radio Eska Trójmiasto",p:Grupa ZPR Media
+s:0884:00a0318a:0000:0001:2:0:0,"Radio Eska Wroclaw",p:Grupa ZPR Media
+s:088e:00a0318a:0000:0001:2:0:0,"Radio Eska Zielona Góra",p:Grupa ZPR Media
+s:0898:00a0318a:0000:0001:2:0:0,"Radio Eska Ostrów Wielkopolski",p:Grupa ZPR Media
+s:08a2:00a0318a:0000:0001:2:0:0,"Radio Eska Radom",p:Grupa ZPR Media
+s:08ac:00a0318a:0000:0001:2:0:0,"Radio Eska Slask",p:Grupa ZPR Media
+s:08b6:00a0318a:0000:0001:2:0:0,"Radio Eska Zamosc",p:Grupa ZPR Media
+s:08c0:00a0318a:0000:0001:2:0:0,"Radio Eska Rzeszów",p:Grupa ZPR Media
+s:08ca:00a0318a:0000:0001:2:0:0,"Radio Eska Plock",p:Grupa ZPR Media
+s:08d4:00a0318a:0000:0001:2:0:0,"Radio Eska Szczecin",p:Grupa ZPR Media
+s:08de:00a0318a:0000:0001:2:0:0,"Radio Eska Koszalin",p:Grupa ZPR Media
+s:08fc:00a0318a:0000:0001:2:0:0,"Radio Eska Beskidy",p:Grupa ZPR Media
+s:0906:00a0318a:0000:0001:2:0:0,"Radio Eska Szczecinek",p:Grupa ZPR Media
+s:0910:00a0318a:0000:0001:2:0:0,"Radio Eska Przemysl",p:Grupa ZPR Media
+s:091a:00a0318a:0000:0001:2:0:0,"Radio Eska Malopolska/Zakopane",p:Grupa ZPR Media
+s:0938:00a0318a:0000:0001:2:0:0,"Radio Eska Krasnik",p:Grupa ZPR Media
+s:094c:00a0318a:0000:0001:2:0:0,"Radio Eska Warszawa",p:Grupa ZPR Media
+s:0960:00a0318a:0000:0001:2:0:0,"Radio Eska Starachowice",p:Grupa ZPR Media
+s:0974:00a0318a:0000:0001:2:0:0,"Radio Eska Zary",p:Grupa ZPR Media
+s:097e:00a0318a:0000:0001:2:0:0,"Radio Eska Elblag",p:Grupa ZPR Media
+s:0988:00a0318a:0000:0001:2:0:0,"Radio Eska Ilawa",p:Grupa ZPR Media
+s:0992:00a0318a:0000:0001:2:0:0,"Radio Eska Grudziadz",p:Grupa ZPR Media
+s:099c:00a0318a:0000:0001:2:0:0,"Radio Eska Lomza",p:Grupa ZPR Media
+s:09b0:00a0318a:0000:0001:2:0:0,"Radio Eska Wroclaw JG",p:Grupa ZPR Media
+s:09c4:00a0318a:0000:0001:2:0:0,"Radio Eska Ostrzeszów",p:Grupa ZPR Media
+s:09d8:00a0318a:0000:0001:2:0:0,"Radio Eska Braniewo",p:Grupa ZPR Media
+s:09ec:00a0318a:0000:0001:2:0:0,"Radio Eska Suwalki",p:Grupa ZPR Media
+s:0a0a:00a0318a:0000:0001:2:0:0,"Radio Eska Poludnie",p:Grupa ZPR Media
+s:0be0:00a0318a:0000:0001:2:0:0,"Radio Vox Gorzów Wielkopolski",p:Grupa ZPR Media
+s:0c44:00a0318a:0000:0001:2:0:0,"Radio Vox Poznan",p:Grupa ZPR Media
+s:0c8a:00a0318a:0000:0001:2:0:0,"Radio Vox Radom",p:Grupa ZPR Media
+s:0f96:00a0318a:0000:0001:2:0:0,"Radio Vox FM",p:Grupa ZPR Media
+s:0fa0:00a0318a:0000:0001:2:0:0,"Radio Plus FM",p:Grupa ZPR Media
+s:0fe6:00a0318a:0000:0001:2:0:0,"Radio Plus Kraków",p:Grupa ZPR Media
+s:1004:00a0318a:0000:0001:2:0:0,"Radio Plus Lodz",p:Grupa ZPR Media
+s:100e:00a0318a:0000:0001:2:0:0,"Radio Plus Olsztyn",p:Grupa ZPR Media
+s:1022:00a0318a:0000:0001:2:0:0,"Radio Plus Lublin",p:Grupa ZPR Media
+s:10ae:00a0318a:0000:0001:2:0:0,"Radio Plus Koszalin",p:Grupa ZPR Media
+s:10f4:00a0318a:0000:0001:2:0:0,"Radio Plus Podhale",p:Grupa ZPR Media
+s:1504:00a0318a:0000:0001:2:0:0,"Radio Eska Rock Warszawa",p:Grupa ZPR Media
+s:1766:00a0318a:0000:0001:2:0:0,"Radio Eska Rock",p:Grupa ZPR Media
+s:1f4a:00a0318a:0000:0001:2:0:0,"Radio Rodzina",p:Grupa ZPR Media
+s:1f54:00a0318a:0000:0001:2:0:0,"Radio Emaus",p:Grupa ZPR Media
+s:53a3:00a00000:53a3:53a3:2:0:0,"Q-music Nederland"
+s:0002:00a03192:0001:0001:1:0:0,"Hír TV"
+s:000a:00a03192:0001:0001:2:0:0,"Hír FM"
+s:0001:00a03195:0001:0001:31:0:0,"SNAI mosaic"
+s:0002:00a03195:0001:0001:22:0:0,"SOGEI mosaic"
+s:0001:00a00000:0065:0001:31:0:0,"SNAI Virtuali 4",p:SNAI
+s:0002:00a00000:0065:0001:31:0:0,"SNAI Virtuali 9",p:SNAI
+s:0005:00a00000:0065:0001:25:0:0,"SNAI Virtuali 2",p:SNAI
+s:0028:00a00000:0065:0001:31:0:0,"SNAI mosaic",p:SNAI
+s:0037:00a00000:0065:0001:31:0:0,"SNAI Virtuali 3",p:SNAI
+s:0039:00a00000:0065:0001:31:0:0,"SNAI Virtuali 1",p:SNAI
+s:0065:00a031b4:0065:ffff:25:0:0,"Ippica 1",p:Ippica
+s:0066:00a031b4:0065:ffff:25:0:0,"Ippica 2",p:Ippica
