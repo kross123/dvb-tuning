@@ -1,0 +1,13 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "177.0w",
+ "satellites": [
+  {"position": -1771, "name": "177.0W C-band NSS 9", "changed": {"lyngsat": {"date": "2019-01-04"}}, "lines": [
+   {"line": "4152 R 2127 DVB-S2 QPSK auto", "frequency": 4152000, "symbol_rate": 2127000, "sources": ["lyngsat"]},
+   {"line": "4192 R 2644 DVB-S2 QPSK 3/4", "frequency": 4192000, "symbol_rate": 2644000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
