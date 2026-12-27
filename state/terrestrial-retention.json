@@ -1,0 +1,74 @@
+{
+ "format": 1,
+ "updated": "2026-12-27",
+ "remove_after_days": 3,
+ "missing": [
+  {
+   "network": "RU-allchannelsinuse",
+   "name": "Russia: channels in use",
+   "transponder": {
+    "centre_frequency": 652000000,
+    "bandwidth": 0,
+    "constellation": 3,
+    "code_rate_hp": 5,
+    "code_rate_lp": 5,
+    "guard_interval": 4,
+    "transmission_mode": 2,
+    "hierarchy_information": 4,
+    "inversion": 2,
+    "system": -1,
+    "plp_id": 0
+   },
+   "days": [
+    "2026-12-27"
+   ],
+   "last_sources": [
+    "ru-rtrs"
+   ]
+  },
+  {
+   "network": "RU-respublikaburyatiyaallsites",
+   "name": "Russia: Республика Бурятия, all sites",
+   "transponder": {
+    "centre_frequency": 652000000,
+    "bandwidth": 0,
+    "constellation": 3,
+    "code_rate_hp": 5,
+    "code_rate_lp": 5,
+    "guard_interval": 4,
+    "transmission_mode": 2,
+    "hierarchy_information": 4,
+    "inversion": 2,
+    "system": 1,
+    "plp_id": 0
+   },
+   "days": [
+    "2026-12-27"
+   ],
+   "last_sources": [
+    "ru-rtrs"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "network": "RU-allchannelsinuse",
+   "name": "Russia: channels in use",
+   "transponder": "652 MHz",
+   "days": 1,
+   "last_sources": [
+    "ru-rtrs"
+   ]
+  },
+  {
+   "network": "RU-respublikaburyatiyaallsites",
+   "name": "Russia: Республика Бурятия, all sites",
+   "transponder": "652 MHz",
+   "days": 1,
+   "last_sources": [
+    "ru-rtrs"
+   ]
+  }
+ ],
+ "removed": []
+}
