@@ -1,0 +1,13 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "86.5e",
+ "satellites": [
+  {"position": 865, "name": "86.5E KazSat 2", "lines": [
+   {"line": "11664 V 5000 DVB-S2 8PSK 9/10", "frequency": 11664000, "symbol_rate": 5000000, "sources": [], "kept_days": 1},
+   {"line": "11674 V 10165 DVB-S2 8PSK 9/10", "frequency": 11674000, "symbol_rate": 10165000, "sources": [], "kept_days": 1}
+  ]}
+ ]
+}
