@@ -1,0 +1,263 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 68.5E, generated 2026-12-27; 32 transponders, 228 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:02ad0000:001a:0014,s:12522000:30000000:0:3:685:2:0:1:1:0:2
+t:02ad0000:0006:0049,s:12522000:27500000:1:3:685:2:0
+t:02ad3112:0001:0001,s:12562000:30000000:0:4:685:2:0:1:1:0:2
+t:02adb15a:0001:0001,s:12634000:16170000:1:3:685:2:0:1:1:0:2
+t:02ad0000:0082:0e2a,s:12639000:7780000:0:1:685:2:0
+t:02ad0000:0022:0014,s:12682000:30000000:0:3:685:2:0:1:1:0:2
+t:02ad0000:0002:0049,s:12722000:30000000:1:3:685:2:0:1:1:0:2
+t:02ae0000:012d:0001,s:3739000:30000000:0:3:686:2:0:1:2:0:2
+t:02ae0000:0004:0001,s:3769000:3600000:1:3:686:2:0:1:2:0:2
+t:02ae8ebe:0001:0001,s:3774000:2944000:1:3:686:2:0
+t:02ae8ee0:0001:0001,s:3808000:15000000:1:3:686:2:0:1:2:0:2
+t:02ae0000:0003:001c,s:3828000:7200000:1:3:686:2:0:1:2:0:2
+t:02ae0000:00c9:0001,s:3840000:30000000:0:3:686:2:0:1:2:0:2
+t:02ae0000:0068:0001,s:3868000:14450000:0:3:686:2:0:1:1:0:2
+t:02ae0000:0065:0001,s:3900000:22222000:0:4:686:2:0
+t:02ae8f52:0001:0001,s:3922000:7000000:1:4:686:2:0:1:1:0:2
+t:02ae0000:001c:00a4,s:3936000:14200000:1:3:686:2:0:1:2:0:2
+t:02ae0000:0003:0001,s:3974000:22500000:0:6:686:2:0:1:2:0:2
+t:02ae8fa3:0001:0001,s:4003000:7200000:1:3:686:2:0:1:2:0:2
+t:02ae0000:0016:0001,s:4004000:22500000:0:3:686:2:0:1:2:0:2
+t:02ae0000:003d:0001,s:4012000:7200000:1:4:686:2:0:1:2:0:2
+t:02ae0000:0006:000f,s:4055000:7500000:1:3:686:2:0:1:1:0:2
+t:02ae0fe0:0001:0001,s:4064000:19850000:0:5:686:2:0
+t:02ae0000:0005:000f,s:4071000:5000000:1:2:686:2:0:1:2:0:2
+t:02ae0000:002c:000b,s:4076000:3906000:1:4:686:2:0
+t:02ae0000:0001:001c,s:4090000:14368000:0:3:686:2:0:1:2:0:2
+t:02ae0000:01ec:0001,s:4092000:10700000:1:3:686:2:0:1:2:0:2
+t:02ae1013:0001:0001,s:4115000:7200000:0:3:686:2:0:1:2:0:2
+t:02ae0000:0003:0009,s:4116000:8800000:1:4:686:2:0:1:2:0:2
+t:02ae1020:0001:0001,s:4128000:14890000:0:2:686:2:0:1:1:0:2
+t:02ae0000:0014:0001,s:4154000:22500000:1:3:686:2:0:1:2:0:2
+t:02ae0000:0259:0001,s:4163000:7500000:0:4:686:2:0:1:2:0:2
+s:0003:02ad0000:001a:0014:22:0:0,"Channels TV",p:SES
+s:0004:02ad0000:001a:0014:22:0:0,"Wap TV",p:SES
+s:0006:02ad0000:001a:0014:22:0:0,"TVC News",p:SES
+s:0007:02ad0000:001a:0014:22:0:0,"TVC Entertainment",p:SES
+s:000b:02ad0000:001a:0014:22:0:0,"Efatha TV",p:SES
+s:000c:02ad0000:001a:0014:22:0:0,"Mindset Learn",p:SES
+s:000e:02ad0000:001a:0014:22:0:0,"Amazing Facts TV",p:SES
+s:000f:02ad0000:001a:0014:1:0:0,"Hope Channel International",p:SES
+s:0010:02ad0000:001a:0014:1:0:0,"TV Novo Tempo Brasil",p:SES
+s:0011:02ad0000:001a:0014:1:0:0,"Hope Channel Africa",p:SES
+s:0012:02ad0000:001a:0014:22:0:0,"Hope Channel Tanzania",p:SES
+s:0016:02ad0000:001a:0014:25:0:0,"Freedom on Air",p:SES
+s:0017:02ad0000:001a:0014:1:0:0,"Freedom on Air",p:SES
+s:005b:02ad0000:001a:0014:2:0:0,"Morning Star Radio",p:SES
+s:005c:02ad0000:001a:0014:2:0:0,"Maranatha 104.7 FM",p:SES
+s:005d:02ad0000:001a:0014:2:0:0,"Malawi Adventist Radio",p:SES
+s:005e:02ad0000:001a:0014:2:0:0,"Rádio Novo Tempo",p:SES
+s:005f:02ad0000:001a:0014:2:0:0,"Adventist World Radio SID Media",p:SES
+s:c57d:02ad0000:0006:0049:2:0:0,"Markaz Sahaba Online Radio",p:Satelio
+s:c57f:02ad0000:0006:0049:1:0:0,"Daystar TV",p:Satelio
+s:c582:02ad0000:0006:0049:25:0:0,"Ezekiel TV",p:Satelio
+s:c587:02ad0000:0006:0049:22:0:0,"Christ TV",p:Satelio
+s:c670:02ad0000:0006:0049:1:0:0,"Angel TV Africa",p:Satelio
+s:c671:02ad0000:0006:0049:22:0:0,"New Apostolic Church TV",p:Satelio
+s:0001:02ad3112:0001:0001:25:0:0,"LoveWorld Sat",p:ViewMedia
+s:0002:02ad3112:0001:0001:22:0:0,"SBN International",p:ViewMedia
+s:0003:02ad3112:0001:0001:22:0:0,"Homebase TV",p:ViewMedia
+s:0004:02ad3112:0001:0001:25:0:0,"LN24 International",p:ViewMedia
+s:0005:02ad3112:0001:0001:22:0:0,"Flame TV",p:ViewMedia
+s:0006:02ad3112:0001:0001:22:0:0,"Coza TV",p:ViewMedia
+s:0007:02ad3112:0001:0001:22:0:0,"Samuel Mutendi TV",p:ViewMedia
+s:0008:02ad3112:0001:0001:22:0:0,"Spartel TV",p:ViewMedia
+s:0009:02ad3112:0001:0001:25:0:0,"Salvation TV Europe",p:ViewMedia
+s:000a:02ad3112:0001:0001:22:0:0,"Ancient of Days Jubilee Network",p:ViewMedia
+s:000b:02ad3112:0001:0001:22:0:0,"Meriba TV",p:ViewMedia
+s:000c:02ad3112:0001:0001:22:0:0,"New Jerusalem Broadcasts",p:ViewMedia
+s:000d:02ad3112:0001:0001:22:0:0,"Bride TV",p:ViewMedia
+s:000f:02ad3112:0001:0001:22:0:0,"Redemption TV Ministry",p:ViewMedia
+s:0011:02ad3112:0001:0001:22:0:0,"G-Eye TV",p:ViewMedia
+s:0012:02ad3112:0001:0001:22:0:0,"Kingdom TV",p:ViewMedia
+s:0015:02ad3112:0001:0001:25:0:0,"MFM TV",p:ViewMedia
+s:0016:02ad3112:0001:0001:22:0:0,"Chosen TV English",p:ViewMedia
+s:0017:02ad3112:0001:0001:25:0:0,"Dove TV",p:ViewMedia
+s:0018:02ad3112:0001:0001:22:0:0,"CT Live! Africa",p:ViewMedia
+s:0019:02ad3112:0001:0001:22:0:0,"The Vine TV",p:ViewMedia
+s:001a:02ad3112:0001:0001:22:0:0,"Dove Entertainment",p:ViewMedia
+s:001c:02ad3112:0001:0001:22:0:0,"Canal CVV International",p:ViewMedia
+s:001e:02ad3112:0001:0001:22:0:0,"ACNN",p:ViewMedia
+s:001f:02ad3112:0001:0001:22:0:0,"ROV TV",p:ViewMedia
+s:0020:02ad3112:0001:0001:22:0:0,"Revival Channel",p:ViewMedia
+s:0022:02ad3112:0001:0001:22:0:0,"Miracle TV",p:ViewMedia
+s:0025:02ad3112:0001:0001:22:0:0,"KICC TV",p:ViewMedia
+s:0027:02ad3112:0001:0001:22:0:0,"Synagogue TV",p:ViewMedia
+s:0020:02adb15a:0001:0001:22:0:0,"BTV 1",p:Botswana mux
+s:0021:02adb15a:0001:0001:22:0:0,"BTV News",p:Botswana mux
+s:0023:02adb15a:0001:0001:22:0:0,"France 24 English",p:Botswana mux
+s:0024:02adb15a:0001:0001:22:0:0,"BTV 2",p:Botswana mux
+s:0025:02adb15a:0001:0001:22:0:0,"YTV",p:Botswana mux
+s:0001:02ad0000:0082:0e2a:1:0:0,"IFilm English",p:IRIB
+s:0082:02ad0000:0082:0e2a:22:0:0,"Press TV",p:IRIB
+s:0001:02ad0000:0022:0014:1:0:0,"Supreme Master TV",p:SES
+s:0002:02ad0000:0022:0014:2:0:0,"Radio Biafra",p:SES
+s:0004:02ad0000:0022:0014:22:0:0,"DR Sports",p:SES
+s:0006:02ad0000:0022:0014:22:0:0,"MTA 4 Africa",p:SES
+s:0066:02ad0000:0002:0049:22:0:0,"UBN",p:Sentech
+s:006a:02ad0000:0002:0049:1:0:0,"Free Indeed TV",p:Sentech
+s:007d:02ad0000:0002:0049:22:0:0,"Kingdom Life Network",p:Sentech
+s:0083:02ad0000:0002:0049:22:0:0,"Morning Cloud TV",p:Sentech
+s:00cc:02ad0000:0002:0049:22:0:0,"Celebration TV",p:Sentech
+s:00d5:02ad0000:0002:0049:25:0:0,"Dunamis TV",p:Sentech
+s:00e0:02ad0000:0002:0049:22:0:0,"APTIM TV",p:Sentech
+s:00ed:02ad0000:0002:0049:25:0:0,"Ebenezer TV",p:Sentech
+s:00f4:02ad0000:0002:0049:1:0:0,"Temple TV",p:Sentech
+s:0141:02ad0000:0002:0049:2:0:0,"Cii Radio",p:Sentech
+s:0142:02ad0000:0002:0049:2:0:0,"Salaam Media",p:Sentech
+s:0143:02ad0000:0002:0049:2:0:0,"Radio Islam International",p:Sentech
+s:0147:02ad0000:0002:0049:2:0:0,"Channel Africa",p:Sentech
+s:0028:02ae0000:012d:0001:22:0:0,"Discovery Channel India",p:Skydance
+s:002d:02ae0000:012d:0001:22:0:0,"DTamil",p:Skydance
+s:003c:02ae0000:012d:0001:22:0:0,"Animal Planet India",p:Skydance
+s:0051:02ae0000:012d:0001:22:0:0,"Investigation Discovery India",p:Skydance
+s:0052:02ae0000:012d:0001:25:0:0,"Investigation Discovery India",p:Skydance
+s:005a:02ae0000:012d:0001:22:0:0,"Discovery Science India",p:Skydance
+s:0064:02ae0000:012d:0001:22:0:0,"Discovery Turbo India",p:Skydance
+s:0078:02ae0000:012d:0001:22:0:0,"TLC India",p:Skydance
+s:0083:02ae0000:012d:0001:25:0:0,"Discovery HD World India",p:Skydance
+s:008b:02ae0000:012d:0001:22:0:0,"Discovery Kids India",p:Skydance
+s:0097:02ae0000:012d:0001:25:0:0,"TLC India",p:Skydance
+s:0098:02ae0000:012d:0001:25:0:0,"Animal Planet HD World India",p:Skydance
+s:0001:02ae0000:0004:0001:22:0:0,"Dharm Sandesh",p:Aastha TV
+s:0002:02ae0000:0004:0001:22:0:0,"Aastha Gujarati",p:Aastha TV
+s:0003:02ae0000:0004:0001:22:0:0,"Aastha Telugu",p:Aastha TV
+s:0004:02ae0000:0004:0001:22:0:0,"Aastha Kannada",p:Aastha TV
+s:0001:02ae8ebe:0001:0001:1:0:0,"Aastha India"
+s:0001:02ae8ee0:0001:0001:22:0:0,"Jaya Plus",p:Jaya Network
+s:0002:02ae8ee0:0001:0001:25:0:0,"Jaya TV",p:Jaya Network
+s:0003:02ae8ee0:0001:0001:22:0:0,"Jaya Max",p:Jaya Network
+s:0004:02ae8ee0:0001:0001:22:0:0,"J Movie",p:Jaya Network
+s:0514:02ae0000:0003:001c:22:0:0,"Jan TV",p:Indo Teleports
+s:0515:02ae0000:0003:001c:22:0:0,"Khabar Fast",p:Indo Teleports
+s:0516:02ae0000:0003:001c:22:0:0,"Pratidin Time",p:Indo Teleports
+s:0517:02ae0000:0003:001c:22:0:0,"Fast 1",p:Indo Teleports
+s:051d:02ae0000:0003:001c:22:0:0,"ID Times",p:Indo Teleports
+s:0014:02ae0000:00c9:0001:22:0:0,"Sony BBC Earth",p:Sony Pictures Networks India
+s:0035:02ae0000:00c9:0001:25:0:0,"Sony Pix",p:Sony Pictures Networks India
+s:0038:02ae0000:00c9:0001:25:0:0,"Sony Max Asia",p:Sony Pictures Networks India
+s:0039:02ae0000:00c9:0001:25:0:0,"SET Asia",p:Sony Pictures Networks India
+s:0047:02ae0000:00c9:0001:25:0:0,"Sony SAB Asia",p:Sony Pictures Networks India
+s:004a:02ae0000:00c9:0001:25:0:0,"Sony BBC Earth",p:Sony Pictures Networks India
+s:001a:02ae0000:0068:0001:22:0:0,"Sony Sports Ten 1",p:Sony Sports Network
+s:001b:02ae0000:0068:0001:22:0:0,"Sony Sports Ten 2",p:Sony Sports Network
+s:001c:02ae0000:0068:0001:22:0:0,"Sony Sports Ten 3 Hindi",p:Sony Sports Network
+s:001d:02ae0000:0068:0001:22:0:0,"Sony Marathi",p:Sony Sports Network
+s:001f:02ae0000:0068:0001:22:0:0,"Sony Sports Ten 4",p:Sony Sports Network
+s:0004:02ae0000:0065:0001:22:0:0,"Sony SAB India",p:Sony Pictures Networks India
+s:0008:02ae0000:0065:0001:22:0:0,"Sony Pix",p:Sony Pictures Networks India
+s:000c:02ae0000:0065:0001:22:0:0,"Sony Aath",p:Sony Pictures Networks India
+s:000d:02ae0000:0065:0001:22:0:0,"Sony Sports Ten 5",p:Sony Pictures Networks India
+s:000e:02ae0000:0065:0001:22:0:0,"Sony Pal",p:Sony Pictures Networks India
+s:0011:02ae0000:0065:0001:22:0:0,"Sony Wah",p:Sony Pictures Networks India
+s:0015:02ae0000:0065:0001:22:0:0,"Sony Yay!",p:Sony Pictures Networks India
+s:0028:02ae0000:0065:0001:22:0:0,"Sony Max 1",p:Sony Pictures Networks India
+s:0029:02ae0000:0065:0001:22:0:0,"Sony Max India",p:Sony Pictures Networks India
+s:002a:02ae0000:0065:0001:22:0:0,"Sony Max 2",p:Sony Pictures Networks India
+s:002b:02ae0000:0065:0001:22:0:0,"SET India",p:Sony Pictures Networks India
+s:0001:02ae8f52:0001:0001:25:0:0,"India TV Speed News",p:India TV
+s:0002:02ae8f52:0001:0001:22:0:0,"India TV",p:India TV
+s:0637:02ae0000:001c:00a4:31:0:0,"Star Plus Middle East",p:JioStar
+s:0639:02ae0000:001c:00a4:31:0:0,"Star Bharat Middle East",p:JioStar
+s:063a:02ae0000:001c:00a4:31:0:0,"Vijay TV",p:JioStar
+s:063b:02ae0000:001c:00a4:31:0:0,"Star Gold Middle East",p:JioStar
+s:08cd:02ae0000:001c:00a4:31:0:0,"Star Gold Romance",p:JioStar
+s:08ce:02ae0000:001c:00a4:31:0:0,"Star Jalsha",p:JioStar
+s:08d0:02ae0000:001c:00a4:31:0:0,"Asianet Plus",p:JioStar
+s:08d1:02ae0000:001c:00a4:31:0:0,"Star Maa Movies",p:JioStar
+s:08d2:02ae0000:001c:00a4:31:0:0,"Star Maa Music",p:JioStar
+s:000b:02ae0000:0003:0001:22:0:0,"Times Now",p:The Times Group
+s:000c:02ae0000:0003:0001:22:0:0,"Zoom",p:The Times Group
+s:000d:02ae0000:0003:0001:22:0:0,"ET Now",p:The Times Group
+s:000e:02ae0000:0003:0001:22:0:0,"Movies Now",p:The Times Group
+s:000f:02ae0000:0003:0001:25:0:0,"Movies Now +",p:The Times Group
+s:0010:02ae0000:0003:0001:22:0:0,"Romedy Now",p:The Times Group
+s:0011:02ae0000:0003:0001:22:0:0,"Mirror Now",p:The Times Group
+s:0012:02ae0000:0003:0001:25:0:0,"Times Now World",p:The Times Group
+s:0013:02ae0000:0003:0001:25:0:0,"MNX",p:The Times Group
+s:0014:02ae0000:0003:0001:25:0:0,"Movies Now",p:The Times Group
+s:0016:02ae0000:0003:0001:22:0:0,"MNX",p:The Times Group
+s:0017:02ae0000:0003:0001:22:0:0,"ET Now Swadesh",p:The Times Group
+s:0018:02ae0000:0003:0001:25:0:0,"Times Now Navbharat",p:The Times Group
+s:0019:02ae0000:0003:0001:22:0:0,"Times Now Navbharat",p:The Times Group
+s:0064:02ae8fa3:0001:0001:22:0:0,"Jai Maharashtra",p:Lamhas
+s:00c8:02ae8fa3:0001:0001:22:0:0,"Shubh TV",p:Lamhas
+s:012c:02ae8fa3:0001:0001:22:0:0,"Sahana News",p:Lamhas
+s:0190:02ae8fa3:0001:0001:22:0:0,"Sandesh News",p:Lamhas
+s:0258:02ae8fa3:0001:0001:22:0:0,"Shubh Cinema",p:Lamhas
+s:03e8:02ae8fa3:0001:0001:22:0:0,"Insync",p:Lamhas
+s:0039:02ae0000:0016:0001:25:0:0,"& TV Middle East",p:Zee Entertainment
+s:7550:02ae0000:0016:0001:25:0:0,"Zee Zest",p:Zee Entertainment
+s:7573:02ae0000:0016:0001:22:0:0,"Zee Classic",p:Zee Entertainment
+s:7574:02ae0000:0016:0001:22:0:0,"Zee Keralam",p:Zee Entertainment
+s:7575:02ae0000:0016:0001:22:0:0,"Zee Zest",p:Zee Entertainment
+s:756d:02ae0000:003d:0001:22:0:0,"Zee Bangla Sonar",p:Zee Entertainment
+s:756e:02ae0000:003d:0001:22:0:0,"& pictures",p:Zee Entertainment
+s:0001:02ae0000:0006:000f:22:0:0,"ABP News India",p:ABP
+s:0002:02ae0000:0006:000f:22:0:0,"ABP Ganga",p:ABP
+s:0004:02ae0000:0006:000f:22:0:0,"ABP Nadu",p:ABP
+s:0005:02ae0000:0006:000f:22:0:0,"ABP Desam",p:ABP
+s:0006:02ae0000:0006:000f:22:0:0,"ABP Sanjha",p:ABP
+s:0002:02ae0fe0:0001:0001:1:0:0,"Aljazeera English",p:SES
+s:0004:02ae0fe0:0001:0001:1:0:0,"CGTN",p:SES
+s:0005:02ae0fe0:0001:0001:1:0:0,"EWTN Africa - Asia",p:SES
+s:000b:02ae0fe0:0001:0001:25:0:0,"ABC Australia Asia",p:SES
+s:000c:02ae0fe0:0001:0001:2:0:0,"Radio Australia English for the Pacific",p:SES
+s:000d:02ae0fe0:0001:0001:2:0:0,"Radio Australia English for Asia",p:SES
+s:0016:02ae0fe0:0001:0001:2:0:0,"Radio Ashna",p:SES
+s:0017:02ae0fe0:0001:0001:2:0:0,"VoA Korean",p:SES
+s:001a:02ae0fe0:0001:0001:2:0:0,"VoA Persian",p:SES
+s:001d:02ae0fe0:0001:0001:2:0:0,"VoA Mandarin",p:SES
+s:001f:02ae0fe0:0001:0001:2:0:0,"Radio Farda",p:SES
+s:0020:02ae0fe0:0001:0001:2:0:0,"Radio Azadi",p:SES
+s:0033:02ae0fe0:0001:0001:2:0:0,"EWTN Radio",p:SES
+s:00ff:02ae0fe0:0001:0001:1:0:0,"BBC News South Asia",p:SES
+s:0003:02ae0000:0005:000f:22:0:0,"ABP Ananda",p:ABP
+s:0004:02ae0000:0005:000f:22:0:0,"ABP Majha",p:ABP
+s:0005:02ae0000:0005:000f:22:0:0,"ABP Asmita",p:ABP
+s:0323:02ae0000:002c:000b:25:0:0,"TRT World"
+s:044c:02ae0000:0001:001c:25:0:0,"Travelxp HD",p:Indo Teleports
+s:044e:02ae0000:0001:001c:22:0:0,"Kashish News",p:Indo Teleports
+s:044f:02ae0000:0001:001c:22:0:0,"1S News",p:Indo Teleports
+s:0452:02ae0000:0001:001c:22:0:0,"STV Haryana News",p:Indo Teleports
+s:0453:02ae0000:0001:001c:22:0:0,"Travelxp Tamil",p:Indo Teleports
+s:0454:02ae0000:0001:001c:22:0:0,"Sangeet Marathi",p:Indo Teleports
+s:0456:02ae0000:0001:001c:22:0:0,"Travelxp HD",p:Indo Teleports
+s:0457:02ae0000:0001:001c:22:0:0,"Hi Dost!",p:Indo Teleports
+s:0459:02ae0000:0001:001c:22:0:0,"Foodxp",p:Indo Teleports
+s:051b:02ae0000:0001:001c:22:0:0,"Jan TV Plus",p:Indo Teleports
+s:755f:02ae0000:01ec:0001:22:0:0,"My Lord",p:Zee Entertainment
+s:7560:02ae0000:01ec:0001:22:0:0,"Zee Rajasthan",p:Zee Entertainment
+s:7561:02ae0000:01ec:0001:22:0:0,"Zee Kannada News",p:Zee Entertainment
+s:7562:02ae0000:01ec:0001:22:0:0,"Zee Telugu News",p:Zee Entertainment
+s:0001:02ae1013:0001:0001:22:0:0,"NTV"
+s:0002:02ae1013:0001:0001:22:0:0,"Bhakthi TV"
+s:0003:02ae1013:0001:0001:22:0:0,"Vanitha TV"
+s:0001:02ae0000:0003:0009:22:0:0,"PTC News",p:Indiasign
+s:0002:02ae0000:0003:0009:22:0:0,"PTC Punjabi",p:Indiasign
+s:0003:02ae0000:0003:0009:22:0:0,"PTC Chak De",p:Indiasign
+s:0004:02ae0000:0003:0009:22:0:0,"PTC Punjabi Gold",p:Indiasign
+s:0006:02ae0000:0003:0009:22:0:0,"Mercy TV",p:Indiasign
+s:0009:02ae0000:0003:0009:22:0:0,"Oscar Movies Bhojpuri",p:Indiasign
+s:000a:02ae0000:0003:0009:22:0:0,"PTC Simran",p:Indiasign
+s:000b:02ae0000:0003:0009:22:0:0,"PTC Music",p:Indiasign
+s:000b:02ae1020:0001:0001:25:0:0,"NHK World Japan",p:NHK World Network
+s:001f:02ae1020:0001:0001:25:0:0,"NHK World Premium",p:NHK World Network
+s:0033:02ae1020:0001:0001:2:0:0,"NHK World Japan Radio",p:NHK World Network
+s:003d:02ae1020:0001:0001:2:0:0,"NHK World Japan Radio",p:NHK World Network
+s:0047:02ae1020:0001:0001:2:0:0,"NHK World Japan Radio",p:NHK World Network
+s:0034:02ae0000:0014:0001:25:0:0,"Zee Cinema Asia",p:Zee Entertainment
+s:0035:02ae0000:0014:0001:25:0:0,"Zee TV India",p:Zee Entertainment
+s:0037:02ae0000:0014:0001:22:0:0,"Anmol TV",p:Zee Entertainment
+s:0038:02ae0000:0014:0001:25:0:0,"& pictures",p:Zee Entertainment
+s:0043:02ae0000:0014:0001:25:0:0,"Zee Telugu",p:Zee Entertainment
+s:7559:02ae0000:0014:0001:25:0:0,"Zee Tamil",p:Zee Entertainment
+s:755a:02ae0000:0014:0001:25:0:0,"Anmol Cinema",p:Zee Entertainment
+s:003d:02ae0000:0259:0001:22:0:0,"WION",p:Zee Entertainment
+s:003f:02ae0000:0259:0001:22:0:0,"Zee 24 Kalak",p:Zee Entertainment
+s:0040:02ae0000:0259:0001:22:0:0,"Salaam TV",p:Zee Entertainment
+s:0042:02ae0000:0259:0001:22:0:0,"Zee Uttar Pradesh Uttarakhand",p:Zee Entertainment
+s:7572:02ae0000:0259:0001:22:0:0,"Zee Punjab Haryana Himachal",p:Zee Entertainment
