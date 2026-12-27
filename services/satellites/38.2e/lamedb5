@@ -1,0 +1,39 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 38.2E, generated 2026-12-27; 11 transponders, 25 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:017f0eae:0001:0001,s:3758000:1000000:0:3:383:2:0
+t:017f0edb:0001:ffff,s:3803000:3200000:0:7:383:2:0:1:2:0:2
+t:017f0f0c:0000:0000,s:3852000:1600000:0:4:383:2:0:1:2:0:2
+t:017f0f80:0000:0000,s:3968000:1600000:0:3:383:2:0:1:2:0:2
+t:017f0f8f:0001:0001,s:3983000:3200000:0:3:383:2:0:1:2:0:2
+t:017f0fbd:0001:0001,s:4029000:3600000:0:3:383:2:0:1:2:0:2
+t:017f0fe4:0001:ffff,s:4068000:4000000:0:7:383:2:0:1:2:0:2
+t:017f0000:0000:0004,s:4078000:4800000:0:2:383:2:0:1:2:0:2
+t:017f0000:29cf:05af,s:4099000:3200000:0:3:383:2:0:1:2:0:2
+t:017f101d:0001:0001,s:4125000:16100000:0:3:383:2:0:1:2:0:2
+t:017f1033:0001:ffff,s:4147000:3200000:0:7:383:2:0:1:2:0:2
+s:0101:017f0eae:0001:0001:2:0:0,"Suno FM",p:Suno FM
+s:0102:017f0eae:0001:0001:2:0:0,"Suno FM GB",p:Suno FM
+s:0001:017f0edb:0001:ffff:25:0:0,"365 News"
+s:0001:017f0f0c:0000:0000:25:0:0,"Awaz TV Network"
+s:0001:017f0f80:0000:0000:22:0:0,"RT News"
+s:0001:017f0f8f:0001:0001:1:0:0,"Roze News"
+s:0002:017f0f8f:0001:0001:1:0:0,"Roze Excel HD"
+s:0001:017f0fbd:0001:0001:22:0:0,"Samaa TV"
+s:0001:017f0fe4:0001:ffff:25:0:0,"Suno News HD"
+s:0001:017f0000:0000:0004:25:0:0,"Khyber TV"
+s:0002:017f0000:0000:0004:25:0:0,"Khyber News"
+s:0003:017f0000:0000:0004:25:0:0,"Kay 2"
+s:0005:017f0000:29cf:05af:22:0:0,"LTN Family"
+s:000a:017f0000:29cf:05af:22:0:0,"Filmazia"
+s:000f:017f0000:29cf:05af:22:0:0,"Aruj TV"
+s:0014:017f0000:29cf:05af:22:0:0,"Filmazia Punjabi"
+s:001e:017f0000:29cf:05af:22:0:0,"Filmax"
+s:0023:017f0000:29cf:05af:25:0:0,"Hadi TV 1"
+s:0028:017f0000:29cf:05af:22:0:0,"Afghan TV"
+s:0065:017f101d:0001:0001:25:0:0,"Hum News",p:Hum Network
+s:0066:017f101d:0001:0001:22:0:0,"Hum Masala",p:Hum Network
+s:0067:017f101d:0001:0001:22:0:0,"Hum Sitaray",p:Hum Network
+s:0068:017f101d:0001:0001:22:0:0,"Hum TV MENA",p:Hum Network
+s:0069:017f101d:0001:0001:25:0:0,"Hum TV",p:Hum Network
+s:0001:017f1033:0001:ffff:25:0:0,"Madani Channel Urdu"
