@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<satellites>
+	<sat name="70.0W Ku-band Star One C4/D2" flags="1" position="-700">
+		<transponder frequency="10970000" symbol_rate="27900000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="10982000" symbol_rate="15000000" polarization="0" fec_inner="2" system="1" modulation="1" />
+		<transponder frequency="11010000" symbol_rate="27900000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="11014000" symbol_rate="30000000" polarization="0" fec_inner="2" system="1" modulation="1" />
+		<transponder frequency="11050000" symbol_rate="27900000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="11054000" symbol_rate="27900000" polarization="0" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="11090000" symbol_rate="27900000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="11130000" symbol_rate="27900000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="11134000" symbol_rate="27900000" polarization="0" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="11170000" symbol_rate="27900000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="11174000" symbol_rate="27900000" polarization="0" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="11720000" symbol_rate="29892000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="11740000" symbol_rate="29892000" polarization="0" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="11780000" symbol_rate="29892000" polarization="0" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="11820000" symbol_rate="29892000" polarization="0" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="11860000" symbol_rate="29892000" polarization="0" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="11900000" symbol_rate="29892000" polarization="0" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="11940000" symbol_rate="29892000" polarization="0" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="12000000" symbol_rate="29892000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="12020000" symbol_rate="28798000" polarization="0" fec_inner="3" system="1" modulation="2" />
+		<transponder frequency="12080000" symbol_rate="29892000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="12100000" symbol_rate="29892000" polarization="0" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="12120000" symbol_rate="29892000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="12140000" symbol_rate="29892000" polarization="0" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="12160000" symbol_rate="29892000" polarization="1" fec_inner="4" system="0" modulation="1" />
+		<transponder frequency="12180000" symbol_rate="29892000" polarization="0" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="12220000" symbol_rate="29892000" polarization="0" fec_inner="4" system="0" modulation="1" />
+		<transponder frequency="12240000" symbol_rate="29892000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="12280000" symbol_rate="29892000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="12320000" symbol_rate="29892000" polarization="1" fec_inner="4" system="0" modulation="1" />
+		<transponder frequency="12340000" symbol_rate="29892000" polarization="0" fec_inner="3" system="0" modulation="1" />
+		<transponder frequency="12360000" symbol_rate="29892000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="12380000" symbol_rate="29892000" polarization="0" fec_inner="4" system="0" modulation="1" />
+		<transponder frequency="12400000" symbol_rate="29892000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="12420000" symbol_rate="29892000" polarization="0" fec_inner="7" system="1" modulation="2" />
+		<transponder frequency="12440000" symbol_rate="29892000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="12460000" symbol_rate="29892000" polarization="0" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="12480000" symbol_rate="29892000" polarization="1" fec_inner="7" system="1" modulation="2" />
+		<transponder frequency="12500000" symbol_rate="29892000" polarization="0" fec_inner="4" system="0" modulation="1" />
+		<transponder frequency="12520000" symbol_rate="29892000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="12540000" symbol_rate="29892000" polarization="0" fec_inner="4" system="0" modulation="1" />
+		<transponder frequency="12560000" symbol_rate="29892000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="12580000" symbol_rate="29892000" polarization="0" fec_inner="4" system="0" modulation="1" />
+		<transponder frequency="12600000" symbol_rate="29892000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="12620000" symbol_rate="29892000" polarization="0" fec_inner="4" system="0" modulation="1" />
+		<transponder frequency="12640000" symbol_rate="29892000" polarization="1" fec_inner="4" system="0" modulation="1" />
+		<transponder frequency="12660000" symbol_rate="29892000" polarization="0" fec_inner="4" system="0" modulation="1" />
+		<transponder frequency="12680000" symbol_rate="29892000" polarization="1" fec_inner="2" system="1" modulation="2" />
+	</sat>
+</satellites>
