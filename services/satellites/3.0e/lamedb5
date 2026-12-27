@@ -1,0 +1,158 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 3.0E, generated 2026-12-27; 20 transponders, 135 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:001e2ca6:0001:0001,s:11430000:18326000:0:3:30:2:0:1:2:0:2
+t:001e2d88:0001:0001,s:11656000:7350000:0:3:30:2:0:1:2:0:2
+t:001e3170:0001:ffff,s:12656000:1500000:0:2:30:2:0:1:2:0:2
+t:001e31c7:0001:ffff,s:12743000:2476000:0:3:30:2:0:1:2:0:2
+t:001f8e31:0001:ffff,s:3633000:2857000:3:4:31:2:0:1:1:0:2
+t:001f0e91:0001:0001,s:3729000:16833000:2:7:31:2:0:1:2:0:2
+t:001f0ef7:0001:0001,s:3831000:2190000:2:2:31:2:0:1:2:0:2
+t:001f0000:0007:0088,s:3878000:7020000:3:3:31:2:0:1:2:0:2
+t:001f0000:000c:0088,s:3889000:10250000:3:3:31:2:0:1:2:0:2
+t:001f8f3c:0001:0001,s:3900000:7674000:3:3:31:2:0:1:2:0:2
+t:001f0000:0006:0001,s:3918000:19630000:3:3:31:2:0:1:2:0:2
+t:001f0000:000a:0001,s:3937000:13725000:3:3:31:2:0:1:2:0:2
+t:001f8f83:0001:0000,s:3971000:1600000:3:7:31:2:0:1:2:0:2
+t:001f8f93:0000:0000,s:3987000:16300000:3:4:31:2:0
+t:001f0fa4:0001:0001,s:4004000:1230000:2:3:31:2:0:1:1:0:2
+t:001f0fa7:0001:ffff,s:4007000:4833000:2:3:31:2:0:1:1:0:2
+t:001f8fbd:0001:0001,s:4029000:2300000:3:4:31:2:0:1:1:0:2
+t:001f8fc6:0001:0001,s:4038000:2358000:3:7:31:2:0:1:2:0:2
+t:001f900e:0001:0001,s:4110000:1666000:3:3:31:2:0:1:1:0:2
+t:001f0000:1000:2000,s:4116000:1000000:3:7:31:2:0:1:2:0:2
+s:0020:001e2ca6:0001:0001:25:0:0,"Canal 2 International"
+s:0023:001e2ca6:0001:0001:2:0:0,"Radio Studio Kalangou"
+s:0025:001e2ca6:0001:0001:25:0:0,"Equinoxe TV"
+s:0029:001e2ca6:0001:0001:22:0:0,"CIMIDI TV"
+s:002a:001e2ca6:0001:0001:22:0:0,"France 24 Français"
+s:002c:001e2ca6:0001:0001:25:0:0,"Cam 10"
+s:0030:001e2ca6:0001:0001:22:0:0,"Afrique Média"
+s:0035:001e2ca6:0001:0001:22:0:0,"Info TV"
+s:0038:001e2ca6:0001:0001:25:0:0,"Dash TV"
+s:003c:001e2ca6:0001:0001:25:0:0,"Times TV"
+s:003e:001e2ca6:0001:0001:25:0:0,"Digital B TV"
+s:0046:001e2ca6:0001:0001:22:0:0,"Néotempra TV"
+s:0049:001e2ca6:0001:0001:22:0:0,"A1 TV"
+s:0052:001e2ca6:0001:0001:2:0:0,"Radio Siriri"
+s:006b:001e2ca6:0001:0001:22:0:0,"Bnews 1"
+s:0065:001e2d88:0001:0001:25:0:0,"2M TV",p:2M
+s:0066:001e2d88:0001:0001:25:0:0,"2M TV",p:2M
+s:0067:001e2d88:0001:0001:25:0:0,"2M TV",p:2M
+s:0068:001e2d88:0001:0001:2:0:0,"Radio 2M",p:2M
+s:0001:001e3170:0001:ffff:22:0:0,"Noursat"
+s:0001:001e31c7:0001:ffff:31:0:0,"Alforat TV"
+s:0001:001f8e31:0001:ffff:25:0:0,"Alwatania TV"
+s:0001:001f0e91:0001:0001:22:0:0,"RTB TV",p:Burkina Faso mux
+s:0002:001f0e91:0001:0001:22:0:0,"RTB Télé Zénith",p:Burkina Faso mux
+s:0003:001f0e91:0001:0001:22:0:0,"Tafouk TV",p:Burkina Faso mux
+s:0005:001f0e91:0001:0001:22:0:0,"Canal 3 Burkina",p:Burkina Faso mux
+s:0006:001f0e91:0001:0001:22:0:0,"BF1",p:Burkina Faso mux
+s:0007:001f0e91:0001:0001:22:0:0,"Burkina Info TV",p:Burkina Faso mux
+s:0008:001f0e91:0001:0001:22:0:0,"CVK",p:Burkina Faso mux
+s:0009:001f0e91:0001:0001:22:0:0,"Impact TV",p:Burkina Faso mux
+s:000a:001f0e91:0001:0001:22:0:0,"TV Maria",p:Burkina Faso mux
+s:000b:001f0e91:0001:0001:22:0:0,"TV Al Houda",p:Burkina Faso mux
+s:000c:001f0e91:0001:0001:22:0:0,"El-Bethel TV",p:Burkina Faso mux
+s:000e:001f0e91:0001:0001:22:0:0,"3 TV",p:Burkina Faso mux
+s:000f:001f0e91:0001:0001:22:0:0,"C360 TV",p:Burkina Faso mux
+s:0010:001f0e91:0001:0001:22:0:0,"Savane TV",p:Burkina Faso mux
+s:0018:001f0e91:0001:0001:22:0:0,"RTB 3",p:Burkina Faso mux
+s:00c8:001f0e91:0001:0001:2:0:0,"RTB Radio",p:Burkina Faso mux
+s:00c9:001f0e91:0001:0001:2:0:0,"RTB Radio 2",p:Burkina Faso mux
+s:00ca:001f0e91:0001:0001:2:0:0,"RTB Radio Rurale",p:Burkina Faso mux
+s:00ce:001f0e91:0001:0001:2:0:0,"La Voix du Parlement",p:Burkina Faso mux
+s:0001:001f0ef7:0001:0001:25:0:0,"Mikuba TV"
+s:0002:001f0ef7:0001:0001:2:0:0,"Mikuba Radio"
+s:0001:001f0000:0007:0088:22:0:0,"StarTimes TV Guide English",p:StarTimes TV Nigeria
+s:0064:001f0000:0007:0088:22:0:0,"Wakaati TV",p:StarTimes TV Nigeria
+s:006b:001f0000:0007:0088:22:0:0,"Silverbird TV",p:StarTimes TV Nigeria
+s:0074:001f0000:0007:0088:22:0:0,"Wap TV",p:StarTimes TV Nigeria
+s:0081:001f0000:0007:0088:22:0:0,"Saira Movies TV",p:StarTimes TV Nigeria
+s:0083:001f0000:0007:0088:22:0:0,"Ulaff TV",p:StarTimes TV Nigeria
+s:008b:001f0000:0007:0088:22:0:0,"Tambarin Hausa TV",p:StarTimes TV Nigeria
+s:008c:001f0000:0007:0088:22:0:0,"Advocate Broadcasting Network",p:StarTimes TV Nigeria
+s:00c3:001f0000:0007:0088:22:0:0,"Wazobia TV",p:StarTimes TV Nigeria
+s:00c8:001f0000:0007:0088:22:0:0,"Rapid TV",p:StarTimes TV Nigeria
+s:000e:001f0000:000c:0088:22:0:0,"NTA Sports 24",p:StarTimes TV Nigeria
+s:0021:001f0000:000c:0088:22:0:0,"Farin Wata TV",p:StarTimes TV Nigeria
+s:00a4:001f0000:000c:0088:22:0:0,"Trust TV",p:StarTimes TV Nigeria
+s:00aa:001f0000:000c:0088:22:0:0,"Muhasa TV",p:StarTimes TV Nigeria
+s:0001:001f8f3c:0001:0001:22:0:0,"ITV",p:StarTimes TV Tanzania
+s:000b:001f8f3c:0001:0001:22:0:0,"Clouds TV",p:StarTimes TV Tanzania
+s:000d:001f8f3c:0001:0001:22:0:0,"Channel Ten",p:StarTimes TV Tanzania
+s:000e:001f8f3c:0001:0001:22:0:0,"TBC 1",p:StarTimes TV Tanzania
+s:0013:001f8f3c:0001:0001:22:0:0,"Mambo TV Swahili",p:StarTimes TV Tanzania
+s:0014:001f8f3c:0001:0001:22:0:0,"Star TV",p:StarTimes TV Tanzania
+s:0018:001f8f3c:0001:0001:22:0:0,"Tanzania Safari Channel",p:StarTimes TV Tanzania
+s:001a:001f8f3c:0001:0001:22:0:0,"Wasafi TV",p:StarTimes TV Tanzania
+s:0077:001f8f3c:0001:0001:22:0:0,"WRM TV",p:StarTimes TV Tanzania
+s:00c6:001f8f3c:0001:0001:22:0:0,"Arise & Shine TV",p:StarTimes TV Tanzania
+s:03df:001f8f3c:0001:0001:2:0:0,"TBC FM",p:StarTimes TV Tanzania
+s:03e0:001f8f3c:0001:0001:2:0:0,"TBC Taifa",p:StarTimes TV Tanzania
+s:03e9:001f0000:0006:0001:22:0:0,"EWTN Africa - Asia",p:StarTimes TV Tanzania
+s:03ea:001f0000:0006:0001:22:0:0,"ST Sports Premium",p:StarTimes TV Tanzania
+s:03eb:001f0000:0006:0001:22:0:0,"Sky News International",p:StarTimes TV Tanzania
+s:03ec:001f0000:0006:0001:22:0:0,"ST Sports Arena",p:StarTimes TV Tanzania
+s:03ed:001f0000:0006:0001:22:0:0,"ST Mania",p:StarTimes TV Tanzania
+s:03ee:001f0000:0006:0001:22:0:0,"ST Swahili Plus",p:StarTimes TV Tanzania
+s:03ef:001f0000:0006:0001:22:0:0,"ST Mania 2",p:StarTimes TV Tanzania
+s:03f0:001f0000:0006:0001:22:0:0,"Arise & Shine TV",p:StarTimes TV Tanzania
+s:03f1:001f0000:0006:0001:22:0:0,"ST Novela E Plus",p:StarTimes TV Tanzania
+s:03f2:001f0000:0006:0001:22:0:0,"ST Novela F Plus",p:StarTimes TV Tanzania
+s:03f3:001f0000:0006:0001:22:0:0,"Magic Sports TV",p:StarTimes TV Tanzania
+s:03f4:001f0000:0006:0001:22:0:0,"ST World Football",p:StarTimes TV Tanzania
+s:03f5:001f0000:0006:0001:22:0:0,"ST Sports Life",p:StarTimes TV Tanzania
+s:03f7:001f0000:0006:0001:22:0:0,"StarLife",p:StarTimes TV Tanzania
+s:03f9:001f0000:0006:0001:22:0:0,"BBC News Africa",p:StarTimes TV Tanzania
+s:0400:001f0000:0006:0001:22:0:0,"ST Sports Focus",p:StarTimes TV Tanzania
+s:0404:001f0000:0006:0001:22:0:0,"JimJam Europe",p:StarTimes TV Tanzania
+s:0407:001f0000:0006:0001:22:0:0,"Rema TV",p:StarTimes TV Tanzania
+s:040a:001f0000:0006:0001:22:0:0,"Bloomberg TV Africa",p:StarTimes TV Tanzania
+s:040b:001f0000:0006:0001:22:0:0,"Aljazeera English",p:StarTimes TV Tanzania
+s:040e:001f0000:0006:0001:22:0:0,"RTNB Divertissement",p:StarTimes TV Tanzania
+s:0411:001f0000:0006:0001:22:0:0,"Colors",p:StarTimes TV Tanzania
+s:07d1:001f0000:0006:0001:22:0:0,"Channel Ten +",p:StarTimes TV Tanzania
+s:07e1:001f0000:0006:0001:22:0:0,"BNP TV",p:StarTimes TV Tanzania
+s:07e2:001f0000:0006:0001:22:0:0,"Heritage TV",p:StarTimes TV Tanzania
+s:1cec:001f0000:0006:0001:22:0:0,"Sporty TV",p:StarTimes TV Tanzania
+s:0001:001f0000:000a:0001:22:0:0,"FUFA TV",p:StarTimes TV Uganda
+s:0065:001f0000:000a:0001:22:0:0,"UBC TV",p:StarTimes TV Uganda
+s:0066:001f0000:000a:0001:25:0:0,"Glorious Times TV",p:StarTimes TV Uganda
+s:0067:001f0000:000a:0001:22:0:0,"Spark TV",p:StarTimes TV Uganda
+s:0068:001f0000:000a:0001:22:0:0,"Sanyuka TV",p:StarTimes TV Uganda
+s:006b:001f0000:000a:0001:22:0:0,"NBS TV",p:StarTimes TV Uganda
+s:006c:001f0000:000a:0001:22:0:0,"Bukedde 1",p:StarTimes TV Uganda
+s:006d:001f0000:000a:0001:22:0:0,"NTV Uganda",p:StarTimes TV Uganda
+s:006e:001f0000:000a:0001:22:0:0,"Bukedde 2",p:StarTimes TV Uganda
+s:0075:001f0000:000a:0001:22:0:0,"TV West",p:StarTimes TV Uganda
+s:007e:001f0000:000a:0001:22:0:0,"BBS TV",p:StarTimes TV Uganda
+s:00df:001f0000:000a:0001:22:0:0,"Face TV",p:StarTimes TV Uganda
+s:00e6:001f0000:000a:0001:22:0:0,"ST Makula Kika",p:StarTimes TV Uganda
+s:00f3:001f0000:000a:0001:22:0:0,"KRC TV",p:StarTimes TV Uganda
+s:00f4:001f0000:000a:0001:22:0:0,"KBS TV",p:StarTimes TV Uganda
+s:00fb:001f0000:000a:0001:22:0:0,"Sanyuka Prime",p:StarTimes TV Uganda
+s:00ff:001f0000:000a:0001:22:0:0,"NBS Sport",p:StarTimes TV Uganda
+s:011f:001f0000:000a:0001:22:0:0,"Tayari West",p:StarTimes TV Uganda
+s:0120:001f0000:000a:0001:22:0:0,"Doxa TV",p:StarTimes TV Uganda
+s:0122:001f0000:000a:0001:22:0:0,"Channel 44",p:StarTimes TV Uganda
+s:0124:001f0000:000a:0001:22:0:0,"Good News TV",p:StarTimes TV Uganda
+s:01ef:001f0000:000a:0001:22:0:0,"ST Makula",p:StarTimes TV Uganda
+s:0380:001f0000:000a:0001:2:0:0,"Top Radio",p:StarTimes TV Uganda
+s:03db:001f0000:000a:0001:2:0:0,"MCF Radio",p:StarTimes TV Uganda
+s:0064:001f8f83:0001:0000:22:0:0,"Afrique Média"
+s:0003:001f8f93:0000:0000:1:0:0,"RTGA World",p:Congo-Kinshasa mux
+s:0004:001f8f93:0000:0000:1:0:0,"RTNC 3",p:Congo-Kinshasa mux
+s:0008:001f8f93:0000:0000:1:0:0,"10'ème Rue TV",p:Congo-Kinshasa mux
+s:000d:001f8f93:0000:0000:2:0:0,"RTNC Radio",p:Congo-Kinshasa mux
+s:000e:001f8f93:0000:0000:2:0:0,"Digital Congo FM",p:Congo-Kinshasa mux
+s:000f:001f8f93:0000:0000:2:0:0,"RTGA Radio",p:Congo-Kinshasa mux
+s:0012:001f8f93:0000:0000:2:0:0,"Télé 7 Radio",p:Congo-Kinshasa mux
+s:0013:001f8f93:0000:0000:2:0:0,"B-One Radio",p:Congo-Kinshasa mux
+s:0001:001f0fa4:0001:0001:22:0:0,"Héritage TV"
+s:0003:001f0fa7:0001:ffff:1:0:0,"TVM Internacional",p:TV de Moçambique
+s:0004:001f0fa7:0001:ffff:1:0:0,"TVM Telescola",p:TV de Moçambique
+s:0101:001f8fbd:0001:0001:25:0:0,"Horizon 3"
+s:0065:001f8fc6:0001:0001:22:0:0,"Info TV"
+s:0001:001f900e:0001:0001:22:0:0,"Parole Eternelle TV"
+s:0001:001f0000:1000:2000:22:0:0,"LTM TV"
