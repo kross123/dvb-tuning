@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:02 [UTC] from the source dk-aura only (cables.xml; licence: no licence stated (© AURA); only facts are taken; Source: AURA)
+-->
+<cables>
+	<cable name="AURA (start frequency)" flags="9" countrycode="DNK">
+		<transponder frequency="234000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+	</cable>
+</cables>
