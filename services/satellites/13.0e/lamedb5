@@ -1,0 +1,1260 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 13.0E, generated 2026-12-27; 70 transponders, 1187 services (0 new, 0 gone since the previous version), confirmed by 3 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:00820000:2af8:013e,s:10719000:27500000:1:4:130:2:0:1:2:0:2
+t:00820000:2b5c:013e,s:10727000:30000000:0:3:130:2:0:1:2:0:2
+t:00820000:2bc0:013e,s:10758000:27500000:1:3:130:2:0:1:2:0:2
+t:00820000:2c24:013e,s:10775000:29900000:0:2:130:2:0:1:2:0:2
+t:00820000:2c88:013e,s:10796000:27500000:1:4:130:2:0:1:2:0:2
+t:00820000:2e18:00b0,s:10873000:27500000:1:3:130:2:0:1:2:0:2
+t:00820000:2e7c:013f,s:10892000:27500000:0:3:130:2:0:1:2:0:2
+t:00820000:2ee0:013e,s:10911000:27500000:1:3:130:2:0:1:2:0:2
+t:00820000:2f44:013e,s:10930000:30000000:0:2:130:2:0:1:2:0:2
+t:00820000:2fa8:013e,s:10949000:27500000:1:2:130:2:0:1:2:0:2
+t:00820000:300c:013e,s:10971000:29700000:0:2:130:2:0:1:2:0:2
+t:00820000:3070:013e,s:10992000:27500000:1:2:130:2:0
+t:00820000:30d4:013e,s:11013000:29900000:0:3:130:2:0:1:2:0:2
+t:00820000:3138:013e,s:11034000:27500000:1:3:130:2:0
+t:00820000:32c8:013e,s:11117000:27500000:1:3:130:2:0:1:2:0:2
+t:00820000:332c:013e,s:11137000:27500000:0:3:130:2:0
+t:00820000:3390:0071,s:11158000:27500000:1:3:130:2:0:1:2:0:2
+t:00820000:33f4:013e,s:11179000:27500000:0:2:130:2:0:1:2:0:2
+t:00820000:012c:013e,s:11258000:27500000:0:3:130:2:0:1:2:0:2
+t:00820000:0190:013e,s:11278000:27500000:1:4:130:2:0:1:2:0:2
+t:00820000:01f4:00fc,s:11296000:27500000:0:4:130:2:0
+t:00820000:02bc:013e,s:11334000:27500000:0:3:130:2:0:1:2:0:2
+t:00820000:0384:013e,s:11373000:27500000:0:3:130:2:0:1:2:0:2
+t:00820000:03e8:013e,s:11393000:27500000:1:3:130:2:0:1:2:0:2
+t:00820000:044c:013e,s:11411000:27500000:0:4:130:2:0:1:2:0:2
+t:00820000:04b0:0110,s:11432000:29900000:1:3:130:2:0:1:2:0:2
+t:00820000:0514:013e,s:11449000:27500000:0:4:130:2:0:1:2:0:2
+t:00820000:05dc:013e,s:11488000:27500000:0:4:130:2:0:1:2:0:2
+t:00820000:0640:013e,s:11508000:27500000:1:3:130:2:0:1:2:0:2
+t:00820000:3bc4:013e,s:11566000:29900000:0:3:130:2:0:1:2:0:2
+t:00820000:3c28:013e,s:11585000:27500000:1:4:130:2:0:1:2:0:2
+t:00820000:3db8:013e,s:11662000:27500000:1:2:130:2:0:1:2:0:2
+t:00820000:1388:013e,s:11727000:29900000:1:3:130:2:0:1:2:0:2
+t:00820000:13ef:013e,s:11747000:27500000:0:3:130:2:0:1:2:0:2
+t:00820000:1450:013e,s:11766000:29900000:1:3:130:2:0:1:2:0:2
+t:00820000:14b4:013e,s:11785000:27500000:0:3:130:2:0:1:2:0:2
+t:00820000:1518:013e,s:11804000:30000000:1:4:130:2:0:1:2:0:2
+t:00820000:157c:013e,s:11823000:27500000:0:3:130:2:0:1:2:0:2
+t:00820000:15e0:fbff,s:11843000:29900000:1:3:130:2:0:1:2:0:2
+t:00820000:1644:013e,s:11862000:29900000:0:2:130:2:0:1:2:0:2
+t:00820000:16a8:fbff,s:11881000:27500000:1:3:130:2:0
+t:00820000:170c:013f,s:11900000:27500000:0:3:130:2:0:1:2:0:2
+t:00820000:1770:00be,s:11919000:29900000:1:3:130:2:0:1:2:0:2
+t:00820000:17d4:013e,s:11938000:30000000:0:4:130:2:0:1:2:0:2
+t:00820000:1838:fbff,s:11958000:27500000:1:3:130:2:0
+t:00820000:1900:fbff,s:11996000:29900000:1:4:130:2:0:1:1:0:2
+t:00820000:1964:013e,s:12015000:27500000:0:3:130:2:0:1:2:0:2
+t:00820000:19c8:fbff,s:12034000:29900000:1:3:130:2:0:1:2:0:2
+t:00820000:1a90:fbff,s:12073000:29900000:1:3:130:2:0:1:2:0:2
+t:00820000:1b58:013e,s:12111000:27500000:1:3:130:2:0
+t:00820000:1bbc:013e,s:12130000:30000000:0:4:130:2:0:1:2:0:2
+t:00820000:1c20:013e,s:12149000:27500000:1:3:130:2:0
+t:00820000:1c84:013e,s:12169000:30000000:0:4:130:2:0:1:2:0:2
+t:00820000:1ce8:0071,s:12188000:27500000:1:3:130:2:0:1:2:0:2
+t:00820000:1e78:0071,s:12265000:27500000:1:3:130:2:0:1:2:0:2
+t:00820000:1edc:0071,s:12284000:27500000:0:3:130:2:0:1:2:0:2
+t:00820000:1f40:013e,s:12303000:27500000:1:3:130:2:0:1:2:0:2
+t:00820000:1fa4:013e,s:12322000:27500000:0:3:130:2:0
+t:00820000:2008:fbff,s:12341000:29900000:1:3:130:2:0:1:2:0:2
+t:00820000:20d0:013e,s:12380000:30000000:1:4:130:2:0:1:2:0:2
+t:00820000:2134:013e,s:12399000:29700000:0:2:130:2:0:1:2:0:2
+t:00820000:2198:fbff,s:12418000:29900000:1:3:130:2:0:1:2:0:2
+t:00820000:2260:fbff,s:12466000:29900000:1:3:130:2:0:1:2:0:2
+t:00820000:22c4:013e,s:12476000:29900000:0:3:130:2:0:1:2:0:2
+t:00820000:2328:013e,s:12520000:27500000:1:2:130:2:0:1:2:0:2
+t:00820000:23f0:013e,s:12558000:27500000:1:4:130:2:0:1:2:0:2
+t:00820000:2454:013e,s:12577000:27500000:0:3:130:2:0:1:2:0:2
+t:00820000:2580:00d5,s:12635000:30000000:1:4:130:2:0:1:2:0:2
+t:00820000:25e4:00d5,s:12654000:30000000:0:4:130:2:0:1:2:0:2
+t:00820000:2710:00d5,s:12713000:30000000:1:4:130:2:0:1:2:0:2
+s:1131:00820000:2af8:013e:1:0:0,"CANAL+ 360",p:CANAL+
+s:1132:00820000:2af8:013e:1:0:0,"CANAL+ 1 HD",p:CANAL+
+s:1133:00820000:2af8:013e:1:0:0,"BBC FIRST",p:CANAL+
+s:1134:00820000:2af8:013e:1:0:0,"BBC Earth HD",p:CANAL+
+s:1136:00820000:2af8:013e:1:0:0,"CANAL+ EXTRA 1",p:CANAL+
+s:1137:00820000:2af8:013e:1:0:0,"CANAL+ EXTRA 2",p:CANAL+
+s:1138:00820000:2af8:013e:1:0:0,"TVP HD",p:CANAL+
+s:1139:00820000:2af8:013e:1:0:0,"TVP INFO HD",p:CANAL+
+s:113d:00820000:2af8:013e:1:0:0,"CANAL+ DOMO HD",p:CANAL+
+s:113e:00820000:2af8:013e:1:0:0,"CANAL+ KUCHNIA",p:CANAL+
+s:1142:00820000:2af8:013e:1:0:0,"TVP SERIALE",p:CANAL+
+s:1163:00820000:2af8:013e:1:0:0,"CANAL+ 360",p:CANAL+
+s:1168:00820000:2af8:013e:1:0:0,"CANAL+ EXTRA 1",p:CANAL+
+s:1169:00820000:2af8:013e:1:0:0,"CANAL+ EXTRA 2",p:CANAL+
+s:116d:00820000:2af8:013e:1:0:0,"CANAL+ 360",p:CANAL+
+s:116f:00820000:2af8:013e:1:0:0,"CANAL+ DOMO HD",p:CANAL+
+s:1170:00820000:2af8:013e:1:0:0,"CANAL+ KUCHNIA",p:CANAL+
+s:1177:00820000:2af8:013e:1:0:0,"CANAL+ 360",p:CANAL+
+s:11fb:00820000:2b5c:013e:31:0:0,"TravelXP 4K",p:TravelXP
+s:11fc:00820000:2b5c:013e:1:0:0,"Museum 4K"
+s:11fd:00820000:2b5c:013e:1:0:0,"MyZen 4K"
+s:11fe:00820000:2b5c:013e:25:0:0,"Simay Azadi HD",p:Globecast UK
+s:11ff:00820000:2b5c:013e:1:0:0,"APEX"
+s:1200:00820000:2b5c:013e:25:0:0,"DAYSTAR HD",p:BSkyB
+s:1201:00820000:2b5c:013e:22:0:0,"ZED TV",p:SES
+s:1202:00820000:2b5c:013e:2:0:0,"Radio Payam",p:M-Three satcom
+s:1203:00820000:2b5c:013e:1:0:0,"Greater Love",p:Encoder
+s:4273:00820000:2bc0:013e:1:0:0,"test17011",p:Cyfrowy Polsat S.A.
+s:4279:00820000:2bc0:013e:1:0:0,"wPolsce24",p:Cyfrowy Polsat S.A.
+s:427b:00820000:2bc0:013e:1:0:0,"Stopklatka",p:Cyfrowy Polsat S.A.
+s:427c:00820000:2bc0:013e:1:0:0,"Stopklatka",p:Cyfrowy Polsat S.A.
+s:427f:00820000:2bc0:013e:1:0:0,"STARS.TV",p:Cyfrowy Polsat S.A.
+s:4280:00820000:2bc0:013e:1:0:0,"Da Vinci",p:Cyfrowy Polsat S.A.
+s:4284:00820000:2bc0:013e:1:0:0,"Polsat Games HD",p:Cyfrowy Polsat S.A
+s:4285:00820000:2bc0:013e:1:0:0,"Polsat Games HD",p:Cyfrowy Polsat S.A
+s:4288:00820000:2bc0:013e:1:0:0,"TVP Rozrywka",p:Cyfrowy Polsat S.A.
+s:4289:00820000:2bc0:013e:1:0:0,"TV Republika",p:Cyfrowy Polsat S.A.
+s:428a:00820000:2bc0:013e:1:0:0,"FILMBOX+ Festival",p:Cyfrowy Polsat SA
+s:428d:00820000:2bc0:013e:1:0:0,"4Fun.TV",p:Cyfrowy Polsat S.A.
+s:428e:00820000:2bc0:013e:1:0:0,"4Fun Kids",p:Cyfrowy Polsat S.A.
+s:428f:00820000:2bc0:013e:1:0:0,"4Fun Dance",p:Cyfrowy Polsat S.A.
+s:4290:00820000:2bc0:013e:1:0:0,"Viasat Epic Drama",p:Cyfrowy Polsat S.A.
+s:4291:00820000:2bc0:013e:1:0:0,"ZOOM",p:Cyfrowy Polsat S.A.
+s:4293:00820000:2bc0:013e:1:0:0,"Polsat Music HD",p:Cyfrowy Polsat SA
+s:4294:00820000:2bc0:013e:1:0:0,"Polsat Music HD",p:Cyfrowy Polsat SA
+s:429a:00820000:2bc0:013e:1:0:0,"Polo TV",p:Cyfrowy Polsat S.A.
+s:429c:00820000:2bc0:013e:1:0:0,"Eska TV HD",p:Cyfrowy Polsat S.A.
+s:429d:00820000:2bc0:013e:1:0:0,"Fokus TV HD",p:Cyfrowy Polsat S.A.
+s:429e:00820000:2bc0:013e:1:0:0,"Nowa TV",p:Cyfrowy Polsat S.A.
+s:42c2:00820000:2bc0:013e:1:0:0,"Polo TV",p:Cyfrowy Polsat S.A.
+s:42c5:00820000:2bc0:013e:1:0:0,"Fokus TV HD"
+s:00c9:00820000:2c24:013e:25:0:0,"Kabelio Tele Baern",p:KABELIO.CH
+s:00ca:00820000:2c24:013e:25:0:0,"Kabelio Tele Basel",p:KABELIO.CH
+s:00cb:00820000:2c24:013e:25:0:0,"Kabelio Tele 1",p:KABELIO.CH
+s:00cc:00820000:2c24:013e:25:0:0,"Kabelio TVO",p:KABELIO.CH
+s:00cd:00820000:2c24:013e:25:0:0,"Kabelio TV SuedOst",p:KABELIO.CH
+s:00ce:00820000:2c24:013e:25:0:0,"Kabelio Tele M1",p:KABELIO.CH
+s:00cf:00820000:2c24:013e:25:0:0,"Kabelio Leman Bleu",p:KABELIO.CH
+s:00d0:00820000:2c24:013e:25:0:0,"Kabelio Carac 1",p:KABELIO.CH
+s:00d3:00820000:2c24:013e:25:0:0,"Kabelio SWISS 1",p:KABELIO.CH
+s:00d4:00820000:2c24:013e:25:0:0,"Kabelio Auftanken.TV",p:KABELIO.CH
+s:00d5:00820000:2c24:013e:25:0:0,"Kabelio Blue Zoom D",p:KABELIO.CH
+s:00dd:00820000:2c24:013e:25:0:0,"Kabelio BBC One Lon",p:KABELIO.CH
+s:00de:00820000:2c24:013e:25:0:0,"Kabelio BBC Two",p:KABELIO.CH
+s:00df:00820000:2c24:013e:25:0:0,"Kabelio BBC3/CBBC",p:KABELIO.CH
+s:00e0:00820000:2c24:013e:25:0:0,"Kabelio BBC4/CBBies",p:KABELIO.CH
+s:00e1:00820000:2c24:013e:25:0:0,"Kabelio ITV1 London",p:KABELIO.CH
+s:00e2:00820000:2c24:013e:25:0:0,"Kabelio ITV2",p:KABELIO.CH
+s:00e3:00820000:2c24:013e:25:0:0,"Kabelio ITV3",p:KABELIO.CH
+s:00e4:00820000:2c24:013e:25:0:0,"Kabelio ITV4",p:KABELIO.CH
+s:00e5:00820000:2c24:013e:25:0:0,"Kabelio Channel 4",p:KABELIO.CH
+s:00e6:00820000:2c24:013e:25:0:0,"Kabelio 5 UK",p:KABELIO.CH
+s:00e7:00820000:2c24:013e:25:0:0,"Kabelio Film 4",p:KABELIO.CH
+s:00f1:00820000:2c24:013e:25:0:0,"Kabelio TF1 CH",p:KABELIO.CH
+s:00f2:00820000:2c24:013e:25:0:0,"Kabelio M6 Music",p:KABELIO.CH
+s:00f3:00820000:2c24:013e:25:0:0,"Kabelio RTL9 CH",p:KABELIO.CH
+s:00fb:00820000:2c24:013e:25:0:0,"Kabelio Canale 5",p:KABELIO.CH
+s:00fc:00820000:2c24:013e:22:0:0,"Kabelio BVN",p:KABELIO.CH
+s:00fd:00820000:2c24:013e:25:0:0,"Kabelio 3+ Focus",p:KABELIO.CH
+s:00fe:00820000:2c24:013e:25:0:0,"Kabelio TMC CH",p:KABELIO.CH
+s:0100:00820000:2c24:013e:25:0:0,"Kabelio Sky News",p:KABELIO.CH
+s:0101:00820000:2c24:013e:25:0:0,"Kabelio TV8 Italia",p:KABELIO.CH
+s:0104:00820000:2c24:013e:25:0:0,"wedo Movies",p:KABELIO.CH
+s:0105:00820000:2c24:013e:25:0:0,"wedo Sports",p:KABELIO.CH
+s:0106:00820000:2c24:013e:25:0:0,"wedo Big Stories",p:KABELIO.CH
+s:3d55:00820000:2c88:013e:1:0:0,"CANAL+ 1 HD",p:CANAL+
+s:3d69:00820000:2c88:013e:1:0:0,"Eleven Sports 1 HD",p:CANAL+
+s:3d6a:00820000:2c88:013e:1:0:0,"Eleven Sports 2 HD",p:CANAL+
+s:3d6b:00820000:2c88:013e:1:0:0,"Eleven Sports 3 HD",p:CANAL+
+s:3d6c:00820000:2c88:013e:1:0:0,"Eleven Sports 4 HD",p:CANAL+
+s:3d6e:00820000:2c88:013e:1:0:0,"StudioMed TV",p:CANAL+
+s:3d75:00820000:2c88:013e:1:0:0,"HOME TV",p:CANAL+
+s:3d76:00820000:2c88:013e:1:0:0,"Music Gold",p:CANAL+
+s:3d77:00820000:2c88:013e:1:0:0,"Music TV",p:CANAL+
+s:3d78:00820000:2c88:013e:1:0:0,"POWER TV",p:CANAL+
+s:3d87:00820000:2c88:013e:1:0:0,"CANAL+ 1 HD",p:CANAL+
+s:0001:00820000:2e18:00b0:25:0:0,"Al Maghribia HD",p:SNRT
+s:0002:00820000:2e18:00b0:25:0:0,"Laayoune TV HD",p:SNRT
+s:0003:00820000:2e18:00b0:1:0:0,"Al Aoula Inter HD",p:SNRT
+s:0004:00820000:2e18:00b0:25:0:0,"Athaqafia HD",p:SNRT
+s:0005:00820000:2e18:00b0:1:0:0,"Al Aoula Inter",p:SNRT
+s:0006:00820000:2e18:00b0:25:0:0,"Assadissa HD",p:SNRT
+s:0007:00820000:2e18:00b0:1:0:0,"2M MONDE HD",p:SNRT
+s:000a:00820000:2e18:00b0:25:0:0,"Arryadia HD",p:SNRT
+s:000b:00820000:2e18:00b0:2:0:0,"Radio Nationale",p:SNRT
+s:000c:00820000:2e18:00b0:2:0:0,"Radio Sud",p:SNRT
+s:000e:00820000:2e18:00b0:2:0:0,"Radio Inter",p:SNRT
+s:000f:00820000:2e18:00b0:2:0:0,"Radio Amazigh",p:SNRT
+s:0010:00820000:2e18:00b0:2:0:0,"Radio Med VI",p:SNRT
+s:0032:00820000:2e18:00b0:2:0:0,"Agadir",p:SNRT
+s:0035:00820000:2e18:00b0:2:0:0,"Oujda",p:SNRT
+s:0036:00820000:2e18:00b0:2:0:0,"Casablanca",p:SNRT
+s:003c:00820000:2e18:00b0:2:0:0,"Houceima",p:SNRT
+s:0046:00820000:2e18:00b0:2:0:0,"Tetouan",p:SNRT
+s:0050:00820000:2e18:00b0:2:0:0,"Meknes",p:SNRT
+s:005a:00820000:2e18:00b0:2:0:0,"Laayoune",p:SNRT
+s:005b:00820000:2e18:00b0:2:0:0,"Dakhla",p:SNRT
+s:00b1:00820000:2e18:00b0:2:0:0,"Tanger",p:SNRT
+s:00b2:00820000:2e18:00b0:2:0:0,"Fes",p:SNRT
+s:00b3:00820000:2e18:00b0:2:0:0,"Marrakech",p:SNRT
+s:00f1:00820000:2e18:00b0:25:0:0,"Tamazight HD",p:SNRT
+s:0515:00820000:2e7c:013f:1:0:0,"TF1",p:Eutelsat
+s:0516:00820000:2e7c:013f:1:0:0,"FRANCE 2",p:Eutelsat
+s:0517:00820000:2e7c:013f:1:0:0,"FRANCE 3",p:Eutelsat
+s:0519:00820000:2e7c:013f:1:0:0,"FRANCE 5",p:Eutelsat
+s:051a:00820000:2e7c:013f:1:0:0,"M6",p:Eutelsat
+s:051b:00820000:2e7c:013f:1:0:0,"ARTE",p:Eutelsat
+s:051c:00820000:2e7c:013f:1:0:0,"T18",p:Eutelsat
+s:051d:00820000:2e7c:013f:1:0:0,"W9",p:Eutelsat
+s:051e:00820000:2e7c:013f:1:0:0,"TMC",p:Eutelsat
+s:051f:00820000:2e7c:013f:1:0:0,"TFX",p:Eutelsat
+s:0520:00820000:2e7c:013f:1:0:0,"NOVO 19",p:Eutelsat
+s:0521:00820000:2e7c:013f:1:0:0,"LCP",p:Eutelsat
+s:0522:00820000:2e7c:013f:1:0:0,"FRANCE 4",p:Eutelsat
+s:0524:00820000:2e7c:013f:1:0:0,"CNEWS",p:Eutelsat
+s:0528:00820000:2e7c:013f:1:0:0,"TF1 SERIES FILMS",p:Eutelsat
+s:0529:00820000:2e7c:013f:1:0:0,"L'EQUIPE",p:Eutelsat
+s:052a:00820000:2e7c:013f:1:0:0,"6TER",p:Eutelsat
+s:052b:00820000:2e7c:013f:1:0:0,"RMC STORY",p:Eutelsat
+s:052c:00820000:2e7c:013f:1:0:0,"RMC DECOUVERTE",p:Eutelsat
+s:052d:00820000:2e7c:013f:1:0:0,"RMC LIFE",p:Eutelsat
+s:052e:00820000:2e7c:013f:1:0:0,"LCI",p:Eutelsat
+s:3e1d:00820000:2ee0:013e:1:0:0,"FilmMania",p:Cyfrowy Polsat S.A.
+s:3e1e:00820000:2ee0:013e:1:0:0,"E! Entertainment",p:Cyfrowy Polsat S.A.
+s:3e1f:00820000:2ee0:013e:1:0:0,"Polsat Film 2 HD"
+s:3e20:00820000:2ee0:013e:1:0:0,"SciFi HD",p:Cyfrowy Polsat S.A.
+s:3e21:00820000:2ee0:013e:1:0:0,"Polsat Reality HD"
+s:3e22:00820000:2ee0:013e:1:0:0,"History 2 HD",p:Cyfrowy Polsat S.A
+s:3e23:00820000:2ee0:013e:1:0:0,"Golf Zone",p:Cyfrowy Polsat S.A.
+s:3e24:00820000:2ee0:013e:1:0:0,"Fightbox HD",p:Cyfrowy Polsat S.A.
+s:3e26:00820000:2ee0:013e:1:0:0,"13 Ulica HD",p:Cyfrowy Polsat S.A.
+s:3e27:00820000:2ee0:013e:1:0:0,"SkyShowtime 1",p:Cyfrowy Polsat S.A.
+s:3e28:00820000:2ee0:013e:1:0:0,"SkyShowtime 2",p:Cyfrowy Polsat S.A.
+s:3e2b:00820000:2ee0:013e:1:0:0,"Polsat Sport Extra 3",p:Cyfrowy Polsat S.A.
+s:3e2c:00820000:2ee0:013e:1:0:0,"Polsat Sport Extra 4",p:Cyfrowy Polsat S.A.
+s:3e30:00820000:2ee0:013e:1:0:0,"PPV HD",p:Cyfrowy Polsat S.A.
+s:3e3e:00820000:2ee0:013e:1:0:0,"SciFi HD",p:Cyfrowy Polsat S.A.
+s:3e44:00820000:2ee0:013e:1:0:0,"13 Ulica HD",p:Cyfrowy Polsat S.A.
+s:4206:00820000:2f44:013e:1:0:0,"DORCEL TV HD",p:iKO Media Group
+s:4207:00820000:2f44:013e:25:0:0,"Brazzers TV POL",p:iKO Media Group
+s:4208:00820000:2f44:013e:25:0:0,"Brazzers TV UM",p:iKO Media Group
+s:4209:00820000:2f44:013e:25:0:0,"Brazzers TV UM Nova",p:iKO Media Group
+s:421c:00820000:2f44:013e:22:0:0,"UATV",p:COSMONOVA LLC
+s:422b:00820000:2f44:013e:1:0:0,"Mezzo TV",p:M7 Group
+s:422c:00820000:2f44:013e:25:0:0,"Brazzers TV",p:M7 Group
+s:422d:00820000:2f44:013e:22:0:0,"Class TV Moda",p:M-Three Satcom
+s:422e:00820000:2f44:013e:25:0:0,"Horse TV HD",p:M-Three satcom
+s:422f:00820000:2f44:013e:25:0:0,"Brazzers HD SBB",p:M7 Group
+s:4230:00820000:2f44:013e:25:0:0,"Brazzers HD Nova",p:M7 Group
+s:4231:00820000:2f44:013e:1:0:0,"Salvation TV MENA",p:ViewMedia
+s:4232:00820000:2f44:013e:25:0:0,"Dla Ciebie TV",p:1plus1 Media
+s:4233:00820000:2f44:013e:1:0:0,"Super!",p:Persidera
+s:4235:00820000:2f44:013e:1:0:0,"BeJoy.kids",p:M-Three Satcom
+s:4236:00820000:2f44:013e:22:0:0,"Dim TV",p:COSMONOVA LLC
+s:4238:00820000:2f44:013e:25:0:0,"SAT.TV - Hot Bird"
+s:4239:00820000:2f44:013e:1:0:0,"TVP Polonia",p:Telewizja Polska S.A.
+s:423a:00820000:2f44:013e:1:0:0,"TVP World",p:Telewizja Polska S.A.
+s:0065:00820000:2fa8:013e:25:0:0,"SVOBODA",p:Svoboda Satellite
+s:0066:00820000:2fa8:013e:25:0:0,"SVOBODA NEWS",p:Svoboda Satellite
+s:0067:00820000:2fa8:013e:25:0:0,"GORDON Live",p:Svoboda Satellite
+s:0068:00820000:2fa8:013e:25:0:0,"Russia's Future",p:Svoboda Satellite
+s:0069:00820000:2fa8:013e:25:0:0,"SVOBODA+",p:Svoboda Satellite
+s:006a:00820000:2fa8:013e:25:0:0,"Belarus Tomorrow",p:Svoboda Satellite
+s:006e:00820000:2fa8:013e:25:0:0,"TV8",p:Svoboda Satellite
+s:006f:00820000:2fa8:013e:25:0:0,"OST/WEST 24",p:Svoboda Satellite
+s:0070:00820000:2fa8:013e:25:0:0,"Nastoyashcheye Vremya",p:Svoboda Satellite
+s:0071:00820000:2fa8:013e:25:0:0,"DW Russian",p:Svoboda Satellite
+s:0072:00820000:2fa8:013e:25:0:0,"eQtv",p:Svoboda Satellite
+s:0073:00820000:2fa8:013e:25:0:0,"Belsat TV",p:Svoboda Satellite
+s:00c9:00820000:2fa8:013e:2:0:0,"Radio ECHO",p:Svoboda Satellite
+s:00ca:00820000:2fa8:013e:2:0:0,"Radio SAKHAROV",p:Svoboda Satellite
+s:00cb:00820000:2fa8:013e:2:0:0,"EURORADIO",p:Svoboda Satellite
+s:4331:00820000:300c:013e:25:0:0,"SRF 1 HD",p:Schweizer Radio und Fernsehen
+s:4332:00820000:300c:013e:25:0:0,"SRF zwei HD",p:Schweizer Radio und Fernsehen
+s:4333:00820000:300c:013e:25:0:0,"RTS 1 HD",p:Radio Television Suisse
+s:4334:00820000:300c:013e:25:0:0,"RTS 2 HD",p:Radio Television Suisse
+s:4335:00820000:300c:013e:25:0:0,"Test17205",p:SRG SSR
+s:4336:00820000:300c:013e:25:0:0,"SRF info HD",p:Schweizer Radio und Fernsehen
+s:4337:00820000:300c:013e:25:0:0,"RSI LA 1 HD",p:Radiotelevisione svizzera
+s:4338:00820000:300c:013e:25:0:0,"RSI LA 2 HD",p:Radiotelevisione svizzera
+s:4345:00820000:300c:013e:2:0:0,"SRF 1",p:Schweizer Radio und Fernsehen
+s:4346:00820000:300c:013e:2:0:0,"SRF 2 Kultur",p:Schweizer Radio und Fernsehen
+s:4347:00820000:300c:013e:2:0:0,"SRF 3",p:Schweizer Radio und Fernsehen
+s:4348:00820000:300c:013e:2:0:0,"SRF Virus",p:Schweizer Radio und Fernsehen
+s:4349:00820000:300c:013e:2:0:0,"SRF Musikwelle",p:Schweizer Radio und Fernsehen
+s:434a:00820000:300c:013e:2:0:0,"Radio RTR",p:Radio RTR
+s:434b:00820000:300c:013e:2:0:0,"RTS Première",p:Radio Television Suisse
+s:434c:00820000:300c:013e:2:0:0,"RTS Espace 2",p:Radio Television Suisse
+s:434d:00820000:300c:013e:2:0:0,"RTS Couleur 3",p:Radio Television Suisse
+s:434e:00820000:300c:013e:2:0:0,"RTS Option Musique",p:Radio Television Suisse
+s:434f:00820000:300c:013e:2:0:0,"Rete Uno",p:Radiotelevisione svizzera
+s:4350:00820000:300c:013e:2:0:0,"Rete Due",p:Radiotelevisione svizzera
+s:4351:00820000:300c:013e:2:0:0,"Rete Tre",p:Radiotelevisione svizzera
+s:4352:00820000:300c:013e:2:0:0,"Swiss Classic",p:Swiss Satellite Radio
+s:4353:00820000:300c:013e:2:0:0,"Swiss Pop",p:Swiss Satellite Radio
+s:4354:00820000:300c:013e:2:0:0,"Swiss Jazz",p:Swiss Satellite Radio
+s:4355:00820000:300c:013e:2:0:0,"SRF 4 News",p:Schweizer Radio und Fernsehen
+s:4357:00820000:300c:013e:2:0:0,"Swiss Classique",p:Swiss Satellite Radio
+s:4358:00820000:300c:013e:2:0:0,"SRF 1 AG SO",p:Schweizer Radio und Fernsehen
+s:4359:00820000:300c:013e:2:0:0,"SRF 1 BS",p:Schweizer Radio und Fernsehen
+s:435a:00820000:300c:013e:2:0:0,"SRF 1 BE FR VS",p:Schweizer Radio und Fernsehen
+s:435b:00820000:300c:013e:2:0:0,"SRF 1 LU",p:Schweizer Radio und Fernsehen
+s:435c:00820000:300c:013e:2:0:0,"SRF 1 SG",p:Schweizer Radio und Fernsehen
+s:435d:00820000:300c:013e:2:0:0,"SRF 1 ZH SH",p:Schweizer Radio und Fernsehen
+s:435e:00820000:300c:013e:2:0:0,"SRF 1 GR",p:Schweizer Radio und Fernsehen
+s:435f:00820000:300c:013e:2:0:0,"Swiss Classica",p:Swiss Satellite Radio
+s:213f:00820000:3070:013e:25:0:0,"Rai YoYo",p:RAI
+s:2140:00820000:3070:013e:22:0:0,"Rai Radio 2 Visual",p:RAI
+s:2146:00820000:3070:013e:25:0:0,"Rai Storia",p:RAI
+s:2147:00820000:3070:013e:1:0:0,"Camera Deputati",p:RAI
+s:2149:00820000:3070:013e:25:0:0,"Italiana",p:RAI
+s:214a:00820000:3070:013e:25:0:0,"Rai Premium",p:RAI
+s:214b:00820000:3070:013e:22:0:0,"tivù la guida",p:RAI
+s:214c:00820000:3070:013e:2:0:0,"Rai Radio 3 Classica",p:RAI
+s:214d:00820000:3070:013e:2:0:0,"Rai GrParlamento",p:RAI
+s:214e:00820000:3070:013e:2:0:0,"Rai Isoradio",p:RAI
+s:214f:00820000:3070:013e:2:0:0,"Rai Radio Techete'",p:RAI
+s:2150:00820000:3070:013e:2:0:0,"Rai Radio Live Napoli",p:RAI
+s:2151:00820000:3070:013e:2:0:0,"Rai Radio Kids",p:RAI
+s:2152:00820000:3070:013e:2:0:0,"No Name Radio",p:RAI
+s:2153:00820000:3070:013e:2:0:0,"Rai Radio Tutta Italiana",p:RAI
+s:2154:00820000:3070:013e:2:0:0,"Rai Radio 1 L'Ora della Venezia Giulia",p:RAI
+s:2155:00820000:3070:013e:2:0:0,"Rai Radio 1 Sport",p:RAI
+s:2156:00820000:3070:013e:2:0:0,"Rai Radio Trst A",p:RAI
+s:2157:00820000:3070:013e:2:0:0,"Rai Radio Südtirol",p:RAI
+s:452f:00820000:30d4:013e:25:0:0,"Rai News 24",p:Rai
+s:4530:00820000:30d4:013e:25:0:0,"Rai Gulp",p:Rai
+s:4532:00820000:30d4:013e:25:0:0,"Rai Sport",p:Rai
+s:4534:00820000:30d4:013e:25:0:0,"Rai 5",p:Rai
+s:4536:00820000:30d4:013e:1:0:0,"UNINETTUNO UNIVERSITY TV",p:Rai
+s:4543:00820000:30d4:013e:22:0:0,"Rai 3 TGR Puglia",p:Rai
+s:4544:00820000:30d4:013e:22:0:0,"Rai 3 TGR Basilicata",p:Rai
+s:4545:00820000:30d4:013e:22:0:0,"Rai 3 TGR Calabria",p:Rai
+s:4546:00820000:30d4:013e:22:0:0,"Rai 3 TGR Sicilia",p:Rai
+s:4547:00820000:30d4:013e:22:0:0,"Rai 3 TGR Liguria",p:Rai
+s:4548:00820000:30d4:013e:22:0:0,"Rai 3 TGR Toscana",p:Rai
+s:4549:00820000:30d4:013e:22:0:0,"Rai 3 TGR Umbria",p:Rai
+s:454a:00820000:30d4:013e:22:0:0,"Rai 3 TGR Marche",p:Rai
+s:454b:00820000:30d4:013e:22:0:0,"Rai 3 TGR Piemonte",p:Rai
+s:454c:00820000:30d4:013e:22:0:0,"Rai 3 TGR Lombardia",p:Rai
+s:454d:00820000:30d4:013e:22:0:0,"Rai 3 TGR Emilia-Romagna",p:Rai
+s:454e:00820000:30d4:013e:22:0:0,"Rai 3 TGR Veneto",p:Rai
+s:454f:00820000:30d4:013e:25:0:0,"Rai 3 TGR Südtirol HD",p:Rai
+s:4550:00820000:30d4:013e:22:0:0,"Rai 3 TGR Valle d'Aosta",p:Rai
+s:4551:00820000:30d4:013e:22:0:0,"Rai 3 TGR Sardegna",p:Rai
+s:4552:00820000:30d4:013e:22:0:0,"Rai 3 TGR Abruzzo",p:Rai
+s:4553:00820000:30d4:013e:22:0:0,"Rai 3 TGR Molise",p:Rai
+s:4554:00820000:30d4:013e:22:0:0,"Rai 3 TGR Campania",p:Rai
+s:4555:00820000:30d4:013e:22:0:0,"Rai 3 TGR Friuli Venezia Giulia",p:Rai
+s:4556:00820000:30d4:013e:22:0:0,"Rai 3 TGR Furlanija Julijska Krajina",p:Rai
+s:4557:00820000:30d4:013e:22:0:0,"Rai 3 TGR Trentino Alto Adige Trento",p:Rai
+s:4558:00820000:30d4:013e:22:0:0,"Rai 3 TGR Trentino Alto Adige Bolzano",p:Rai
+s:4559:00820000:30d4:013e:22:0:0,"Rai 3 TGR Lazio",p:Rai
+s:06a5:00820000:3138:013e:1:0:0,"TV CORAN",p:GLOBECAST
+s:06a6:00820000:3138:013e:1:0:0,"TV TAMAZIGHT",p:GLOBECAST
+s:06a7:00820000:3138:013e:1:0:0,"THT",p:GLOBECAST
+s:06aa:00820000:3138:013e:1:0:0,"CGTN",p:GLOBECAST
+s:06ab:00820000:3138:013e:1:0:0,"TVR"
+s:06ac:00820000:3138:013e:1:0:0,"TVR PLUS"
+s:06ad:00820000:3138:013e:1:0:0,"service 1709",p:GLOBECAST
+s:06af:00820000:3138:013e:2:0:0,"Chaine 2",p:GLOBECAST
+s:06c3:00820000:3138:013e:2:0:0,"Chaine 3",p:GLOBECAST
+s:06d7:00820000:3138:013e:2:0:0,"Chaine 1",p:GLOBECAST
+s:06d8:00820000:3138:013e:2:0:0,"Bahai Radio",p:GLOBECAST
+s:06d9:00820000:3138:013e:1:0:0,"WRN Russkij",p:GLOBECAST
+s:06da:00820000:3138:013e:1:0:0,"WRN English Europe - Hotbird",p:GLOBECAST
+s:06db:00820000:3138:013e:1:0:0,"Radio Jahani",p:GLOBECAST
+s:06dc:00820000:3138:013e:1:0:0,"EDM Events",p:GLOBECAST
+s:06dd:00820000:3138:013e:1:0:0,"WRN Sawt Al Alam",p:GLOBECAST
+s:0709:00820000:32c8:013e:1:0:0,"Polsat Sport Premium 1",p:Cyfrowy Polsat S.A.
+s:070a:00820000:32c8:013e:1:0:0,"Polsat Sport Premium 2",p:Cyfrowy Polsat S.A.
+s:070b:00820000:32c8:013e:1:0:0,"Eleven Sports 1",p:Cyfrowy Polsat S.A.
+s:070c:00820000:32c8:013e:1:0:0,"Eleven Sports 2",p:Cyfrowy Polsat S.A.
+s:070f:00820000:32c8:013e:31:0:0,"Eleven Sports 1 4K",p:Cyfrowy Polsat S.A.
+s:0710:00820000:32c8:013e:1:0:0,"Eleven Sports 3",p:Cyfrowy Polsat S.A.
+s:0711:00820000:32c8:013e:1:0:0,"Eleven Sports 4",p:Cyfrowy Polsat S.A.
+s:1c85:00820000:332c:013e:1:0:0,"Daystar SD"
+s:1c86:00820000:332c:013e:1:0:0,"Bloomberg European TV",p:Arqiva
+s:1c8a:00820000:332c:013e:25:0:0,"Al Jazeera English HD",p:Al Jazeera
+s:1c8b:00820000:332c:013e:1:0:0,"Iran International",p:Volant Media
+s:1c8c:00820000:332c:013e:1:0:0,"ARMPUB TV"
+s:1c8e:00820000:332c:013e:1:0:0,"Glorious TV",p:FFmpeg
+s:1c99:00820000:332c:013e:1:0:0,"Eco TV",p:Harmonic
+s:1c9a:00820000:332c:013e:1:0:0,"MILADY TV",p:Harmonic
+s:1c9b:00820000:332c:013e:1:0:0,"Natali TV",p:Harmonic
+s:1c9c:00820000:332c:013e:1:0:0,"Provence TV",p:Harmonic
+s:1c9d:00820000:332c:013e:1:0:0,"KARAVAN TV",p:Harmonic
+s:3333:00820000:3390:0071:1:0:0,"Polsat News 2 HD",p:Cyfrowy Polsat S.A.
+s:3343:00820000:3390:0071:1:0:0,"Polsat News 2 HD",p:Cyfrowy Polsat S.A.
+s:3353:00820000:3390:0071:1:0:0,"Polsat News 2 HD",p:Cyfrowy Polsat S.A.
+s:3363:00820000:3390:0071:1:0:0,"Polsat News 2 HD",p:Cyfrowy Polsat S.A.
+s:3391:00820000:3390:0071:1:0:0,"Polsat HD",p:Cyfrowy Polsat S.A.
+s:3392:00820000:3390:0071:1:0:0,"Polsat Play HD",p:Cyfrowy Polsat S.A.
+s:3393:00820000:3390:0071:1:0:0,"TV4 HD",p:Cyfrowy Polsat S.A.
+s:3394:00820000:3390:0071:1:0:0,"TV6 HD",p:Cyfrowy Polsat S.A.
+s:3396:00820000:3390:0071:1:0:0,"Polsat Cafe HD",p:Cyfrowy Polsat S.A.
+s:3398:00820000:3390:0071:1:0:0,"Polsat Film HD",p:Cyfrowy Polsat S.A.
+s:3399:00820000:3390:0071:1:0:0,"Polsat News HD",p:Cyfrowy Polsat S.A.
+s:339a:00820000:3390:0071:1:0:0,"Polsat 2 HD",p:Cyfrowy Polsat S.A.
+s:339b:00820000:3390:0071:1:0:0,"Super Polsat HD",p:Cyfrowy Polsat SA
+s:33a1:00820000:3390:0071:1:0:0,"Polsat HD",p:Cyfrowy Polsat S.A.
+s:33a2:00820000:3390:0071:1:0:0,"Polsat Play HD",p:Cyfrowy Polsat S.A.
+s:33a3:00820000:3390:0071:1:0:0,"TV4 HD",p:Cyfrowy Polsat S.A.
+s:33a6:00820000:3390:0071:1:0:0,"Polsat Cafe HD",p:Cyfrowy Polsat S.A.
+s:33a8:00820000:3390:0071:1:0:0,"Polsat Film HD",p:Cyfrowy Polsat S.A.
+s:33a9:00820000:3390:0071:1:0:0,"Polsat News HD",p:Cyfrowy Polsat S.A.
+s:33aa:00820000:3390:0071:1:0:0,"Polsat 2 HD",p:Cyfrowy Polsat S.A.
+s:33ab:00820000:3390:0071:1:0:0,"Super Polsat HD",p:Cyfrowy Polsat S.A.
+s:33b1:00820000:3390:0071:1:0:0,"Polsat HD",p:Cyfrowy Polsat S.A.
+s:33b2:00820000:3390:0071:1:0:0,"Polsat Play HD",p:Cyfrowy Polsat S.A.
+s:33b6:00820000:3390:0071:1:0:0,"Polsat Cafe HD",p:Cyfrowy Polsat S.A.
+s:33b8:00820000:3390:0071:1:0:0,"Polsat Film HD",p:Cyfrowy Polsat S.A.
+s:33b9:00820000:3390:0071:1:0:0,"Polsat News HD",p:Cyfrowy Polsat S.A.
+s:33ba:00820000:3390:0071:1:0:0,"Polsat 2 HD",p:Cyfrowy Polsat S.A.
+s:33bb:00820000:3390:0071:1:0:0,"Super Polsat HD",p:Cyfrowy Polsat S.A.
+s:33c2:00820000:3390:0071:1:0:0,"Polsat Play HD",p:Cyfrowy Polsat S.A.
+s:33c6:00820000:3390:0071:1:0:0,"Polsat Cafe HD",p:Cyfrowy Polsat S.A.
+s:33c8:00820000:3390:0071:1:0:0,"Polsat Film HD",p:Cyfrowy Polsat S.A.
+s:33c9:00820000:3390:0071:1:0:0,"Polsat News HD",p:Cyfrowy Polsat S.A.
+s:33d2:00820000:3390:0071:1:0:0,"Polsat Play HD",p:Cyfrowy Polsat S.A.
+s:33d6:00820000:3390:0071:1:0:0,"Polsat Cafe HD",p:Cyfrowy Polsat S.A.
+s:33d9:00820000:3390:0071:1:0:0,"Polsat News HD",p:Cyfrowy Polsat S.A.
+s:33e9:00820000:3390:0071:1:0:0,"Polsat News HD",p:Cyfrowy Polsat S.A.
+s:33f9:00820000:3390:0071:1:0:0,"Polsat News HD",p:Cyfrowy Polsat S.A.
+s:1325:00820000:33f4:013e:1:0:0,"KBS WORLD",p:Telespazio
+s:1326:00820000:33f4:013e:1:0:0,"CNBC HD",p:Telespazio
+s:1328:00820000:33f4:013e:1:0:0,"Al Karma TV-ME",p:Telespazio
+s:132e:00820000:33f4:013e:1:0:0,"Sender Neu Jerusalem",p:Telespazio
+s:134b:00820000:33f4:013e:1:0:0,"HADI TV 3",p:Telespazio
+s:135a:00820000:33f4:013e:2:0:0,"Radio Supersound",p:Telespazio
+s:135d:00820000:33f4:013e:2:0:0,"Radio Margherita",p:Telespazio
+s:135e:00820000:33f4:013e:2:0:0,"Radio Cusano Campus",p:Telespazio
+s:1360:00820000:33f4:013e:2:0:0,"RDS Relax",p:Telespazio
+s:1361:00820000:33f4:013e:1:0:0,"Canale Italia 83",p:Telespazio
+s:1362:00820000:33f4:013e:1:0:0,"Canale Italia 84",p:Telespazio
+s:1364:00820000:33f4:013e:1:0:0,"Canale Italia",p:Telespazio
+s:1366:00820000:33f4:013e:1:0:0,"Canale Italia 2",p:Telespazio
+s:1381:00820000:33f4:013e:1:0:0,"Arte Investimenti",p:Telespazio
+s:1382:00820000:33f4:013e:1:0:0,"Telecupole",p:Telespazio
+s:1384:00820000:33f4:013e:1:0:0,"Solo Calcio",p:Telespazio
+s:3b61:00820000:012c:013e:25:0:0,"Realtime Italy HD",p:Warner Bros. Discovery
+s:3b62:00820000:012c:013e:25:0:0,"DMAX Italy HD",p:Warner Bros. Discovery
+s:3b63:00820000:012c:013e:25:0:0,"Food Network italy HD",p:Warner Bros. Discovery
+s:3b66:00820000:012c:013e:25:0:0,"Animal Planet Poland HD",p:Warner Bros. Discovery
+s:3b67:00820000:012c:013e:25:0:0,"Eurosport 1 Poland HD",p:Warner Bros. Discovery
+s:3b68:00820000:012c:013e:25:0:0,"Eurosport 2 Poland HD",p:Warner Bros. Discovery
+s:3b69:00820000:012c:013e:25:0:0,"ID Poland HD",p:Warner Bros. Discovery
+s:3b6a:00820000:012c:013e:25:0:0,"Science Poland HD",p:Warner Bros. Discovery
+s:3b6b:00820000:012c:013e:25:0:0,"Turbo Xtra Poland HD",p:Warner Bros. Discovery
+s:3b6c:00820000:012c:013e:25:0:0,"Discovery Italy HD",p:Warner Bros. Discovery
+s:3b6d:00820000:012c:013e:25:0:0,"CNNI EMEA HD",p:Warner Bros. Discovery
+s:3b6e:00820000:012c:013e:25:0:0,"Discovery Italy HD",p:Warner Bros. Discovery
+s:32cb:00820000:0190:013e:1:0:0,"Ale Kino+ HD",p:CANAL+
+s:32cd:00820000:0190:013e:1:0:0,"CANAL+ NOW",p:CANAL+
+s:32ce:00820000:0190:013e:1:0:0,"CANAL+ FILM HD",p:CANAL+
+s:32cf:00820000:0190:013e:1:0:0,"CANAL+ DOKUMENT HD",p:CANAL+
+s:32d0:00820000:0190:013e:1:0:0,"CANAL+ SERIALE HD"
+s:32d7:00820000:0190:013e:1:0:0,"TVP Kultura HD",p:CANAL+
+s:32db:00820000:0190:013e:31:0:0,"CANAL+ 4K ULTRA HD",p:CANAL+
+s:32dc:00820000:0190:013e:1:0:0,"CANAL+ PREMIUM HD",p:CANAL+
+s:32de:00820000:0190:013e:1:0:0,"CANAL+ SPORT HD",p:CANAL+
+s:32df:00820000:0190:013e:1:0:0,"NATIONAL GEO HD",p:CANAL+
+s:32e0:00820000:0190:013e:1:0:0,"MiniMini+ HD",p:CANAL+
+s:32e3:00820000:0190:013e:1:0:0,"CANAL+ EXTRA 3",p:CANAL+
+s:32e4:00820000:0190:013e:1:0:0,"CANAL+ EXTRA 4",p:CANAL+
+s:32f0:00820000:0190:013e:1:0:0,"CANAL+ PREMIUM HD",p:CANAL+
+s:32fa:00820000:0190:013e:1:0:0,"CANAL+ PREMIUM HD",p:CANAL+
+s:32fc:00820000:0190:013e:1:0:0,"CANAL+ SPORT HD",p:CANAL+
+s:32fd:00820000:0190:013e:1:0:0,"Ale Kino+ HD",p:CANAL+
+s:32fe:00820000:0190:013e:1:0:0,"MiniMini+ HD",p:CANAL+
+s:3300:00820000:0190:013e:1:0:0,"CANAL+ FILM HD",p:CANAL+
+s:3301:00820000:0190:013e:1:0:0,"CANAL+ DOKUMENT HD",p:CANAL+
+s:3302:00820000:0190:013e:1:0:0,"CANAL+ SERIALE HD",p:CANAL+
+s:3304:00820000:0190:013e:1:0:0,"CANAL+ PREMIUM HD",p:CANAL+
+s:3308:00820000:0190:013e:1:0:0,"MiniMini+ HD",p:CANAL+
+s:330d:00820000:0190:013e:31:0:0,"CANAL+ 4K ULTRA HD",p:CANAL+
+s:330e:00820000:0190:013e:31:0:0,"CANAL+ 4K ULTRA HD",p:CANAL+
+s:3315:00820000:0190:013e:1:0:0,"CANAL+ EXTRA 3",p:CANAL+
+s:3316:00820000:0190:013e:1:0:0,"CANAL+ EXTRA 4",p:CANAL+
+s:331b:00820000:0190:013e:1:0:0,"Ale Kino+ HD",p:CANAL+
+s:3322:00820000:0190:013e:1:0:0,"CANAL+ PREMIUM HD",p:CANAL+
+s:3324:00820000:0190:013e:1:0:0,"CANAL+ SPORT HD",p:CANAL+
+s:0604:00820000:01f4:00fc:2:0:0,"R Radio",p:iKOMG
+s:089a:00820000:01f4:00fc:22:0:0,"CBC Azerbaijan",p:iKOMG
+s:089d:00820000:01f4:00fc:1:0:0,"AMAZING FACTS",p:iKOMG
+s:089f:00820000:01f4:00fc:22:0:0,"GOD TV",p:iKOMG
+s:08a0:00820000:01f4:00fc:1:0:0,"TELERADIOPACE TV",p:iKOMG
+s:08a1:00820000:01f4:00fc:22:0:0,"KTV",p:iKOMG
+s:08a2:00820000:01f4:00fc:25:0:0,"NU TV",p:iKOMG
+s:08a6:00820000:01f4:00fc:25:0:0,"Medya Haber",p:iKOMG
+s:08b2:00820000:01f4:00fc:2:0:0,"New Life Radio",p:iKOMG
+s:08b4:00820000:01f4:00fc:2:0:0,"Radio2000",p:iKOMG
+s:08b5:00820000:01f4:00fc:32:0:0,"Love Nature 4K",p:iKOMG
+s:02bd:00820000:02bc:013e:25:0:0,"Eurosport 1 International HD",p:Warner Bros. Discovery
+s:02be:00820000:02bc:013e:25:0:0,"Eurosport 2 International HD",p:Warner Bros. Discovery
+s:02ef:00820000:02bc:013e:25:0:0,"Eurosport 1 Greek HD",p:Warner Bros. Discovery
+s:02f0:00820000:02bc:013e:25:0:0,"Eurosport 1 Serbian HD",p:Warner Bros. Discovery
+s:02f1:00820000:02bc:013e:25:0:0,"Eurosport 2 Serbian HD",p:Warner Bros. Discovery
+s:02f2:00820000:02bc:013e:25:0:0,"Eurosport 2 Greek HD",p:Warner Bros. Discovery
+s:01f5:00820000:0384:013e:1:0:0,"Iran International HD",p:Volant Media
+s:01f7:00820000:0384:013e:25:0:0,"Bayyinat TV"
+s:01f9:00820000:0384:013e:1:0:0,"MC EU",p:Itep Pictures
+s:01fa:00820000:0384:013e:25:0:0,"RUDAW HD",p:iKOMG
+s:01fb:00820000:0384:013e:25:0:0,"Al Mayadeen HD"
+s:01fc:00820000:0384:013e:25:0:0,"Kurdistan 24 HD"
+s:01fe:00820000:0384:013e:1:0:0,"Parole di Vita",p:M-Three Satcom
+s:0202:00820000:0384:013e:25:0:0,"RTL 102.5 HD",p:M-Three Satcom
+s:0203:00820000:0384:013e:25:0:0,"RADIOFRECCIA HD",p:M-Three Satcom
+s:0204:00820000:0384:013e:25:0:0,"RADIO ZETA HD",p:M-Three satcom
+s:0205:00820000:0384:013e:25:0:0,"RTL 102.5 CALIENTE",p:M-Three satcom
+s:0206:00820000:0384:013e:1:0:0,"People TV",p:M-Three Satcom
+s:0207:00820000:0384:013e:2:0:0,"RVS-Accendi la Speranza",p:M-Three Satcom Srl
+s:0215:00820000:0384:013e:25:0:0,"NHK WORLD-JAPAN"
+s:10dd:00820000:03e8:013e:25:0:0,"Discovery Poland HD",p:TVN WBD
+s:10de:00820000:03e8:013e:25:0:0,"TLC HD",p:TVN WBD
+s:10df:00820000:03e8:013e:22:0:0,"Historia Poland",p:Discovery
+s:10e0:00820000:03e8:013e:25:0:0,"Discovery Life",p:TVN WBD
+s:10e1:00820000:03e8:013e:25:0:0,"Discovery Turbo Italy",p:TVN WBD
+s:10e2:00820000:03e8:013e:25:0:0,"Giallo HD",p:TVN WBD
+s:10e3:00820000:03e8:013e:25:0:0,"Nove HD",p:TVN WBD
+s:10e4:00820000:03e8:013e:25:0:0,"Cartoonito Poland HD",p:TVN WBD
+s:10e5:00820000:03e8:013e:25:0:0,"Cartoon Network Poland HD",p:TVN WBD
+s:10ea:00820000:03e8:013e:25:0:0,"TVN24 BiS HD",p:TVN WBD
+s:10eb:00820000:03e8:013e:25:0:0,"HGTV HD",p:TVN WBD
+s:10ee:00820000:03e8:013e:25:0:0,"HGTV Italy HD",p:Discovery
+s:3784:00820000:044c:013e:1:0:0,"KINO POLSKA HD",p:CANAL+
+s:3785:00820000:044c:013e:1:0:0,"Kino Polska Muzyka",p:CANAL+
+s:3786:00820000:044c:013e:1:0:0,"FILMBOX+ action",p:CANAL+
+s:3787:00820000:044c:013e:1:0:0,"FILMBOX+ emotion",p:CANAL+
+s:3788:00820000:044c:013e:1:0:0,"FILMBOX+ comedy",p:CANAL+
+s:3789:00820000:044c:013e:1:0:0,"FILMBOX+ hits",p:CANAL+
+s:378a:00820000:044c:013e:1:0:0,"FILMBOX+ one",p:CANAL+
+s:378c:00820000:044c:013e:31:0:0,"La Trois",p:CANAL+
+s:378d:00820000:044c:013e:1:0:0,"RTL TVi HD",p:CANAL+
+s:378e:00820000:044c:013e:1:0:0,"La Une HD",p:CANAL+
+s:378f:00820000:044c:013e:1:0:0,"Tipik",p:CANAL+
+s:3790:00820000:044c:013e:1:0:0,"RTL Club",p:CANAL+
+s:3791:00820000:044c:013e:1:0:0,"RTL Plug",p:CANAL+
+s:3792:00820000:044c:013e:2:0:0,"Tipik radio",p:CANAL+
+s:3793:00820000:044c:013e:2:0:0,"Classic21",p:CANAL+
+s:3794:00820000:044c:013e:2:0:0,"VivaCite",p:CANAL+
+s:3795:00820000:044c:013e:2:0:0,"Musiq 3",p:CANAL+
+s:3796:00820000:044c:013e:2:0:0,"La Premiere",p:CANAL+
+s:3797:00820000:044c:013e:2:0:0,"Mint",p:CANAL+
+s:3798:00820000:044c:013e:2:0:0,"Bel RTL",p:CANAL+
+s:3799:00820000:044c:013e:2:0:0,"Radio Contact",p:CANAL+
+s:37a0:00820000:044c:013e:1:0:0,"Mezzo SD",p:CANAL+
+s:37a1:00820000:044c:013e:25:0:0,"Hustler HD",p:CANAL+
+s:37a2:00820000:044c:013e:22:0:0,"Blue Hustler",p:CANAL+
+s:37a3:00820000:044c:013e:25:0:0,"Private HD",p:CANAL+
+s:37a7:00820000:044c:013e:25:0:0,"Hustler HD SBB",p:CANAL+
+s:37a8:00820000:044c:013e:25:0:0,"Hustler HD Nova",p:CANAL+
+s:37a9:00820000:044c:013e:25:0:0,"Private HD SBB",p:CANAL+
+s:37aa:00820000:044c:013e:22:0:0,"Blue Hustler Nova",p:CANAL+
+s:37ab:00820000:044c:013e:25:0:0,"Private HD Nova",p:CANAL+
+s:37ac:00820000:044c:013e:22:0:0,"Blue Hustler SBB",p:CANAL+
+s:37b6:00820000:044c:013e:1:0:0,"KINO POLSKA HD",p:CANAL+
+s:37bc:00820000:044c:013e:1:0:0,"FILMBOX+ one",p:CANAL+
+s:006f:00820000:04b0:0110:25:0:0,"Cine34 HD",p:Mediaset
+s:0076:00820000:04b0:0110:25:0:0,"VIRGIN RADIO",p:Mediaset
+s:0077:00820000:04b0:0110:25:0:0,"RADIO MONTE CARLO",p:Mediaset
+s:0078:00820000:04b0:0110:25:0:0,"20Mediaset HD",p:Mediaset
+s:0079:00820000:04b0:0110:25:0:0,"Italia1 HD",p:Mediaset
+s:007a:00820000:04b0:0110:25:0:0,"Canale5 HD",p:Mediaset
+s:007b:00820000:04b0:0110:25:0:0,"Rete4 HD",p:Mediaset
+s:007c:00820000:04b0:0110:25:0:0,"Iris HD",p:Mediaset
+s:007e:00820000:04b0:0110:25:0:0,"Boing HD",p:Mediaset
+s:007f:00820000:04b0:0110:25:0:0,"La5 HD",p:Mediaset
+s:0080:00820000:04b0:0110:25:0:0,"TGCOM24 HD",p:Mediaset
+s:0081:00820000:04b0:0110:25:0:0,"Mediaset Extra HD",p:Mediaset
+s:0082:00820000:04b0:0110:25:0:0,"Mediaset Italia2 HD",p:Mediaset
+s:0084:00820000:04b0:0110:25:0:0,"TOPcrime HD",p:Mediaset
+s:0085:00820000:04b0:0110:25:0:0,"Cartoonito HD",p:Mediaset
+s:0086:00820000:04b0:0110:25:0:0,"Focus HD",p:Mediaset
+s:0087:00820000:04b0:0110:25:0:0,"27Twentyseven HD",p:Mediaset
+s:3a99:00820000:0514:013e:1:0:0,"Planete+ HD",p:CANAL+
+s:3a9a:00820000:0514:013e:1:0:0,"NOVELAS+",p:CANAL+
+s:3a9b:00820000:0514:013e:1:0:0,"teleTOON+ HD",p:CANAL+
+s:3a9c:00820000:0514:013e:1:0:0,"CANAL+ SPORT 2 HD",p:CANAL+
+s:3a9e:00820000:0514:013e:1:0:0,"TVP Sport HD",p:CANAL+
+s:3a9f:00820000:0514:013e:1:0:0,"Cinemax HD",p:CANAL+
+s:3aa0:00820000:0514:013e:1:0:0,"CANAL+ SPORT 3 HD",p:CANAL+
+s:3aa1:00820000:0514:013e:1:0:0,"CANAL+ SPORT 4 HD",p:CANAL+
+s:3aa5:00820000:0514:013e:1:0:0,"CANAL+ SPORT 5 HD",p:CANAL+
+s:3aa6:00820000:0514:013e:1:0:0,"CANAL+ SPORT 6",p:CANAL+
+s:3ab9:00820000:0514:013e:1:0:0,"CANAL+ SPORT 5 HD",p:CANAL+
+s:3abd:00820000:0514:013e:1:0:0,"TVP 1 HD",p:CANAL+
+s:3abe:00820000:0514:013e:1:0:0,"Romance TV",p:CANAL+
+s:3acb:00820000:0514:013e:1:0:0,"Planete+ HD",p:CANAL+
+s:3acc:00820000:0514:013e:1:0:0,"NOVELAS+",p:CANAL+
+s:3acd:00820000:0514:013e:1:0:0,"teleTOON+ HD",p:CANAL+
+s:3ace:00820000:0514:013e:1:0:0,"CANAL+ SPORT 2 HD",p:CANAL+
+s:3ad2:00820000:0514:013e:1:0:0,"CANAL+ SPORT 3 HD",p:CANAL+
+s:3ad3:00820000:0514:013e:1:0:0,"CANAL+ SPORT 4 HD",p:CANAL+
+s:3ad6:00820000:0514:013e:1:0:0,"NOVELAS+",p:CANAL+
+s:3ad7:00820000:0514:013e:1:0:0,"teleTOON+ HD",p:CANAL+
+s:3ad8:00820000:0514:013e:1:0:0,"CANAL+ SPORT 6",p:CANAL+
+s:3adb:00820000:0514:013e:1:0:0,"TVP 1 HD",p:CANAL+
+s:3ae1:00820000:0514:013e:1:0:0,"CANAL+ SPORT 5 HD",p:CANAL+
+s:3ae2:00820000:0514:013e:1:0:0,"CANAL+ SPORT 2 HD",p:CANAL+
+s:3aec:00820000:0514:013e:1:0:0,"CANAL+ SPORT 6",p:CANAL+
+s:3af0:00820000:0514:013e:1:0:0,"CANAL+ SPORT 3 HD",p:CANAL+
+s:3af1:00820000:0514:013e:1:0:0,"CANAL+ SPORT 4 HD",p:CANAL+
+s:13f1:00820000:05dc:013e:1:0:0,"TV PULS HD",p:CANAL+
+s:13f2:00820000:05dc:013e:1:0:0,"Puls 2 HD",p:CANAL+
+s:13f3:00820000:05dc:013e:1:0:0,"WP",p:CANAL+
+s:13f4:00820000:05dc:013e:1:0:0,"HBO2 HD",p:CANAL+
+s:13f6:00820000:05dc:013e:1:0:0,"National Geographic Wild HD",p:CANAL+
+s:13f7:00820000:05dc:013e:1:0:0,"TVP 3",p:CANAL+
+s:13f9:00820000:05dc:013e:1:0:0,"HBO3 HD",p:CANAL+
+s:13fc:00820000:05dc:013e:1:0:0,"TeenNick",p:CANAL+
+s:13fd:00820000:05dc:013e:1:0:0,"Viasat True Crime",p:CANAL+
+s:13fe:00820000:05dc:013e:1:0:0,"AXN SPIN HD",p:CANAL+
+s:13ff:00820000:05dc:013e:1:0:0,"Active Family",p:CANAL+
+s:1401:00820000:05dc:013e:1:0:0,"AMC",p:CANAL+
+s:1402:00820000:05dc:013e:1:0:0,"Motowizja HD",p:CANAL+
+s:1403:00820000:05dc:013e:1:0:0,"TVS",p:CANAL+
+s:1404:00820000:05dc:013e:1:0:0,"TVP ABC",p:CANAL+
+s:1405:00820000:05dc:013e:1:0:0,"TVP Historia",p:CANAL+
+s:140b:00820000:05dc:013e:1:0:0,"ADVENTURE HD",p:CANAL+
+s:140c:00820000:05dc:013e:1:0:0,"ANTENA",p:CANAL+
+s:1411:00820000:05dc:013e:1:0:0,"SZLAGIER TV",p:CANAL+
+s:1412:00820000:05dc:013e:1:0:0,"TVC",p:CANAL+
+s:1413:00820000:05dc:013e:1:0:0,"TVC SUPER",p:CANAL+
+s:1419:00820000:05dc:013e:2:0:0,"JASNA GORA",p:CANAL+
+s:141a:00820000:05dc:013e:2:0:0,"JASNA GORA",p:CANAL+
+s:3dcd:00820000:0640:013e:25:0:0,"TVN HD",p:TVN WBD
+s:3dce:00820000:0640:013e:25:0:0,"TVN Style HD",p:TVN WBD
+s:3dcf:00820000:0640:013e:25:0:0,"TVN STYLE HD",p:TVN WBD
+s:3dd0:00820000:0640:013e:25:0:0,"TVN Turbo HD",p:TVN WBD
+s:3dd1:00820000:0640:013e:25:0:0,"TVN TURBO HD",p:TVN WBD
+s:3dd2:00820000:0640:013e:25:0:0,"TVN 24 HD",p:TVN WBD
+s:3dd3:00820000:0640:013e:25:0:0,"TVN 7 HD",p:TVN WBD
+s:3dd4:00820000:0640:013e:25:0:0,"Metro HD",p:TVN WBD
+s:3dd5:00820000:0640:013e:25:0:0,"WarnerTV HD",p:TVN WBD
+s:3dd6:00820000:0640:013e:25:0:0,"TVN Fabula",p:TVN WBD
+s:3dd7:00820000:0640:013e:25:0:0,"TTV HD",p:TVN WBD
+s:3dd8:00820000:0640:013e:25:0:0,"Travel Channel HD",p:TVN WBD
+s:3dd9:00820000:0640:013e:25:0:0,"Food Network HD",p:TVN WBD
+s:3dea:00820000:0640:013e:25:0:0,"TVN HD_",p:TVN WBD
+s:3deb:00820000:0640:013e:25:0:0,"TVN 7 HD_",p:TVN WBD
+s:3dec:00820000:0640:013e:25:0:0,"Food Network HD_",p:TVN WBD
+s:3ded:00820000:0640:013e:25:0:0,"TVN 24 HD_",p:TVN WBD
+s:031e:00820000:3bc4:013e:1:0:0,"Qatar TV HD",p:Globecast
+s:031f:00820000:3bc4:013e:1:0:0,"TRT Arabi HD",p:Globecast
+s:0323:00820000:3bc4:013e:1:0:0,"TRT World HD",p:Globecast
+s:0326:00820000:3bc4:013e:25:0:0,"BAHRAIN TV",p:Globecast
+s:0327:00820000:3bc4:013e:25:0:0,"France 24 HD (en Francais)",p:Globecast
+s:0328:00820000:3bc4:013e:25:0:0,"France 24 HD (in English)",p:Globecast
+s:0367:00820000:3c28:013e:1:0:0,"CCTV 4E",p:CCTV
+s:0368:00820000:3c28:013e:1:0:0,"CGTN",p:CCTV
+s:0369:00820000:3c28:013e:1:0:0,"CGTN Documentary",p:CCTV
+s:036a:00820000:3c28:013e:1:0:0,"CGTN E",p:CCTV
+s:036b:00820000:3c28:013e:1:0:0,"CGTN F",p:CCTV
+s:036c:00820000:3c28:013e:1:0:0,"CGTN R",p:CCTV
+s:036d:00820000:3c28:013e:1:0:0,"CGTN A",p:CCTV
+s:421a:00820000:3db8:013e:1:0:0,"TRM h24",p:Telespazio
+s:4224:00820000:3db8:013e:1:0:0,"Redlight HD",p:Telespazio
+s:4238:00820000:3db8:013e:1:0:0,"Padre Pio Tv",p:Telespazio
+s:423b:00820000:3db8:013e:1:0:0,"TELE 5",p:Telespazio
+s:423c:00820000:3db8:013e:1:0:0,"Polonia 1",p:Telespazio
+s:423d:00820000:3db8:013e:1:0:0,"Water Planet V1",p:Telespazio
+s:423e:00820000:3db8:013e:1:0:0,"Water Planet",p:Telespazio
+s:423f:00820000:3db8:013e:1:0:0,"Novela Tv V1",p:Telespazio
+s:4240:00820000:3db8:013e:1:0:0,"Novela Tv",p:Telespazio
+s:4241:00820000:3db8:013e:1:0:0,"TVR International HB",p:Telespazio
+s:4242:00820000:3db8:013e:1:0:0,"Radio Italia Tv HD",p:Telespazio
+s:4243:00820000:3db8:013e:1:0:0,"EQUtv",p:Telespazio
+s:4246:00820000:3db8:013e:1:0:0,"Radio Italia Live",p:Telespazio
+s:424b:00820000:3db8:013e:1:0:0,"MARCOPOLO",p:Telespazio
+s:424f:00820000:3db8:013e:1:0:0,"RDS Social TV 4K test",p:Telespazio
+s:4250:00820000:3db8:013e:1:0:0,"Radio Kiss Kiss Tv",p:Telespazio
+s:4251:00820000:3db8:013e:1:0:0,"RDS Social TV",p:Telespazio
+s:4255:00820000:3db8:013e:2:0:0,"Radio Number One",p:Telespazio
+s:4256:00820000:3db8:013e:2:0:0,"Canzoni Napoletane",p:Telespazio
+s:4259:00820000:3db8:013e:2:0:0,"Cusano Palermo",p:Telespazio
+s:425a:00820000:3db8:013e:2:0:0,"Cusano Napoli",p:Telespazio
+s:425b:00820000:3db8:013e:2:0:0,"Cusano Salerno",p:Telespazio
+s:425c:00820000:3db8:013e:1:0:0,"TVA Vicenza",p:Telespazio
+s:425e:00820000:3db8:013e:1:0:0,"Med TV",p:Telespazio
+s:4260:00820000:3db8:013e:1:0:0,"VIDEOLINA",p:Telespazio
+s:332d:00820000:1388:013e:1:0:0,"DW English HD",p:Globecast
+s:332e:00820000:1388:013e:25:0:0,"BBC Arabic HD",p:Globecast
+s:332f:00820000:1388:013e:25:0:0,"BBC Persian HD",p:Globecast
+s:3330:00820000:1388:013e:1:0:0,"BBC News Europe",p:Globecast
+s:3331:00820000:1388:013e:1:0:0,"TV5MONDE EUROPE",p:Globecast
+s:3332:00820000:1388:013e:1:0:0,"ARIRANG HD",p:Globecast
+s:3341:00820000:1388:013e:2:0:0,"DW08",p:Globecast
+s:3342:00820000:1388:013e:2:0:0,"DW09",p:Globecast
+s:3343:00820000:1388:013e:2:0:0,"DW-FM01",p:Globecast
+s:3344:00820000:1388:013e:2:0:0,"DW-FM02",p:Globecast
+s:3345:00820000:1388:013e:2:0:0,"DW-FEED1",p:Globecast
+s:3346:00820000:1388:013e:2:0:0,"BBC Horn of Africa",p:Globecast
+s:3347:00820000:1388:013e:2:0:0,"BBC Arabic",p:Globecast
+s:3348:00820000:1388:013e:2:0:0,"BBC English (Europe)",p:Globecast
+s:3349:00820000:1388:013e:2:0:0,"BBC English Mid_East",p:Globecast
+s:334a:00820000:1388:013e:2:0:0,"RFI Francais",p:Globecast
+s:334c:00820000:1388:013e:2:0:0,"RFI DAB+ REGIONS",p:Globecast
+s:334d:00820000:1388:013e:2:0:0,"RFI Afrique",p:Globecast
+s:334e:00820000:1388:013e:2:0:0,"RFI DAB+ Paris",p:Globecast
+s:334f:00820000:1388:013e:2:0:0,"RFI RMC MO",p:Globecast
+s:3350:00820000:1388:013e:2:0:0,"RFI Europe",p:RFI
+s:3354:00820000:1388:013e:2:0:0,"RFI Erevan",p:Globecast
+s:2520:00820000:13ef:013e:25:0:0,"AL SHARJAH HD",p:DU
+s:2525:00820000:13ef:013e:22:0:0,"ZAD TV",p:DU
+s:2526:00820000:13ef:013e:25:0:0,"AL SHARQIYA HD",p:DU
+s:2529:00820000:13ef:013e:25:0:0,"AL Arabia HD",p:DU
+s:252a:00820000:13ef:013e:25:0:0,"Al Hadath HD",p:DU
+s:252c:00820000:13ef:013e:25:0:0,"Sky News Arabia",p:DU
+s:252f:00820000:13ef:013e:25:0:0,"Asharq News Channel HD",p:DU
+s:2530:00820000:13ef:013e:25:0:0,"Al Mashhad",p:Du
+s:2531:00820000:13ef:013e:10:0:0,"AL SHARJAH RADIO",p:DU
+s:0d49:00820000:1450:013e:25:0:0,"Rai 1",p:Rai
+s:0d4a:00820000:1450:013e:25:0:0,"Rai 2",p:Rai
+s:0d4b:00820000:1450:013e:25:0:0,"Rai 3",p:Rai
+s:0d4d:00820000:1450:013e:25:0:0,"Rai 4"
+s:0d4e:00820000:1450:013e:25:0:0,"Rai Movie",p:Rai
+s:0d4f:00820000:1450:013e:31:0:0,"Rai 4K",p:Rai
+s:0d50:00820000:1450:013e:25:0:0,"Senato",p:Rai
+s:0d71:00820000:1450:013e:2:0:0,"Rai Radio 1",p:Rai
+s:0d72:00820000:1450:013e:2:0:0,"Rai Radio 2",p:Rai
+s:0d73:00820000:1450:013e:2:0:0,"Rai Radio 3",p:Rai
+s:02be:00820000:14b4:013e:1:0:0,"Outdoor Channel",p:MuxIP
+s:02bf:00820000:14b4:013e:1:0:0,"Cricket Gold",p:MuxIP
+s:02c0:00820000:14b4:013e:1:0:0,"Ayozat TV",p:MuxIP
+s:02c3:00820000:14b4:013e:1:0:0,"Sports First",p:MuxIP
+s:02c8:00820000:14b4:013e:1:0:0,"World Fishing Network",p:MuxIP
+s:02c9:00820000:14b4:013e:25:0:0,"wedotv Movies",p:Amtecco
+s:02ca:00820000:14b4:013e:1:0:0,"TV5 Monde Info",p:MuxIP
+s:0191:00820000:1518:013e:1:0:0,"MAD VIBES HD",p:NOVA
+s:0192:00820000:1518:013e:1:0:0,"MAD REWIND HD",p:NOVA
+s:0193:00820000:1518:013e:1:0:0,"MagentaSportHighlights",p:NOVA
+s:0194:00820000:1518:013e:1:0:0,"Travel Channel HD",p:NOVA
+s:0195:00820000:1518:013e:1:0:0,"Nat Geo Wild HD",p:NOVA
+s:0197:00820000:1518:013e:1:0:0,"Novasports1HD",p:NOVA
+s:0198:00820000:1518:013e:1:0:0,"Novasportsextra2HD",p:NOVA
+s:0199:00820000:1518:013e:1:0:0,"Novasports6HD",p:NOVA
+s:019a:00820000:1518:013e:1:0:0,"Novasports6HD CY",p:NOVA
+s:019b:00820000:1518:013e:1:0:0,"Novasports Start HD",p:NOVA
+s:019c:00820000:1518:013e:1:0:0,"Novasports Start HD CY",p:NOVA
+s:019d:00820000:1518:013e:1:0:0,"IDJ Kids HD",p:NOVA
+s:019e:00820000:1518:013e:1:0:0,"Disney Junior",p:NOVA
+s:019f:00820000:1518:013e:1:0:0,"Novasports Premier League",p:NOVA
+s:01a0:00820000:1518:013e:1:0:0,"Novasports5HD",p:NOVA
+s:01a1:00820000:1518:013e:1:0:0,"Disney Channel",p:NOVA
+s:01a2:00820000:1518:013e:1:0:0,"Animal Planet HD",p:NOVA
+s:01a4:00820000:1518:013e:1:0:0,"Novasports Prime HD",p:NOVA
+s:01a5:00820000:1518:013e:1:0:0,"Novasports Prime HD CY",p:NOVA
+s:01a6:00820000:1518:013e:1:0:0,"Novasports5HD Cy",p:NOVA
+s:01a7:00820000:1518:013e:1:0:0,"SMILE TV",p:NOVA
+s:01a8:00820000:1518:013e:1:0:0,"Novasportsextra2HD Cy",p:NOVA
+s:012e:00820000:157c:013e:1:0:0,"MagentaSport3League",p:NOVA
+s:012f:00820000:157c:013e:1:0:0,"MagentaSport1League",p:NOVA
+s:0130:00820000:157c:013e:1:0:0,"MagentaSport2League",p:NOVA
+s:0134:00820000:157c:013e:1:0:0,"ANT1 HD",p:NOVA
+s:0135:00820000:157c:013e:2:0:0,"Love Radio",p:NOVA
+s:0136:00820000:157c:013e:2:0:0,"Εκκλησία της Ελλάδος",p:NOVA
+s:0137:00820000:157c:013e:2:0:0,"Skai Radio",p:NOVA
+s:0138:00820000:157c:013e:2:0:0,"Melodi Radio",p:NOVA
+s:0139:00820000:157c:013e:1:0:0,"ERT COSMOS",p:NOVA
+s:013a:00820000:157c:013e:1:0:0,"MagentaSport4League",p:NOVA
+s:013b:00820000:157c:013e:1:0:0,"nova MAD GREEKZ",p:NOVA
+s:013c:00820000:157c:013e:2:0:0,"VOICE OF GREECE",p:NOVA
+s:013e:00820000:157c:013e:1:0:0,"MEGA HD",p:NOVA
+s:013f:00820000:157c:013e:1:0:0,"Βουλή",p:NOVA
+s:0149:00820000:157c:013e:1:0:0,"MAK TV HD",p:NOVA
+s:0151:00820000:157c:013e:1:0:0,"ALPHA HD",p:NOVA
+s:0168:00820000:157c:013e:1:0:0,"BNT 4",p:NOVA
+s:0dea:00820000:15e0:fbff:25:0:0,"Sky Sport Business 2",p:SkyItalia
+s:0dec:00820000:15e0:fbff:25:0:0,"Sky Cinema Stories",p:SkyItalia
+s:0dee:00820000:15e0:fbff:25:0:0,"DAZN 1",p:SkyItalia
+s:1016:00820000:15e0:fbff:25:0:0,"Prime Video Sportsbar",p:SkyItalia
+s:106a:00820000:15e0:fbff:25:0:0,"Sky Cinema Uno",p:SkyItalia
+s:106b:00820000:15e0:fbff:25:0:0,"Sky Cinema Uno",p:SkyItalia
+s:1e54:00820000:15e0:fbff:25:0:0,"Sky Sport Basket",p:SkyItalia
+s:1e5f:00820000:15e0:fbff:25:0:0,"Sky Sport",p:SkyItalia
+s:2c29:00820000:15e0:fbff:25:0:0,"SuperTennis HD",p:SkyItalia
+s:2d5d:00820000:15e0:fbff:1:0:0,"Sky Sport",p:SkyItalia
+s:2da4:00820000:15e0:fbff:25:0:0,"Sky Serie",p:SkyItalia
+s:2da6:00820000:15e0:fbff:25:0:0,"Sky Investigation",p:SkyItalia
+s:3792:00820000:15e0:fbff:25:0:0,"Sky Atlantic",p:SkyItalia
+s:0064:00820000:1644:013e:25:0:0,"Kabelio 3+",p:KABELIO.CH
+s:0065:00820000:1644:013e:25:0:0,"Kabelio 3+ Movies",p:KABELIO.CH
+s:0066:00820000:1644:013e:25:0:0,"Kabelio 3+ Series",p:KABELIO.CH
+s:0067:00820000:1644:013e:25:0:0,"Kabelio 3+ Adrenalin",p:KABELIO.CH
+s:0068:00820000:1644:013e:25:0:0,"Kabelio 3+ Emotion",p:KABELIO.CH
+s:0069:00820000:1644:013e:25:0:0,"Kabelio 3+ Crime",p:KABELIO.CH
+s:006b:00820000:1644:013e:1:0:0,"Kabelio Tele Zueri",p:KABELIO.CH
+s:006c:00820000:1644:013e:25:0:0,"Kabelio Puls acht",p:KABELIO.CH
+s:006d:00820000:1644:013e:25:0:0,"Kabelio ORF eins",p:KABELIO.CH
+s:006e:00820000:1644:013e:25:0:0,"Kabelio ORF 2 Tirol",p:KABELIO.CH
+s:006f:00820000:1644:013e:25:0:0,"Kabelio RTL CH",p:KABELIO.CH
+s:0070:00820000:1644:013e:25:0:0,"Kabelio RTLzwei CH",p:KABELIO.CH
+s:0071:00820000:1644:013e:25:0:0,"Kabelio VOX CH",p:KABELIO.CH
+s:0072:00820000:1644:013e:25:0:0,"Kabelio SAT.1 CH",p:KABELIO.CH
+s:0073:00820000:1644:013e:25:0:0,"Kabelio ProSieben CH",p:KABELIO.CH
+s:0074:00820000:1644:013e:25:0:0,"Kabelio ORF III",p:KABELIO.CH
+s:0075:00820000:1644:013e:25:0:0,"Kabelio ServusTV",p:KABELIO.CH
+s:0076:00820000:1644:013e:25:0:0,"Kabelio ORF Sport+",p:KABELIO.CH
+s:007f:00820000:1644:013e:25:0:0,"Kabelio Kabel 1 CH",p:KABELIO.CH
+s:0082:00820000:1644:013e:25:0:0,"Kabelio SuperRTL CH",p:KABELIO.CH
+s:0084:00820000:1644:013e:25:0:0,"Kabelio Das Erste",p:KABELIO.CH
+s:0085:00820000:1644:013e:25:0:0,"Kabelio ZDF",p:KABELIO.CH
+s:0087:00820000:1644:013e:1:0:0,"Kabelio ntv CH",p:KABELIO.CH
+s:0089:00820000:1644:013e:1:0:0,"Kabelio SAT.1 GOLD",p:KABELIO.CH
+s:008a:00820000:1644:013e:1:0:0,"Kabelio 3+ Family",p:KABELIO.CH
+s:0dbf:00820000:16a8:fbff:25:0:0,"Sky TG24",p:SkyItalia
+s:0dc1:00820000:16a8:fbff:25:0:0,"Sky TG24",p:SkyItalia
+s:0dcc:00820000:16a8:fbff:25:0:0,"Sky TG24 HD",p:SkyItalia
+s:0de9:00820000:16a8:fbff:25:0:0,"Sky Sport Business 1",p:SkyItalia
+s:0e70:00820000:16a8:fbff:1:0:0,"IEPG Data",p:SkyItalia
+s:0587:00820000:170c:013f:1:0:0,"BFM TV",p:Eutelsat
+s:0589:00820000:170c:013f:1:0:0,"CSTAR",p:Eutelsat
+s:058a:00820000:170c:013f:1:0:0,"GULLI",p:Eutelsat
+s:058b:00820000:170c:013f:1:0:0,"FRANCEINFO:",p:Eutelsat
+s:058c:00820000:170c:013f:1:0:0,"USHUAIA",p:AB Sat
+s:058d:00820000:170c:013f:1:0:0,"EQUIDIA",p:AB Sat
+s:05ab:00820000:170c:013f:1:0:0,"RTL 9",p:AB Sat
+s:05ac:00820000:170c:013f:1:0:0,"AB1",p:AB Sat
+s:05ad:00820000:170c:013f:1:0:0,"AUTOMOTO la chaine",p:AB Sat
+s:05ae:00820000:170c:013f:1:0:0,"ANIMAUX",p:AB Sat
+s:05af:00820000:170c:013f:1:0:0,"CHASSE ET PECHE",p:AB Sat
+s:05b0:00820000:170c:013f:1:0:0,"TV BREIZH",p:AB Sat
+s:05b1:00820000:170c:013f:1:0:0,"CRIME DISTRICT",p:AB Sat
+s:05b2:00820000:170c:013f:1:0:0,"TREK",p:AB Sat
+s:05b3:00820000:170c:013f:1:0:0,"TOUTE L'HISTOIRE",p:AB Sat
+s:05b5:00820000:170c:013f:1:0:0,"ACTION",p:AB Sat
+s:05b6:00820000:170c:013f:1:0:0,"MANGAS",p:AB Sat
+s:05b7:00820000:170c:013f:1:0:0,"SCIENCE ET VIE",p:AB Sat
+s:05ba:00820000:170c:013f:1:0:0,"TEVA",p:AB Sat
+s:05bc:00820000:170c:013f:1:0:0,"XXL",p:AB Sat
+s:05be:00820000:170c:013f:1:0:0,"PADEL TIME TV",p:AB Sat
+s:0049:00820000:1770:00be:25:0:0,"LA7 CINEMA"
+s:004f:00820000:1770:00be:25:0:0,"LA7 HD"
+s:0050:00820000:1770:00be:25:0:0,"TELESARDEGNA"
+s:0051:00820000:1770:00be:25:0:0,"RADIONORBA TV"
+s:005b:00820000:1770:00be:25:0:0,"TV2000",p:TV2000
+s:005c:00820000:1770:00be:2:0:0,"InBlu2000",p:TV2000
+s:005d:00820000:1770:00be:2:0:0,"InBlu",p:TV2000
+s:0065:00820000:1770:00be:2:0:0,"Radio R101"
+s:0066:00820000:1770:00be:2:0:0,"Radio Monte Carlo"
+s:0068:00820000:1770:00be:2:0:0,"Virgin radio"
+s:0069:00820000:1770:00be:2:0:0,"Radio 105"
+s:006a:00820000:1770:00be:2:0:0,"RADIO SUBASIO"
+s:006e:00820000:1770:00be:2:0:0,"Radiolina"
+s:1bbd:00820000:17d4:013e:1:0:0,"ΕΡΤ NEWS",p:NOVA
+s:1bbe:00820000:17d4:013e:1:0:0,"Novasports1 League HD",p:NOVA
+s:1bbf:00820000:17d4:013e:1:0:0,"Viasat True Crime HD",p:NOVA
+s:1bc0:00820000:17d4:013e:1:0:0,"ducktv",p:NOVA
+s:1bc1:00820000:17d4:013e:1:0:0,"Adult Pack Info",p:NOVA
+s:1bc2:00820000:17d4:013e:1:0:0,"Novacinema3HD",p:NOVA
+s:1bc4:00820000:17d4:013e:1:0:0,"Novasports News HD",p:NOVA
+s:1bc5:00820000:17d4:013e:1:0:0,"One Channel HD",p:NOVA
+s:1bc8:00820000:17d4:013e:1:0:0,"Viasat Epic Drama HD",p:NOVA
+s:1bc9:00820000:17d4:013e:1:0:0,"MEGA NEWS HD",p:NOVA
+s:1bca:00820000:17d4:013e:1:0:0,"Novacinema2HD",p:NOVA
+s:1bcb:00820000:17d4:013e:1:0:0,"MagentaSport4",p:NOVA
+s:1bcc:00820000:17d4:013e:1:0:0,"MagentaSport5",p:NOVA
+s:1bcd:00820000:17d4:013e:2:0:0,"Mad Radio",p:NOVA
+s:1bce:00820000:17d4:013e:1:0:0,"MagentaSport6",p:NOVA
+s:1bd0:00820000:17d4:013e:1:0:0,"Novasports1 League HD Cy",p:NOVA
+s:1bd2:00820000:17d4:013e:1:0:0,"Cartoonito HD",p:NOVA
+s:1bd3:00820000:17d4:013e:1:0:0,"MagentaSport2",p:NOVA
+s:1bd4:00820000:17d4:013e:1:0:0,"Adult Pack Info",p:NOVA
+s:1bd5:00820000:17d4:013e:1:0:0,"Novacinema2HD Cy",p:NOVA
+s:1bd6:00820000:17d4:013e:1:0:0,"Novacinema3HD Cy",p:NOVA
+s:0de7:00820000:1838:fbff:25:0:0,"Sky Sport Tennis",p:SkyItalia
+s:1c29:00820000:1838:fbff:25:0:0,"Sky Sport Calcio",p:SkyItalia
+s:1c3e:00820000:1838:fbff:25:0:0,"Sky Sport Calcio",p:SkyItalia
+s:2505:00820000:1838:fbff:25:0:0,"Sky Uno",p:SkyItalia
+s:2b0f:00820000:1838:fbff:25:0:0,"Sky Sport Uno",p:SkyItalia
+s:2b1b:00820000:1838:fbff:25:0:0,"Sky Sport24",p:SkyItalia
+s:2b1d:00820000:1838:fbff:25:0:0,"Sky Sport24",p:SkyItalia
+s:2b20:00820000:1838:fbff:25:0:0,"Sky Sport24",p:SkyItalia
+s:2506:00820000:1900:fbff:25:0:0,"Sky Sport F1",p:SkyItalia
+s:250b:00820000:1900:fbff:25:0:0,"Sky Sport MotoGP",p:SkyItalia
+s:2b10:00820000:1900:fbff:25:0:0,"Sky Sport Arena",p:SkyItalia
+s:2d6c:00820000:1900:fbff:31:0:0,"Sky Sport 4k",p:SkyItalia
+s:0003:00820000:1964:013e:1:0:0,"Nick Jr",p:Cyfrowy Polsat S.A.
+s:0009:00820000:1964:013e:1:0:0,"Nickelodeon",p:Cyfrowy Polsat S.A.
+s:000c:00820000:1964:013e:1:0:0,"Comedy Central HD",p:Cyfrowy Polsat S.A.
+s:000d:00820000:1964:013e:1:0:0,"Paramount Network Polska",p:Cyfrowy Polsat S.A.
+s:000e:00820000:1964:013e:1:0:0,"Nicktoons HD",p:Cyfrowy Polsat S.A.
+s:000f:00820000:1964:013e:1:0:0,"MTV Polska HD",p:Cyfrowy Polsat S.A.
+s:0010:00820000:1964:013e:1:0:0,"Polsat Comedy Central Extra",p:Cyfrowy Polsat S.A.
+s:0020:00820000:1964:013e:1:0:0,"Comedy Central HD",p:Cyfrowy Polsat S.A.
+s:0021:00820000:1964:013e:1:0:0,"Paramount Network Polska",p:Cyfrowy Polsat S.A.
+s:003d:00820000:1964:013e:1:0:0,"Eurosport 3 HD",p:Cyfrowy Polsat S.A.
+s:003e:00820000:1964:013e:1:0:0,"Eurosport 4 HD",p:Cyfrowy Polsat S.A.
+s:003f:00820000:1964:013e:1:0:0,"VOD 205",p:Cyfrowy Polsat S.A.
+s:0040:00820000:1964:013e:1:0:0,"VOD 206",p:Cyfrowy Polsat S.A.
+s:0041:00820000:1964:013e:1:0:0,"VOD 207",p:Cyfrowy Polsat S.A.
+s:0042:00820000:1964:013e:1:0:0,"VOD 208",p:Cyfrowy Polsat S.A.
+s:0045:00820000:1964:013e:1:0:0,"Nicktoons HD",p:Cyfrowy Polsat S.A.
+s:057c:00820000:19c8:fbff:1:0:0,"Comedy Central",p:SkyItalia
+s:0590:00820000:19c8:fbff:1:0:0,"Nick Jr",p:SkyItalia
+s:0597:00820000:19c8:fbff:25:0:0,"Sky Collection",p:SkyItalia
+s:0598:00820000:19c8:fbff:25:0:0,"Sky Uno +",p:SkyItalia
+s:0599:00820000:19c8:fbff:1:0:0,"Class CNBC",p:SkyItalia
+s:0f79:00820000:19c8:fbff:25:0:0,"Sky Adventure",p:SkyItalia
+s:0f7a:00820000:19c8:fbff:25:0:0,"Sky Adventure",p:SkyItalia
+s:104a:00820000:19c8:fbff:25:0:0,"Sky Classica",p:SkyItalia
+s:10e8:00820000:19c8:fbff:1:0:0,"TG24PrimoPiano",p:SkyItalia
+s:1c38:00820000:19c8:fbff:25:0:0,"Sky Cinema Uno +24",p:SkyItalia
+s:1c3f:00820000:19c8:fbff:25:0:0,"Sky Cinema Romance",p:SkyItalia
+s:1fac:00820000:19c8:fbff:1:0:0,"Sky News",p:SkyItalia
+s:2b42:00820000:19c8:fbff:25:0:0,"Sky Arte",p:SkyItalia
+s:2b43:00820000:19c8:fbff:25:0:0,"Sky Arte",p:SkyItalia
+s:2bcb:00820000:19c8:fbff:1:0:0,"CNN Intl.",p:SkyItalia
+s:2c28:00820000:19c8:fbff:1:0:0,"Deejay TV",p:SkyItalia
+s:2c2b:00820000:19c8:fbff:25:0:0,"Documentari HD",p:SkyItalia
+s:2c2f:00820000:19c8:fbff:1:0:0,"Sky Sport Info",p:SkyItalia
+s:2c31:00820000:19c8:fbff:1:0:0,"DeAJunior",p:SkyItalia
+s:2c32:00820000:19c8:fbff:25:0:0,"Bambini HD",p:SkyItalia
+s:2c3d:00820000:19c8:fbff:25:0:0,"News HD",p:SkyItalia
+s:2c46:00820000:19c8:fbff:25:0:0,"Cinema HD",p:SkyItalia
+s:2c4d:00820000:19c8:fbff:25:0:0,"Primafila HD",p:SkyItalia
+s:2c52:00820000:19c8:fbff:25:0:0,"Sport HD",p:SkyItalia
+s:2c6b:00820000:19c8:fbff:25:0:0,"Intrattenim. HD",p:SkyItalia
+s:2c77:00820000:19c8:fbff:25:0:0,"Sky Sport HD",p:SkyItalia
+s:2cc4:00820000:19c8:fbff:1:0:0,"DeAKids",p:SkyItalia
+s:37b5:00820000:19c8:fbff:25:0:0,"Milan TV",p:SkyItalia
+s:3bf0:00820000:19c8:fbff:1:0:0,"CACCIA e Pesca",p:SkyItalia
+s:3c07:00820000:19c8:fbff:1:0:0,"Boomerang",p:SkyItalia
+s:0db9:00820000:1a90:fbff:25:0:0,"History",p:SkyItalia
+s:0dc2:00820000:1a90:fbff:25:0:0,"History",p:SkyItalia
+s:0dcf:00820000:1a90:fbff:25:0:0,"DAZN 2",p:SkyItalia
+s:0dfb:00820000:1a90:fbff:25:0:0,"Sky Sport Mix",p:SkyItalia
+s:0f4d:00820000:1a90:fbff:25:0:0,"Sky Sport",p:SkyItalia
+s:1018:00820000:1a90:fbff:25:0:0,"cielo",p:SkyItalia
+s:1019:00820000:1a90:fbff:25:0:0,"cielo",p:SkyItalia
+s:1089:00820000:1a90:fbff:25:0:0,"Sky Sport",p:SkyItalia
+s:108a:00820000:1a90:fbff:25:0:0,"Sky Sport",p:SkyItalia
+s:1c50:00820000:1a90:fbff:25:0:0,"Sky Sport Max",p:SkyItalia
+s:1c5c:00820000:1a90:fbff:25:0:0,"TV8 HD",p:SkyItalia
+s:1c66:00820000:1a90:fbff:25:0:0,"TV8 HD",p:SkyItalia
+s:2b16:00820000:1a90:fbff:25:0:0,"Sky Cinema Comedy",p:SkyItalia
+s:02c1:00820000:1b58:013e:1:0:0,"Al Jazeera Documentary",p:Telespazio
+s:02c2:00820000:1b58:013e:1:0:0,"Al Jazeera Live",p:Telespazio
+s:02c9:00820000:1b58:013e:1:0:0,"RTP International",p:Harmonic
+s:02ca:00820000:1b58:013e:2:0:0,"RDP Int",p:Telespazio
+s:02cb:00820000:1b58:013e:2:0:0,"Antena1",p:Telespazio
+s:02dc:00820000:1b58:013e:2:0:0,"Radio Maria",p:Telespazio
+s:02e0:00820000:1b58:013e:2:0:0,"RDS",p:Telespazio
+s:02e1:00820000:1b58:013e:2:0:0,"DimSuono Roma",p:Telespazio
+s:02e2:00820000:1b58:013e:2:0:0,"Anni 60",p:Telespazio
+s:02e4:00820000:1b58:013e:2:0:0,"R. Italia S.m.i.",p:Telespazio
+s:02e6:00820000:1b58:013e:2:0:0,"Radio Kiss Kiss",p:Telespazio
+s:02f9:00820000:1b58:013e:2:0:0,"Radio RADICALE",p:Telespazio
+s:02fe:00820000:1b58:013e:2:0:0,"DimSuono Soft MI",p:Telespazio
+s:02ff:00820000:1b58:013e:2:0:0,"DimSuono Soft RM",p:Telespazio
+s:0300:00820000:1b58:013e:2:0:0,"Discoradio",p:Telespazio
+s:0314:00820000:1b58:013e:1:0:0,"mta-muslim tv",p:Telespazio
+s:0315:00820000:1b58:013e:1:0:0,"MTA3 - Al Arabia",p:Telespazio
+s:3c8d:00820000:1bbc:013e:1:0:0,"Novacinema1HD Cy",p:NOVA
+s:3c8e:00820000:1bbc:013e:1:0:0,"NovastarsHD",p:NOVA
+s:3c90:00820000:1bbc:013e:1:0:0,"Novasports2HD",p:NOVA
+s:3c91:00820000:1bbc:013e:1:0:0,"STAR HD",p:NOVA
+s:3c92:00820000:1bbc:013e:1:0:0,"TLC HD",p:NOVA
+s:3c93:00820000:1bbc:013e:1:0:0,"MagentaSport7",p:NOVA
+s:3c94:00820000:1bbc:013e:1:0:0,"MagentaSport8",p:NOVA
+s:3c95:00820000:1bbc:013e:1:0:0,"Novacinema1HD",p:NOVA
+s:3c96:00820000:1bbc:013e:1:0:0,"MagentaSport9",p:NOVA
+s:3c97:00820000:1bbc:013e:1:0:0,"E! Entertainment HD",p:NOVA
+s:3c98:00820000:1bbc:013e:1:0:0,"ATTICA TV",p:NOVA
+s:3c99:00820000:1bbc:013e:1:0:0,"Novasports2HD Cy",p:NOVA
+s:3c9a:00820000:1bbc:013e:1:0:0,"Food Network HD",p:NOVA
+s:3c9c:00820000:1bbc:013e:1:0:0,"Euronews Greek",p:NOVA
+s:3c9f:00820000:1bbc:013e:1:0:0,"Blue Sky",p:NOVA
+s:0e2e:00820000:1c20:013e:2:0:0,"RADIO FRECCIA",p:MTHREE SATCOM
+s:0e30:00820000:1c20:013e:2:0:0,"RADIO ITALIA s.m.i.",p:M.-Three satcom
+s:0e31:00820000:1c20:013e:2:0:0,"Giornale Radio",p:M-Three Satcom
+s:0e35:00820000:1c20:013e:2:0:0,"Radio Sportiva",p:M-Three satcom
+s:0e3a:00820000:1c20:013e:2:0:0,"RTL 102.5",p:MTHREE SATCOM
+s:0e3b:00820000:1c20:013e:2:0:0,"RADIO ZETA",p:MTHREE SATCOM
+s:0e3c:00820000:1c20:013e:2:0:0,"Radio 24",p:M-Three satcom
+s:0e3d:00820000:1c20:013e:2:0:0,"R.ONDA D'URTO",p:M-Three satcom
+s:0e43:00820000:1c20:013e:2:0:0,"DEEJAY",p:Elemedia
+s:0e44:00820000:1c20:013e:2:0:0,"CAPITAL",p:M-Three Satcom
+s:0e45:00820000:1c20:013e:2:0:0,"M DUE O"
+s:0e48:00820000:1c20:013e:2:0:0,"popolare",p:M-Three satcom
+s:1c22:00820000:1c20:013e:1:0:0,"Tunisia Nationale"
+s:1c52:00820000:1c20:013e:2:0:0,"R Tunisie Nationale"
+s:1c53:00820000:1c20:013e:2:0:0,"R Tunisie internatio"
+s:1c56:00820000:1c20:013e:1:0:0,"San Marino RTV HD",p:Harmonic
+s:1c57:00820000:1c20:013e:2:0:0,"Radio San Marino",p:Harmonic
+s:1c58:00820000:1c20:013e:1:0:0,"San Marino RTV HD",p:Harmonic
+s:1c70:00820000:1c20:013e:2:0:0,"RADIO MATER",p:M-Three satcom
+s:1c71:00820000:1c20:013e:1:0:0,"Simaye Azadi SD",p:M-Three Satcom
+s:1c72:00820000:1c20:013e:2:0:0,"R.BuonConsiglio",p:M-Three satcom
+s:1c73:00820000:1c20:013e:25:0:0,"VOA Persian TV"
+s:29d1:00820000:1c20:013e:1:0:0,"EWTN EUROPE ENGLISH",p:GLOBECAST
+s:015f:00820000:1c84:013e:1:0:0,"Discovery HD",p:NOVA
+s:0160:00820000:1c84:013e:1:0:0,"Naftemporiki TV HD",p:NOVA
+s:0161:00820000:1c84:013e:1:0:0,"SID_353",p:NOVA
+s:0162:00820000:1c84:013e:1:0:0,"Novasports4HD",p:NOVA
+s:0163:00820000:1c84:013e:1:0:0,"Novasports4HD Cy",p:NOVA
+s:0165:00820000:1c84:013e:1:0:0,"MagentaSport3",p:NOVA
+s:0166:00820000:1c84:013e:1:0:0,"OPEN BEYOND HD",p:NOVA
+s:0169:00820000:1c84:013e:1:0:0,"Novasportsextra1HD",p:NOVA
+s:016a:00820000:1c84:013e:1:0:0,"The HISTORY Channel HD",p:NOVA
+s:016b:00820000:1c84:013e:1:0:0,"Kontra Channel",p:NOVA
+s:016c:00820000:1c84:013e:2:0:0,"REAL FM",p:NOVA
+s:016d:00820000:1c84:013e:2:0:0,"VOICE OF GREECE",p:NOVA
+s:016e:00820000:1c84:013e:1:0:0,"Novacinema4HD",p:NOVA
+s:016f:00820000:1c84:013e:1:0:0,"Novacinema4HD Cy",p:NOVA
+s:0170:00820000:1c84:013e:1:0:0,"NOVALIFE HD",p:NOVA
+s:0171:00820000:1c84:013e:1:0:0,"NOVALIFE Cy",p:NOVA
+s:0172:00820000:1c84:013e:1:0:0,"Da Vinci HD",p:NOVA
+s:0174:00820000:1c84:013e:2:0:0,"ΣΤΟ ΚΟΚΚΙΝΟ 105,5",p:NOVA
+s:0175:00820000:1c84:013e:1:0:0,"Action24",p:NOVA
+s:0176:00820000:1c84:013e:2:0:0,"ΠΑΡΑΠΟΛΙΤΙΚΑ FM 90,1",p:NOVA
+s:0179:00820000:1c84:013e:1:0:0,"MAD T.V",p:NOVA
+s:017b:00820000:1c84:013e:2:0:0,"SPORT FM 94,6",p:NOVA
+s:017d:00820000:1c84:013e:1:0:0,"Novasportsextra3HD",p:NOVA
+s:0180:00820000:1c84:013e:1:0:0,"M2_SID384",p:NOVA
+s:0182:00820000:1c84:013e:1:0:0,"Nickelodeon",p:NOVA
+s:0183:00820000:1c84:013e:1:0:0,"EPT3 HD",p:NOVA
+s:0186:00820000:1c84:013e:1:0:0,"Da Vinci HD UG",p:NOVA
+s:1c86:00820000:1ce8:0071:1:0:0,"AXN White",p:Cyfrowy Polsat S.A.
+s:1c87:00820000:1ce8:0071:1:0:0,"AXN Black",p:Cyfrowy Polsat S.A.
+s:1c8a:00820000:1ce8:0071:1:0:0,"Newsmax Polska",p:Cyfrowy Polsat S.A.
+s:1c8b:00820000:1ce8:0071:1:0:0,"Polsat X HD",p:Cyfrowy Polsat S.A
+s:1c8c:00820000:1ce8:0071:1:0:0,"Disco Polo Music",p:Cyfrowy Polsat S.A.
+s:1c8d:00820000:1ce8:0071:1:0:0,"TV Okazje",p:Cyfrowy Polsat S.A
+s:1c8e:00820000:1ce8:0071:1:0:0,"Disco Polo Music"
+s:1c8f:00820000:1ce8:0071:1:0:0,"Polsat Rodzina HD",p:Cyfrowy Polsat S.A.
+s:1c96:00820000:1ce8:0071:1:0:0,"AXN",p:Cyfrowy Polsat S.A.
+s:1c97:00820000:1ce8:0071:1:0:0,"TV Okazje",p:Cyfrowy Polsat S.A
+s:1c98:00820000:1ce8:0071:2:0:0,"RMF FM",p:Cyfrowy Polsat S.A.
+s:1c9a:00820000:1ce8:0071:2:0:0,"RMF Classic",p:Cyfrowy Polsat S.A.
+s:1c9b:00820000:1ce8:0071:2:0:0,"Jedynka - PR",p:Cyfrowy Polsat S.A.
+s:1c9c:00820000:1ce8:0071:2:0:0,"Trójka - PR",p:Cyfrowy Polsat S.A.
+s:1c9e:00820000:1ce8:0071:2:0:0,"RMF MAXX",p:Cyfrowy Polsat S.A.
+s:1ca0:00820000:1ce8:0071:2:0:0,"Zlote Przeboje",p:Cyfrowy Polsat S.A.
+s:1ca1:00820000:1ce8:0071:2:0:0,"PR dla Zagranicy",p:Cyfrowy Polsat S.A.
+s:1ca2:00820000:1ce8:0071:1:0:0,"RMF FM",p:Cyfrowy Polsat S.A.
+s:1ca4:00820000:1ce8:0071:1:0:0,"RMF Classic",p:Cyfrowy Polsat S.A.
+s:1ca5:00820000:1ce8:0071:1:0:0,"Jedynka - PR",p:Cyfrowy Polsat S.A.
+s:1ca6:00820000:1ce8:0071:1:0:0,"Trójka - PR",p:Cyfrowy Polsat S.A.
+s:1ca8:00820000:1ce8:0071:1:0:0,"RMF MAXX",p:Cyfrowy Polsat S.A.
+s:1caa:00820000:1ce8:0071:1:0:0,"Zlote Przeboje",p:Cyfrowy Polsat S.A.
+s:1cab:00820000:1ce8:0071:1:0:0,"PR dla Zagranicy",p:Cyfrowy Polsat S.A.
+s:1cac:00820000:1ce8:0071:1:0:0,"Polsat Seriale HD",p:Cyfrowy Polsat S.A.
+s:1cad:00820000:1ce8:0071:1:0:0,"Polsat Seriale HD"
+s:1cb5:00820000:1ce8:0071:1:0:0,"Disney XD",p:Cyfrowy Polsat S.A.
+s:1cb6:00820000:1ce8:0071:1:0:0,"Disney Channel HD",p:Cyfrowy Polsat S.A.
+s:1cb7:00820000:1ce8:0071:1:0:0,"Polsat Jim Jam",p:Cyfrowy Polsat S.A.
+s:1cbe:00820000:1ce8:0071:1:0:0,"Polsat News Polityka HD",p:Cyfrowy Polsat S.A.
+s:1cbf:00820000:1ce8:0071:1:0:0,"Polsat News Polityka HD",p:Cyfrowy Polsat SA
+s:1cc5:00820000:1ce8:0071:1:0:0,"Disney Channel HD",p:Cyfrowy Polsat S.A.
+s:1cca:00820000:1ce8:0071:1:0:0,"Polsat Viasat Explore HD",p:Cyfrowy Polsat S.A.
+s:0c1d:00820000:1e78:0071:1:0:0,"Polsat Sport 1",p:Cyfrowy Polsat S.A.
+s:0c1f:00820000:1e78:0071:1:0:0,"Fx Comedy HD",p:Cyfrowy Polsat S.A.
+s:0c20:00820000:1e78:0071:1:0:0,"Polsat Viasat History HD",p:Cyfrowy Polsat S.A.
+s:0c22:00820000:1e78:0071:1:0:0,"TVP 2 HD",p:Cyfrowy Polsat S.A
+s:0c23:00820000:1e78:0071:1:0:0,"Polsat Doku HD",p:Cyfrowy Polsat S.A.
+s:0c24:00820000:1e78:0071:1:0:0,"Polsat Sport 2",p:Cyfrowy Polsat S.A.
+s:0c25:00820000:1e78:0071:1:0:0,"AXN HD",p:Cyfrowy Polsat SA
+s:0c26:00820000:1e78:0071:1:0:0,"Cinemax 2 HD",p:Cyfrowy Polsat S.A.
+s:0c27:00820000:1e78:0071:1:0:0,"FX HD",p:Cyfrowy Polsat S.A.
+s:0c28:00820000:1e78:0071:1:0:0,"Polsat Sport 2",p:Cyfrowy Polsat S.A.
+s:0c29:00820000:1e78:0071:1:0:0,"Cinemax 2 HD",p:Cyfrowy Polsat SA
+s:0c2a:00820000:1e78:0071:1:0:0,"AXN HD",p:Cyfrowy Polsat S.A.
+s:0c2b:00820000:1e78:0071:1:0:0,"Fx Comedy HD",p:Cyfrowy Polsat S.A.
+s:0c2c:00820000:1e78:0071:1:0:0,"TVP 2 HD",p:Cyfrowy Polsat S.A.
+s:0c2d:00820000:1e78:0071:1:0:0,"FX HD",p:Cyfrowy Polsat S.A.
+s:0c2e:00820000:1e78:0071:1:0:0,"Polsat Sport 1",p:Cyfrowy Polsat S.A.
+s:0c2f:00820000:1e78:0071:1:0:0,"History HD",p:Cyfrowy Polsat S.A.
+s:0c30:00820000:1e78:0071:1:0:0,"CI Polsat HD",p:Cyfrowy Polsat S.A.
+s:0c31:00820000:1e78:0071:1:0:0,"CI Polsat HD"
+s:0c32:00820000:1e78:0071:1:0:0,"History HD"
+s:0c33:00820000:1e78:0071:1:0:0,"Polsat Sport Extra 1",p:Cyfrowy Polsat S.A.
+s:0c34:00820000:1e78:0071:1:0:0,"Polsat Sport Extra 2",p:Cyfrowy Polsat S.A.
+s:0c37:00820000:1e78:0071:1:0:0,"Polsat Doku HD",p:Cyfrowy Polsat SA
+s:2907:00820000:1edc:0071:1:0:0,"Nat Geo People HD",p:Cyfrowy Polsat S.A.
+s:2908:00820000:1edc:0071:1:0:0,"Polsat Viasat Nature HD",p:Cyfrowy Polsat SA
+s:2909:00820000:1edc:0071:1:0:0,"Eska Rock HD",p:Cyfrowy Polsat S.A.
+s:290a:00820000:1edc:0071:1:0:0,"Extreme Sports HD",p:Cyfrowy Polsat S.A.
+s:290b:00820000:1edc:0071:1:0:0,"Zero",p:Cyfrowy Polsat S.A.
+s:290c:00820000:1edc:0071:1:0:0,"Wydarzenia 24 HD",p:Cyfrowy Polsat S.A.
+s:290d:00820000:1edc:0071:1:0:0,"Eska TV Extra HD",p:Cyfrowy Polsat S.A.
+s:290e:00820000:1edc:0071:1:0:0,"HBO HD",p:Cyfrowy Polsat S.A.
+s:290f:00820000:1edc:0071:1:0:0,"HBO HD"
+s:2910:00820000:1edc:0071:1:0:0,"Vox Music TV HD"
+s:2911:00820000:1edc:0071:1:0:0,"Polsat Sport Fight HD",p:Cyfrowy Polsat S.A.
+s:2913:00820000:1edc:0071:1:0:0,"Polsat Sport 3",p:Cyfrowy Polsat S.A.
+s:2914:00820000:1edc:0071:1:0:0,"Mango",p:Cyfrowy Polsat S.A.
+s:2938:00820000:1edc:0071:1:0:0,"Disney Junior",p:Cyfrowy Polsat S.A
+s:030f:00820000:1f40:013e:25:0:0,"Telesur HD",p:TSA
+s:0dad:00820000:1f40:013e:25:0:0,"TVE Internacional",p:TSA
+s:0dae:00820000:1f40:013e:25:0:0,"24h",p:TSA
+s:0dfd:00820000:1f40:013e:2:0:0,"RNE",p:TSA
+s:0dfe:00820000:1f40:013e:2:0:0,"Radio Clasica",p:TSA
+s:0dff:00820000:1f40:013e:2:0:0,"Radio 3",p:TSA
+s:0e00:00820000:1f40:013e:2:0:0,"Radio 5",p:TSA
+s:0e01:00820000:1f40:013e:2:0:0,"Radio Exterior",p:TSA
+s:0e02:00820000:1f40:013e:2:0:0,"Radio 4",p:TSA
+s:39d1:00820000:1fa4:013e:2:0:0,"CHAINE 1",p:DCM STA2-61I/FR/STA
+s:39d2:00820000:1fa4:013e:2:0:0,"CHAINE 2",p:DCM STA2-61I/FR/STA
+s:39d3:00820000:1fa4:013e:2:0:0,"CHAINE 3",p:DCM STA2-61I/FR/STA
+s:39d4:00820000:1fa4:013e:1:0:0,"TV 4 TAMAZIGHT",p:DCM STA2-61I/FR/STA
+s:39d5:00820000:1fa4:013e:1:0:0,"TV 5 CORAN",p:DCM STA2-61I/FR/STA
+s:39d9:00820000:1fa4:013e:1:0:0,"Sonlife",p:ARQIVA LTD
+s:0ded:00820000:2008:fbff:25:0:0,"Sky Sport Business 3",p:SkyItalia
+s:0dfa:00820000:2008:fbff:25:0:0,"Sky Sport Legend",p:SkyItalia
+s:0f46:00820000:2008:fbff:25:0:0,"Sky Sport",p:SkyItalia
+s:0f48:00820000:2008:fbff:25:0:0,"Sky Sport",p:SkyItalia
+s:0f6f:00820000:2008:fbff:25:0:0,"Sky Sport",p:SkyItalia
+s:106e:00820000:2008:fbff:25:0:0,"Sky Cinema Action",p:SkyItalia
+s:10e1:00820000:2008:fbff:1:0:0,"Sky Meteo24",p:SkyItalia
+s:1c57:00820000:2008:fbff:25:0:0,"Sky Cinema Family",p:SkyItalia
+s:1e58:00820000:2008:fbff:25:0:0,"Sky Sport Golf",p:SkyItalia
+s:1e59:00820000:2008:fbff:25:0:0,"Sky Cinema Drama",p:SkyItalia
+s:2b27:00820000:2008:fbff:25:0:0,"Sky Cinema Suspense",p:SkyItalia
+s:2daf:00820000:2008:fbff:25:0:0,"Sky Nature",p:SkyItalia
+s:2dbe:00820000:2008:fbff:25:0:0,"Sky Nature",p:SkyItalia
+s:05de:00820000:20d0:013e:25:0:0,"legacy-pr"
+s:0bea:00820000:20d0:013e:17:0:0,"Insight TV UHD",p:Amagi
+s:038b:00820000:2134:013e:1:0:0,"SUDAN TV",p:Etisalat
+s:038e:00820000:2134:013e:25:0:0,"ESC",p:Etisalat
+s:038f:00820000:2134:013e:2:0:0,"ESC R1",p:Etisalat
+s:0390:00820000:2134:013e:2:0:0,"ESC R2",p:Etisalat
+s:0391:00820000:2134:013e:2:0:0,"ESC R3",p:Etisalat
+s:0394:00820000:2134:013e:25:0:0,"Libya ALWatnieh",p:Etisalat
+s:0395:00820000:2134:013e:25:0:0,"Kuwait TV1 HD",p:Etisalat
+s:0396:00820000:2134:013e:2:0:0,"Kuwait Radio 1",p:Etisalat
+s:0397:00820000:2134:013e:2:0:0,"Kuwait Holy Quran",p:Etisalat
+s:0398:00820000:2134:013e:25:0:0,"OMAN TV HD",p:Etisalat
+s:0399:00820000:2134:013e:2:0:0,"Oman General Radio R1",p:Etisalat
+s:039a:00820000:2134:013e:2:0:0,"Oman English Radio R2",p:Etisalat
+s:039b:00820000:2134:013e:2:0:0,"Oman Shabab Radio R3",p:Etisalat
+s:039c:00820000:2134:013e:2:0:0,"OMAN HOLY QURAN",p:Etisalat
+s:0f64:00820000:2198:fbff:25:0:0,"Prime Video Sportsbar",p:SkyItalia
+s:0f65:00820000:2198:fbff:25:0:0,"Sky Cinema Uno",p:SkyItalia
+s:0f67:00820000:2198:fbff:25:0:0,"Sky Cinema Uno",p:SkyItalia
+s:0f68:00820000:2198:fbff:25:0:0,"Sky Atlantic",p:SkyItalia
+s:0f69:00820000:2198:fbff:25:0:0,"Sky Sport Business 2",p:SkyItalia
+s:0f6a:00820000:2198:fbff:25:0:0,"Sky Cinema Stories",p:SkyItalia
+s:0f6b:00820000:2198:fbff:25:0:0,"DAZN 1",p:SkyItalia
+s:0f6c:00820000:2198:fbff:1:0:0,"Sky Sport",p:SkyItalia
+s:0f6d:00820000:2198:fbff:25:0:0,"Sky Serie",p:SkyItalia
+s:0f6e:00820000:2198:fbff:25:0:0,"Sky Investigation",p:SkyItalia
+s:0f70:00820000:2198:fbff:25:0:0,"Sky Sport Basket",p:SkyItalia
+s:0f71:00820000:2198:fbff:25:0:0,"Sky Sport",p:SkyItalia
+s:0f72:00820000:2198:fbff:25:0:0,"SuperTennis HD",p:SkyItalia
+s:0def:00820000:2260:fbff:25:0:0,"Sky Voices",p:SkyItalia
+s:0dfd:00820000:2260:fbff:25:0:0,"Disney Jr.",p:SkyItalia
+s:0fc7:00820000:2260:fbff:25:0:0,"Sky Cinema Restart",p:SkyItalia
+s:1020:00820000:2260:fbff:25:0:0,"Sky Crime",p:SkyItalia
+s:106c:00820000:2260:fbff:25:0:0,"Cinema Christmas",p:SkyItalia
+s:10fe:00820000:2260:fbff:1:0:0,"Caccia e PESCA",p:SkyItalia
+s:1e53:00820000:2260:fbff:25:0:0,"MTV HD",p:SkyItalia
+s:1e5c:00820000:2260:fbff:1:0:0,"Sky Sport",p:SkyItalia
+s:250f:00820000:2260:fbff:25:0:0,"Inter TV",p:SkyItalia
+s:2c38:00820000:2260:fbff:1:0:0,"Nickelodeon",p:SkyItalia
+s:2db1:00820000:2260:fbff:25:0:0,"Sky Documentaries",p:SkyItalia
+s:2db2:00820000:2260:fbff:25:0:0,"Sky Documentaries",p:SkyItalia
+s:2fc4:00820000:2260:fbff:25:0:0,"Gambero Rosso HD",p:SkyItalia
+s:2fc5:00820000:2260:fbff:25:0:0,"Gambero Rosso HD",p:SkyItalia
+s:37a9:00820000:2260:fbff:25:0:0,"Sky Crime",p:SkyItalia
+s:37b2:00820000:2260:fbff:25:0:0,"Cartoon Network",p:SkyItalia
+s:07d4:00820000:22c4:013e:25:0:0,"Vatican Media Europa",p:GLOBECAST
+s:07d6:00820000:22c4:013e:25:0:0,"BBC Brit",p:GLOBECAST
+s:07d9:00820000:22c4:013e:22:0:0,"BBC Cbeebies",p:GLOBECAST
+s:07db:00820000:22c4:013e:25:0:0,"BBC Lifestyle HD",p:GLOBECAST
+s:07de:00820000:22c4:013e:2:0:0,"Radio Vaticana Europa",p:GLOBECAST
+s:07e0:00820000:22c4:013e:1:0:0,"BBC Brit",p:GLOBECAST
+s:07e3:00820000:22c4:013e:1:0:0,"BBC CBeebies",p:GLOBECAST
+s:07e5:00820000:22c4:013e:1:0:0,"BBC Lifestyle HD",p:GLOBECAST
+s:07e6:00820000:22c4:013e:1:0:0,"BBC Brit",p:GLOBECAST
+s:0830:00820000:22c4:013e:25:0:0,"EQUIDIA PRO 1 HD",p:GLOBECAST
+s:0831:00820000:22c4:013e:25:0:0,"EQUIDIA PRO 2 HD",p:GLOBECAST
+s:232b:00820000:2328:013e:1:0:0,"Ronahi TV",p:STN
+s:232c:00820000:2328:013e:1:0:0,"JIN TV",p:STN
+s:232d:00820000:2328:013e:1:0:0,"ORLER TV",p:STN
+s:2331:00820000:2328:013e:1:0:0,"Angel TV Europe",p:STN
+s:2332:00820000:2328:013e:1:0:0,"BogBlagTV",p:STN
+s:2333:00820000:2328:013e:1:0:0,"STERK TV HD",p:STN
+s:2334:00820000:2328:013e:1:0:0,"CIRA TV",p:STN
+s:2336:00820000:2328:013e:1:0:0,"GO-TV CHANNEL",p:STN
+s:2339:00820000:2328:013e:1:0:0,"TBN Rus",p:IKOMG
+s:233a:00820000:2328:013e:1:0:0,"AL MALAKOOT SAT – THE KINGDOM SAT الملكوت سات",p:STN
+s:233b:00820000:2328:013e:1:0:0,"Anewz"
+s:233c:00820000:2328:013e:22:0:0,"TBN",p:STN
+s:233e:00820000:2328:013e:22:0:0,"Euronews English",p:IKOMG
+s:233f:00820000:2328:013e:22:0:0,"Euronews Italian",p:IKOMG
+s:2340:00820000:2328:013e:25:0:0,"Silk Way",p:STN
+s:2342:00820000:2328:013e:1:0:0,"SMTV",p:IKOMG
+s:2343:00820000:2328:013e:1:0:0,"redpath",p:STN
+s:2345:00820000:2328:013e:25:0:0,"Rudaw HD",p:IKOMG
+s:04b1:00820000:23f0:013e:25:0:0,"SBC HD"
+s:04b2:00820000:23f0:013e:25:0:0,"Saudi Ch for Sunnah HD"
+s:04b3:00820000:23f0:013e:25:0:0,"Saudi Ch for Quran HD"
+s:04b4:00820000:23f0:013e:25:0:0,"Al Ekhbaria HD"
+s:04b5:00820000:23f0:013e:25:0:0,"SAUDI TV HD"
+s:04b9:00820000:23f0:013e:1:0:0,"HotBird 4K1"
+s:0641:00820000:2454:013e:25:0:0,"Al Jazeera HD",p:Arqiva
+s:0642:00820000:2454:013e:25:0:0,"Al Jazeera Now HD",p:Al Jazeera
+s:0643:00820000:2454:013e:25:0:0,"Al Jazeera Live HD",p:Al Jazeera
+s:064d:00820000:2454:013e:25:0:0,"ACISPORT TV",p:ACISPORT TV
+s:0653:00820000:2454:013e:2:0:0,"Radio Mariam Armenia",p:Eutelsat
+s:0654:00820000:2454:013e:1:0:0,"Noursat Kids",p:ViewMedia
+s:0656:00820000:2454:013e:1:0:0,"GNC HD",p:Encoder
+s:0657:00820000:2454:013e:1:0:0,"PRIMASET 149",p:PRIMASET
+s:0009:00820000:2580:00d5:2:0:0,"RADIO 1",p:VIVACOM
+s:000a:00820000:2580:00d5:2:0:0,"BG RADIO",p:VIVACOM
+s:000b:00820000:2580:00d5:2:0:0,"RADIO CITY",p:VIVACOM
+s:000c:00820000:2580:00d5:2:0:0,"ENERGY",p:VIVACOM
+s:000d:00820000:2580:00d5:2:0:0,"VERONIKA",p:VIVACOM
+s:000e:00820000:2580:00d5:2:0:0,"RADIO 1 ROCK",p:VIVACOM
+s:000f:00820000:2580:00d5:2:0:0,"Avtoradio",p:VIVACOM
+s:0011:00820000:2580:00d5:2:0:0,"Radio Focus Sofia",p:VIVACOM
+s:0012:00820000:2580:00d5:2:0:0,"Radio Focus Pirin",p:VIVACOM
+s:0013:00820000:2580:00d5:2:0:0,"BNR HORIZONT",p:VIVACOM
+s:0014:00820000:2580:00d5:2:0:0,"BNR HR. BOTEV",p:VIVACOM
+s:0017:00820000:2580:00d5:2:0:0,"Darik radio",p:VIVACOM
+s:0018:00820000:2580:00d5:2:0:0,"Darik Plovdiv",p:VIVACOM
+s:0019:00820000:2580:00d5:2:0:0,"Darik Burgas",p:VIVACOM
+s:001b:00820000:2580:00d5:2:0:0,"BNR Kardzali",p:VIVACOM
+s:001d:00820000:2580:00d5:1:0:0,"Telenews",p:VIVACOM
+s:001e:00820000:2580:00d5:2:0:0,"BG on Air",p:VIVACOM
+s:001f:00820000:2580:00d5:2:0:0,"bTV Radio",p:VIVACOM
+s:0021:00820000:2580:00d5:1:0:0,"BNT 4",p:VIVACOM
+s:0025:00820000:2580:00d5:2:0:0,"BNR Burgas",p:VIVACOM
+s:0026:00820000:2580:00d5:2:0:0,"BNR Vidin",p:VIVACOM
+s:0027:00820000:2580:00d5:2:0:0,"BNR St. Zagora",p:VIVACOM
+s:0028:00820000:2580:00d5:2:0:0,"BNR Varna",p:VIVACOM
+s:0029:00820000:2580:00d5:1:0:0,"PPTV",p:VIVACOM
+s:002b:00820000:2580:00d5:1:0:0,"BHTV",p:VIVACOM
+s:002c:00820000:2580:00d5:2:0:0,"BNR Horizont +T",p:VIVACOM
+s:002d:00820000:2580:00d5:2:0:0,"BNR Plovdiv",p:VIVACOM
+s:002e:00820000:2580:00d5:2:0:0,"Radio Fresh",p:VIVACOM
+s:002f:00820000:2580:00d5:2:0:0,"Radio FM+",p:VIVACOM
+s:0030:00820000:2580:00d5:2:0:0,"BNR Blagoevgrad",p:VIVACOM
+s:0031:00820000:2580:00d5:2:0:0,"BNR Shumen",p:VIVACOM
+s:0032:00820000:2580:00d5:2:0:0,"BNR Sofia",p:VIVACOM
+s:003b:00820000:2580:00d5:2:0:0,"Radio Focus VT",p:VIVACOM
+s:003c:00820000:2580:00d5:2:0:0,"Radio Vitosha E",p:VIVACOM
+s:003d:00820000:2580:00d5:2:0:0,"Radio The Voice",p:VIVACOM
+s:003e:00820000:2580:00d5:2:0:0,"Radio Veselina S",p:VIVACOM
+s:003f:00820000:2580:00d5:2:0:0,"Radio Magic FM",p:VIVACOM
+s:0040:00820000:2580:00d5:2:0:0,"N-JOY Reg 1",p:VIVACOM
+s:0041:00820000:2580:00d5:2:0:0,"N-JOY Reg 2",p:VIVACOM
+s:0042:00820000:2580:00d5:2:0:0,"Darik Sofia",p:VIVACOM
+s:0043:00820000:2580:00d5:2:0:0,"Nova News",p:VIVACOM
+s:004c:00820000:2580:00d5:2:0:0,"Radio Focus Burgas",p:VIVACOM
+s:004d:00820000:2580:00d5:2:0:0,"Radio Focus Varna",p:VIVACOM
+s:0051:00820000:2580:00d5:2:0:0,"Jazz FM",p:VIVACOM
+s:0053:00820000:2580:00d5:2:0:0,"bTV Radio Sofia",p:VIVACOM
+s:0054:00820000:2580:00d5:2:0:0,"N-JOY Sofia",p:VIVACOM
+s:0055:00820000:2580:00d5:2:0:0,"Z-Rock",p:VIVACOM
+s:0056:00820000:2580:00d5:2:0:0,"Darik Varna",p:VIVACOM
+s:0058:00820000:2580:00d5:2:0:0,"Darik Ruse",p:VIVACOM
+s:0059:00820000:2580:00d5:2:0:0,"Darik Vratza",p:VIVACOM
+s:005a:00820000:2580:00d5:2:0:0,"Radio Melody",p:VIVACOM
+s:005b:00820000:2580:00d5:2:0:0,"Radio Vitosha W",p:VIVACOM
+s:005c:00820000:2580:00d5:2:0:0,"Radio Veselina N",p:VIVACOM
+s:005d:00820000:2580:00d5:2:0:0,"Radio Veselina W",p:VIVACOM
+s:005e:00820000:2580:00d5:2:0:0,"Radio Veselina E",p:VIVACOM
+s:00d3:00820000:25e4:00d5:22:0:0,"Фолклор ТВ",p:VIVACOM
+s:00d8:00820000:25e4:00d5:22:0:0,"NKTV Evrokom",p:VIVACOM
+s:0109:00820000:25e4:00d5:22:0:0,"България 24",p:VIVACOM
+s:010f:00820000:25e4:00d5:22:0:0,"Rodina TV",p:VIVACOM
+s:1389:00820000:2710:00d5:22:0:0,"TV 1",p:VIVACOM
+s:139b:00820000:2710:00d5:22:0:0,"Фен Фолк",p:VIVACOM
+s:13b5:00820000:2710:00d5:22:0:0,"Daystar",p:VIVACOM
