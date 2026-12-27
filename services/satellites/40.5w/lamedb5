@@ -1,0 +1,196 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 40.5W, generated 2026-12-27; 24 transponders, 169 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:0c7a0000:0064:0064,s:3803000:30000000:2:4:-406:2:0:1:2:0:2
+t:0c7a0000:0201:0201,s:3830000:6666000:3:2:-406:2:0:1:2:0:2
+t:0c7a0000:0065:0001,s:3834000:15000000:2:4:-406:2:0:1:2:0:2
+t:0c7a0f1b:0001:ffff,s:3867000:3255000:2:3:-406:2:0
+t:0c7a0000:0001:0003,s:3875000:8330000:2:3:-406:2:0:1:2:0:2
+t:0c7a0f33:00e0:0000,s:3891000:3000000:2:4:-406:2:0:1:2:0:2
+t:0c7a0f46:0001:0001,s:3910000:2455000:2:3:-406:2:0:1:2:0:2
+t:0c7a0f53:0001:0001,s:3923000:7000000:2:3:-406:2:0:1:2:0:2
+t:0c7a8f7a:0001:0000,s:3962000:4332000:3:2:-406:2:0:1:2:0:2
+t:0c7a0000:0001:0023,s:3979000:23300000:2:4:-406:2:0:1:2:0:2
+t:0c7a0000:0001:20aa,s:4025000:12832000:2:3:-406:2:0:1:2:0:2
+t:0c7a8fbc:0001:0001,s:4028000:8000000:3:3:-406:2:0:1:2:0:2
+t:0c7a0000:0191:0001,s:4040000:5800000:3:4:-406:2:0:1:2:0:2
+t:0c7a8fce:0001:ffff,s:4046000:1920000:3:2:-406:2:0:1:2:0:2
+t:0c7a8fd0:0001:0001,s:4048000:1700000:3:3:-406:2:0:1:2:0:2
+t:0c7a0000:0bd7:20aa,s:4061000:4285000:2:3:-406:2:0:1:2:0:2
+t:0c7a0000:012d:0001,s:4071000:3300000:2:4:-406:2:0:1:2:0:2
+t:0c7a0ff6:0001:0001,s:4086000:15000000:2:2:-406:2:0:1:2:0:2
+t:0c7a8fff:0065:0001,s:4095000:30000000:3:4:-406:2:0:1:2:0:2
+t:0c7a0000:0004:0012,s:4133000:22500000:3:7:-406:2:0:1:1:0:2
+t:0c7a0000:0001:0021,s:4135000:30000000:2:4:-406:2:0:1:2:0:2
+t:0c7a1051:0000:0000,s:4177000:5416000:2:2:-406:2:0:1:2:0:2
+t:0c7a105f:0001:0001,s:4191000:7332000:2:2:-406:2:0:1:2:0:2
+t:0c7a0000:0094:01fd,s:4196000:2400000:2:4:-406:2:0:1:1:0:2
+s:0001:0c7a0000:0064:0064:1:0:0,"Duna World"
+s:0002:0c7a0000:0064:0064:2:0:0,"Kossuth Rádió"
+s:0009:0c7a0000:0064:0064:22:0:0,"Aliento Vision"
+s:0001:0c7a0000:0201:0201:25:0:0,"Rede Gênesis"
+s:006f:0c7a0000:0065:0001:25:0:0,"LN+"
+s:0070:0c7a0000:0065:0001:25:0:0,"Plim Plim"
+s:0071:0c7a0000:0065:0001:25:0:0,"Unife"
+s:0073:0c7a0000:0065:0001:31:0:0,"PX Sports"
+s:0001:0c7a0f1b:0001:ffff:1:0:0,"TVMS"
+s:0001:0c7a0000:0001:0003:25:0:0,"Canal Antigua"
+s:0002:0c7a0000:0001:0003:1:0:0,"Conectados con Dios TV"
+s:0008:0c7a0000:0001:0003:25:0:0,"Ok Gol"
+s:000a:0c7a0000:0001:0003:25:0:0,"SPDH TV"
+s:753b:0c7a0000:0001:0003:31:0:0,"Canal 6"
+s:0001:0c7a0f33:00e0:0000:25:0:0,"Cablenoticias"
+s:0001:0c7a0f46:0001:0001:22:0:0,"Exitosa TV"
+s:0001:0c7a0f53:0001:0001:25:0:0,"América",p:América
+s:0003:0c7a0f53:0001:0001:25:0:0,"América",p:América
+s:0001:0c7a8f7a:0001:0000:25:0:0,"City TV",p:City TV
+s:0002:0c7a8f7a:0001:0000:25:0:0,"El Tiempo TV",p:City TV
+s:01f5:0c7a0000:0001:0023:25:0:0,"Fox Sports Argentina"
+s:01f6:0c7a0000:0001:0023:25:0:0,"Fox Sports 2 Argentina"
+s:01f7:0c7a0000:0001:0023:25:0:0,"Fox Sports 3 Argentina"
+s:01f8:0c7a0000:0001:0023:25:0:0,"Telefe"
+s:01f9:0c7a0000:0001:0023:25:0:0,"Telefe Internacional"
+s:0001:0c7a0000:0001:20aa:22:0:0,"Canal 1",p:RTVC
+s:0002:0c7a0000:0001:20aa:22:0:0,"Canal Institucional TV",p:RTVC
+s:0003:0c7a0000:0001:20aa:22:0:0,"Señal Colombia",p:RTVC
+s:0005:0c7a0000:0001:20aa:22:0:0,"Canal Capital",p:RTVC
+s:0006:0c7a0000:0001:20aa:22:0:0,"Trece",p:RTVC
+s:0007:0c7a0000:0001:20aa:22:0:0,"Teleantioquia",p:RTVC
+s:0008:0c7a0000:0001:20aa:22:0:0,"Telecaribe",p:RTVC
+s:0009:0c7a0000:0001:20aa:22:0:0,"Telepacífico",p:RTVC
+s:000a:0c7a0000:0001:20aa:22:0:0,"Telecafé",p:RTVC
+s:000b:0c7a0000:0001:20aa:22:0:0,"Canal TRO",p:RTVC
+s:000d:0c7a0000:0001:20aa:2:0:0,"Radio Nacional de Colombia",p:RTVC
+s:000e:0c7a0000:0001:20aa:2:0:0,"Radiónica",p:RTVC
+s:0011:0c7a0000:0001:20aa:2:0:0,"Radio Nacional Barranquilla",p:RTVC
+s:0012:0c7a0000:0001:20aa:2:0:0,"Radio Nacional Quibdo",p:RTVC
+s:0013:0c7a0000:0001:20aa:2:0:0,"Radio Nacional Villavicencio",p:RTVC
+s:0015:0c7a0000:0001:20aa:2:0:0,"Radio Nacional Fonseca",p:RTVC
+s:0016:0c7a0000:0001:20aa:2:0:0,"Radio Nacional Convención",p:RTVC
+s:0017:0c7a0000:0001:20aa:2:0:0,"Radio Nacional San Jacinto",p:RTVC
+s:0018:0c7a0000:0001:20aa:2:0:0,"Radio Nacional Chaparral",p:RTVC
+s:0001:0c7a8fbc:0001:0001:22:0:0,"RCN TV",p:RCN
+s:0002:0c7a8fbc:0001:0001:22:0:0,"RCN Nuestra Tele Internacional",p:RCN
+s:0003:0c7a8fbc:0001:0001:22:0:0,"NTN 24 Internacional",p:RCN
+s:0004:0c7a8fbc:0001:0001:22:0:0,"RCN Novelas",p:RCN
+s:0005:0c7a8fbc:0001:0001:22:0:0,"RCN Nuestra Tele",p:RCN
+s:02bd:0c7a0000:0191:0001:2:0:0,"Cocktail Lounge"
+s:02be:0c7a0000:0191:0001:2:0:0,"Opéra Plus"
+s:02bf:0c7a0000:0191:0001:2:0:0,"The Chill Lounge"
+s:02c0:0c7a0000:0191:0001:2:0:0,"Jazz Masters"
+s:02c1:0c7a0000:0191:0001:2:0:0,"Rock Alternative"
+s:02c2:0c7a0000:0191:0001:2:0:0,"Nothin' but '90s"
+s:02c3:0c7a0000:0191:0001:2:0:0,"Hard Rock"
+s:02c4:0c7a0000:0191:0001:2:0:0,"Soho 70s"
+s:02c5:0c7a0000:0191:0001:2:0:0,"Everything 80s"
+s:02c6:0c7a0000:0191:0001:2:0:0,"Silk"
+s:02c7:0c7a0000:0191:0001:2:0:0,"Latino Tropical"
+s:02c8:0c7a0000:0191:0001:2:0:0,"Solo para Peques"
+s:02c9:0c7a0000:0191:0001:2:0:0,"Total Hits Brazil"
+s:02ca:0c7a0000:0191:0001:2:0:0,"Rock Anthems"
+s:02cb:0c7a0000:0191:0001:2:0:0,"Jammin'"
+s:02cc:0c7a0000:0191:0001:2:0:0,"Hit List"
+s:02cd:0c7a0000:0191:0001:2:0:0,"Dancefloor Fillers"
+s:02ce:0c7a0000:0191:0001:2:0:0,"Classic R&B"
+s:02cf:0c7a0000:0191:0001:2:0:0,"Popcorn"
+s:02d0:0c7a0000:0191:0001:2:0:0,"Jazz Latino"
+s:02d2:0c7a0000:0191:0001:2:0:0,"Brazilian Pop"
+s:02d3:0c7a0000:0191:0001:2:0:0,"Samba & Pagode"
+s:02d4:0c7a0000:0191:0001:2:0:0,"Rock do Brasil"
+s:02d5:0c7a0000:0191:0001:2:0:0,"New Age"
+s:02d6:0c7a0000:0191:0001:2:0:0,"Rock en Español"
+s:02d7:0c7a0000:0191:0001:2:0:0,"Regional Mexican"
+s:02d8:0c7a0000:0191:0001:2:0:0,"Dance Clubbin'"
+s:02d9:0c7a0000:0191:0001:2:0:0,"Mariachi para Siempre"
+s:02da:0c7a0000:0191:0001:2:0:0,"Big Band"
+s:02db:0c7a0000:0191:0001:2:0:0,"Swinging Standards"
+s:02dc:0c7a0000:0191:0001:2:0:0,"Tango"
+s:02dd:0c7a0000:0191:0001:2:0:0,"Around the World"
+s:02de:0c7a0000:0191:0001:2:0:0,"Classic Masters"
+s:02df:0c7a0000:0191:0001:2:0:0,"Total Hits Italy"
+s:02e0:0c7a0000:0191:0001:2:0:0,"Jukebox Oldies"
+s:02e1:0c7a0000:0191:0001:2:0:0,"Dancehall Sessions"
+s:02e2:0c7a0000:0191:0001:2:0:0,"The Americas"
+s:02e3:0c7a0000:0191:0001:2:0:0,"Latin Lounge"
+s:02e4:0c7a0000:0191:0001:2:0:0,"The Blues"
+s:02e5:0c7a0000:0191:0001:2:0:0,"Pop Classics"
+s:02e6:0c7a0000:0191:0001:2:0:0,"Pop Adult"
+s:02e7:0c7a0000:0191:0001:2:0:0,"Reggaeton"
+s:02e8:0c7a0000:0191:0001:2:0:0,"Indie Classics"
+s:02e9:0c7a0000:0191:0001:2:0:0,"Salsa y Merengue"
+s:02ea:0c7a0000:0191:0001:2:0:0,"Dance Classics"
+s:02eb:0c7a0000:0191:0001:2:0:0,"Today's Latin Pop"
+s:02ec:0c7a0000:0191:0001:2:0:0,"Euro Hits"
+s:02ed:0c7a0000:0191:0001:2:0:0,"Easy Listening"
+s:02ee:0c7a0000:0191:0001:2:0:0,"Romance Latino"
+s:0001:0c7a8fce:0001:ffff:31:0:0,"Telemedellín"
+s:06a5:0c7a8fd0:0001:0001:25:0:0,"ZooMoo Latinoamérica"
+s:17ad:0c7a0000:0bd7:20aa:25:0:0,"Teleislas Channel"
+s:17ae:0c7a0000:0bd7:20aa:25:0:0,"Raizal TV"
+s:0137:0c7a0000:012d:0001:25:0:0,"Canal 7"
+s:0001:0c7a0ff6:0001:0001:25:0:0,"TV Novo Tempo Brasil",p:Novo Tempo
+s:0002:0c7a0ff6:0001:0001:25:0:0,"TV Nuevo Tiempo",p:Novo Tempo
+s:0005:0c7a0ff6:0001:0001:2:0:0,"Rádio Novo Tempo",p:Novo Tempo
+s:0006:0c7a0ff6:0001:0001:2:0:0,"Radio Nuevo Tiempo",p:Novo Tempo
+s:0007:0c7a0ff6:0001:0001:2:0:0,"Radio Nuevo Tiempo Bolivia",p:Novo Tempo
+s:0008:0c7a0ff6:0001:0001:2:0:0,"Radio Nuevo Tiempo Argentina",p:Novo Tempo
+s:0009:0c7a0ff6:0001:0001:2:0:0,"Radio Nuevo Tiempo Perú",p:Novo Tempo
+s:000a:0c7a0ff6:0001:0001:2:0:0,"Radio Nuevo Tiempo Chile",p:Novo Tempo
+s:000b:0c7a0ff6:0001:0001:2:0:0,"Radio Nuevo Tiempo Paraguay",p:Novo Tempo
+s:000c:0c7a0ff6:0001:0001:2:0:0,"Radio Nuevo Tiempo Uruguay",p:Novo Tempo
+s:000d:0c7a0ff6:0001:0001:2:0:0,"Radio Nuevo Tiempo Ecuador",p:Novo Tempo
+s:0002:0c7a8fff:0065:0001:25:0:0,"Film & Arts América Latina",p:AMC Networks International Latin America
+s:0003:0c7a8fff:0065:0001:25:0:0,"El Gourmet Norte",p:AMC Networks International Latin America
+s:0004:0c7a8fff:0065:0001:25:0:0,"AMC México",p:AMC Networks International Latin America
+s:0005:0c7a8fff:0065:0001:25:0:0,"Europa Europa",p:AMC Networks International Latin America
+s:0006:0c7a8fff:0065:0001:25:0:0,"Film & Arts Brasil",p:AMC Networks International Latin America
+s:0007:0c7a8fff:0065:0001:25:0:0,"El Gourmet Sur",p:AMC Networks International Latin America
+s:0008:0c7a8fff:0065:0001:25:0:0,"Film & Arts México",p:AMC Networks International Latin America
+s:0009:0c7a8fff:0065:0001:25:0:0,"AMC Series",p:AMC Networks International Latin America
+s:000a:0c7a8fff:0065:0001:25:0:0,"AMC Series",p:AMC Networks International Latin America
+s:000e:0c7a8fff:0065:0001:25:0:0,"AMC Andina",p:AMC Networks International Latin America
+s:0010:0c7a8fff:0065:0001:25:0:0,"AMC Latin America",p:AMC Networks International Latin America
+s:2009:0c7a0000:0004:0012:22:0:0,"BBC One",p:BFBS
+s:200a:0c7a0000:0004:0012:22:0:0,"CBBC",p:BFBS
+s:200b:0c7a0000:0004:0012:22:0:0,"ITV 1 London",p:BFBS
+s:200d:0c7a0000:0004:0012:22:0:0,"Sky Sports Main Event UK",p:BFBS
+s:200e:0c7a0000:0004:0012:22:0:0,"TNT Sports 1 UK",p:BFBS
+s:200f:0c7a0000:0004:0012:22:0:0,"BFBS Sport",p:BFBS
+s:2010:0c7a0000:0004:0012:22:0:0,"Sky News UK",p:BFBS
+s:2011:0c7a0000:0004:0012:22:0:0,"Channel 4 London Delay",p:BFBS
+s:2012:0c7a0000:0004:0012:22:0:0,"5 Delay",p:BFBS
+s:2013:0c7a0000:0004:0012:22:0:0,"BBC One Delay",p:BFBS
+s:2014:0c7a0000:0004:0012:22:0:0,"BBC Two Delay",p:BFBS
+s:2015:0c7a0000:0004:0012:22:0:0,"ITV 1 Delay",p:BFBS
+s:2016:0c7a0000:0004:0012:22:0:0,"BFBS Extra Delay",p:BFBS
+s:2019:0c7a0000:0004:0012:22:0:0,"BFBS Extra 2",p:BFBS
+s:201a:0c7a0000:0004:0012:22:0:0,"Kantipur TV",p:BFBS
+s:2020:0c7a0000:0004:0012:2:0:0,"BFBS Radio 2",p:BFBS
+s:2022:0c7a0000:0004:0012:2:0:0,"BFBS Christmas",p:BFBS
+s:2023:0c7a0000:0004:0012:2:0:0,"BFBS UK National",p:BFBS
+s:2027:0c7a0000:0004:0012:2:0:0,"BFBS Navy",p:BFBS
+s:2028:0c7a0000:0004:0012:2:0:0,"BFBS Beats",p:BFBS
+s:2029:0c7a0000:0004:0012:2:0:0,"BFBS Gurkha Network",p:BFBS
+s:202a:0c7a0000:0004:0012:2:0:0,"BFBS Edge",p:BFBS
+s:202b:0c7a0000:0004:0012:2:0:0,"BFBS Rewind",p:BFBS
+s:202c:0c7a0000:0004:0012:2:0:0,"BFBS Canada",p:BFBS
+s:202d:0c7a0000:0004:0012:2:0:0,"BFBS Samishran",p:BFBS
+s:202e:0c7a0000:0004:0012:2:0:0,"BFBS Falklands",p:BFBS
+s:202f:0c7a0000:0004:0012:2:0:0,"Falklands Radio",p:BFBS
+s:2030:0c7a0000:0004:0012:2:0:0,"BBC World Service English",p:BFBS
+s:2036:0c7a0000:0004:0012:2:0:0,"BFBS Belize",p:BFBS
+s:0191:0c7a0000:0001:0021:25:0:0,"USA Network Brasil"
+s:0192:0c7a0000:0001:0021:25:0:0,"Studio Universal Brasil"
+s:0193:0c7a0000:0001:0021:25:0:0,"DreamWorks TV Latin America"
+s:0194:0c7a0000:0001:0021:25:0:0,"E! Brasil"
+s:0195:0c7a0000:0001:0021:22:0:0,"Universal Premiere"
+s:0196:0c7a0000:0001:0021:22:0:0,"Universal Reality"
+s:0197:0c7a0000:0001:0021:25:0:0,"Universal TV Brasil"
+s:0198:0c7a0000:0001:0021:25:0:0,"Liga 1 Max"
+s:0199:0c7a0000:0001:0021:25:0:0,"Liga 1 Básico"
+s:0001:0c7a1051:0000:0000:22:0:0,"Angel TV Spanish",p:United Teleports
+s:0002:0c7a1051:0000:0000:25:0:0,"Canal Congreso Colombia",p:United Teleports
+s:0005:0c7a1051:0000:0000:22:0:0,"Ve Plus Panregional",p:United Teleports
+s:0002:0c7a105f:0001:0001:25:0:0,"Pasiones Latinoamérica"
+s:0003:0c7a105f:0001:0001:25:0:0,"Cubavisión Internacional"
+s:0002:0c7a0000:0094:01fd:1:0:0,"TV La Verdad"
