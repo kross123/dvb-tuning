@@ -1,0 +1,1844 @@
+{
+ "format": 1,
+ "about": "The check of terrestrial.xml against the transmitter lists of regulators (information only, never a vote): \"countries\" has one entry per list the check reads, \"feeds\" the state of every terrestrial feed of official sources in this run (the feeds are in the output and the report, dvbgen/official/vote.py). A list of \"countries\" that is also a feed has the same state as its feed (\"feed\": the feed it was read from). Format: docs/sources/cables-terrestrial-official.md, \"terrestrial-official.json\".",
+ "countries": [
+  {
+   "country": "GB",
+   "source": "Ofcom",
+   "page": "https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/transmitter-frequency",
+   "attribution": "Contains Ofcom data (c) Ofcom",
+   "terms": "Ofcom re-use terms: free use with attribution",
+   "date": "2026-12-26T18:09:21Z",
+   "error": null,
+   "feed": "inputs/feeds/terrestrial/gb-ofcom.json",
+   "state": "checked",
+   "official_sites": 1174,
+   "official_channels": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "networks": 99,
+   "our_channels": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "not_official": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    38
+   ],
+   "not_ours": [],
+   "sites": [
+    {
+     "network": "Aberdare (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Angus (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Ashford (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Beacon Hill (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Belmont (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Bilsdale (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Black Hill (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Blaenplwyf (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Bluebell Hill (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Bressay (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Brierley Hill (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Bristol Ilchester Crescent (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Bristol Kings Weston (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Bromsgrove (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Brougher Mountain (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Caldbeck Scotland (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      22,
+      23,
+      25,
+      26,
+      28,
+      30,
+      33
+     ]
+    },
+    {
+     "network": "Caradon Hill (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Carmel (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Chatton (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Chesterfield (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Clacton (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Craigkelly (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Crystal Palace (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Darvel (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Divis (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Dover (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Durris (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Eastbourne (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Eitshal (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Emley Moor (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Fenham (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Fenton (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Guildford (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Hannington (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Haslemere (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Hastings (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Heathfield (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Hemel Hempstead (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Huntshaw Cross (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Idle (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Ivybridge (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Keelylang Hill (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Keighley (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Kilvey Hill (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Knockmore (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Lancaster (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Lark Stoke (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Limavady (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Llanddona (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Malvern (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Margate (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Mendip (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Midhurst (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Moel y Parc (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Nottingham (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Olivers Mount (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Oxford (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Pendle Forest (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Plympton (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Pontop Pike (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Pontypool (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Preseli (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Redruth (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Reigate (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Ridge Hill (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Rosemarkie (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Rosneath HP (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Rosneath VP (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Rouncefall (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Rowridge (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Rowridge VP (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Rumster Forest (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Saddleworth (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Salisbury (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Sandy Heath (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Seagry Court (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Selkirk (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Sheffield (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Sittingbourne Stockers Hill (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Stockland Hill (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Storeton (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      39,
+      42,
+      45
+     ]
+    },
+    {
+     "network": "Sudbury (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Sutton Coldfield (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Tacolneston (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "The Wrekin (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Torosay (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Tunbridge Wells (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Waltham (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Wenvoe (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Whitehawk Hill (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Winter Hill (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Wivenhoe Park (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Worcester (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Wroughton (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    }
+   ]
+  },
+  {
+   "country": "CZ",
+   "source": "ČTÚ",
+   "page": "https://ctu.gov.cz/vyhledavaci-databaze/prehled-televiznich-vysilacu?op=Hledat",
+   "attribution": "Source: ČTÚ (Český telekomunikační úřad)",
+   "terms": "© ČTÚ; ČTÚ open data terms (share, use, cite, also commercially)",
+   "date": "2026-12-26T20:13:17Z",
+   "error": null,
+   "feed": "inputs/feeds/terrestrial/cz-ctu.json",
+   "state": "checked",
+   "official_sites": 280,
+   "official_channels": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+   ],
+   "networks": 30,
+   "our_channels": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "not_official": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    48
+   ],
+   "not_ours": [],
+   "sites": [
+    {
+     "network": "Brno Hady (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Ceske Budejovice (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Decin (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Jablonec Nad Jizerou (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Kamyk Nad Vltavou (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Karlovy Vary (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Klatovy Hurka (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Namest Nad Oslavou (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Ostrava (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Praha (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Praha Mesto (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Svitavy (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Zdar Nad Sazavou (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Zlin (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    }
+   ]
+  },
+  {
+   "country": "FI",
+   "source": "Traficom",
+   "page": "https://opendata.traficom.fi/swagger/ui/index#/TVAsematiedot",
+   "attribution": "Source: Traficom (Finnish Transport and Communications Agency)",
+   "terms": "Traficom open data: free use with attribution",
+   "date": "2026-12-21T23:42:58Z",
+   "error": null,
+   "feed": "terrestrial/fi-traficom.json",
+   "download_error": null,
+   "state": "checked",
+   "official_sites": 229,
+   "official_channels": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "networks": 20,
+   "our_channels": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "not_official": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    21
+   ],
+   "not_ours": [],
+   "sites": []
+  },
+  {
+   "country": "ES",
+   "source": "MTDFP",
+   "page": "https://digital.gob.es/telecomunicaciones-infraestructuras-digitales/areas-interes/espectro-radioelectrico/servicio-radiodifusion-sonora-tv/estaciones-television-digital/estaciones-td-ambito-estatal",
+   "attribution": "Source: Ministerio para la Transformación Digital y de la Función Pública",
+   "terms": "Spanish public sector reuse conditions (Ley 37/2007, datos.gob.es/aviso-legal)",
+   "date": "2026-12-21T23:45:55Z",
+   "error": null,
+   "feed": "terrestrial/es-mtdfp.json",
+   "download_error": null,
+   "state": "checked",
+   "official_sites": 52,
+   "official_channels": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "networks": 54,
+   "our_channels": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "not_official": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "not_ours": [],
+   "sites": [
+    {
+     "network": "A Coruña (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      25,
+      29,
+      37,
+      40
+     ]
+    },
+    {
+     "network": "Albacete (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      37,
+      42,
+      47
+     ]
+    },
+    {
+     "network": "Alicante/Alacant (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      25
+     ]
+    },
+    {
+     "network": "Almería (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      30,
+      34
+     ]
+    },
+    {
+     "network": "Araba/Álava (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      35,
+      45,
+      47
+     ]
+    },
+    {
+     "network": "Asturias (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      25,
+      34,
+      38,
+      43,
+      44,
+      45,
+      46,
+      47
+     ]
+    },
+    {
+     "network": "Badajoz (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      28
+     ]
+    },
+    {
+     "network": "Barcelona (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      44
+     ]
+    },
+    {
+     "network": "Bizkaia (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      35,
+      45,
+      48
+     ]
+    },
+    {
+     "network": "Burgos (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      35
+     ]
+    },
+    {
+     "network": "Cantabria (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      35,
+      44,
+      45
+     ]
+    },
+    {
+     "network": "Castellón/Castelló (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      38
+     ]
+    },
+    {
+     "network": "Ceuta (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Ciudad Real (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      43
+     ]
+    },
+    {
+     "network": "Cuenca (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      36
+     ]
+    },
+    {
+     "network": "Cáceres (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      28,
+      46
+     ]
+    },
+    {
+     "network": "Cádiz (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      23,
+      24,
+      28,
+      30,
+      46
+     ]
+    },
+    {
+     "network": "Córdoba (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      36
+     ]
+    },
+    {
+     "network": "Gipuzkoa (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      35,
+      45,
+      48
+     ]
+    },
+    {
+     "network": "Girona (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      27,
+      30,
+      46
+     ]
+    },
+    {
+     "network": "Granada (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      30,
+      43
+     ]
+    },
+    {
+     "network": "Guadalajara (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      28
+     ]
+    },
+    {
+     "network": "Huelva (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      26,
+      43
+     ]
+    },
+    {
+     "network": "Huesca (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      45
+     ]
+    },
+    {
+     "network": "Illes Balears (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      26
+     ]
+    },
+    {
+     "network": "Jaén (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      42
+     ]
+    },
+    {
+     "network": "La Rioja (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      26,
+      35,
+      38,
+      44,
+      45
+     ]
+    },
+    {
+     "network": "Las Palmas (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      22,
+      30,
+      44
+     ]
+    },
+    {
+     "network": "León (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      33,
+      40,
+      45
+     ]
+    },
+    {
+     "network": "Lleida (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      22,
+      24,
+      45
+     ]
+    },
+    {
+     "network": "Lugo (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      25,
+      29,
+      31,
+      40,
+      46
+     ]
+    },
+    {
+     "network": "Madrid (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      23,
+      38,
+      39
+     ]
+    },
+    {
+     "network": "Melilla (Europe DVB-T)",
+     "missing": [],
+     "extra": []
+    },
+    {
+     "network": "Murcia (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      29
+     ]
+    },
+    {
+     "network": "Málaga (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      34
+     ]
+    },
+    {
+     "network": "Navarra (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      26,
+      45
+     ]
+    },
+    {
+     "network": "Ourense (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      25,
+      36,
+      40
+     ]
+    },
+    {
+     "network": "Palencia (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      23
+     ]
+    },
+    {
+     "network": "Pontevedra (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      25,
+      36,
+      37,
+      40
+     ]
+    },
+    {
+     "network": "Salamanca (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      23
+     ]
+    },
+    {
+     "network": "Santa Cruz de Tenerife (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      40,
+      46
+     ]
+    },
+    {
+     "network": "Segovia (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      24
+     ]
+    },
+    {
+     "network": "Sevilla (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      28,
+      36,
+      37
+     ]
+    },
+    {
+     "network": "Soria (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      41
+     ]
+    },
+    {
+     "network": "Tarragona (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      24,
+      26
+     ]
+    },
+    {
+     "network": "Teruel (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      26,
+      38
+     ]
+    },
+    {
+     "network": "Toledo (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      23,
+      24
+     ]
+    },
+    {
+     "network": "Valencia/València (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      26,
+      29
+     ]
+    },
+    {
+     "network": "Valladolid (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      25
+     ]
+    },
+    {
+     "network": "Zamora (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      36
+     ]
+    },
+    {
+     "network": "Zaragoza (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      31,
+      40,
+      45
+     ]
+    },
+    {
+     "network": "Ávila (Europe DVB-T)",
+     "missing": [],
+     "extra": [
+      21
+     ]
+    }
+   ]
+  }
+ ],
+ "feeds": [
+  {
+   "source": "cz-ctu",
+   "country": "CZ",
+   "state": "read",
+   "date": "2026-12-26T20:13:17Z",
+   "lines": 471,
+   "networks": 280,
+   "check": "CZ"
+  },
+  {
+   "source": "fi-traficom",
+   "country": "FI",
+   "state": "read",
+   "date": "2026-12-21T23:42:58Z",
+   "lines": 527,
+   "networks": 233,
+   "check": "FI"
+  },
+  {
+   "source": "de-dvbt2hd",
+   "country": "DE",
+   "state": "read",
+   "date": "2026-12-21T23:43:08Z",
+   "lines": 581,
+   "networks": 140,
+   "check": null
+  },
+  {
+   "source": "se-teracom",
+   "country": "SE",
+   "state": "read",
+   "date": "2026-12-21T23:45:15Z",
+   "lines": 561,
+   "networks": 560,
+   "check": null
+  },
+  {
+   "source": "es-mtdfp",
+   "country": "ES",
+   "state": "read",
+   "date": "2026-12-21T23:45:55Z",
+   "lines": 723,
+   "networks": 52,
+   "check": "ES"
+  },
+  {
+   "source": "sk-teleoff",
+   "country": "SK",
+   "state": "read",
+   "date": "2026-12-21T23:46:06Z",
+   "lines": 211,
+   "networks": 81,
+   "check": null
+  },
+  {
+   "source": "hu-nmhh",
+   "country": "HU",
+   "state": "read",
+   "date": "2026-12-21T23:46:16Z",
+   "lines": 496,
+   "networks": 107,
+   "check": null
+  },
+  {
+   "source": "nl-rdi",
+   "country": "NL",
+   "state": "read",
+   "date": "2026-12-21T23:46:26Z",
+   "lines": 257,
+   "networks": 51,
+   "check": null
+  },
+  {
+   "source": "es-mtdfpregional",
+   "country": "ES",
+   "state": "read",
+   "date": "2026-12-21T23:47:51Z",
+   "lines": 106,
+   "networks": 50,
+   "check": null
+  },
+  {
+   "source": "pt-meo",
+   "country": "PT",
+   "state": "read",
+   "date": "2026-12-21T23:47:57Z",
+   "lines": 16,
+   "networks": 1,
+   "check": null
+  },
+  {
+   "source": "lt-rrt",
+   "country": "LT",
+   "state": "read",
+   "date": "2026-12-21T23:48:02Z",
+   "lines": 101,
+   "networks": 45,
+   "check": null
+  },
+  {
+   "source": "is-fjarskiptastofa",
+   "country": "IS",
+   "state": "read",
+   "date": "2026-12-21T23:48:07Z",
+   "lines": 59,
+   "networks": 6,
+   "check": null
+  },
+  {
+   "source": "gb-ofcom",
+   "country": "GB",
+   "state": "read",
+   "date": "2026-12-26T18:09:21Z",
+   "lines": 3831,
+   "networks": 1172,
+   "check": "GB"
+  },
+  {
+   "source": "au-acma",
+   "country": "AU",
+   "state": "read",
+   "date": "2026-12-26T18:09:15Z",
+   "lines": 2668,
+   "networks": 593,
+   "check": null
+  },
+  {
+   "source": "at-rtr",
+   "country": "AT",
+   "state": "read",
+   "date": "2026-12-20T03:21:33Z",
+   "lines": 160,
+   "networks": 59,
+   "check": null
+  },
+  {
+   "source": "pl-uke",
+   "country": "PL",
+   "state": "read",
+   "date": "2026-12-21T23:50:10Z",
+   "lines": 554,
+   "networks": 236,
+   "check": null
+  },
+  {
+   "source": "ie-2rn",
+   "country": "IE",
+   "state": "read",
+   "date": "2026-12-21T23:50:30Z",
+   "lines": 132,
+   "networks": 66,
+   "check": null
+  },
+  {
+   "source": "ee-levira",
+   "country": "EE",
+   "state": "read",
+   "date": "2026-12-21T23:50:35Z",
+   "lines": 105,
+   "networks": 34,
+   "check": null
+  },
+  {
+   "source": "nz-rsm",
+   "country": "NZ",
+   "state": "read",
+   "date": "2026-12-21T23:50:40Z",
+   "lines": 132,
+   "networks": 25,
+   "check": null
+  },
+  {
+   "source": "lv-lvrtc",
+   "country": "LV",
+   "state": "read",
+   "date": "2026-12-21T23:50:45Z",
+   "lines": 71,
+   "networks": 21,
+   "check": null
+  },
+  {
+   "source": "ru-rtrs",
+   "country": "RU",
+   "state": "read",
+   "date": "2026-12-21T22:59:26Z",
+   "lines": 9942,
+   "networks": 4982,
+   "check": null
+  },
+  {
+   "source": "ax-artv",
+   "country": "AX",
+   "state": "read",
+   "date": "2026-12-23T00:00:00Z",
+   "lines": 2,
+   "networks": 1,
+   "check": null
+  },
+  {
+   "source": "be-rtbf",
+   "country": "BE",
+   "state": "read",
+   "date": "2026-12-23T00:00:00Z",
+   "lines": 1,
+   "networks": 1,
+   "check": null
+  },
+  {
+   "source": "bg-vivacom",
+   "country": "BG",
+   "state": "read",
+   "date": "2026-12-23T00:00:00Z",
+   "lines": 13,
+   "networks": 12,
+   "check": null
+  },
+  {
+   "source": "by-beltelecom",
+   "country": "BY",
+   "state": "read",
+   "date": "2026-12-23T00:00:00Z",
+   "lines": 284,
+   "networks": 94,
+   "check": null
+  },
+  {
+   "source": "ch-bakom",
+   "country": "CH",
+   "state": "read",
+   "date": "2026-12-26T19:47:27Z",
+   "lines": 4,
+   "networks": 3,
+   "check": null
+  },
+  {
+   "source": "co-ane",
+   "country": "CO",
+   "state": "read",
+   "date": "2026-12-23T00:00:00Z",
+   "lines": 5450,
+   "networks": 1121,
+   "check": null
+  },
+  {
+   "source": "cy-cybc",
+   "country": "CY",
+   "state": "read",
+   "date": "2026-12-26T21:31:03Z",
+   "lines": 4,
+   "networks": 1,
+   "check": null
+  },
+  {
+   "source": "cy-dvbt2",
+   "country": "CY",
+   "state": "read",
+   "date": "2026-12-23T00:00:00Z",
+   "lines": 32,
+   "networks": 3,
+   "check": null
+  },
+  {
+   "source": "dk-digst",
+   "country": "DK",
+   "state": "read",
+   "date": "2026-12-26T18:15:21Z",
+   "lines": 230,
+   "networks": 46,
+   "check": null
+  },
+  {
+   "source": "fr-arcom",
+   "country": "FR",
+   "state": "read",
+   "date": "2026-12-22T00:00:00Z",
+   "lines": 397,
+   "networks": 59,
+   "check": null
+  },
+  {
+   "source": "fr-jorf",
+   "country": "FR",
+   "state": "read",
+   "date": "2026-12-24T09:35:42Z",
+   "lines": 263,
+   "networks": 246,
+   "check": null
+  },
+  {
+   "source": "ge-comcom",
+   "country": "GE",
+   "state": "read",
+   "date": "2026-12-23T00:00:00Z",
+   "lines": 101,
+   "networks": 15,
+   "check": null
+  },
+  {
+   "source": "gi-freeview",
+   "country": "GI",
+   "state": "read",
+   "date": "2026-12-23T00:00:00Z",
+   "lines": 1,
+   "networks": 1,
+   "check": null
+  },
+  {
+   "source": "gr-fek",
+   "country": "GR",
+   "state": "read",
+   "date": "2026-12-23T00:00:00Z",
+   "lines": 220,
+   "networks": 31,
+   "check": null
+  },
+  {
+   "source": "hr-hakom",
+   "country": "HR",
+   "state": "read",
+   "date": "2026-12-22T00:00:00Z",
+   "lines": 20,
+   "networks": 11,
+   "check": null
+  },
+  {
+   "source": "id-komdigi",
+   "country": "ID",
+   "state": "read",
+   "date": "2026-12-24T10:46:36Z",
+   "lines": 1278,
+   "networks": 225,
+   "check": null
+  },
+  {
+   "source": "it-agcom",
+   "country": "IT",
+   "state": "read",
+   "date": "2026-12-23T00:00:00Z",
+   "lines": 534,
+   "networks": 42,
+   "check": null
+  },
+  {
+   "source": "ls-lca",
+   "country": "LS",
+   "state": "read",
+   "date": "2026-12-23T00:00:00Z",
+   "lines": 48,
+   "networks": 11,
+   "check": null
+  },
+  {
+   "source": "lu-ilr",
+   "country": "LU",
+   "state": "read",
+   "date": "2026-12-23T00:00:00Z",
+   "lines": 1,
+   "networks": 1,
+   "check": null
+  },
+  {
+   "source": "ma-haca",
+   "country": "MA",
+   "state": "read",
+   "date": "2026-12-27T01:05:17Z",
+   "lines": 407,
+   "networks": 204,
+   "check": null
+  },
+  {
+   "source": "na-cran",
+   "country": "NA",
+   "state": "read",
+   "date": "2026-12-23T00:00:00Z",
+   "lines": 181,
+   "networks": 68,
+   "check": null
+  },
+  {
+   "source": "no-ntv",
+   "country": "NO",
+   "state": "read",
+   "date": "2026-12-26T22:59:51Z",
+   "lines": 2076,
+   "networks": 788,
+   "check": null
+  },
+  {
+   "source": "ro-radiocom",
+   "country": "RO",
+   "state": "read",
+   "date": "2026-12-26T18:16:08Z",
+   "lines": 228,
+   "networks": 228,
+   "check": null
+  },
+  {
+   "source": "rs-ratel",
+   "country": "RS",
+   "state": "read",
+   "date": "2026-12-23T00:00:00Z",
+   "lines": 84,
+   "networks": 14,
+   "check": null
+  },
+  {
+   "source": "si-rtvslo",
+   "country": "SI",
+   "state": "read",
+   "date": "2026-12-22T00:00:00Z",
+   "lines": 10,
+   "networks": 3,
+   "check": null
+  },
+  {
+   "source": "th-nbtc",
+   "country": "TH",
+   "state": "not delivered",
+   "date": null,
+   "lines": 0,
+   "networks": 0,
+   "check": null
+  },
+  {
+   "source": "tn-ont",
+   "country": "TN",
+   "state": "read",
+   "date": "2026-12-24T14:44:24Z",
+   "lines": 73,
+   "networks": 20,
+   "check": null
+  },
+  {
+   "source": "tw-moda",
+   "country": "TW",
+   "state": "read",
+   "date": "2026-12-23T00:00:00Z",
+   "lines": 6,
+   "networks": 1,
+   "check": null
+  },
+  {
+   "source": "uz-uzdtv",
+   "country": "UZ",
+   "state": "read",
+   "date": "2026-12-26T18:16:19Z",
+   "lines": 88,
+   "networks": 13,
+   "check": null
+  },
+  {
+   "source": "vn-mst",
+   "country": "VN",
+   "state": "read",
+   "date": "2026-12-24T00:00:00Z",
+   "lines": 100,
+   "networks": 6,
+   "check": null
+  },
+  {
+   "source": "xk-ratel",
+   "country": "XK",
+   "state": "read",
+   "date": "2026-12-23T00:00:00Z",
+   "lines": 7,
+   "networks": 1,
+   "check": null
+  },
+  {
+   "source": "za-icasa",
+   "country": "ZA",
+   "state": "read",
+   "date": "2026-12-23T00:00:00Z",
+   "lines": 74,
+   "networks": 10,
+   "check": null
+  },
+  {
+   "source": "zw-baz",
+   "country": "ZW",
+   "state": "read",
+   "date": "2026-12-26T19:48:17Z",
+   "lines": 122,
+   "networks": 49,
+   "check": null
+  }
+ ]
+}
