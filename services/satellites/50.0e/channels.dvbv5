@@ -1,0 +1,22 @@
+# dvb-tuning-services v1: satellite 50.0E, generated 2026-12-27; 2 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json (docs/data/services.md); no PIDs: dvbv5-zap reads them from the PMT with SERVICE_ID
+
+[Türksat promo]
+	SERVICE_ID = 1
+	DELIVERY_SYSTEM = DVBS
+	FREQUENCY = 11198000
+	POLARIZATION = VERTICAL
+	SYMBOL_RATE = 2082000
+	INNER_FEC = 1/2
+	MODULATION = QPSK
+	INVERSION = AUTO
+
+[Türksat promo]
+	SERVICE_ID = 1
+	DELIVERY_SYSTEM = DVBS
+	FREQUENCY = 11614000
+	POLARIZATION = HORIZONTAL
+	SYMBOL_RATE = 2220000
+	INNER_FEC = 1/2
+	MODULATION = QPSK
+	INVERSION = AUTO
