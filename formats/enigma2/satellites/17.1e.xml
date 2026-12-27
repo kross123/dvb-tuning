@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<satellites>
+	<sat name="17.0E C-band Amos 17" flags="1" position="171">
+		<transponder frequency="3757000" symbol_rate="11645000" polarization="0" fec_inner="9" system="1" modulation="2" />
+		<transponder frequency="3846000" symbol_rate="6730000" polarization="3" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="3932000" symbol_rate="1000000" polarization="0" fec_inner="6" system="1" modulation="2" />
+		<transponder frequency="3981000" symbol_rate="2620000" polarization="0" fec_inner="4" system="1" modulation="2" />
+		<transponder frequency="4097000" symbol_rate="1100000" polarization="0" fec_inner="4" system="1" modulation="1" />
+	</sat>
+</satellites>
