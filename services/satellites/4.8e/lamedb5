@@ -1,0 +1,98 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 4.8E, generated 2026-12-27; 15 transponders, 80 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:00300000:00c9:0001,s:11727000:27500000:0:3:48:2:0
+t:00300000:000c:0055,s:11766000:30000000:0:2:48:2:0:1:2:0:2
+t:00300000:00cb:0055,s:11938000:27500000:1:4:48:2:0:1:2:0:2
+t:00300000:0006:0056,s:11996000:27500000:0:3:48:2:0
+t:00300000:107b:0055,s:12073000:30000000:0:2:48:2:0:1:2:0:2
+t:00300000:0010:0055,s:12130000:27500000:1:3:48:2:0
+t:00300000:0065:0001,s:12418000:27500000:0:3:48:2:0
+t:00300000:002e:0055,s:12437000:30000000:1:2:48:2:0:1:2:0:2
+t:00310f52:0001:0001,s:3922000:1415000:2:2:49:2:0:1:1:0:2
+t:00310f58:0000:0000,s:3928000:2083000:2:7:49:2:0:1:1:0:2
+t:00310f5a:0000:0000,s:3930000:1240000:2:2:49:2:0:1:2:0:2
+t:00318f73:0001:0000,s:3955000:1945000:3:7:49:2:0:1:1:0:2
+t:00310000:0142:0bbc,s:4087000:1000000:2:4:49:2:0:1:2:0:2
+t:00310ffe:0001:0001,s:4094000:1551000:2:7:49:2:0:1:1:0:2
+t:00311001:0001:0001,s:4097000:3365000:2:7:49:2:0:1:1:0:2
+s:0005:00300000:00c9:0001:22:0:0,"William Hill TV",p:NEP Connect
+s:0006:00300000:00c9:0001:22:0:0,"William Hill Two",p:NEP Connect
+s:0007:00300000:00c9:0001:22:0:0,"SIS One",p:NEP Connect
+s:0008:00300000:00c9:0001:22:0:0,"SIS Two",p:NEP Connect
+s:0009:00300000:00c9:0001:22:0:0,"SIS Euro Racing",p:NEP Connect
+s:0012:00300000:00c9:0001:22:0:0,"Boyle Sports",p:NEP Connect
+s:005f:00300000:00c9:0001:22:0:0,"SIS Racing Spanish Channel",p:NEP Connect
+s:00a0:00300000:00c9:0001:22:0:0,"Betfred TV 1",p:NEP Connect
+s:00a2:00300000:00c9:0001:22:0:0,"Betfred TV 2",p:NEP Connect
+s:00a3:00300000:00c9:0001:22:0:0,"Betfred TV 3",p:NEP Connect
+s:17d4:00300000:000c:0055:22:0:0,"1+1 Marafon",p:Viasat Ukraina
+s:17d5:00300000:000c:0055:22:0:0,"1+1 Ukraïna",p:Viasat Ukraina
+s:17de:00300000:000c:0055:22:0:0,"TET",p:Viasat Ukraina
+s:17e8:00300000:000c:0055:22:0:0,"2+2",p:Viasat Ukraina
+s:17ef:00300000:000c:0055:22:0:0,"2+2 Marafon",p:Viasat Ukraina
+s:1804:00300000:000c:0055:22:0:0,"Tuso",p:Viasat Ukraina
+s:1806:00300000:000c:0055:22:0:0,"Armiya TV",p:Viasat Ukraina
+s:290e:00300000:00cb:0055:22:0:0,"LRT Lituanica",p:Home 3
+s:299a:00300000:00cb:0055:22:0:0,"Rada",p:Home 3
+s:0fdc:00300000:0006:0056:22:0:0,"God TV Scandinavia"
+s:196e:00300000:107b:0055:25:0:0,"Telekanal STB",p:SES Ukraine
+s:1978:00300000:107b:0055:25:0:0,"ICTV",p:SES Ukraine
+s:1982:00300000:107b:0055:25:0:0,"Novy Kanal",p:SES Ukraine
+s:198c:00300000:107b:0055:22:0:0,"My-Ukraina+",p:SES Ukraine
+s:19a0:00300000:107b:0055:25:0:0,"Oce",p:SES Ukraine
+s:19aa:00300000:107b:0055:25:0:0,"ICTV 2",p:SES Ukraine
+s:19b4:00300000:107b:0055:22:0:0,"Rozpakuy Hit Line",p:SES Ukraine
+s:1d74:00300000:107b:0055:25:0:0,"Galychyna TV",p:SES Ukraine
+s:1d88:00300000:107b:0055:22:0:0,"Pryamyy",p:SES Ukraine
+s:1d97:00300000:107b:0055:22:0:0,"My-Ukraina",p:SES Ukraine
+s:1d9c:00300000:107b:0055:25:0:0,"Espreso TV",p:SES Ukraine
+s:1da6:00300000:107b:0055:22:0:0,"Kyïv TV",p:SES Ukraine
+s:19c8:00300000:0010:0055:2:0:0,"Ukrayinske Radio",p:SES Ukraine
+s:19ca:00300000:0010:0055:2:0:0,"Radio Promin",p:SES Ukraine
+s:19cc:00300000:0010:0055:2:0:0,"Radio Kultura",p:SES Ukraine
+s:19ce:00300000:0010:0055:2:0:0,"Radio Tochka",p:SES Ukraine
+s:19d0:00300000:0010:0055:2:0:0,"Holos Donbasu",p:SES Ukraine
+s:19d7:00300000:0010:0055:2:0:0,"Radio NV",p:SES Ukraine
+s:19e1:00300000:0010:0055:2:0:0,"Armiya FM",p:SES Ukraine
+s:19ff:00300000:0010:0055:2:0:0,"Svitle Radio Emmanuel",p:SES Ukraine
+s:1a09:00300000:0010:0055:1:0:0,"Rozpakuy TV",p:SES Ukraine
+s:1a22:00300000:0010:0055:1:0:0,"Pryamyy",p:SES Ukraine
+s:000d:00300000:0065:0001:25:0:0,"Ladbrokes 1",p:NEP Connect
+s:000e:00300000:0065:0001:25:0:0,"Ladbrokes 2",p:NEP Connect
+s:000f:00300000:0065:0001:25:0:0,"Ladbrokes 3",p:NEP Connect
+s:0010:00300000:0065:0001:25:0:0,"Coral TV 1",p:NEP Connect
+s:0011:00300000:0065:0001:25:0:0,"Coral TV 2",p:NEP Connect
+s:0012:00300000:0065:0001:25:0:0,"Boyle Sports",p:NEP Connect
+s:0013:00300000:0065:0001:25:0:0,"SIS Racing Spanish Channel",p:NEP Connect
+s:0014:00300000:0065:0001:25:0:0,"Betfred TV 1",p:NEP Connect
+s:0015:00300000:0065:0001:25:0:0,"Betfred TV 2",p:NEP Connect
+s:0016:00300000:0065:0001:25:0:0,"Betfred TV 3",p:NEP Connect
+s:0017:00300000:0065:0001:25:0:0,"SIS One",p:NEP Connect
+s:0018:00300000:0065:0001:25:0:0,"SIS Two",p:NEP Connect
+s:1ee7:00300000:002e:0055:25:0:0,"Inter",p:Inter Media Grup
+s:1ee9:00300000:002e:0055:25:0:0,"NTN",p:Inter Media Grup
+s:1eeb:00300000:002e:0055:25:0:0,"Mega",p:Inter Media Grup
+s:1eed:00300000:002e:0055:25:0:0,"K1",p:Inter Media Grup
+s:1ef3:00300000:002e:0055:25:0:0,"Piksel TV",p:Inter Media Grup
+s:1ef5:00300000:002e:0055:25:0:0,"Enter Film",p:Inter Media Grup
+s:1efb:00300000:002e:0055:25:0:0,"Pershiy",p:Inter Media Grup
+s:1efd:00300000:002e:0055:22:0:0,"Suspilne Kultura",p:Inter Media Grup
+s:1f01:00300000:002e:0055:25:0:0,"Suspilne Sport",p:Inter Media Grup
+s:1f03:00300000:002e:0055:25:0:0,"Suspilne Krym",p:Inter Media Grup
+s:1f0e:00300000:002e:0055:31:0:0,"European Racing Channel",p:Inter Media Grup
+s:1f36:00300000:002e:0055:25:0:0,"English Club TV",p:Inter Media Grup
+s:0002:00310f52:0001:0001:22:0:0,"The Wedding Channel"
+s:0001:00310f58:0000:0000:22:0:0,"FUFA TV"
+s:0001:00310f5a:0000:0000:22:0:0,"Global TV"
+s:0001:00318f73:0001:0000:22:0:0,"Resurrection TV"
+s:364d:00310000:0142:0bbc:2:0:0,"BBC World Service English East Africa",p:BBC World Service
+s:364e:00310000:0142:0bbc:2:0:0,"BBC World Service English West Africa",p:BBC World Service
+s:3656:00310000:0142:0bbc:2:0:0,"BBC World Service English News",p:BBC World Service
+s:365c:00310000:0142:0bbc:2:0:0,"BBC World Service Arabic",p:BBC World Service
+s:366a:00310000:0142:0bbc:2:0:0,"BBC Afrique Radio",p:BBC World Service
+s:366b:00310000:0142:0bbc:2:0:0,"BBC Gahuza",p:BBC World Service
+s:366c:00310000:0142:0bbc:2:0:0,"BBC Hausa Rediyo",p:BBC World Service
+s:3683:00310000:0142:0bbc:2:0:0,"BBC World Service Somali",p:BBC World Service
+s:0001:00310ffe:0001:0001:22:0:0,"Wap TV"
+s:0001:00311001:0001:0001:25:0:0,"NTA International"
