@@ -1,0 +1,108 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 9.0E, generated 2026-12-27; 15 transponders, 90 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:005a0000:14b4:009c,s:11785000:27500000:0:2:90:2:0:1:2:0:2
+t:005a0000:0001:0064,s:11823000:27500000:0:3:90:2:0
+t:005a0000:1644:009c,s:11861000:27500000:0:2:90:2:0:1:2:0:2
+t:005a0000:c3aa:009e,s:11881000:30000000:1:3:90:2:0:1:2:0:2
+t:005a0000:170c:009e,s:11900000:27500000:0:2:90:2:0:1:2:0:2
+t:005a0000:c3be:009e,s:11919000:30000000:1:3:90:2:0:1:2:0:2
+t:005a0000:0009:00aa,s:11938000:27500000:0:2:90:2:0:1:2:0:2
+t:005a0000:1838:009e,s:11958000:27500000:1:2:90:2:0:1:2:0:2
+t:005a0000:1900:009c,s:11996000:27500000:1:3:90:2:0
+t:005a0000:1964:009c,s:12015000:27500000:0:2:90:2:0:1:2:0:2
+t:005a0000:19c8:009e,s:12034000:27500000:1:3:90:2:0:1:2:0:2
+t:005a0000:0002:00aa,s:12054000:27500000:0:2:90:2:0:1:2:0:2
+t:005a0000:0008:00aa,s:12169000:27500000:0:2:90:2:0:1:2:0:2
+t:005a0000:1edc:009c,s:12245000:27500000:0:2:90:2:0:1:2:0:2
+t:005a0000:0006:00aa,s:12399000:27500000:0:2:90:2:0:1:2:0:2
+s:00d8:005a0000:14b4:009c:22:0:0,"Comedy Central Deutschland",p:Canal+ Germany
+s:065e:005a0000:0001:0064:2:0:0,"Radio Carrefour ipermercati",p:Skylogic
+s:0668:005a0000:0001:0064:2:0:0,"Radio Carrefour market",p:Skylogic
+s:0712:005a0000:0001:0064:22:0:0,"Sisal TV 1",p:Skylogic
+s:0726:005a0000:0001:0064:22:0:0,"Sisal TV 3",p:Skylogic
+s:0730:005a0000:0001:0064:22:0:0,"Sisal TV 4",p:Skylogic
+s:073a:005a0000:0001:0064:22:0:0,"Sisal TV 5",p:Skylogic
+s:0744:005a0000:0001:0064:22:0:0,"EuroNews Russkiy",p:Skylogic
+s:074e:005a0000:0001:0064:25:0:0,"GoldBet League",p:Skylogic
+s:0762:005a0000:0001:0064:25:0:0,"GoldBet Racing",p:Skylogic
+s:0780:005a0000:0001:0064:22:0:0,"AMC Ukraine",p:Skylogic
+s:00ec:005a0000:1644:009c:22:0:0,"BBC News Europe",p:Canal+ Germany
+s:1388:005a0000:c3aa:009e:25:0:0,"Travel Channel Europe",p:Skydance
+s:13ec:005a0000:c3aa:009e:25:0:0,"HGTV Pan Regional",p:Skydance
+s:1450:005a0000:c3aa:009e:25:0:0,"TLC Balkan",p:Skydance
+s:14b4:005a0000:c3aa:009e:25:0:0,"Discovery Channel Central Europe",p:Skydance
+s:1518:005a0000:c3aa:009e:25:0:0,"Animal Planet Europe",p:Skydance
+s:157c:005a0000:c3aa:009e:25:0:0,"Investigation Discovery Europe",p:Skydance
+s:15e0:005a0000:c3aa:009e:25:0:0,"TLC Pan Regional",p:Skydance
+s:1644:005a0000:c3aa:009e:25:0:0,"Discovery Science Europe",p:Skydance
+s:16a8:005a0000:c3aa:009e:25:0:0,"Food Network EMEA",p:Skydance
+s:170c:005a0000:c3aa:009e:25:0:0,"TLC Pan Regional",p:Skydance
+s:000e:005a0000:170c:009e:25:0:0,"Trace Sport Stars"
+s:000f:005a0000:170c:009e:25:0:0,"Trace Urban"
+s:0017:005a0000:170c:009e:22:0:0,"RTB TV"
+s:0018:005a0000:170c:009e:2:0:0,"RTB Radio"
+s:0019:005a0000:170c:009e:22:0:0,"RTI 1"
+s:001e:005a0000:170c:009e:22:0:0,"Télé Sahel"
+s:0067:005a0000:170c:009e:22:0:0,"JimJam Middle East"
+s:0068:005a0000:170c:009e:22:0:0,"JimJam Europe"
+s:0074:005a0000:170c:009e:22:0:0,"Bénin TV"
+s:0078:005a0000:170c:009e:2:0:0,"AFN The Eagle Atlantic"
+s:0087:005a0000:170c:009e:2:0:0,"AFN The Eagle Aviano"
+s:0088:005a0000:170c:009e:2:0:0,"AFN The Eagle Bavaria"
+s:0089:005a0000:170c:009e:2:0:0,"AFN The Eagle Benelux"
+s:008a:005a0000:170c:009e:2:0:0,"AFN The Eagle Incirlik"
+s:008b:005a0000:170c:009e:2:0:0,"AFN The Eagle Kaiserslautern"
+s:008c:005a0000:170c:009e:2:0:0,"AFN The Eagle Naples"
+s:008d:005a0000:170c:009e:2:0:0,"AFN The Eagle Rota"
+s:008e:005a0000:170c:009e:2:0:0,"AFN The Eagle Souda Bay"
+s:008f:005a0000:170c:009e:2:0:0,"AFN The Eagle Spangdahlem"
+s:0090:005a0000:170c:009e:2:0:0,"AFN The Eagle Stuttgart"
+s:0091:005a0000:170c:009e:2:0:0,"AFN The Eagle Vicenza"
+s:0092:005a0000:170c:009e:2:0:0,"AFN The Eagle Wiesbaden"
+s:0093:005a0000:170c:009e:2:0:0,"AFN The Eagle Bahrain"
+s:0094:005a0000:170c:009e:2:0:0,"AFN The Eagle Sembach"
+s:00e9:005a0000:170c:009e:25:0:0,"EBS"
+s:01b1:005a0000:170c:009e:25:0:0,"EBS+"
+s:17d4:005a0000:c3be:009e:25:0:0,"Cartoon Network Central & Eastern Europe",p:Skydance
+s:1838:005a0000:c3be:009e:25:0:0,"Discovery Channel Hungary",p:Skydance
+s:1900:005a0000:c3be:009e:25:0:0,"Cartoonito Central & Eastern Europe",p:Skydance
+s:1a2c:005a0000:c3be:009e:25:0:0,"Warner TV Czech",p:Skydance
+s:1a90:005a0000:c3be:009e:25:0:0,"Eurosport 1 France",p:Skydance
+s:1af4:005a0000:c3be:009e:25:0:0,"Eurosport 2 France",p:Skydance
+s:0470:005a0000:0009:00aa:22:0:0,"ERT Cosmos",p:Magenta TV
+s:0065:005a0000:1838:009e:25:0:0,"M1"
+s:0066:005a0000:1838:009e:25:0:0,"M2"
+s:0067:005a0000:1838:009e:25:0:0,"Duna TV"
+s:0068:005a0000:1838:009e:25:0:0,"M4 Sport"
+s:0069:005a0000:1838:009e:25:0:0,"Duna World"
+s:006a:005a0000:1838:009e:25:0:0,"M5"
+s:0097:005a0000:1838:009e:2:0:0,"Kossuth Rádió"
+s:0098:005a0000:1838:009e:2:0:0,"Petöfi Rádió"
+s:0099:005a0000:1838:009e:2:0:0,"Bartók Rádió"
+s:009a:005a0000:1838:009e:2:0:0,"Nemzetiségi Rádió"
+s:009b:005a0000:1838:009e:2:0:0,"Parlamenti Rádió"
+s:009c:005a0000:1838:009e:2:0:0,"Dankó Rádió"
+s:009e:005a0000:1838:009e:2:0:0,"Magyar Katolikus Rádió"
+s:00a1:005a0000:1838:009e:2:0:0,"Kossuth Rádió"
+s:00a2:005a0000:1838:009e:2:0:0,"Petöfi Rádió"
+s:00a3:005a0000:1838:009e:2:0:0,"Bartók Rádió"
+s:00a6:005a0000:1838:009e:2:0:0,"Dankó Rádió"
+s:00a7:005a0000:1838:009e:2:0:0,"Kossuth Rádió"
+s:00a8:005a0000:1838:009e:2:0:0,"Dankó Rádió"
+s:026b:005a0000:1900:009c:1:0:0,"CCTV 4 Europe",p:Globecast
+s:026c:005a0000:1900:009c:1:0:0,"CGTN Español",p:Globecast
+s:026d:005a0000:1900:009c:1:0:0,"CGTN Russkij",p:Globecast
+s:026e:005a0000:1900:009c:1:0:0,"CGTN Arabic",p:Globecast
+s:026f:005a0000:1900:009c:1:0:0,"CGTN Documentary",p:Globecast
+s:01a5:005a0000:1964:009c:22:0:0,"Nickelodeon Deutschland",p:Canal+ Germany
+s:00ca:005a0000:19c8:009e:25:0:0,"M6 Suisse",p:Globecast
+s:00cc:005a0000:19c8:009e:25:0:0,"6ter Suisse",p:Globecast
+s:00cd:005a0000:19c8:009e:25:0:0,"W9 Suisse",p:Globecast
+s:0161:005a0000:19c8:009e:1:0:0,"Phoenix InfoNews Channel",p:Globecast
+s:0162:005a0000:19c8:009e:22:0:0,"ORTM 1",p:Globecast
+s:03ed:005a0000:0002:00aa:25:0:0,"Vouli TV",p:Magenta TV
+s:03f4:005a0000:0002:00aa:22:0:0,"4E",p:Magenta TV
+s:03fb:005a0000:0008:00aa:25:0:0,"Magenta TV Promo Channel",p:Magenta TV
+s:0134:005a0000:1edc:009c:22:0:0,"Voxup",p:Canal+ Germany
+s:0428:005a0000:0006:00aa:2:0:0,"Peiraiki Ekklisia 91.2 FM",p:Magenta TV
