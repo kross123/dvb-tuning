@@ -1,0 +1,1269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<locations>
+	<terrestrial name="Russia: channels in use (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:in-use" channelplan="russia" oldnames="Russia (Europe DVB-T/T2)">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" hierarchy_information="0" system="1" plp_id="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="4" hierarchy_information="0" system="1" plp_id="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="2" transmission_mode="6" hierarchy_information="0" system="1" plp_id="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" hierarchy_information="0" system="1" plp_id="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="4" hierarchy_information="0" system="1" plp_id="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" hierarchy_information="0" system="1" plp_id="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" hierarchy_information="0" system="1" plp_id="2" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="2" transmission_mode="6" hierarchy_information="0" system="1" plp_id="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" transmission_mode="6" hierarchy_information="0" system="1" plp_id="1" />
+		<transponder centre_frequency="652000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="810000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Алтайский край, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:altayskiykray" channelplan="russia" oldnames="Russia: Altai Krai, all sites">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Амурская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:amurskayaoblast" channelplan="russia" oldnames="Russia: Amur Oblast, all sites">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Архангельская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:arkhangelskayaoblast" channelplan="russia" oldnames="Russia: Arkhangelsk Oblast, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Астраханская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:astrakhanskayaoblast" channelplan="russia" oldnames="Russia: Astrakhan Oblast, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Белгородская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:belgorodskayaoblast" channelplan="russia" oldnames="Russia: Belgorod Oblast, all sites">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Брянская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:bryanskayaoblast" channelplan="russia" oldnames="Russia: Bryansk Oblast, all sites">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Владимирская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:vladimirskayaoblast" channelplan="russia" oldnames="Russia: Vladimir Oblast, all sites">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Волгоградская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:volgogradskayaoblast" channelplan="russia" oldnames="Russia: Volgograd Oblast, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Вологодская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:vologodskayaoblast" channelplan="russia" oldnames="Russia: Vologda Oblast, all sites">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Воронежская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:voronezhskayaoblast" channelplan="russia" oldnames="Russia: Voronezh Oblast, all sites">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Еврейская автономная область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:evreyskayaavtonomnayaoblast" channelplan="russia" oldnames="Russia: Jewish Autonomous Oblast, all sites">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Забайкальский край, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:zabaykalskiykray" channelplan="russia" oldnames="Russia: Zabaykalsky Krai, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Ивановская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:ivanovskayaoblast" channelplan="russia" oldnames="Russia: Ivanovo Oblast, all sites">
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Иркутская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:irkutskayaoblast" channelplan="russia" oldnames="Russia: Irkutsk Oblast, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Кабардино-Балкарская Республика, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:kabardinobalkarskayarespublika" channelplan="russia" oldnames="Russia: Kabardino-Balkaria, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Калининградская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:kaliningradskayaoblast" channelplan="russia" oldnames="Russia: Kaliningrad Oblast, all sites">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Калужская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:kaluzhskayaoblast" channelplan="russia" oldnames="Russia: Kaluga Oblast, all sites">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Камчатский край, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:kamchatskiykray" channelplan="russia" oldnames="Russia: Kamchatka Krai, all sites">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Карачаево-Черкесская Республика, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:karachaevocherkesskayarespublika" channelplan="russia" oldnames="Russia: Karachay-Cherkessia, all sites">
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Кемеровская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:kemerovskayaoblast" channelplan="russia" oldnames="Russia: Kemerovo Oblast, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Кировская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:kirovskayaoblast" channelplan="russia" oldnames="Russia: Kirov Oblast, all sites">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Костромская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:kostromskayaoblast" channelplan="russia" oldnames="Russia: Kostroma Oblast, all sites">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Краснодарский край, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:krasnodarskiykray" channelplan="russia" oldnames="Russia, Krasnodar: DVB-T/T2|Russia: Krasnodar Krai, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Красноярский край, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:krasnoyarskiykray" channelplan="russia" oldnames="Russia: Krasnoyarsk Krai, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Курганская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:kurganskayaoblast" channelplan="russia" oldnames="Russia: Kurgan Oblast, all sites">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Курская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:kurskayaoblast" channelplan="russia" oldnames="Russia: Kursk Oblast, all sites">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Липецкая область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:lipetskayaoblast" channelplan="russia" oldnames="Russia, Elets: DVB-T/T2|Russia: Lipetsk Oblast, all sites">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Магаданская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:magadanskayaoblast" channelplan="russia" oldnames="Russia: Magadan Oblast, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Москва / Московская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:moskvamoskovskayaoblast" channelplan="russia" oldnames="Russia, Moscow: DVB-T/T2|Russia: Moscow Oblast, all sites">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Мурманская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:murmanskayaoblast" channelplan="russia" oldnames="Russia: Murmansk Oblast, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Ненецкий автономный округ, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:nenetskiyavtonomnyyokrug" channelplan="russia" oldnames="Russia: Nenets Autonomous Okrug, all sites">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Нижегородская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:nizhegorodskayaoblast" channelplan="russia" oldnames="Russia: Nizhny Novgorod Oblast, all sites">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Новгородская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:novgorodskayaoblast" channelplan="russia" oldnames="Russia: Novgorod Oblast, all sites">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Новосибирская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:novosibirskayaoblast" channelplan="russia" oldnames="Russia, Novosibirsk: DVB-T/T2|Russia: Novosibirsk Oblast, all sites">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Омская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:omskayaoblast" channelplan="russia" oldnames="Russia: Omsk Oblast, all sites">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Оренбургская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:orenburgskayaoblast" channelplan="russia" oldnames="Russia: Orenburg Oblast, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Орловская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:orlovskayaoblast" channelplan="russia" oldnames="Russia: Oryol Oblast, all sites">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Пензенская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:penzenskayaoblast" channelplan="russia" oldnames="Russia: Penza Oblast, all sites">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Пермский край, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:permskiykray" channelplan="russia" oldnames="Russia: Perm Krai, all sites">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Приморский край, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:primorskiykray" channelplan="russia" oldnames="Russia: Primorsky Krai, all sites">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Псковская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:pskovskayaoblast" channelplan="russia" oldnames="Russia: Pskov Oblast, all sites">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Республика Адыгея, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:respublikaadygeya" channelplan="russia" oldnames="Russia: Adygea, all sites">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Республика Алтай, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:respublikaaltay" channelplan="russia" oldnames="Russia: Altai Republic, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Республика Башкортостан, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:respublikabashkortostan" channelplan="russia" oldnames="Russia: Bashkortostan, all sites">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Республика Бурятия, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:respublikaburyatiya" channelplan="russia" oldnames="Russia: Buryatia, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="652000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Республика Дагестан, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:respublikadagestan" channelplan="russia" oldnames="Russia: Dagestan, all sites">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Республика Ингушетия, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:respublikaingushetiya" channelplan="russia" oldnames="Russia: Ingushetia, all sites">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Республика Калмыкия, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:respublikakalmykiya" channelplan="russia" oldnames="Russia: Kalmykia, all sites">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Республика Карелия, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:respublikakareliya" channelplan="russia" oldnames="Russia: Karelia, all sites">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Республика Коми, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:respublikakomi" channelplan="russia" oldnames="Russia: Komi, all sites">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Республика Марий Эл, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:respublikamariyel" channelplan="russia" oldnames="Russia: Mari El, all sites">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Республика Мордовия, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:respublikamordoviya" channelplan="russia" oldnames="Russia: Mordovia, all sites">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Республика Саха (Якутия), all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:respublikasakhayakutiya" channelplan="russia" oldnames="Russia: Sakha (Yakutia), all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Республика Северная Осетия-Алания, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:respublikasevernayaosetiyaalaniyaallsite" channelplan="russia" oldnames="Russia: North Ossetia-Alania, all sites">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Республика Татарстан, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:respublikatatarstan" channelplan="russia" oldnames="Russia, Kazan': DVB-T/T2|Russia: Tatarstan, all sites">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Республика Тыва, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:respublikatyva" channelplan="russia" oldnames="Russia: Tuva, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Республика Хакасия, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:respublikakhakasiya" channelplan="russia" oldnames="Russia: Khakassia, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Ростовская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:rostovskayaoblast" channelplan="russia" oldnames="Russia, Volgodonsk: DVB-T/T2|Russia: Rostov Oblast, all sites">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Рязанская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:ryazanskayaoblast" channelplan="russia" oldnames="Russia: Ryazan Oblast, all sites">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Самарская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:samarskayaoblast" channelplan="russia" oldnames="Russia: Samara Oblast, all sites">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Санкт-Петербург / Ленинградская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:sanktpeterburgleningradskayaoblastallsit" channelplan="russia" oldnames="Russia: Leningrad Oblast, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Саратовская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:saratovskayaoblast" channelplan="russia">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Сахалинская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:sakhalinskayaoblast" channelplan="russia" oldnames="Russia: Sakhalin Oblast, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Свердловская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:sverdlovskayaoblast" channelplan="russia" oldnames="Russia: Sverdlovsk Oblast, all sites">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Смоленская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:smolenskayaoblast" channelplan="russia" oldnames="Russia: Smolensk Oblast, all sites">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Ставропольский край, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:stavropolskiykray" channelplan="russia" oldnames="Russia: Stavropol Krai, all sites">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Тамбовская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:tambovskayaoblast" channelplan="russia" oldnames="Russia: Tambov Oblast, all sites">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Тверская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:tverskayaoblast" channelplan="russia" oldnames="Russia: Tver Oblast, all sites">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Томская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:tomskayaoblast" channelplan="russia" oldnames="Russia: Tomsk Oblast, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Тульская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:tulskayaoblast" channelplan="russia" oldnames="Russia: Tula Oblast, all sites">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Тюменская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:tyumenskayaoblast" channelplan="russia" oldnames="Russia: Tyumen Oblast, all sites">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Удмуртская Республика, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:udmurtskayarespublika" channelplan="russia" oldnames="Russia: Udmurtia, all sites">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Ульяновская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:ulyanovskayaoblast" channelplan="russia" oldnames="Russia: Ulyanovsk Oblast, all sites">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Хабаровский край, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:khabarovskiykray" channelplan="russia" oldnames="Russia: Khabarovsk Krai, all sites">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Ханты-Мансийский автономный округ, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:khantymansiyskiyavtonomnyyokrug" channelplan="russia" oldnames="Russia: Khanty-Mansi Autonomous Okrug, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="810000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Челябинская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:chelyabinskayaoblast" channelplan="russia" oldnames="Russia: Chelyabinsk Oblast, all sites">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Чеченская Республика, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:chechenskayarespublika" channelplan="russia" oldnames="Russia: Chechnya, all sites">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Чувашская Республика, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:chuvashskayarespublika" channelplan="russia" oldnames="Russia: Chuvashia, all sites">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Чукотский автономный округ, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:chukotskiyavtonomnyyokrug" channelplan="russia" oldnames="Russia: Chukotka, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Ямало-Ненецкий автономный округ, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:yamalonenetskiyavtonomnyyokrug" channelplan="russia" oldnames="Russia: Yamalo-Nenets Autonomous Okrug, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: Ярославская область, all sites (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:area:yaroslavskayaoblast" channelplan="russia" oldnames="Russia: Yaroslavl Oblast, all sites">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" system="1" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" system="1" />
+	</terrestrial>
+	<terrestrial name="Russia: all possible channels (Europe DVB-T)" flags="5" countrycode="RUS" id="ru:possible" channelplan="russia">
+		<transponder centre_frequency="178000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="186000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="194000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="202000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="210000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="218000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="226000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="738000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="746000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="794000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="802000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="810000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="818000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="826000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="834000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="842000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="850000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="858000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+</locations>
