@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<satellites>
+	<sat name="99.1W Ku-band Galaxy 16 &amp; T11/T14" flags="1" position="-991">
+		<transponder frequency="11760000" symbol_rate="30000000" polarization="0" fec_inner="4" system="1" modulation="2" />
+		<transponder frequency="11806000" symbol_rate="2390000" polarization="0" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="11880000" symbol_rate="32720000" polarization="0" fec_inner="3" system="1" modulation="2" />
+		<transponder frequency="12017000" symbol_rate="290000" polarization="1" fec_inner="2" system="0" modulation="1" />
+		<transponder frequency="12022000" symbol_rate="2275000" polarization="1" fec_inner="3" system="1" modulation="1" />
+		<transponder frequency="12027000" symbol_rate="290000" polarization="1" fec_inner="3" system="0" modulation="1" />
+		<transponder frequency="12028000" symbol_rate="185000" polarization="1" fec_inner="3" system="1" modulation="1" />
+		<transponder frequency="12140000" symbol_rate="30000000" polarization="1" fec_inner="3" system="1" modulation="2" />
+	</sat>
+</satellites>
