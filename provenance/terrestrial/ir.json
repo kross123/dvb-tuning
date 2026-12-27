@@ -1,0 +1,22 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "terrestrial",
+ "code": "ir",
+ "networks": [
+  {"key": "IR-kermanshah", "name": "Kermanshah", "changed": {"dtv-scan-tables": {"date": "2026-07-01"}}, "lines": [
+   {"line": "490 MHz 8 MHz DVB-T QAM64 hierarchy none", "sources": ["dtv-scan-tables"], "fields": {"plp_id": []}},
+   {"line": "538 MHz 8 MHz DVB-T QAM64 hierarchy none", "sources": ["dtv-scan-tables"], "fields": {"plp_id": []}},
+   {"line": "586 MHz 8 MHz DVB-T QAM64 hierarchy none", "sources": ["dtv-scan-tables"], "fields": {"plp_id": []}}
+  ]},
+  {"key": "IR-tehran", "name": "Tehran", "changed": {"dtv-scan-tables": {"date": "2026-11-24"}}, "lines": [
+   {"line": "482 MHz 8 MHz DVB-T QAM64 hierarchy none", "sources": ["dtv-scan-tables"], "fields": {"plp_id": []}},
+   {"line": "506 MHz 8 MHz DVB-T QAM64 hierarchy none", "sources": ["dtv-scan-tables"], "fields": {"plp_id": []}},
+   {"line": "530 MHz 8 MHz DVB-T QAM64 hierarchy none", "sources": ["dtv-scan-tables"], "fields": {"plp_id": []}},
+   {"line": "554 MHz 8 MHz DVB-T QAM64 hierarchy none", "sources": ["dtv-scan-tables"], "fields": {"plp_id": []}},
+   {"line": "602 MHz 8 MHz DVB-T QAM64 hierarchy none", "sources": ["dtv-scan-tables"], "fields": {"plp_id": []}},
+   {"line": "674 MHz 8 MHz DVB-T QAM64 hierarchy none", "sources": ["dtv-scan-tables"], "fields": {"plp_id": []}}
+  ]}
+ ]
+}
