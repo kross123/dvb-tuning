@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<satellites>
+	<sat name="30.5E Arabsat 5A/6A" flags="1" position="305">
+		<transponder frequency="10896000" symbol_rate="4440000" polarization="0" fec_inner="3" system="1" modulation="1" />
+		<transponder frequency="10901000" symbol_rate="2600000" polarization="0" fec_inner="3" system="0" modulation="1" />
+		<transponder frequency="11080000" symbol_rate="3200000" polarization="1" fec_inner="4" system="1" modulation="2" />
+		<transponder frequency="11118000" symbol_rate="2000000" polarization="0" fec_inner="4" system="1" modulation="2" />
+		<transponder frequency="11121000" symbol_rate="2400000" polarization="0" fec_inner="4" system="1" modulation="2" />
+		<transponder frequency="11130000" symbol_rate="6200000" polarization="1" fec_inner="1" system="1" modulation="1" />
+		<transponder frequency="11142000" symbol_rate="2960000" polarization="0" fec_inner="1" system="0" modulation="1" />
+		<transponder frequency="11166000" symbol_rate="4000000" polarization="1" fec_inner="6" system="1" modulation="1" />
+		<transponder frequency="11185000" symbol_rate="4080000" polarization="1" fec_inner="2" system="1" modulation="2" />
+		<transponder frequency="11341000" symbol_rate="17000000" polarization="0" fec_inner="3" system="0" modulation="1" />
+		<transponder frequency="11354000" symbol_rate="3133000" polarization="0" fec_inner="3" system="0" modulation="1" />
+		<transponder frequency="11415000" symbol_rate="6250000" polarization="0" fec_inner="4" system="1" modulation="2" />
+		<transponder frequency="11421000" symbol_rate="4000000" polarization="0" fec_inner="4" system="1" modulation="2" />
+		<transponder frequency="11427000" symbol_rate="6250000" polarization="0" fec_inner="4" system="1" modulation="2" />
+		<transponder frequency="11434000" symbol_rate="4000000" polarization="0" fec_inner="4" system="1" modulation="2" />
+		<transponder frequency="11678000" symbol_rate="2800000" polarization="0" fec_inner="3" system="1" modulation="2" />
+		<transponder frequency="11679000" symbol_rate="2850000" polarization="1" fec_inner="3" system="1" modulation="2" />
+		<transponder frequency="12729000" symbol_rate="1666000" polarization="1" fec_inner="3" system="1" modulation="2" />
+	</sat>
+</satellites>
