@@ -1,0 +1,28 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "78.8w",
+ "satellites": [
+  {"position": -788, "name": "78.8W Sky Mexico 1", "changed": {"lyngsat": {"date": "2026-08-16"}}, "lines": [
+   {"line": "11720 H 30000 DVB-S2 QPSK 4/5", "frequency": 11720000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11740 V 30000 DVB-S2 QPSK 4/5", "frequency": 11740000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11760 H 30000 DVB-S2 QPSK 4/5", "frequency": 11760000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11800 H 30000 DVB-S2 QPSK 4/5", "frequency": 11800000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11820 V 30000 DVB-S2 QPSK 4/5", "frequency": 11820000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11840 H 30000 DVB-S2 QPSK 4/5", "frequency": 11840000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11900 V 30000 DVB-S2 QPSK 4/5", "frequency": 11900000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11940 V 30000 DVB-S2 QPSK 4/5", "frequency": 11940000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11960 H 30000 DVB-S QPSK 3/4", "frequency": 11960000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11980 V 30000 DVB-S QPSK 3/4", "frequency": 11980000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12000 H 30000 DVB-S2 QPSK 4/5", "frequency": 12000000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12020 V 30000 DVB-S2 QPSK 4/5", "frequency": 12020000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12040 H 30000 DVB-S2 QPSK 4/5", "frequency": 12040000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12120 H 30000 DVB-S2 QPSK 4/5", "frequency": 12120000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12140 V 30000 DVB-S2 QPSK 4/5", "frequency": 12140000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12160 H 30000 DVB-S QPSK 3/4", "frequency": 12160000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12180 V 30000 DVB-S2 QPSK 4/5", "frequency": 12180000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
