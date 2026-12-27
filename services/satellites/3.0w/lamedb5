@@ -1,0 +1,22 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 3.0W, generated 2026-12-27; 2 transponders, 17 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:0df10000:00b0:2000,s:4114000:3333000:1:7:-31:2:0:1:1:0:2
+t:0df10000:0007:0001,s:4157000:45000000:0:8:-31:2:0:1:1:0:2
+s:0001:0df10000:00b0:2000:1:0:0,"Rede Mundial Africa"
+s:23f0:0df10000:0007:0001:31:0:0,"ESPN 2 US",p:CruiseSat
+s:23f1:0df10000:0007:0001:31:0:0,"ESPNU",p:CruiseSat
+s:2456:0df10000:0007:0001:31:0:0,"CruiseSat promo",p:CruiseSat
+s:2457:0df10000:0007:0001:31:0:0,"Rai 1",p:CruiseSat
+s:2487:0df10000:0007:0001:31:0:0,"National Geographic East",p:CruiseSat
+s:2488:0df10000:0007:0001:31:0:0,"National Geographic Wild",p:CruiseSat
+s:24cc:0df10000:0007:0001:31:0:0,"MS Now",p:CruiseSat
+s:24cd:0df10000:0007:0001:31:0:0,"CNBC promo",p:CruiseSat
+s:2b04:0df10000:0007:0001:31:0:0,"CBS News",p:CruiseSat
+s:2b09:0df10000:0007:0001:31:0:0,"Nickelodeon East",p:CruiseSat
+s:2b0a:0df10000:0007:0001:31:0:0,"Sky News International",p:CruiseSat
+s:2b0b:0df10000:0007:0001:31:0:0,"Sky Sports News",p:CruiseSat
+s:2b10:0df10000:0007:0001:31:0:0,"SEC Network",p:CruiseSat
+s:2c25:0df10000:0007:0001:31:0:0,"RTL Deutschland",p:CruiseSat
+s:2c56:0df10000:0007:0001:31:0:0,"TVE Internacional América",p:CruiseSat
+s:4e17:0df10000:0007:0001:31:0:0,"GMA Pinoy TV USA & Canada",p:CruiseSat
