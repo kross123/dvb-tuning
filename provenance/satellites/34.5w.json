@@ -1,0 +1,29 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "34.5w",
+ "satellites": [
+  {"position": -346, "name": "34.5W C-band Intelsat 35e", "changed": {"lyngsat": {"date": "2026-12-17"}}, "lines": [
+   {"line": "3843 R 4811 DVB-S2 8PSK 5/6", "frequency": 3843000, "symbol_rate": 4811000, "sources": ["lyngsat"]},
+   {"line": "3865 R 3750 DVB-S2 8PSK 3/4", "frequency": 3865000, "symbol_rate": 3750000, "sources": ["lyngsat"]},
+   {"line": "4126 L 11000 DVB-S2 QPSK 1/2", "frequency": 4126000, "symbol_rate": 11000000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}, "disputed": {"system": [{"value": "DVB-S2", "weight": 1.5, "sources": ["lyngsat"]}, {"value": "DVB-S", "weight": 1.0, "sources": ["kingofsat"]}]}},
+   {"line": "4132 R 30000 DVB-S2 QPSK 3/4", "frequency": 4132000, "symbol_rate": 30000000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}}
+  ]},
+  {"position": -345, "name": "34.5W Ku-band Intelsat 35e", "changed": {"lyngsat": {"date": "2026-11-22"}}, "lines": [
+   {"line": "10980 H 45000 DVB-S2 QPSK 1/2", "frequency": 10980000, "symbol_rate": 45000000, "sources": ["lyngsat"]},
+   {"line": "11018 H 7500 DVB-S2 QPSK 5/6", "frequency": 11018000, "symbol_rate": 7500000, "sources": ["lyngsat"]},
+   {"line": "11100 V 45000 DVB-S2 8PSK 3/4", "frequency": 11100000, "symbol_rate": 45000000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "11180 V 10000 DVB-S2 8PSK 2/3", "frequency": 11180000, "symbol_rate": 10000000, "sources": ["lyngsat"]},
+   {"line": "11485 H 45000 DVB-S2 8PSK 2/3", "frequency": 11485000, "symbol_rate": 45000000, "sources": ["lyngsat"]},
+   {"line": "11525 V 12333 DVB-S2 8PSK 3/4", "frequency": 11525000, "symbol_rate": 12333000, "sources": ["kingofsat", "lyngsat", "settings-openpli-community"], "fields": {"pls_mode": ["lyngsat", "settings-openpli-community"], "pls_code": ["lyngsat", "settings-openpli-community"]}},
+   {"line": "11543 V 1500 DVB-S2 QPSK 2/3", "frequency": 11543000, "symbol_rate": 1500000, "sources": ["kingofsat", "lyngsat", "settings-openpli-community"], "fields": {"pls_mode": ["lyngsat", "settings-openpli-community"], "pls_code": ["lyngsat", "settings-openpli-community"]}},
+   {"line": "11545 H 45000 DVB-S2 8PSK 2/3", "frequency": 11545000, "symbol_rate": 45000000, "sources": ["lyngsat"]},
+   {"line": "11558 H 19050 DVB-S2 QPSK auto", "frequency": 11558000, "symbol_rate": 19050000, "sources": ["lyngsat", "settings-openpli-community"], "disputed": {"modulation": [{"value": "QPSK", "weight": 1.5, "sources": ["lyngsat"]}, {"value": "8PSK", "weight": 1.5, "sources": ["settings-openpli-community"]}]}, "tie_break": {"modulation": "lyngsat"}},
+   {"line": "11595 H 30000 DVB-S2 8PSK 3/4", "frequency": 11595000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11635 H 30000 DVB-S2 8PSK 3/4", "frequency": 11635000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11675 H 30000 DVB-S2 8PSK 3/4", "frequency": 11675000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
