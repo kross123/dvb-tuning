@@ -1,0 +1,37 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 54.9E, generated 2026-12-27; 3 transponders, 31 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:02250000:000f:0100,s:11276000:8333000:0:3:549:2:0:1:1:0:2
+t:02250000:0009:0001,s:11276000:10858000:1:1:549:2:0
+t:02250000:000d:0001,s:11385000:30000000:0:1:549:2:0:1:1:0:2
+s:2343:02250000:000f:0100:22:0:0,"TeleMag"
+s:0001:02250000:0009:0001:2:0:0,"Dorognoe FM",p:Gazprom Space Systems
+s:0002:02250000:0009:0001:2:0:0,"Radio Chanson",p:Gazprom Space Systems
+s:0003:02250000:0009:0001:2:0:0,"Europa Plus",p:Gazprom Space Systems
+s:0004:02250000:0009:0001:2:0:0,"Radio 7",p:Gazprom Space Systems
+s:0005:02250000:0009:0001:2:0:0,"Studio 21",p:Gazprom Space Systems
+s:0006:02250000:0009:0001:2:0:0,"Retro FM Rossiya",p:Gazprom Space Systems
+s:0007:02250000:0009:0001:2:0:0,"Kazak FM",p:Gazprom Space Systems
+s:0008:02250000:0009:0001:2:0:0,"Pervoe Radio",p:Gazprom Space Systems
+s:0009:02250000:0009:0001:2:0:0,"Radio 7 Tyumen",p:Gazprom Space Systems
+s:000a:02250000:0009:0001:2:0:0,"Radio VERA Tyumen",p:Gazprom Space Systems
+s:000b:02250000:0009:0001:2:0:0,"Tavria",p:Gazprom Space Systems
+s:000c:02250000:0009:0001:2:0:0,"Love Radio Tyumen",p:Gazprom Space Systems
+s:000d:02250000:0009:0001:2:0:0,"Radio Zvezda",p:Gazprom Space Systems
+s:000e:02250000:0009:0001:2:0:0,"Radio VERA",p:Gazprom Space Systems
+s:000f:02250000:0009:0001:2:0:0,"Radio Komsomolskaya Pravda",p:Gazprom Space Systems
+s:0010:02250000:0009:0001:22:0:0,"Schelkovskoe TV",p:Gazprom Space Systems
+s:0011:02250000:0009:0001:2:0:0,"Radio Record",p:Gazprom Space Systems
+s:0012:02250000:0009:0001:22:0:0,"Fon Music",p:Gazprom Space Systems
+s:0007:02250000:000d:0001:22:0:0,"Solntse +2",p:Gazprom Space Systems
+s:0008:02250000:000d:0001:22:0:0,"U +2",p:Gazprom Space Systems
+s:0009:02250000:000d:0001:22:0:0,"Krim 24",p:Gazprom Space Systems
+s:000a:02250000:000d:0001:22:0:0,"1 Krim",p:Gazprom Space Systems
+s:000b:02250000:000d:0001:2:0:0,"Radio More",p:Gazprom Space Systems
+s:000c:02250000:000d:0001:2:0:0,"Radio Krim",p:Gazprom Space Systems
+s:000d:02250000:000d:0001:22:0:0,"STS Love",p:Gazprom Space Systems
+s:000e:02250000:000d:0001:22:0:0,"STS Love +2",p:Gazprom Space Systems
+s:000f:02250000:000d:0001:22:0:0,"Che!",p:Gazprom Space Systems
+s:0010:02250000:000d:0001:22:0:0,"Che! +2",p:Gazprom Space Systems
+s:0012:02250000:000d:0001:2:0:0,"Militseyskaya Volna",p:Gazprom Space Systems
+s:0014:02250000:000d:0001:22:0:0,"Krasnaya Liniya",p:Gazprom Space Systems
