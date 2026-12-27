@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:24:00 [UTC], commit c08162d3e11eed556eeca48489ac97d74afa70f2
+-->
+<satellites>
+	<sat name="77.0W QuetzSat 1" flags="1" position="-770">
+		<transponder frequency="12239000" symbol_rate="22000000" polarization="2" fec_inner="4" system="1" modulation="2" />
+		<transponder frequency="12253000" symbol_rate="20000000" polarization="3" fec_inner="5" system="0" modulation="1" />
+		<transponder frequency="12276000" symbol_rate="10500000" polarization="3" fec_inner="3" system="1" modulation="2" />
+		<transponder frequency="12297000" symbol_rate="20000000" polarization="2" fec_inner="5" system="0" modulation="1" />
+		<transponder frequency="12311000" symbol_rate="22000000" polarization="3" fec_inner="4" system="1" modulation="2" />
+		<transponder frequency="12399000" symbol_rate="20000000" polarization="3" fec_inner="5" system="0" modulation="1" />
+		<transponder frequency="12428000" symbol_rate="20000000" polarization="3" fec_inner="5" system="0" modulation="1" />
+		<transponder frequency="12472000" symbol_rate="20000000" polarization="2" fec_inner="5" system="0" modulation="1" />
+		<transponder frequency="12486000" symbol_rate="20000000" polarization="3" fec_inner="4" system="0" modulation="1" />
+		<transponder frequency="12530000" symbol_rate="22500000" polarization="2" fec_inner="4" system="1" modulation="2" />
+		<transponder frequency="12545000" symbol_rate="22500000" polarization="3" fec_inner="4" system="1" modulation="2" />
+		<transponder frequency="12603000" symbol_rate="22500000" polarization="3" fec_inner="4" system="1" modulation="2" />
+		<transponder frequency="12661000" symbol_rate="20000000" polarization="3" fec_inner="5" system="0" modulation="1" />
+	</sat>
+</satellites>
