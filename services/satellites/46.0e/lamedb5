@@ -1,0 +1,49 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 46.0E, generated 2026-12-27; 6 transponders, 40 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:01ccab10:0001:0000,s:11024000:12700000:1:4:460:2:0:1:2:0:2
+t:01cc2b40:0001:0001,s:11072000:2500000:0:3:460:2:0:1:2:0:2
+t:01cc2b55:0000:0000,s:11093000:30000000:0:4:460:2:0:1:2:0:2
+t:01cd0000:0002:0002,s:3841000:746000:0:1:461:2:0:1:1:0:2
+t:01cd8f99:0000:0000,s:3993000:1424000:1:7:461:2:0:1:2:0:2
+t:01cd0000:1000:2000,s:4132000:1843000:1:4:461:2:0:1:1:0:2
+s:0001:01ccab10:0001:0000:25:0:0,"ARB",p:ARB Media Qrup
+s:0002:01ccab10:0001:0000:25:0:0,"ARB 24",p:ARB Media Qrup
+s:0003:01ccab10:0001:0000:25:0:0,"ARB Günes",p:ARB Media Qrup
+s:0004:01ccab10:0001:0000:25:0:0,"Start TV",p:ARB Media Qrup
+s:0005:01ccab10:0001:0000:2:0:0,"Kepez FM",p:ARB Media Qrup
+s:0015:01cc2b40:0001:0001:25:0:0,"Wasat TV"
+s:0001:01cc2b55:0000:0000:25:0:0,"1 TV",p:Georgian mux
+s:0002:01cc2b55:0000:0000:25:0:0,"Ajara TV",p:Georgian mux
+s:0003:01cc2b55:0000:0000:25:0:0,"Imedi TV",p:Georgian mux
+s:0004:01cc2b55:0000:0000:22:0:0,"GDS TV",p:Georgian mux
+s:0006:01cc2b55:0000:0000:25:0:0,"TV Pirveli",p:Georgian mux
+s:000b:01cc2b55:0000:0000:25:0:0,"Rustavi 2",p:Georgian mux
+s:000d:01cc2b55:0000:0000:22:0:0,"Comedy TV",p:Georgian mux
+s:000e:01cc2b55:0000:0000:25:0:0,"Pos TV",p:Georgian mux
+s:000f:01cc2b55:0000:0000:22:0:0,"Region News",p:Georgian mux
+s:0011:01cc2b55:0000:0000:22:0:0,"Palitra News",p:Georgian mux
+s:0014:01cc2b55:0000:0000:25:0:0,"Haber Global",p:Georgian mux
+s:0015:01cc2b55:0000:0000:25:0:0,"AnewZ",p:Georgian mux
+s:0016:01cc2b55:0000:0000:22:0:0,"AZTV 1",p:Georgian mux
+s:0017:01cc2b55:0000:0000:22:0:0,"Apostrof TV",p:Georgian mux
+s:0018:01cc2b55:0000:0000:25:0:0,"Baku TV",p:Georgian mux
+s:001d:01cc2b55:0000:0000:2:0:0,"Radio Imedi",p:Georgian mux
+s:001e:01cc2b55:0000:0000:2:0:0,"Radio Iveria",p:Georgian mux
+s:001f:01cc2b55:0000:0000:2:0:0,"Georgia Radio",p:Georgian mux
+s:0021:01cc2b55:0000:0000:2:0:0,"Radio Ajara",p:Georgian mux
+s:0022:01cc2b55:0000:0000:2:0:0,"Radio Maestro",p:Georgian mux
+s:0024:01cc2b55:0000:0000:22:0:0,"Marao TV",p:Georgian mux
+s:0027:01cc2b55:0000:0000:25:0:0,"Azercosmos promo",p:Georgian mux
+s:0001:01cd0000:0002:0002:2:0:0,"Radio 47"
+s:0001:01cd8f99:0000:0000:2:0:0,"Milele FM",p:Kenyan mux
+s:0002:01cd8f99:0000:0000:2:0:0,"Kameme FM",p:Kenyan mux
+s:0003:01cd8f99:0000:0000:2:0:0,"Meru FM",p:Kenyan mux
+s:0004:01cd8f99:0000:0000:2:0:0,"Mayian FM",p:Kenyan mux
+s:0005:01cd8f99:0000:0000:2:0:0,"Emoo FM",p:Kenyan mux
+s:0006:01cd8f99:0000:0000:2:0:0,"Msenangu FM",p:Kenyan mux
+s:0007:01cd8f99:0000:0000:2:0:0,"Galaxy FM",p:Kenyan mux
+s:0001:01cd0000:1000:2000:22:0:0,"Clouds TV"
+s:0002:01cd0000:1000:2000:2:0:0,"Clouds FM"
+s:0003:01cd0000:1000:2000:2:0:0,"Choice FM"
+s:0004:01cd0000:1000:2000:2:0:0,"Radio Safina"
