@@ -1,0 +1,163 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:20 UTC",
+ "old_created": "Sunday, 27th of December 2026 21:33:00 [UTC]",
+ "new_created": "Sunday, 27th of December 2026 22:20:00 [UTC]",
+ "summary": "9 satellites changed: 4 new, 1 changed transponders on Amazonas 3/5/Nexus 61.0W (Ku-band), 1 changed transponder on Hispasat 30W-5/30W-6 30.0W, 1 new, 1 changed transponders on Astra 4A & SES 5 4.8E (C-band), and 6 more.",
+ "first_version": false,
+ "counts": {
+  "satellites": 9,
+  "new_transponders": 16,
+  "removed_transponders": 0,
+  "changed_transponders": 4,
+  "new_satellites": 1,
+  "removed_satellites": 0,
+  "renamed_satellites": 0
+ },
+ "satellites": [
+  {
+   "position": -610,
+   "name": "Amazonas 3/5/Nexus 61.0W (Ku-band)",
+   "status": "changed",
+   "new": 4,
+   "removed": 0,
+   "changed": 1,
+   "lines": [
+    "New: 11042 H (DVB-S2, 64000)",
+    "New: 11112 V (DVB-S2, 67000)",
+    "New: 11165 H (DVB-S2, 64000)",
+    "New: 12005 H (DVB-S2, 64000)",
+    "Changed: 12132 V FEC 2/3 → 5/6, system DVB-S → DVB-S2"
+   ],
+   "sources": [
+    "lyngsat"
+   ]
+  },
+  {
+   "position": -300,
+   "name": "Hispasat 30W-5/30W-6 30.0W",
+   "status": "changed",
+   "new": 0,
+   "removed": 0,
+   "changed": 1,
+   "lines": [
+    "Changed: 12076 V FEC 5/6 → 3/4"
+   ],
+   "sources": [
+    "lyngsat"
+   ]
+  },
+  {
+   "position": 49,
+   "name": "Astra 4A & SES 5 4.8E (C-band)",
+   "status": "changed",
+   "new": 1,
+   "removed": 0,
+   "changed": 1,
+   "lines": [
+    "New: 3834 L (DVB-S2, 3500)",
+    "Changed: 3813 L FEC 3/5 → 2/3"
+   ],
+   "sources": [
+    "lyngsat"
+   ]
+  },
+  {
+   "position": 215,
+   "name": "Eutelsat 21B 21.5E",
+   "status": "changed",
+   "new": 6,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 11482 V (DVB-S, 2200)",
+    "New: 11577 V (DVB-S2, 5700)",
+    "New: 11613 H (DVB-S2, 5455)",
+    "New: 11621 H (DVB-S2, 1250)",
+    "New: 11686 V (DVB-S2, 9600)",
+    "New: 11696 V (DVB-S2, 2915)"
+   ],
+   "sources": [
+    "kingofsat",
+    "settings-openpli-community"
+   ]
+  },
+  {
+   "position": 260,
+   "name": "Badr 7/8 & Es'hail 2 26.0E (Ku-band)",
+   "status": "changed",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 12648 V (DVB-S2, 1000)"
+   ],
+   "sources": [
+    "kingofsat",
+    "lyngsat"
+   ]
+  },
+  {
+   "position": 420,
+   "name": "Türksat 3A/4A/5B/6A 42.0E (Ku-band)",
+   "status": "changed",
+   "new": 1,
+   "removed": 0,
+   "changed": 1,
+   "lines": [
+    "New: 11565 V (DVB-S2, 8000)",
+    "Changed: 11515 V frequency 11516 → 11515"
+   ],
+   "sources": [
+    "kingofsat",
+    "lyngsat",
+    "settings-openpli-community"
+   ]
+  },
+  {
+   "position": 585,
+   "name": "KazSat 3 58.5E",
+   "status": "changed",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 11241 H (DVB-S2, 1080)"
+   ],
+   "sources": [
+    "lyngsat"
+   ]
+  },
+  {
+   "position": 1221,
+   "name": "AsiaSat 9 122.0E (C-band)",
+   "status": "changed",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 3785 H (DVB-S2, 6500)"
+   ],
+   "sources": [
+    "lyngsat"
+   ]
+  },
+  {
+   "position": 1541,
+   "name": "JCSAT 2B 154.0E (C-band)",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 4144 H (DVB-S2, 2577)"
+   ],
+   "sources": [
+    "lyngsat"
+   ]
+  }
+ ],
+ "kept": 6,
+ "remove_after_days": 3,
+ "checked": "2026-12-27 22:24 UTC"
+}
