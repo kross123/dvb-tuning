@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:13 [UTC] from the source cy-cybc only (terrestrial.xml; licence: © Cyprus Broadcasting Corporation, for personal use; only facts are taken; Source: Cyprus Broadcasting Corporation (CyBC/RIK))
+-->
+<locations>
+	<terrestrial name="Cyprus: public broadcaster" flags="5" countrycode="CYP">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+</locations>
