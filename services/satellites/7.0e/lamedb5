@@ -1,0 +1,40 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 7.0E, generated 2026-12-27; 8 transponders, 29 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:00460000:0a12:007e,s:10721000:27500000:1:3:70:2:0
+t:00460000:0ce4:007e,s:11285000:30000000:1:2:70:2:0:1:2:0:2
+t:00460000:0ce8:007e,s:11410000:30000000:1:4:70:2:0
+t:00460000:1000:2000,s:11612000:1480000:0:1:70:2:0:1:1:0:2
+t:0046ad93:1000:2000,s:11667000:3780000:1:8:70:2:0:1:1:0:2
+t:0046ad98:1000:2000,s:11672000:3780000:1:8:70:2:0:1:1:0:2
+t:0046ad9d:0001:0001,s:11677000:5040000:1:8:70:2:0:1:1:0:2
+t:0046ada9:0001:0001,s:11689000:5040000:1:8:70:2:0:1:1:0:2
+s:36b0:00460000:0a12:007e:2:0:0,"La Radio Plus"
+s:0002:00460000:0ce4:007e:25:0:0,"AVA Family"
+s:0005:00460000:0ce4:007e:25:0:0,"Persiana+"
+s:0006:00460000:0ce4:007e:25:0:0,"Simay-Azadi Iran National TV"
+s:0008:00460000:0ce4:007e:25:0:0,"Iran National Revolution TV"
+s:0009:00460000:0ce4:007e:25:0:0,"Sat 7 Pars"
+s:000a:00460000:0ce4:007e:22:0:0,"Kalemeh TV"
+s:000c:00460000:0ce4:007e:25:0:0,"Persiana Global"
+s:000d:00460000:0ce4:007e:25:0:0,"Iran International"
+s:000e:00460000:0ce4:007e:22:0:0,"Nour TV"
+s:000f:00460000:0ce4:007e:25:0:0,"Setareh TV"
+s:0011:00460000:0ce4:007e:25:0:0,"YourTime TV"
+s:0012:00460000:0ce4:007e:25:0:0,"Dej TV"
+s:0013:00460000:0ce4:007e:25:0:0,"Araz News"
+s:0014:00460000:0ce4:007e:2:0:0,"Radio Payam Azadi"
+s:0005:00460000:0ce8:007e:1:0:0,"Erfan Halgheh TV"
+s:0006:00460000:0ce8:007e:1:0:0,"Iran National Revolution TV"
+s:0008:00460000:0ce8:007e:1:0:0,"4U TV"
+s:0009:00460000:0ce8:007e:25:0:0,"Iran International"
+s:000a:00460000:0ce8:007e:25:0:0,"4U Family"
+s:000b:00460000:0ce8:007e:25:0:0,"Kanal Jadid"
+s:0028:00460000:0ce8:007e:25:0:0,"VoA 365"
+s:0029:00460000:0ce8:007e:1:0:0,"MBC Persia"
+s:002a:00460000:0ce8:007e:1:0:0,"Iran International"
+s:0101:00460000:1000:2000:25:0:0,"Or Hachaim"
+s:0001:0046ad93:1000:2000:25:0:0,"Shams TV"
+s:0001:0046ad98:1000:2000:25:0:0,"Kurdistan TV"
+s:0001:0046ad9d:0001:0001:25:0:0,"Kurdistan 24"
+s:0001:0046ada9:0001:0001:25:0:0,"Ava News"
