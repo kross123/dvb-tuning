@@ -1,0 +1,447 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "terrestrial",
+ "code": "dk",
+ "site_names": {
+  "DK-aabenraa": "Aabenraa",
+  "DK-aarhus": "Aarhus",
+  "DK-anholt": "Anholt",
+  "DK-borupsalle": "Borups Alle",
+  "DK-ebeltoftn": "Ebeltoft N",
+  "DK-frederikshavn": "Frederikshavn",
+  "DK-gjerrild": "Gjerrild",
+  "DK-gladsaxe": "Gladsaxe",
+  "DK-grenaa": "Grenaa",
+  "DK-gudhjem": "Gudhjem",
+  "DK-hadsten": "Hadsten",
+  "DK-hadsund": "Hadsund",
+  "DK-hammeren": "Hammeren",
+  "DK-hedensted": "Hedensted",
+  "DK-helsingor": "Helsingør",
+  "DK-hirtshals": "Hirtshals",
+  "DK-hobro": "Hobro",
+  "DK-jyderup": "Jyderup",
+  "DK-kalundborg": "Kalundborg",
+  "DK-kobenhavnvest": "København Vest",
+  "DK-kolding": "Kolding",
+  "DK-laeso": "Læsø",
+  "DK-lemvig": "Lemvig",
+  "DK-lynetten": "Lynetten",
+  "DK-nakskov": "Nakskov",
+  "DK-nekso": "Neksø",
+  "DK-nibe": "Nibe",
+  "DK-randers": "Randers",
+  "DK-ro": "Rø",
+  "DK-saeby": "Sæby",
+  "DK-silkeborg": "Silkeborg",
+  "DK-skagen": "Skagen",
+  "DK-skamlebaek": "Skamlebæk",
+  "DK-skive": "Skive",
+  "DK-struer": "Struer",
+  "DK-studstrup": "Studstrup",
+  "DK-svendborg": "Svendborg",
+  "DK-thisted": "Thisted",
+  "DK-tolne": "Tolne",
+  "DK-tommerup": "Tommerup",
+  "DK-varde": "Varde",
+  "DK-vejle": "Vejle",
+  "DK-viborg": "Viborg",
+  "DK-viborgby": "Viborg By",
+  "DK-videbaek": "Videbæk",
+  "DK-vordingborg": "Vordingborg"
+ },
+ "networks": [
+  {"key": "DK-allchannelsinuse", "name": "Denmark: channels in use (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-skive", "DK-thisted", "DK-viborg", "DK-viborgby"]}]},
+   {"line": "482 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-aabenraa", "DK-anholt", "DK-svendborg", "DK-thisted", "DK-tommerup"]}]},
+   {"line": "490 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-borupsalle", "DK-gladsaxe", "DK-helsingor", "DK-jyderup", "DK-kalundborg", "DK-kobenhavnvest", "DK-laeso", "DK-lemvig", "DK-lynetten", "DK-skamlebaek", "DK-struer", "DK-varde", "DK-videbaek"]}]},
+   {"line": "498 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-aarhus", "DK-ebeltoftn", "DK-gjerrild", "DK-grenaa", "DK-hadsten", "DK-randers", "DK-silkeborg", "DK-studstrup"]}]},
+   {"line": "506 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-aabenraa", "DK-svendborg", "DK-tommerup"]}]},
+   {"line": "514 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-aarhus", "DK-ebeltoftn", "DK-frederikshavn", "DK-gjerrild", "DK-grenaa", "DK-hadsten", "DK-hadsund", "DK-hirtshals", "DK-hobro", "DK-nibe", "DK-randers", "DK-saeby", "DK-silkeborg", "DK-skagen", "DK-studstrup", "DK-tolne"]}]},
+   {"line": "522 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-anholt", "DK-skive", "DK-thisted", "DK-viborg", "DK-viborgby"]}]},
+   {"line": "530 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-skive", "DK-viborg", "DK-viborgby"]}]},
+   {"line": "538 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-frederikshavn", "DK-hadsund", "DK-hirtshals", "DK-hobro", "DK-nibe", "DK-saeby", "DK-skagen", "DK-tolne"]}]},
+   {"line": "546 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-aabenraa", "DK-anholt", "DK-hedensted", "DK-kolding", "DK-svendborg", "DK-tommerup", "DK-vejle"]}]},
+   {"line": "554 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-borupsalle", "DK-gladsaxe", "DK-helsingor", "DK-jyderup", "DK-kalundborg", "DK-kobenhavnvest", "DK-lynetten", "DK-nakskov", "DK-skamlebaek", "DK-thisted", "DK-vordingborg"]}]},
+   {"line": "562 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-aabenraa", "DK-gudhjem", "DK-hammeren", "DK-nekso", "DK-ro", "DK-varde"]}]},
+   {"line": "570 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-borupsalle", "DK-gladsaxe", "DK-gudhjem", "DK-hammeren", "DK-helsingor", "DK-kobenhavnvest", "DK-laeso", "DK-lynetten", "DK-nekso", "DK-ro", "DK-varde"]}]},
+   {"line": "578 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-jyderup", "DK-kalundborg", "DK-laeso", "DK-lemvig", "DK-nakskov", "DK-skamlebaek", "DK-struer", "DK-varde", "DK-videbaek", "DK-vordingborg"]}]},
+   {"line": "586 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-frederikshavn", "DK-hadsund", "DK-hirtshals", "DK-hobro", "DK-nibe", "DK-saeby", "DK-skagen", "DK-svendborg", "DK-tolne", "DK-tommerup"]}]},
+   {"line": "594 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-aarhus", "DK-ebeltoftn", "DK-gjerrild", "DK-grenaa", "DK-hadsten", "DK-hedensted", "DK-kolding", "DK-randers", "DK-silkeborg", "DK-studstrup", "DK-vejle"]}]},
+   {"line": "602 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-frederikshavn", "DK-hadsund", "DK-hirtshals", "DK-hobro", "DK-nibe", "DK-saeby", "DK-skagen", "DK-svendborg", "DK-tolne", "DK-tommerup"]}]},
+   {"line": "610 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-nakskov", "DK-skive", "DK-viborg", "DK-viborgby", "DK-vordingborg"]}]},
+   {"line": "618 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-frederikshavn", "DK-gudhjem", "DK-hadsund", "DK-hammeren", "DK-hirtshals", "DK-hobro", "DK-nekso", "DK-nibe", "DK-ro", "DK-saeby", "DK-skagen", "DK-tolne"]}]},
+   {"line": "626 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-aabenraa", "DK-borupsalle", "DK-gladsaxe", "DK-gudhjem", "DK-hammeren", "DK-helsingor", "DK-kobenhavnvest", "DK-lynetten", "DK-nekso", "DK-ro"]}]},
+   {"line": "634 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-anholt", "DK-hedensted", "DK-kolding", "DK-varde", "DK-vejle"]}]},
+   {"line": "642 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-borupsalle", "DK-gladsaxe", "DK-helsingor", "DK-jyderup", "DK-kalundborg", "DK-kobenhavnvest", "DK-laeso", "DK-lemvig", "DK-lynetten", "DK-nakskov", "DK-skamlebaek", "DK-struer", "DK-videbaek", "DK-vordingborg"]}]},
+   {"line": "650 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-anholt", "DK-hedensted", "DK-kolding", "DK-vejle"]}]},
+   {"line": "658 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-aarhus", "DK-ebeltoftn", "DK-gjerrild", "DK-grenaa", "DK-hadsten", "DK-randers", "DK-silkeborg", "DK-studstrup"]}]},
+   {"line": "666 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-gudhjem", "DK-hammeren", "DK-nekso", "DK-ro", "DK-skive", "DK-thisted", "DK-viborg", "DK-viborgby"]}]},
+   {"line": "674 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-aarhus", "DK-ebeltoftn", "DK-gjerrild", "DK-grenaa", "DK-hadsten", "DK-hedensted", "DK-kolding", "DK-randers", "DK-silkeborg", "DK-studstrup", "DK-vejle"]}]},
+   {"line": "682 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-lemvig", "DK-struer", "DK-videbaek"]}]},
+   {"line": "690 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dk-digst"], "keys": ["DK-jyderup", "DK-kalundborg", "DK-laeso", "DK-lemvig", "DK-nakskov", "DK-skamlebaek", "DK-struer", "DK-videbaek", "DK-vordingborg"]}]}
+  ]},
+  {"key": "DK-allchannelsscanlist", "name": "Denmark: all possible channels (Europe DVB-T)", "lines": [
+   {"line": "177.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "184.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "191.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "198.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "205.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "212.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "219.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "226.5 MHz 7 MHz", "sources": ["scan-lists"]},
+   {"line": "474 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "482 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "490 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "498 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "506 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "514 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "522 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "530 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "538 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "546 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "554 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "562 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "570 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "578 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "586 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "594 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "602 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "610 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "618 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "626 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "634 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "642 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "650 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "658 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "666 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "674 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "682 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "690 MHz 8 MHz", "sources": ["scan-lists"]}
+  ]},
+  {"key": "DK-aabenraa", "name": "Aabenraa (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "506 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-aarhus", "name": "Aarhus (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-anholt", "name": "Anholt (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-borupsalle", "name": "Borups Alle (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-ebeltoftn", "name": "Ebeltoft N (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-frederikshavn", "name": "Frederikshavn (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-gjerrild", "name": "Gjerrild (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-gladsaxe", "name": "Gladsaxe (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-grenaa", "name": "Grenaa (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-gudhjem", "name": "Gudhjem (Europe DVB-T)", "lines": [
+   {"line": "562 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-hadsten", "name": "Hadsten (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-hadsund", "name": "Hadsund (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-hammeren", "name": "Hammeren (Europe DVB-T)", "lines": [
+   {"line": "562 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-hedensted", "name": "Hedensted (Europe DVB-T)", "lines": [
+   {"line": "546 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-helsingor", "name": "Helsingør (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-hirtshals", "name": "Hirtshals (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-hobro", "name": "Hobro (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-jyderup", "name": "Jyderup (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-kalundborg", "name": "Kalundborg (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-kolding", "name": "Kolding (Europe DVB-T)", "lines": [
+   {"line": "546 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-kobenhavnvest", "name": "København Vest (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-lemvig", "name": "Lemvig (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-lynetten", "name": "Lynetten (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-laeso", "name": "Læsø (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-nakskov", "name": "Nakskov (Europe DVB-T)", "lines": [
+   {"line": "554 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-nekso", "name": "Neksø (Europe DVB-T)", "lines": [
+   {"line": "562 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-nibe", "name": "Nibe (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-randers", "name": "Randers (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-ro", "name": "Rø (Europe DVB-T)", "lines": [
+   {"line": "562 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-silkeborg", "name": "Silkeborg (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-skagen", "name": "Skagen (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-skamlebaek", "name": "Skamlebæk (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-skive", "name": "Skive (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-struer", "name": "Struer (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-studstrup", "name": "Studstrup (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-svendborg", "name": "Svendborg (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "506 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-saeby", "name": "Sæby (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-thisted", "name": "Thisted (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "482 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-tolne", "name": "Tolne (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-tommerup", "name": "Tommerup (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "506 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-varde", "name": "Varde (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-vejle", "name": "Vejle (Europe DVB-T)", "lines": [
+   {"line": "546 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-viborg", "name": "Viborg (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-viborgby", "name": "Viborg By (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-videbaek", "name": "Videbæk (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DK-vordingborg", "name": "Vordingborg (Europe DVB-T)", "lines": [
+   {"line": "554 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["dk-digst"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]}
+ ]
+}
