@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "90.0e",
+ "satellites": [
+  {"position": 900, "name": "90.0E Ku-band Yamal 401", "changed": {"lyngsat": {"date": "2026-12-05"}}, "lines": [
+   {"line": "10972 H 11200 DVB-S QPSK 3/4", "frequency": 10972000, "symbol_rate": 11200000, "sources": ["lyngsat"]},
+   {"line": "11097 H 3750 DVB-S QPSK 3/4", "frequency": 11097000, "symbol_rate": 3750000, "sources": ["lyngsat"]},
+   {"line": "11198 V 2960 DVB-S2 8PSK 3/4", "frequency": 11198000, "symbol_rate": 2960000, "sources": ["lyngsat"]},
+   {"line": "11241 V 2740 DVB-S2 8PSK 3/4", "frequency": 11241000, "symbol_rate": 2740000, "sources": ["lyngsat"]},
+   {"line": "11265 H 30000 DVB-S2 8PSK 3/4", "frequency": 11265000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11385 H 30000 DVB-S2 8PSK 3/4", "frequency": 11385000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11475 H 2055 DVB-S QPSK 7/8", "frequency": 11475000, "symbol_rate": 2055000, "sources": ["lyngsat"]},
+   {"line": "11536 V 3333 DVB-S QPSK 3/4", "frequency": 11536000, "symbol_rate": 3333000, "sources": ["lyngsat"]},
+   {"line": "11569 V 3200 DVB-S QPSK 2/3", "frequency": 11569000, "symbol_rate": 3200000, "sources": ["lyngsat"]},
+   {"line": "11649 H 2170 DVB-S QPSK 3/4", "frequency": 11649000, "symbol_rate": 2170000, "sources": ["lyngsat"]},
+   {"line": "12566 V 10547 DVB-S2 8PSK 3/4", "frequency": 12566000, "symbol_rate": 10547000, "sources": ["lyngsat"]},
+   {"line": "12654 V 3375 DVB-S2 8PSK 3/4", "frequency": 12654000, "symbol_rate": 3375000, "sources": ["lyngsat"]}
+  ]},
+  {"position": 901, "name": "90.0E C-band Yamal 401", "changed": {"lyngsat": {"date": "2026-04-12"}}, "lines": [
+   {"line": "3605 L 2626 DVB-S QPSK 3/4", "frequency": 3605000, "symbol_rate": 2626000, "sources": ["lyngsat"]},
+   {"line": "3616 R 1000 DVB-S QPSK 3/4", "frequency": 3616000, "symbol_rate": 1000000, "sources": ["lyngsat"]},
+   {"line": "3640 R PLP 0 15285 DVB-S2 8PSK 3/4", "frequency": 3640000, "symbol_rate": 15285000, "sources": ["lyngsat"]},
+   {"line": "3640 R PLP 1 15285 DVB-S2 8PSK 3/4", "frequency": 3640000, "symbol_rate": 15285000, "sources": ["lyngsat"]},
+   {"line": "3645 L 28000 DVB-S QPSK 3/4", "frequency": 3645000, "symbol_rate": 28000000, "sources": ["lyngsat"]},
+   {"line": "3675 L 17500 DVB-S QPSK 3/4", "frequency": 3675000, "symbol_rate": 17500000, "sources": ["lyngsat"]},
+   {"line": "3675 R PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 3675000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "3681 R PLP 1 5130 DVB-S2 8PSK 3/4", "frequency": 3681000, "symbol_rate": 5130000, "sources": ["lyngsat"]},
+   {"line": "3728 R PLP 0 15284 DVB-S2 8PSK 3/4", "frequency": 3728000, "symbol_rate": 15284000, "sources": ["lyngsat"]},
+   {"line": "3786 R PLP 0 15284 DVB-S2 8PSK 3/4", "frequency": 3786000, "symbol_rate": 15284000, "sources": ["lyngsat"]},
+   {"line": "3786 R PLP 1 15284 DVB-S2 8PSK 3/4", "frequency": 3786000, "symbol_rate": 15284000, "sources": ["lyngsat"]},
+   {"line": "3818 R PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 3818000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "3826 R PLP 1 5130 DVB-S2 8PSK 3/4", "frequency": 3826000, "symbol_rate": 5130000, "sources": ["lyngsat"]},
+   {"line": "3833 R PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 3833000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "3980 R PLP 1 5130 DVB-S2 8PSK 3/4", "frequency": 3980000, "symbol_rate": 5130000, "sources": ["lyngsat"]},
+   {"line": "3986 R PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 3986000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "4001 R PLP 1 5130 DVB-S2 8PSK 3/4", "frequency": 4001000, "symbol_rate": 5130000, "sources": ["lyngsat"]},
+   {"line": "4038 R PLP 1 5130 DVB-S2 8PSK 3/4", "frequency": 4038000, "symbol_rate": 5130000, "sources": ["lyngsat"]},
+   {"line": "4044 R PLP 1 5120 DVB-S2 8PSK 3/4", "frequency": 4044000, "symbol_rate": 5120000, "sources": ["lyngsat"]},
+   {"line": "4051 R PLP 1 5130 DVB-S2 8PSK 3/4", "frequency": 4051000, "symbol_rate": 5130000, "sources": ["lyngsat"]},
+   {"line": "4064 R PLP 0 15282 DVB-S2 8PSK 3/4", "frequency": 4064000, "symbol_rate": 15282000, "sources": ["lyngsat"]},
+   {"line": "4064 R PLP 1 15282 DVB-S2 8PSK 3/4", "frequency": 4064000, "symbol_rate": 15282000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
