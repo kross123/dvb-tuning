@@ -1,0 +1,19 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "128.0e",
+ "satellites": [
+  {"position": 1280, "name": "128.0E JCSAT 3A", "changed": {"lyngsat": {"date": "2026-12-13"}}, "lines": [
+   {"line": "12523 H 23303 DVB-S2 8PSK 3/5", "frequency": 12523000, "symbol_rate": 23303000, "sources": ["lyngsat"]},
+   {"line": "12568 V 23303 DVB-S2 8PSK 3/5", "frequency": 12568000, "symbol_rate": 23303000, "sources": ["lyngsat"]},
+   {"line": "12583 H 23303 DVB-S2 8PSK 3/5", "frequency": 12583000, "symbol_rate": 23303000, "sources": ["lyngsat"]},
+   {"line": "12598 V 23303 DVB-S2 8PSK 3/5", "frequency": 12598000, "symbol_rate": 23303000, "sources": ["lyngsat"]},
+   {"line": "12613 H 23303 DVB-S2 8PSK 3/5", "frequency": 12613000, "symbol_rate": 23303000, "sources": ["lyngsat"]},
+   {"line": "12703 H 23303 DVB-S2 8PSK 3/5", "frequency": 12703000, "symbol_rate": 23303000, "sources": ["lyngsat"]},
+   {"line": "12718 V 23303 DVB-S2 8PSK 3/5", "frequency": 12718000, "symbol_rate": 23303000, "sources": ["lyngsat"]},
+   {"line": "12733 H 23303 DVB-S2 8PSK 3/5", "frequency": 12733000, "symbol_rate": 23303000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
