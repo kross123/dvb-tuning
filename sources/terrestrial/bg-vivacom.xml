@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:13 [UTC] from the source bg-vivacom only (terrestrial.xml; licence: © Vivacom; only facts are taken; Source: Vivacom)
+-->
+<locations>
+	<terrestrial name="Blagoevgrad" flags="5" countrycode="BGR">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Burgas" flags="5" countrycode="BGR">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Kardzhali" flags="5" countrycode="BGR">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Pleven" flags="5" countrycode="BGR">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Plovdiv" flags="5" countrycode="BGR">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Ruse" flags="5" countrycode="BGR">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Shumen" flags="5" countrycode="BGR">
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Smolyan" flags="5" countrycode="BGR">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Sofia" flags="5" countrycode="BGR">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Stara Zagora" flags="5" countrycode="BGR">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Varna" flags="5" countrycode="BGR">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Vidin" flags="5" countrycode="BGR">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+</locations>
