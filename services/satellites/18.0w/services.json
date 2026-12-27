@@ -1,0 +1,19 @@
+{"format": "dvb-tuning-services", "version": 1, "delivery": "satellite", "group": "18.0W", "generated": "2026-12-27", "summary": {"transponders": 2, "services": 14, "new": 0, "gone": 0, "kept_missing": 0, "receivers": 0},
+ "transponders": [
+  {"namespace": "0d5b0000", "tsid": 3, "onid": 1, "position": -181, "frequency": 3990000, "polarization": "R", "symbol_rate": 9036000, "fec": "5/6", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 301, "name": "Ghana TV", "provider": "Ghanian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 304, "name": "TV 3", "provider": "Ghanian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 305, "name": "Metro TV", "provider": "Ghanian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 307, "name": "Pent TV", "provider": "Ghanian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 308, "name": "Kessben TV", "provider": "Ghanian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 320, "name": "United TV", "provider": "Ghanian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "0d5b0000", "tsid": 6, "onid": 1, "position": -181, "frequency": 4000000, "polarization": "R", "symbol_rate": 7636000, "fec": "5/6", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 601, "name": "Strong Live", "provider": "Mozambican mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 602, "name": "Media Mais TV", "provider": "Mozambican mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 603, "name": "Gloom Channel", "provider": "Mozambican mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 604, "name": "Mega TV", "provider": "Mozambican mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 605, "name": "Top TV", "provider": "Mozambican mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 606, "name": "TV Miramar", "provider": "Mozambican mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 607, "name": "Soico TV", "provider": "Mozambican mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 608, "name": "TV Sucesso", "provider": "Mozambican mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]}
+ ]}
