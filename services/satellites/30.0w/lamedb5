@@ -1,0 +1,94 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 30.0W, generated 2026-12-27; 11 transponders, 80 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:0ce40000:0006:0006,s:10770000:30000000:0:4:-300:2:0:1:2:0:2
+t:0ce42aa2:0001:0001,s:10914000:2500000:0:9:-300:2:0:1:1:0:2
+t:0ce4aac0:0000:0000,s:10944000:7000000:1:3:-300:2:0:1:2:0:2
+t:0ce40000:03e9:22d4,s:11330000:9140000:0:3:-300:2:0:1:2:0:2,MIS/PLS:-1:174526:1
+t:0ce40000:0001:22d4,s:11491000:7522000:1:6:-300:2:0:1:2:0:2,MIS/PLS:-1:79463:1
+t:0ce4acfb:0065:0000,s:11515000:4000000:1:2:-300:2:0
+t:0ce40000:0065:0053,s:12130000:27500000:0:3:-300:2:0:1:2:0:2
+t:0ce40000:0027:0036,s:12399000:27500000:0:3:-300:2:0:1:2:0:2
+t:0ce40000:002f:0036,s:12437000:27500000:0:3:-300:2:0:1:2:0:2
+t:0ce4b0e7:0001:0001,s:12519000:1481000:1:3:-300:2:0
+t:0ce43140:0001:ffff,s:12608000:1750000:0:3:-300:2:0:1:2:0:2
+s:0007:0ce40000:0006:0006:25:0:0,"Telefónica Servicios Audiovisuales promo",p:Telefónica Servicios Audiovisuales
+s:03e8:0ce40000:0006:0006:1:0:0,"Canal Parlamento",p:Telefónica Servicios Audiovisuales
+s:08fc:0ce40000:0006:0006:1:0:0,"God TV United Kingdom",p:Telefónica Servicios Audiovisuales
+s:0960:0ce40000:0006:0006:1:0:0,"SBN International",p:Telefónica Servicios Audiovisuales
+s:09c4:0ce40000:0006:0006:25:0:0,"Record TV Europa",p:Telefónica Servicios Audiovisuales
+s:0a8c:0ce40000:0006:0006:1:0:0,"Record News",p:Telefónica Servicios Audiovisuales
+s:0af0:0ce40000:0006:0006:22:0:0,"RTP Notícias",p:Telefónica Servicios Audiovisuales
+s:0001:0ce42aa2:0001:0001:25:0:0,"Bom Cine"
+s:0066:0ce4aac0:0000:0000:25:0:0,"Press TV"
+s:01f7:0ce4aac0:0000:0000:25:0:0,"Bayyinat TV"
+s:05fc:0ce4aac0:0000:0000:22:0:0,"Hispan TV"
+s:134b:0ce4aac0:0000:0000:22:0:0,"Hadi TV 3"
+s:27b1:0ce40000:03e9:22d4:2:0:0,"Aragón Radio Zaragoza",p:Aragón TV
+s:27b2:0ce40000:03e9:22d4:25:0:0,"Aragón TV",p:Aragón TV
+s:27b5:0ce40000:03e9:22d4:2:0:0,"Aragón Radio Huesca",p:Aragón TV
+s:27b6:0ce40000:03e9:22d4:2:0:0,"Aragón Radio Teruel",p:Aragón TV
+s:0002:0ce40000:0001:22d4:25:0:0,"CMM TV",p:Telecom CLM
+s:0003:0ce40000:0001:22d4:2:0:0,"Radio C-LM Toledo",p:Telecom CLM
+s:0004:0ce40000:0001:22d4:2:0:0,"Radio C-LM Albacete",p:Telecom CLM
+s:0006:0ce40000:0001:22d4:2:0:0,"Radio C-LM Ciudad Real",p:Telecom CLM
+s:0007:0ce40000:0001:22d4:2:0:0,"Radio C-LM Cuenca",p:Telecom CLM
+s:0008:0ce40000:0001:22d4:2:0:0,"Radio C-LM Guadalajara",p:Telecom CLM
+s:000a:0ce40000:0001:22d4:2:0:0,"Radio C-LM Talavera",p:Telecom CLM
+s:0001:0ce4acfb:0065:0000:2:0:0,"Onda Cero",p:Cellnex
+s:0002:0ce4acfb:0065:0000:2:0:0,"Europa FM",p:Cellnex
+s:0004:0ce4acfb:0065:0000:2:0:0,"Es Radio",p:Cellnex
+s:0008:0ce4acfb:0065:0000:2:0:0,"Radio María España",p:Cellnex
+s:000a:0ce4acfb:0065:0000:2:0:0,"Cadena 100",p:Cellnex
+s:000b:0ce4acfb:0065:0000:2:0:0,"Rock FM",p:Cellnex
+s:0019:0ce4acfb:0065:0000:2:0:0,"Kiss FM",p:Cellnex
+s:001a:0ce4acfb:0065:0000:2:0:0,"Hit FM",p:Cellnex
+s:001e:0ce4acfb:0065:0000:2:0:0,"COPE",p:Cellnex
+s:0025:0ce4acfb:0065:0000:2:0:0,"COPE",p:Cellnex
+s:0027:0ce4acfb:0065:0000:2:0:0,"MegaStar FM",p:Cellnex
+s:003a:0ce4acfb:0065:0000:2:0:0,"Aragón Radio Zaragoza",p:Cellnex
+s:003b:0ce4acfb:0065:0000:2:0:0,"Aragón Radio Huesca",p:Cellnex
+s:003c:0ce4acfb:0065:0000:2:0:0,"Aragón Radio Teruel",p:Cellnex
+s:0074:0ce4acfb:0065:0000:2:0:0,"Canal Extremadura Radio",p:Cellnex
+s:0067:0ce40000:0065:0053:22:0:0,"Record TV Europa",p:Meo
+s:0191:0ce40000:0027:0036:25:0:0,"AXN Movies"
+s:0192:0ce40000:0027:0036:25:0:0,"24 Kitchen Portugal"
+s:0193:0ce40000:0027:0036:25:0:0,"Star Crime Portugal"
+s:0195:0ce40000:0027:0036:25:0:0,"Travel Channel Europe"
+s:0196:0ce40000:0027:0036:25:0:0,"AXN White Portugal"
+s:0199:0ce40000:0027:0036:25:0:0,"Eurosport 1"
+s:019a:0ce40000:0027:0036:25:0:0,"Star Life Portugal"
+s:01cb:0ce40000:0027:0036:25:0:0,"Investigation Discovery Europe"
+s:01cf:0ce40000:0027:0036:22:0:0,"National Geographic Wild Europe"
+s:0209:0ce40000:0027:0036:25:0:0,"DAZN 1 Portugal"
+s:020b:0ce40000:0027:0036:25:0:0,"DAZN 4 Portugal"
+s:020c:0ce40000:0027:0036:25:0:0,"DAZN 5 Portugal"
+s:0642:0ce40000:0027:0036:25:0:0,"TVCine Emotion"
+s:0649:0ce40000:0027:0036:25:0:0,"Casa e Cozinha"
+s:064a:0ce40000:0027:0036:25:0:0,"TVCine Edition"
+s:09ce:0ce40000:0027:0036:22:0:0,"SciFi Portugal"
+s:09cf:0ce40000:0027:0036:22:0:0,"TLC Portugal"
+s:09d0:0ce40000:0027:0036:22:0:0,"TV5Monde Europe"
+s:09d1:0ce40000:0027:0036:22:0:0,"TVI Reality"
+s:09d2:0ce40000:0027:0036:22:0:0,"Sport TV +"
+s:09d3:0ce40000:0027:0036:22:0:0,"Sporting TV"
+s:0f3d:0ce40000:0027:0036:25:0:0,"DAZN 2 Portugal"
+s:0f3e:0ce40000:0027:0036:25:0:0,"DAZN 3 Portugal"
+s:0f3f:0ce40000:0027:0036:22:0:0,"E! Europe"
+s:0f40:0ce40000:0027:0036:22:0:0,"SIC K"
+s:0f42:0ce40000:0027:0036:22:0:0,"Canal Nos"
+s:0f43:0ce40000:0027:0036:25:0:0,"Zap Viva Internacional"
+s:0f4a:0ce40000:0027:0036:22:0:0,"MTV Portugal"
+s:179a:0ce40000:0027:0036:22:0:0,"Trace Urban"
+s:0320:0ce40000:002f:0036:2:0:0,"TSF Nacional",p:Nos
+s:09dd:0ce40000:002f:0036:25:0:0,"Kuriakos TV",p:Nos
+s:0001:0ce4b0e7:0001:0001:2:0:0,"RTP Antena 1"
+s:0002:0ce4b0e7:0001:0001:2:0:0,"RTP Antena 2"
+s:0003:0ce4b0e7:0001:0001:2:0:0,"RTP Antena 3"
+s:0004:0ce4b0e7:0001:0001:2:0:0,"RTP África"
+s:0006:0ce4b0e7:0001:0001:2:0:0,"RTP Antena 1 Açores"
+s:0008:0ce4b0e7:0001:0001:2:0:0,"RTP Antena 1"
+s:0009:0ce4b0e7:0001:0001:2:0:0,"RTP Antena 1 Madeira"
+s:000a:0ce4b0e7:0001:0001:2:0:0,"RTP Antena 3 Madeira"
+s:0001:0ce43140:0001:ffff:25:0:0,"NorteVisión"
+s:0002:0ce43140:0001:ffff:2:0:0,"NorteRadio"
