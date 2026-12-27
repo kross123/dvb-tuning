@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Sunday, 27th of December 2026 22:25:02 [UTC] from the source at-kufnet only (cables.xml; licence: no licence stated (© Stadtwerke Kufstein); only facts are taken; Source: Stadtwerke Kufstein)
+-->
+<cables>
+	<cable name="KufNet (start frequency)" flags="9" countrycode="AUT">
+		<transponder frequency="402000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+</cables>
