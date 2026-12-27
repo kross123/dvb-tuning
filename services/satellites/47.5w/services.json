@@ -1,0 +1,18 @@
+{"format": "dvb-tuning-services", "version": 1, "delivery": "satellite", "group": "47.5W", "generated": "2026-12-27", "summary": {"transponders": 2, "services": 13, "new": 0, "gone": 0, "kept_missing": 0, "receivers": 0},
+ "transponders": [
+  {"namespace": "0c348efa", "tsid": 1, "onid": 1, "position": -476, "frequency": 3834000, "polarization": "R", "symbol_rate": 15000000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "Garage TV", "provider": "Sersat", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 2, "name": "Chacra TV", "provider": "Sersat", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 3, "name": "Argentinísima Satelital", "provider": "Sersat", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 5, "name": "Canal 26", "provider": "Sersat", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "0c340000", "tsid": 6, "onid": 1, "position": -476, "frequency": 4095000, "polarization": "L", "symbol_rate": 30000000, "fec": "2/3", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 15, "name": "Arirang World", "provider": "SES", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7002, "name": "Rai Italia Sud America", "provider": "SES", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7015, "name": "CNN Brasil", "provider": "SES", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7030, "name": "France 24 English", "provider": "SES", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7031, "name": "France 24 Español", "provider": "SES", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7032, "name": "France 24 Français", "provider": "SES", "type": 1, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7035, "name": "RFI Latine", "provider": "SES", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7036, "name": "RFI Français", "provider": "SES", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7037, "name": "RFI Langues", "provider": "SES", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]}
+ ]}
