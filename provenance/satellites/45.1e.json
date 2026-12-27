@@ -1,0 +1,22 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "45.1e",
+ "satellites": [
+  {"position": 451, "name": "45.1E Azerspace 2/Intelsat 38", "changed": {"lyngsat": {"date": "2026-12-06"}}, "lines": [
+   {"line": "11510 V 27690 DVB-S QPSK 5/6", "frequency": 11510000, "symbol_rate": 27690000, "sources": ["lyngsat"]},
+   {"line": "11552 H 18333 DVB-S2 8PSK 3/4", "frequency": 11552000, "symbol_rate": 18333000, "sources": ["lyngsat"]},
+   {"line": "11555 V 29900 DVB-S2 8PSK 2/3", "frequency": 11555000, "symbol_rate": 29900000, "sources": ["lyngsat"]},
+   {"line": "11592 V 23333 DVB-S QPSK 1/2", "frequency": 11592000, "symbol_rate": 23333000, "sources": ["kingofsat", "lyngsat", "settings-openpli-community"], "fields": {"pls_mode": ["lyngsat", "settings-openpli-community"], "pls_code": ["lyngsat", "settings-openpli-community"]}},
+   {"line": "11592 V 27690 DVB-S QPSK 5/6", "frequency": 11592000, "symbol_rate": 27690000, "sources": ["lyngsat"]},
+   {"line": "11637 V 27690 DVB-S QPSK 5/6", "frequency": 11637000, "symbol_rate": 27690000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}, "disputed": {"fec_inner": [{"value": "5/6", "weight": 1.5, "sources": ["lyngsat"]}, {"value": "3/4", "weight": 1.0, "sources": ["kingofsat"]}], "frequency": [{"value": 11637000, "weight": 1.5, "sources": ["lyngsat"]}, {"value": 11635000, "weight": 1.0, "sources": ["kingofsat"]}], "modulation": [{"value": "QPSK", "weight": 1.5, "sources": ["lyngsat"]}, {"value": "8PSK", "weight": 1.0, "sources": ["kingofsat"]}], "symbol_rate": [{"value": 27690000, "weight": 1.5, "sources": ["lyngsat"]}, {"value": 30000000, "weight": 1.0, "sources": ["kingofsat"]}], "system": [{"value": "DVB-S", "weight": 1.5, "sources": ["lyngsat"]}, {"value": "DVB-S2", "weight": 1.0, "sources": ["kingofsat"]}]}},
+   {"line": "11655 V 2664 DVB-S2 QPSK auto", "frequency": 11655000, "symbol_rate": 2664000, "sources": ["lyngsat"]},
+   {"line": "11675 V 27690 DVB-S QPSK 5/6", "frequency": 11675000, "symbol_rate": 27690000, "sources": ["lyngsat"]},
+   {"line": "11693 H 3746 DVB-S2 8PSK 3/4", "frequency": 11693000, "symbol_rate": 3746000, "sources": ["lyngsat"]},
+   {"line": "12520 V 30000 DVB-S QPSK 1/2", "frequency": 12520000, "symbol_rate": 30000000, "sources": ["kingofsat", "lyngsat", "settings-openpli-community"], "fields": {"pls_mode": ["lyngsat", "settings-openpli-community"], "pls_code": ["lyngsat", "settings-openpli-community"]}},
+   {"line": "12685 H 5000 DVB-S2 QPSK 2/3", "frequency": 12685000, "symbol_rate": 5000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
