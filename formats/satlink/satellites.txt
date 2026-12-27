@@ -1,0 +1,124 @@
+Satellites in user_db.bin, from west to east, with their number of transponders:
+
+  97.0W  Galaxy 19           8
+  87.1W  SES 2 & TKSat 1     2
+  81.0W  Arsat 2             5
+  78.8W  Sky Mexico 1       17
+  77.0W  QuetzSat 1         13
+  73.9W  Hispasat 74W-1      3
+  72.7W  Nimiq 5            25
+  71.8W  Arsat 1            20
+  70.0W  Star One C4/D2     48
+  67.0W  SES 10              3
+  65.1W  Eutelsat 65 West    5
+  63.0W  Telstar 19          1
+  61.5W  EchoStar 16        29
+  61.0W  Amazonas 3/5       18
+  58.0W  Intelsat 21        16
+  53.0W  Intelsat 23         2
+  43.1W  Sky Brasil 1       46
+  40.5W  SES 6              22
+  37.5W  Telstar 11N         1
+  34.5W  Intelsat 35e       11
+  30.0W  Hispasat 30W-5     18
+  24.5W  Alcomsat 1          4
+  22.0W  SES 4              15
+  15.0W  Telstar 12         11
+  14.0W  Express AM8         7
+   8.0W  Eutelsat 8 West    29
+   7.0W  Nilesat 201/301    64
+   5.0W  Eutelsat 5 West    12
+   4.0W  Dror 1              4
+   3.0W  ABS 3A              5
+   0.8W  Thor 5/6/7         63
+   1.9E  BulgariaSat 1      13
+   3.0E  Eutelsat 3B         6
+   4.8E  Astra 4A & SES 5   26
+   7.0E  Eutelsat 7C        26
+   9.0E  Eutelsat 9B        22
+  10.0E  Eutelsat 10B        1
+  13.0E  Hotbird 13F/13G    77
+  16.0E  Eutelsat 16D       48
+  17.0E  Amos 17            15
+  19.2E  Astra 1N/1P        92
+  21.5E  Eutelsat 21B       18
+  23.5E  Astra 3C           25
+  25.5E  Es'hail 1          10
+  26.0E  Badr 7/8           62
+  28.2E  Astra 2E/2F/2G     56
+  30.5E  Arabsat 5A/6A      17
+  31.0E  Turksat 5A          1
+  36.0E  Eutelsat 36D       66
+  39.0E  Hellas Sat 3/4     27
+  40.0E  Express AM7         3
+  42.0E  Turksat 3A/4A/5B   53
+  42.5E  NigComSat 1R        8
+  45.1E  Azerspace 2        11
+  46.0E  Azerspace 1         5
+  50.0E  Turksat 4B          2
+  51.5E  Belintersat 1       8
+  52.0E  TurkmenAlem        22
+  52.5E  Al Yah 1           14
+  53.0E  Express AM6         9
+  54.9E  G-Sat 16           10
+  56.0E  Express AT2        15
+  57.0E  NSS 12              6
+  58.5E  KazSat 3            9
+  62.0E  Intelsat 39         2
+  65.0E  Amos 4              5
+  66.0E  Intelsat 17         4
+  68.5E  Intelsat 20/36     34
+  70.5E  Eutelsat 70B        8
+  75.0E  ABS 2/2A           19
+  76.5E  Apstar 7            4
+  78.5E  Thaicom 6/8        15
+  80.0E  Express 80         15
+  83.0E  G-Sat 10/24/30     31
+  86.5E  KazSat 2            2
+  88.0E  ST 2               14
+  90.0E  Yamal 401          12
+  91.5E  Measat 3b/3d       39
+  93.5E  G-Sat 15/17        18
+  95.0E  SES 8/12           10
+  97.3E  G-Sat 9             4
+ 100.5E  AsiaSat 5           3
+ 103.0E  Express AMU3        1
+ 105.5E  AsiaSat 7           1
+ 108.1E  SES 7/9            36
+ 113.0E  Koreasat 5A         8
+ 116.0E  Koreasat 6A/7      28
+
+Satellites left out, with the number of transponders the meter can take:
+
+ 133.0W  Galaxy 33           1  no room
+ 123.0W  Galaxy 18           3  no room
+ 119.0W  Anik F3 & T8       58  no room
+ 116.9W  Eutelsat 117       15  no room
+ 114.9W  Eutelsat 115        1  no room
+ 110.0W  EchoStar 11        14  no room
+ 105.0W  EchoStar 105        2  no room
+ 100.9W  T16 & SES 1         4  no room
+  99.1W  Galaxy 16           5  no room
+  45.0W  Intelsat 14         0  no transponder the meter can take
+  18.0W  Intelsat 37e        0  no transponder the meter can take
+  38.2E  Paksat MM1          0  no transponder the meter can take
+ 118.0E  Telkom 3S           2  no room
+ 119.1E  Bangladesh 1        5  no room
+ 122.0E  AsiaSat 9           3  no room
+ 124.0E  JCSAT 4B           13  no room
+ 128.0E  JCSAT 3A            8  no room
+ 128.5E  LaoSat 1            7  no room
+ 131.9E  Vinasat 1/2         4  no room
+ 134.0E  Apstar 6C           6  no room
+ 138.0E  Telstar 18          8  no room
+ 140.0E  Express AM5         8  no room
+ 144.0E  JCSAT 144C          5  no room
+ 154.0E  JCSAT 2B            2  no room
+ 156.0E  Optus 10           21  no room
+ 160.0E  Measat 3a          12  no room
+ 162.0E  Superbird B3        1  no room
+ 166.0E  Intelsat 19         2  no room
+ 172.0E  Eutelsat 172B       1  no room
+ 180.0E  Intelsat 18         7  no room
+
+Transponders left out: 12 T2MI, 106 duplicate, 1 modulation, 8 multistream, 19 scrambled, 76 symbol rate
