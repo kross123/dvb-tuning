@@ -1,0 +1,27 @@
+{
+ "format": 1,
+ "generated": "2026-12-27 22:24 UTC",
+ "commit": "c08162d3e11eed556eeca48489ac97d74afa70f2",
+ "delivery": "satellite",
+ "code": "72.1e",
+ "satellites": [
+  {"position": 722, "name": "72.1E C-band Intelsat 22", "changed": {"lyngsat": {"date": "2026-12-03"}}, "lines": [
+   {"line": "3786 L 1210 DVB-S2 QPSK 2/3", "frequency": 3786000, "symbol_rate": 1210000, "sources": ["lyngsat"]},
+   {"line": "3856 R PLP 38 17590 DVB-S2 8PSK 5/6", "frequency": 3856000, "symbol_rate": 17590000, "sources": ["lyngsat"]},
+   {"line": "3917 R 1667 DVB-S2 8PSK 2/3", "frequency": 3917000, "symbol_rate": 1667000, "sources": ["lyngsat"]},
+   {"line": "4025 R 1665 DVB-S2 QPSK 5/6", "frequency": 4025000, "symbol_rate": 1665000, "sources": ["lyngsat"]},
+   {"line": "4042 L 1666 DVB-S2 8PSK 3/4", "frequency": 4042000, "symbol_rate": 1666000, "sources": ["lyngsat"]},
+   {"line": "4047 R PLP 0 22000 DVB-S2 8PSK 2/3", "frequency": 4047000, "symbol_rate": 22000000, "sources": ["lyngsat"]},
+   {"line": "4047 R PLP 1 22000 DVB-S2 8PSK 2/3", "frequency": 4047000, "symbol_rate": 22000000, "sources": ["lyngsat"]},
+   {"line": "4071 R PLP 5 22000 DVB-S2 8PSK 2/3", "frequency": 4071000, "symbol_rate": 22000000, "sources": ["lyngsat"]},
+   {"line": "4071 R PLP 42 22000 DVB-S2 8PSK 2/3", "frequency": 4071000, "symbol_rate": 22000000, "sources": ["lyngsat"]},
+   {"line": "4094 R PLP 9 22000 DVB-S2 8PSK 2/3", "frequency": 4094000, "symbol_rate": 22000000, "sources": ["lyngsat"]},
+   {"line": "4120 L 9583 DVB-S2 8PSK 3/4", "frequency": 4120000, "symbol_rate": 9583000, "sources": ["lyngsat"]},
+   {"line": "4154 R PLP 10 16140 DVB-S2 8PSK 5/6", "frequency": 4154000, "symbol_rate": 16140000, "sources": ["lyngsat"]},
+   {"line": "4176 R PLP 3 15980 DVB-S2 8PSK 5/6", "frequency": 4176000, "symbol_rate": 15980000, "sources": ["lyngsat"]},
+   {"line": "4176 R PLP 4 15980 DVB-S2 8PSK 5/6", "frequency": 4176000, "symbol_rate": 15980000, "sources": ["lyngsat"]},
+   {"line": "4176 R PLP 6 15980 DVB-S2 8PSK 5/6", "frequency": 4176000, "symbol_rate": 15980000, "sources": ["lyngsat"]},
+   {"line": "4176 R PLP 15 15980 DVB-S2 8PSK 5/6", "frequency": 4176000, "symbol_rate": 15980000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
