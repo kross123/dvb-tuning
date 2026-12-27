@@ -1,0 +1,49 @@
+{"format": "dvb-tuning-services", "version": 1, "delivery": "satellite", "group": "46.0E", "generated": "2026-12-27", "summary": {"transponders": 6, "services": 40, "new": 0, "gone": 0, "kept_missing": 0, "receivers": 0},
+ "transponders": [
+  {"namespace": "01ccab10", "tsid": 1, "onid": 0, "position": 460, "frequency": 11024000, "polarization": "V", "symbol_rate": 12700000, "fec": "5/6", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "ARB", "provider": "ARB Media Qrup", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 2, "name": "ARB 24", "provider": "ARB Media Qrup", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 3, "name": "ARB Günes", "provider": "ARB Media Qrup", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 4, "name": "Start TV", "provider": "ARB Media Qrup", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 5, "name": "Kepez FM", "provider": "ARB Media Qrup", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "01cc2b40", "tsid": 1, "onid": 1, "position": 460, "frequency": 11072000, "polarization": "H", "symbol_rate": 2500000, "fec": "3/4", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 21, "name": "Wasat TV", "provider": "", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "01cc2b55", "tsid": 0, "onid": 0, "position": 460, "frequency": 11093000, "polarization": "H", "symbol_rate": 30000000, "fec": "5/6", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "1 TV", "provider": "Georgian mux", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 2, "name": "Ajara TV", "provider": "Georgian mux", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 3, "name": "Imedi TV", "provider": "Georgian mux", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 4, "name": "GDS TV", "provider": "Georgian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6, "name": "TV Pirveli", "provider": "Georgian mux", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 11, "name": "Rustavi 2", "provider": "Georgian mux", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 13, "name": "Comedy TV", "provider": "Georgian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 14, "name": "Pos TV", "provider": "Georgian mux", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 15, "name": "Region News", "provider": "Georgian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 17, "name": "Palitra News", "provider": "Georgian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 20, "name": "Haber Global", "provider": "Georgian mux", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 21, "name": "AnewZ", "provider": "Georgian mux", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 22, "name": "AZTV 1", "provider": "Georgian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 23, "name": "Apostrof TV", "provider": "Georgian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 24, "name": "Baku TV", "provider": "Georgian mux", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 29, "name": "Radio Imedi", "provider": "Georgian mux", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 30, "name": "Radio Iveria", "provider": "Georgian mux", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 31, "name": "Georgia Radio", "provider": "Georgian mux", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 33, "name": "Radio Ajara", "provider": "Georgian mux", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 34, "name": "Radio Maestro", "provider": "Georgian mux", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 36, "name": "Marao TV", "provider": "Georgian mux", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 39, "name": "Azercosmos promo", "provider": "Georgian mux", "type": 25, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "01cd0000", "tsid": 2, "onid": 2, "position": 461, "frequency": 3841000, "polarization": "H", "symbol_rate": 746000, "fec": "1/2", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "Radio 47", "provider": "", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "01cd8f99", "tsid": 0, "onid": 0, "position": 461, "frequency": 3993000, "polarization": "V", "symbol_rate": 1424000, "fec": "3/5", "system": "DVB-S2", "modulation": "8PSK", "services": [
+   {"sid": 1, "name": "Milele FM", "provider": "Kenyan mux", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 2, "name": "Kameme FM", "provider": "Kenyan mux", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 3, "name": "Meru FM", "provider": "Kenyan mux", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 4, "name": "Mayian FM", "provider": "Kenyan mux", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 5, "name": "Emoo FM", "provider": "Kenyan mux", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 6, "name": "Msenangu FM", "provider": "Kenyan mux", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 7, "name": "Galaxy FM", "provider": "Kenyan mux", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]},
+  {"namespace": "01cd0000", "tsid": 4096, "onid": 8192, "position": 461, "frequency": 4132000, "polarization": "V", "symbol_rate": 1843000, "fec": "5/6", "system": "DVB-S2", "modulation": "QPSK", "services": [
+   {"sid": 1, "name": "Clouds TV", "provider": "", "type": 22, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 2, "name": "Clouds FM", "provider": "", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 3, "name": "Choice FM", "provider": "", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"},
+   {"sid": 4, "name": "Radio Safina", "provider": "", "type": 2, "confirmations": {"kingofsat": 1, "lyngsat": 1}, "first_seen": "2026-12-27", "last_seen": "2026-12-27"}]}
+ ]}
